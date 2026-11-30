@@ -1,0 +1,27 @@
+import sys; sys.path.insert(0, "tools")
+from cizim import *
+
+# Deneme 9, Soru 37: dikdörtgen ABCD, |AB| = 8, |AD| = 10. [DF] boyunca katlanınca A, [BC] üzerindeki E'ye gelir.
+# |DE| = 10, |CE| = 6, |BE| = 4, |AF| = 5. Kapladığı alan = 80 - 25 = 55.
+A = np.array([0.0, 0.0]); B = np.array([8.0, 0.0]); C = np.array([8.0, 10.0]); D = np.array([0.0, 10.0])
+F = np.array([5.0, 0.0]); E = np.array([8.0, 4.0])
+print("DE", np.linalg.norm(E - D), "FE", np.linalg.norm(E - F), "FA", np.linalg.norm(A - F))
+fig, ax = sekil(3.8, 4.4)
+ax.set_aspect("equal"); ax.axis("off")
+ax.add_patch(patches.Polygon([F, B, C, D], closed=True, facecolor=MAVI_ACIK, edgecolor="none", zorder=0))
+ax.add_patch(patches.Polygon([D, E, F], closed=True, facecolor=SARI_ACIK, edgecolor="none", zorder=1))
+ax.plot(*zip(F, B, C, D), color=YAZI)
+ax.plot(*zip(D, E, F, D), color=SARI, lw=2.0)
+ax.plot(*zip(D, A, F), color=SOLUK, lw=1.3, ls="--")
+for P in (B, C, D, E, F): nokta(ax, *P)
+nokta(ax, *A, renk=SOLUK)
+ax.text(A[0] - 0.35, A[1] - 0.25, "A", ha="right", va="top", color=SOLUK)
+ax.text(B[0] + 0.35, B[1] - 0.25, "B", ha="left", va="top")
+ax.text(C[0] + 0.35, C[1] + 0.2, "C", ha="left", va="bottom")
+ax.text(D[0] - 0.35, D[1] + 0.2, "D", ha="right", va="bottom")
+ax.text(E[0] + 0.35, E[1], "E", ha="left", va="center")
+ax.text(F[0], F[1] - 0.4, "F", ha="center", va="top")
+ax.text(4.0, 10.35, "8", ha="center", va="bottom")
+ax.text(-0.35, 5.0, "10", ha="right", va="center", color=SOLUK)
+ax.set_xlim(-1.6, 9.6); ax.set_ylim(-1.4, 11.4)
+kaydet(fig, __file__)

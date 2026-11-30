@@ -1,0 +1,25 @@
+import sys; sys.path.insert(0, "tools")
+from cizim import *
+
+# Deneme 4, Soru 37: 12 cm x 8 cm dikdörtgen karton ABCD. F, [BC]'nin orta noktası; E ∈ [DC].
+# A(AEF) = 38 cm² olacak biçimde |DE| = 5, |EC| = 7 (çizim bu ölçülerle).
+A = np.array([0.0, 0.0]); B = np.array([12.0, 0.0]); C = np.array([12.0, 8.0]); D = np.array([0.0, 8.0])
+E = np.array([5.0, 8.0]); F = np.array([12.0, 4.0])
+alan = 0.5 * abs((E[0] - A[0]) * (F[1] - A[1]) - (F[0] - A[0]) * (E[1] - A[1])); print("A(AEF)", alan)
+fig, ax = sekil(5.6, 4.2)
+ax.set_aspect("equal"); ax.axis("off")
+ax.add_patch(patches.Polygon([A, B, C, D], closed=True, facecolor=SARI_ACIK, edgecolor="none", zorder=0))
+ax.add_patch(patches.Polygon([A, F, E], closed=True, facecolor=KIRMIZI_ACIK, edgecolor="none", zorder=1))
+ax.plot(*zip(A, B, C, D, A), color=YAZI)
+ax.plot(*zip(A, F, E, A), color=KIRMIZI, lw=1.8, ls="--")
+for P in (A, B, C, D, E, F): nokta(ax, *P)
+ax.text(A[0] - 0.35, A[1] - 0.25, "A", ha="right", va="top"); ax.text(B[0] + 0.35, B[1] - 0.25, "B", ha="left", va="top")
+ax.text(C[0] + 0.35, C[1] + 0.25, "C", ha="left", va="bottom"); ax.text(D[0] - 0.35, D[1] + 0.25, "D", ha="right", va="bottom")
+ax.text(E[0], E[1] + 0.4, "E", ha="center", va="bottom"); ax.text(F[0] + 0.4, F[1], "F", ha="left", va="center")
+for y in (2.0, 6.0): ax.plot([11.6, 12.4], [y, y], color=YAZI, lw=1.4)
+ax.text(6.0, -0.45, "12 cm", ha="center", va="top")
+ax.text(-0.45, 4.0, "8 cm", ha="right", va="center")
+ax.annotate("", xy=(E[0], 9.5), xytext=(C[0], 9.5), arrowprops=dict(arrowstyle="<->", color=KIRMIZI, lw=1.4))
+ax.text((E[0] + C[0]) / 2, 9.7, "?", ha="center", va="bottom", color=KIRMIZI, fontsize=15)
+ax.set_xlim(-2.6, 13.6); ax.set_ylim(-1.5, 11.0)
+kaydet(fig, __file__)

@@ -26,6 +26,13 @@ for l in (K / "raw/mebi/agac.txt").read_text(encoding="utf8").splitlines():
             "cikmis": cikmis == "1",
             "ders": (K / (yol + ".md")).exists(),
             "alistirma": (K / (yol + ".alistirma.md")).exists()})
+# Denemeler: denemeler/<ders-id>/NN.md dosyaları (ön maddeden başlık, soru sayısı, süre)
+for d in dersler:
+    d["denemeler"] = []
+    for f in sorted((K / "denemeler" / d["id"]).glob("*.md")):
+        on = dict(l.split(":", 1) for l in f.read_text(encoding="utf8").split("---\n")[1].strip().splitlines() if ":" in l)
+        d["denemeler"].append({"no": int(f.stem), "yol": f"denemeler/{d['id']}/{f.stem}", "baslik": on.get("baslik", "").strip(),
+                               "soru": int(on.get("soru", 0)), "sure": int(on.get("sure", 0))})
 (K / "data/mufredat.json").write_text(json.dumps(dersler, ensure_ascii=False, indent=1), encoding="utf8")
 # index.md: wiki kataloğu
 out = ["# İçerik Kataloğu (index.md)", "",
@@ -46,4 +53,4 @@ for d in dersler:
     out.append("")
 out.insert(3, f"**Toplam: {hazir}/{top} ders hazır.** Son güncelleme: {datetime.date.today()}")
 (K / "index.md").write_text("\n".join(out), encoding="utf8")
-print(f"{len(dersler)} ders, {top} alt konu, {hazir} hazır")
+print(f"{len(dersler)} ders, {top} alt konu, {hazir} hazır, {sum(len(d['denemeler']) for d in dersler)} deneme")

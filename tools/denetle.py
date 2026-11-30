@@ -26,6 +26,24 @@ for d in json.loads((K / "data/mufredat.json").read_text(encoding="utf8")):
                     elif dosya is alis: sayac[c.group(1)] += 1
                     if "**Çözüm:**" not in b: hata.append(f"{dosya.name} soru {i}: **Çözüm:** yok")
                 if m.count("$") % 2: hata.append(f"{dosya.name}: eşleşmeyen $ işareti")
+# Denemeler: soru sayısı ön maddeyle uyumlu, her soruda A–E, cevap, çözüm ve konu etiketi; harfler dengeli
+for dosya in sorted((K / "denemeler").glob("*/*.md")):
+    m = dosya.read_text(encoding="utf8"); ad = f"{dosya.parent.name}/{dosya.name}"
+    on = dict(l.split(":", 1) for l in m.split("---\n")[1].strip().splitlines() if ":" in l) if m.startswith("---\n") else {}
+    s = sorular(m); harf = collections.Counter()
+    if not on.get("soru", "").strip().isdigit() or int(on["soru"]) != len(s): hata.append(f"{ad}: ön maddede soru={on.get('soru')}, dosyada {len(s)} soru")
+    for anahtar in ("baslik", "ders", "test", "sure"):
+        if not on.get(anahtar, "").strip(): hata.append(f"{ad}: ön maddede {anahtar} yok")
+    if len(re.findall(r"^### Soru \d+ · \S", m, flags=re.M)) != len(s): hata.append(f"{ad}: her soru başlığı '### Soru N · Konu' olmalı")
+    for i, b in enumerate(s, 1):
+        sec = re.findall(r"^([A-E])\) ", b, flags=re.M)
+        c = re.search(r"\*\*Cevap:\*\*\s*([A-E])\s*$", b, flags=re.M)
+        if sec != list("ABCDE"): hata.append(f"{ad} soru {i}: seçenekler A–E değil ({''.join(sec)})")
+        if not c: hata.append(f"{ad} soru {i}: **Cevap:** yok")
+        else: harf[c.group(1)] += 1
+        if "**Çözüm:**" not in b: hata.append(f"{ad} soru {i}: **Çözüm:** yok")
+    if m.count("$") % 2: hata.append(f"{ad}: eşleşmeyen $ işareti")
+    if len(s) >= 20 and harf and max(harf.values()) > 0.3 * len(s) + 1: hata.append(f"{ad}: cevap harfleri dengesiz {dict(harf)}")
 print("Cevap dağılımı:", dict(sorted(sayac.items())))
 if sayac and max(sayac.values()) > 0.3 * sum(sayac.values()) + 2:
     hata.append("Cevap harfleri dengesiz dağılmış")

@@ -1,0 +1,22 @@
+import sys; sys.path.insert(0, "tools")
+from cizim import *
+
+# Deneme 10, Soru 33: B'de dik açı, m(ADB) = 45, m(ACB) = 30, |DC| = 4√3 − 4 => |AB| = |BD| = 4, |AD| = 4√2.
+B = np.array([0.0, 0.0]); A = np.array([0.0, 4.0]); D = np.array([4.0, 0.0]); C = np.array([4 * np.sqrt(3), 0.0])
+print("DC", C[0] - D[0], 4 * np.sqrt(3) - 4, "AD", np.linalg.norm(A - D))
+fig, ax = sekil(5.5, 3.6)
+ax.set_aspect("equal"); ax.axis("off")
+ax.plot(*zip(A, B, C, A), color=YAZI)
+ax.plot(*zip(A, D), color=KIRMIZI, lw=2.2)
+for P in (A, B, C, D): nokta(ax, *P)
+r = 0.4; ax.plot([r, r, 0], [0, r, r], color=YAZI, lw=1.3)
+aci(ax, D, B, A, r=0.6, renk=MAVI); ax.text(D[0] - 0.95, 0.38, "45°", ha="center", va="center", color=MAVI, fontsize=12)
+aci(ax, C, B, A, r=1.0, renk=MAVI); ax.text(C[0] - 1.55, 0.3, "30°", ha="center", va="center", color=MAVI, fontsize=12)
+ax.text(A[0] - 0.3, A[1], "A", ha="right", va="center")
+ax.text(B[0] - 0.3, B[1] - 0.1, "B", ha="right", va="top")
+ax.text(C[0] + 0.3, C[1], "C", ha="left", va="center")
+ax.text(D[0], D[1] - 0.3, "D", ha="center", va="top")
+ax.text((D[0] + C[0]) / 2, -0.35, "4√3 − 4", ha="center", va="top", fontsize=12)
+ax.text(1.75, 1.75, "?", ha="right", va="top", color=KIRMIZI, fontsize=15)
+ax.set_xlim(-1.0, 7.8); ax.set_ylim(-1.1, 4.6)
+kaydet(fig, __file__)

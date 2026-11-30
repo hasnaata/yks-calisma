@@ -1,0 +1,26 @@
+import sys; sys.path.insert(0, "tools")
+from cizim import *
+
+# Deneme 9, Soru 35: d1 ∥ d2. A'daki açı 40, C'deki açı 110, D'deki açı 30  =>  m(ABC) = 40 + 80 = 120 (φ = 80).
+u = lambda t: np.array([np.cos(np.radians(t)), np.sin(np.radians(t))])
+A = np.array([0.0, 4.0]); B = A + 2.6 * u(-40); C = B + 1.5 * u(260)
+D = C + C[1] / np.sin(np.radians(30)) * u(-30)
+ang = lambda P, Q, R: np.degrees(np.arccos(np.dot(Q - P, R - P) / np.linalg.norm(Q - P) / np.linalg.norm(R - P)))
+print("B", ang(B, A, C), "C", ang(C, B, D), "D", ang(D, C, D + np.array([-1, 0])), "Ay", A[1], "Dy", D[1])
+fig, ax = sekil(5.4, 3.6)
+ax.set_aspect("equal"); ax.axis("off")
+for y, ad in ((4.0, "d₁"), (0.0, "d₂")):
+    ax.annotate("", xy=(5.6, y), xytext=(-2.4, y), arrowprops=dict(arrowstyle="<->", color=YAZI, lw=1.6))
+    ax.text(5.75, y, ad, ha="left", va="center")
+ax.plot(*zip(A, B, C, D), color=MAVI)
+for P in (A, B, C, D): nokta(ax, *P)
+ax.text(A[0] - 0.15, A[1] + 0.2, "A", ha="right", va="bottom")
+ax.text(B[0] + 0.25, B[1], "B", ha="left", va="center")
+ax.text(C[0] - 0.25, C[1], "C", ha="right", va="center")
+ax.text(D[0] + 0.1, D[1] - 0.25, "D", ha="left", va="top")
+aci(ax, A, A + np.array([1, 0]), B, r=0.7, ad="40°")
+aci(ax, B, A, C, r=0.45, ad="", renk=KIRMIZI); ax.text(B[0] - 0.75, B[1] - 0.05, "x", ha="center", va="center", color=KIRMIZI, fontsize=14)
+aci(ax, C, B, D, r=0.45, ad=""); ax.text(C[0] + 0.85, C[1] + 0.2, "110°", ha="center", va="center", color=MAVI, fontsize=12)
+aci(ax, D, C, D + np.array([-1, 0]), r=0.9, ad=""); ax.text(D[0] - 1.65, D[1] + 0.3, "30°", ha="center", va="center", color=MAVI, fontsize=12)
+ax.set_xlim(-2.6, 6.4); ax.set_ylim(-0.8, 4.8)
+kaydet(fig, __file__)

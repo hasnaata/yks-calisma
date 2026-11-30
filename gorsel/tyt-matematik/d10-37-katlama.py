@@ -1,0 +1,27 @@
+import sys; sys.path.insert(0, "tools")
+from cizim import *
+
+# Deneme 10, Soru 37: 8 × 6 dikdörtgen karton, C köşesi A'nın üstüne gelecek biçimde katlanıyor.
+# Katlama çizgisi EF, [AC]'nin orta dikmesidir: E(6,25; 0), F(1,75; 6), |EF| = 7,5.
+A = np.array([0.0, 0.0]); B = np.array([8.0, 0.0]); C = np.array([8.0, 6.0]); D = np.array([0.0, 6.0])
+E = np.array([6.25, 0.0]); F = np.array([1.75, 6.0])
+print("EA", np.linalg.norm(E - A), "EC", np.linalg.norm(E - C), "EF", np.linalg.norm(E - F))
+fig, ax = sekil(5.4, 4.2)
+ax.set_aspect("equal"); ax.axis("off")
+ax.add_patch(patches.Polygon([A, B, C, D], closed=True, facecolor=SARI_ACIK, edgecolor="none", zorder=0))
+ax.plot(*zip(A, B, C, D, A), color=YAZI)
+ax.plot(*zip(E, F), color=KIRMIZI, lw=2.0, ls=(0, (5, 3)))
+for P in (A, B, C, D): nokta(ax, *P)
+nokta(ax, *E, renk=KIRMIZI); nokta(ax, *F, renk=KIRMIZI)
+ax.annotate("", xy=(0.55, 0.45), xytext=(7.45, 5.55), arrowprops=dict(arrowstyle="->", color=MAVI, lw=1.5, connectionstyle="arc3,rad=0.35", ls=(0, (2, 2))))
+ax.text(A[0] - 0.3, A[1] - 0.1, "A", ha="right", va="top")
+ax.text(B[0] + 0.3, B[1] - 0.1, "B", ha="left", va="top")
+ax.text(C[0] + 0.3, C[1] + 0.1, "C", ha="left", va="bottom")
+ax.text(D[0] - 0.3, D[1] + 0.1, "D", ha="right", va="bottom")
+ax.text(E[0], E[1] - 0.35, "E", ha="center", va="top", color=KIRMIZI)
+ax.text(F[0], F[1] + 0.35, "F", ha="center", va="bottom", color=KIRMIZI)
+ax.text(3.1, -0.35, "8", ha="center", va="top")
+ax.text(8.35, 3.0, "6", ha="left", va="center")
+ax.text(3.65, 3.55, "?", ha="left", va="center", color=KIRMIZI, fontsize=15)
+ax.set_xlim(-1.0, 9.2); ax.set_ylim(-1.2, 7.2)
+kaydet(fig, __file__)

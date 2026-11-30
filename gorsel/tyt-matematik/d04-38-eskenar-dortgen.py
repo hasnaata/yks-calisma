@@ -1,0 +1,21 @@
+import sys; sys.path.insert(0, "tools")
+from cizim import *
+
+# Deneme 4, Soru 38: ABCD eşkenar dörtgeni, [AE] ⊥ [BC], |BE| = 6, |EC| = 4. Kenar 10, |AE| = 8, |AC| = 4√5.
+B = np.array([0.0, 0.0]); C = np.array([10.0, 0.0]); A = np.array([6.0, 8.0]); D = np.array([16.0, 8.0]); E = np.array([6.0, 0.0])
+for P, Q, ad in ((A, B, "AB"), (A, D, "AD"), (C, D, "CD"), (A, C, "AC")): print(ad, np.linalg.norm(P - Q))
+fig, ax = sekil(5.8, 3.6)
+ax.set_aspect("equal"); ax.axis("off")
+ax.add_patch(patches.Polygon([A, B, C, D], closed=True, facecolor=MAVI_ACIK, edgecolor="none", zorder=0))
+ax.plot(*zip(A, B, C, D, A), color=YAZI)
+ax.plot(*zip(A, E), color=MAVI)
+ax.plot(*zip(A, C), color=KIRMIZI, lw=1.8, ls="--")
+r = 0.6; ax.plot([E[0] + r, E[0] + r, E[0]], [0, r, r], color=MAVI, lw=1.2)
+for P in (A, B, C, D, E): nokta(ax, *P)
+ax.text(A[0], A[1] + 0.45, "A", ha="center", va="bottom"); ax.text(B[0] - 0.45, B[1], "B", ha="right", va="center")
+ax.text(C[0] + 0.3, C[1] - 0.4, "C", ha="left", va="top"); ax.text(D[0] + 0.45, D[1], "D", ha="left", va="center")
+ax.text(E[0], E[1] - 0.45, "E", ha="center", va="top")
+ax.text(3.0, -0.45, "6", ha="center", va="top"); ax.text(8.0, -0.45, "4", ha="center", va="top")
+ax.text(8.55, 4.3, "?", ha="center", va="center", color=KIRMIZI, fontsize=15)
+ax.set_xlim(-1.3, 17.6); ax.set_ylim(-1.6, 9.5)
+kaydet(fig, __file__)

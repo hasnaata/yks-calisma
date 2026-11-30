@@ -623,6 +623,78 @@
     ],
     "slug": "17-biyolojik-cesitliligin-korunmasi"
    }
+  ],
+  "denemeler": [
+   {
+    "no": 1,
+    "yol": "denemeler/tyt-biyoloji/01",
+    "baslik": "Deneme 1",
+    "soru": 6,
+    "sure": 8
+   },
+   {
+    "no": 2,
+    "yol": "denemeler/tyt-biyoloji/02",
+    "baslik": "Deneme 2",
+    "soru": 6,
+    "sure": 8
+   },
+   {
+    "no": 3,
+    "yol": "denemeler/tyt-biyoloji/03",
+    "baslik": "Deneme 3",
+    "soru": 6,
+    "sure": 8
+   },
+   {
+    "no": 4,
+    "yol": "denemeler/tyt-biyoloji/04",
+    "baslik": "Deneme 4",
+    "soru": 6,
+    "sure": 8
+   },
+   {
+    "no": 5,
+    "yol": "denemeler/tyt-biyoloji/05",
+    "baslik": "Deneme 5",
+    "soru": 6,
+    "sure": 8
+   },
+   {
+    "no": 6,
+    "yol": "denemeler/tyt-biyoloji/06",
+    "baslik": "Deneme 6",
+    "soru": 6,
+    "sure": 8
+   },
+   {
+    "no": 7,
+    "yol": "denemeler/tyt-biyoloji/07",
+    "baslik": "Deneme 7",
+    "soru": 6,
+    "sure": 8
+   },
+   {
+    "no": 8,
+    "yol": "denemeler/tyt-biyoloji/08",
+    "baslik": "Deneme 8",
+    "soru": 6,
+    "sure": 8
+   },
+   {
+    "no": 9,
+    "yol": "denemeler/tyt-biyoloji/09",
+    "baslik": "Deneme 9",
+    "soru": 6,
+    "sure": 8
+   },
+   {
+    "no": 10,
+    "yol": "denemeler/tyt-biyoloji/10",
+    "baslik": "Deneme 10",
+    "soru": 6,
+    "sure": 8
+   }
   ]
  },
  {
@@ -1101,7 +1173,8 @@
     ],
     "slug": "13-afetler"
    }
-  ]
+  ],
+  "denemeler": []
  },
  {
   "id": "tyt-din-kulturu-ve-ahlak-bilgisi",
@@ -1668,7 +1741,8 @@
     ],
     "slug": "10-islam-dusuncesinde-itikadi-siyasi-ve-fikhi-yorumlar"
    }
-  ]
+  ],
+  "denemeler": []
  },
  {
   "id": "tyt-felsefe",
@@ -2280,7 +2354,8 @@
     ],
     "slug": "15-20-yuzyil-felsefesi"
    }
-  ]
+  ],
+  "denemeler": []
  },
  {
   "id": "tyt-fizik",
@@ -2877,7 +2952,8 @@
     ],
     "slug": "10-optik"
    }
-  ]
+  ],
+  "denemeler": []
  },
  {
   "id": "tyt-kimya",
@@ -3247,7 +3323,8 @@
     ],
     "slug": "09-kimya-her-yerde"
    }
-  ]
+  ],
+  "denemeler": []
  },
  {
   "id": "tyt-matematik",
@@ -4716,6 +4793,78 @@
     ],
     "slug": "26-kati-cisimler"
    }
+  ],
+  "denemeler": [
+   {
+    "no": 1,
+    "yol": "denemeler/tyt-matematik/01",
+    "baslik": "Deneme 1",
+    "soru": 40,
+    "sure": 75
+   },
+   {
+    "no": 2,
+    "yol": "denemeler/tyt-matematik/02",
+    "baslik": "Deneme 2",
+    "soru": 40,
+    "sure": 75
+   },
+   {
+    "no": 3,
+    "yol": "denemeler/tyt-matematik/03",
+    "baslik": "Deneme 3",
+    "soru": 40,
+    "sure": 75
+   },
+   {
+    "no": 4,
+    "yol": "denemeler/tyt-matematik/04",
+    "baslik": "Deneme 4",
+    "soru": 40,
+    "sure": 75
+   },
+   {
+    "no": 5,
+    "yol": "denemeler/tyt-matematik/05",
+    "baslik": "Deneme 5",
+    "soru": 40,
+    "sure": 75
+   },
+   {
+    "no": 6,
+    "yol": "denemeler/tyt-matematik/06",
+    "baslik": "Deneme 6",
+    "soru": 40,
+    "sure": 75
+   },
+   {
+    "no": 7,
+    "yol": "denemeler/tyt-matematik/07",
+    "baslik": "Deneme 7",
+    "soru": 40,
+    "sure": 75
+   },
+   {
+    "no": 8,
+    "yol": "denemeler/tyt-matematik/08",
+    "baslik": "Deneme 8",
+    "soru": 40,
+    "sure": 75
+   },
+   {
+    "no": 9,
+    "yol": "denemeler/tyt-matematik/09",
+    "baslik": "Deneme 9",
+    "soru": 40,
+    "sure": 75
+   },
+   {
+    "no": 10,
+    "yol": "denemeler/tyt-matematik/10",
+    "baslik": "Deneme 10",
+    "soru": 40,
+    "sure": 75
+   }
   ]
  },
  {
@@ -5396,7 +5545,8 @@
     ],
     "slug": "19-ataturkculuk-ve-turk-inkilabi"
    }
-  ]
+  ],
+  "denemeler": []
  },
  {
   "id": "tyt-turkce",
@@ -5847,7 +5997,8 @@
     ],
     "slug": "12-anlatim-bozukluklari"
    }
-  ]
+  ],
+  "denemeler": []
  },
  {
   "id": "ayt-cografya",
@@ -6285,7 +6436,8 @@
     ],
     "slug": "13-dogal-cevrenin-sinirliligi-cevresel-orgut-ve-anlasmalar"
    }
-  ]
+  ],
+  "denemeler": []
  },
  {
   "id": "ayt-matematik",
@@ -7465,7 +7617,8 @@
     ],
     "slug": "29-kati-cisimler"
    }
-  ]
+  ],
+  "denemeler": []
  },
  {
   "id": "ayt-tarih",
@@ -8384,7 +8537,8 @@
     ],
     "slug": "26-xxi-yuzyilin-esiginde-turkiye-ve-dunya"
    }
-  ]
+  ],
+  "denemeler": []
  },
  {
   "id": "ayt-turk-dili-ve-edebiyati",
@@ -9105,6 +9259,7 @@
     ],
     "slug": "32-edebi-akimlar"
    }
-  ]
+  ],
+  "denemeler": []
  }
 ]

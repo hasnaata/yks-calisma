@@ -1,0 +1,30 @@
+import sys; sys.path.insert(0, "tools")
+from cizim import *
+
+# Deneme 9, Soru 33: |AB| = |AC| = |BD|, m(ABC) = 50  =>  B = C = 50, m(BAD) = 65, m(DAC) = 15.
+s = 6.0
+B = np.array([0.0, 0.0]); C = np.array([2 * s * np.cos(np.radians(50)), 0.0])
+A = np.array([C[0] / 2, s * np.sin(np.radians(50))]); D = np.array([s, 0.0])
+ang = lambda P, Q, R: np.degrees(np.arccos(np.dot(Q - P, R - P) / np.linalg.norm(Q - P) / np.linalg.norm(R - P)))
+print("BAC", ang(A, B, C), "DAC", ang(A, D, C), "AB", np.linalg.norm(A - B), "AC", np.linalg.norm(A - C))
+def cizik(ax, P, Q, L=0.22):
+    M = (P + Q) / 2; u = (Q - P) / np.linalg.norm(Q - P); v = np.array([-u[1], u[0]])
+    ax.plot(*zip(M - L * v, M + L * v), color=YAZI, lw=1.4)
+fig, ax = sekil(5.0, 3.6)
+ax.set_aspect("equal"); ax.axis("off")
+ax.plot(*zip(A, B, C, A), color=YAZI)
+ax.plot(*zip(A, D), color=YAZI)
+for P in (A, B, C, D): nokta(ax, *P)
+cizik(ax, A, B); cizik(ax, A, C); cizik(ax, B, D)
+ax.text(A[0], A[1] + 0.3, "A", ha="center", va="bottom")
+ax.text(B[0] - 0.3, B[1], "B", ha="right", va="center")
+ax.text(C[0] + 0.3, C[1], "C", ha="left", va="center")
+ax.text(D[0], D[1] - 0.35, "D", ha="center", va="top")
+aci(ax, B, C, A, r=1.0, ad="", renk=MAVI)
+ax.text(B[0] + 1.55, B[1] + 0.55, "50°", ha="center", va="center", color=MAVI, fontsize=12)
+aci(ax, A, D, C, r=1.5, ad="", renk=KIRMIZI)
+# x: DAC açısının açıortayı üzerinde, yayın hemen dışında (AC üzerindeki çentikten uzakta)
+yd = (D - A) / np.linalg.norm(D - A) + (C - A) / np.linalg.norm(C - A); yd = yd / np.linalg.norm(yd)
+ax.text(*(A + 2.15 * yd), "x", ha="center", va="center", color=KIRMIZI, fontsize=14)
+ax.set_xlim(-1.0, C[0] + 1.0); ax.set_ylim(-1.0, A[1] + 0.9)
+kaydet(fig, __file__)

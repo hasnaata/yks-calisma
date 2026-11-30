@@ -1,0 +1,22 @@
+import sys; sys.path.insert(0, "tools")
+from cizim import *
+
+# Deneme 6, Soru 36: köşegenler K'de dik. AB = 7, BC = 9, CD = 8; AD = 4√2. KA = 4, KD = 4, KB = √33, KC = √48.
+K = np.array([0.0, 0.0]); A = np.array([0.0, 4.0]); D = np.array([4.0, 0.0])
+B = np.array([-np.sqrt(33), 0.0]); C = np.array([0.0, -np.sqrt(48)])
+for P, Q, ad in ((A, B, "AB"), (B, C, "BC"), (C, D, "CD"), (A, D, "AD")): print(ad, np.linalg.norm(P - Q))
+fig, ax = sekil(4.6, 4.8)
+ax.set_aspect("equal"); ax.axis("off")
+ax.plot(*zip(A, B, C, D, A), color=YAZI)
+ax.plot(*zip(A, C), color=KIRMIZI, lw=1.6); ax.plot(*zip(B, D), color=KIRMIZI, lw=1.6)
+r = 0.45; ax.plot([r, r, 0], [0, r, r], color=KIRMIZI, lw=1.2)
+for P in (A, B, C, D, K): nokta(ax, *P)
+ax.text(A[0], A[1] + 0.3, "A", ha="center", va="bottom")
+ax.text(B[0] - 0.3, B[1], "B", ha="right", va="center")
+ax.text(C[0], C[1] - 0.3, "C", ha="center", va="top")
+ax.text(D[0] + 0.3, D[1], "D", ha="left", va="center")
+ax.text(-0.3, 0.3, "K", ha="right", va="bottom", color=KIRMIZI)
+n = lambda P, Q, s, d=0.5, **kw: (lambda m, v: ax.text(m[0] + d * v[0], m[1] + d * v[1], s, ha="center", va="center", **kw))((P + Q) / 2, np.array([(Q - P)[1], -(Q - P)[0]]) / np.linalg.norm(Q - P))
+n(B, A, "7"); n(C, B, "9"); n(D, C, "8"); n(A, D, "x", color=MAVI)
+ax.set_xlim(B[0] - 1.0, D[0] + 1.0); ax.set_ylim(C[1] - 0.9, A[1] + 0.9)
+kaydet(fig, __file__)

@@ -1,0 +1,33 @@
+import sys; sys.path.insert(0, "tools")
+from cizim import *
+
+# Deneme 10, Soru 35: |AB| = 4, |AC| = 6, |BC| = 5; [AD] iç, [AE] dış açıortay => |BD| = 2, |EB| = 10, |DE| = 12.
+B = np.array([0.0, 0.0]); C = np.array([5.0, 0.0]); ax_ = (16 - 36 + 25) / 10; A = np.array([ax_, np.sqrt(16 - ax_ ** 2)])
+D = np.array([2.0, 0.0]); E = np.array([-10.0, 0.0])
+ang = lambda k, p, q: np.degrees(np.arccos(np.dot(p - k, q - k) / np.linalg.norm(p - k) / np.linalg.norm(q - k)))
+F = A + 0.45 * (A - C)  # CA'nın A'dan sonraki uzantısı
+print("AB", np.linalg.norm(A - B), "AC", np.linalg.norm(A - C), "BAD", ang(A, B, D), "DAC", ang(A, D, C), "BAE", ang(A, B, E), "EAF", ang(A, E, F), "DAE", ang(A, D, E))
+fig, ax = sekil(6.3, 2.6)
+ax.set_aspect("equal"); ax.axis("off")
+ax.plot([E[0], B[0]], [0, 0], color=SOLUK, lw=1.4, ls=(0, (4, 3)))
+ax.plot(*zip(A, B, C, A), color=YAZI)
+ax.plot(*zip(A, F), color=SOLUK, lw=1.4, ls=(0, (4, 3)))
+ax.plot(*zip(A, D), color=MAVI, lw=1.8)
+ax.plot(*zip(A, E), color=KIRMIZI, lw=1.8)
+for P in (A, B, C): nokta(ax, *P)
+nokta(ax, *D, renk=MAVI); nokta(ax, *E, renk=KIRMIZI)
+ax.text(A[0] + 0.3, A[1] + 0.15, "A", ha="left", va="bottom")
+ax.text(B[0] + 0.05, B[1] - 0.35, "B", ha="center", va="top")
+ax.text(C[0] + 0.3, C[1], "C", ha="left", va="center")
+ax.text(D[0], D[1] - 0.35, "D", ha="center", va="top", color=MAVI)
+ax.text(E[0], E[1] - 0.35, "E", ha="center", va="top", color=KIRMIZI)
+ax.text(-0.05, 2.0, "4", ha="right", va="center")
+ax.text(3.15, 2.3, "6", ha="left", va="center")
+# |BC| = 5: B'den C'ye ölçü oku (DC ile karışmasın); |DE| = ?: altta ayrı ölçü oku
+ax.annotate("", xy=(B[0], -1.35), xytext=(C[0], -1.35), arrowprops=dict(arrowstyle="<->", color=SOLUK, lw=1.2, shrinkA=0, shrinkB=0))
+for X in (B, C): ax.plot([X[0], X[0]], [-1.15, -1.55], color=SOLUK, lw=1.0)
+ax.text((B[0] + C[0]) / 2, -1.45, "5", ha="center", va="top")
+ax.text(-4.0, -2.3, "?", ha="center", va="bottom", color=KIRMIZI, fontsize=15)
+ax.annotate("", xy=(E[0], -2.45), xytext=(D[0], -2.45), arrowprops=dict(arrowstyle="<->", color=KIRMIZI, lw=1.2, shrinkA=0, shrinkB=0))
+ax.set_xlim(-11, 6.3); ax.set_ylim(-2.75, 6.2)
+kaydet(fig, __file__)

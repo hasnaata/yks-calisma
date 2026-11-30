@@ -1,0 +1,21 @@
+import sys; sys.path.insert(0, "tools")
+from cizim import *
+
+# Deneme 1, Soru 38: [AB] // [DC], |AB| = 16, |DC| = 6, |AD| = 6, |BC| = 8. Yükseklik 4,8.
+A = np.array([0.0, 0.0]); B = np.array([16.0, 0.0]); D = np.array([3.6, 4.8]); C = D + (6, 0); H = np.array([3.6, 0.0])
+uz = lambda X, Y: float(np.linalg.norm(X - Y))
+print("AD", uz(A, D), "BC", uz(B, C), "DC", uz(D, C))
+fig, ax = sekil(6, 2.6)
+ax.set_aspect("equal"); ax.axis("off")
+ax.plot(*zip(A, B, C, D, A), color=YAZI)
+ax.plot(*zip(D, H), color=KIRMIZI, lw=1.6, ls="--")
+ax.plot(*zip(H + (0.45, 0), H + (0.45, 0.45), H + (0, 0.45)), color=SOLUK, lw=1.3)
+for X in (A, B, C, D): nokta(ax, *X)
+ax.text(-0.4, 0, "A", ha="right", va="center"); ax.text(16.4, 0, "B", ha="left", va="center")
+ax.text(C[0] + 0.2, C[1] + 0.3, "C", ha="left", va="bottom"); ax.text(D[0] - 0.2, D[1] + 0.3, "D", ha="right", va="bottom")
+ax.text(H[0], -0.35, "H", ha="center", va="top", color=KIRMIZI)
+ax.text(10.0, -0.35, "16", ha="center", va="top"); ax.text(6.6, 5.1, "6", ha="center", va="bottom")
+ax.text(1.3, 2.7, "6", ha="right", va="center"); ax.text(13.3, 2.7, "8", ha="left", va="center")
+ax.text(3.1, 2.4, "?", ha="right", va="center", color=KIRMIZI, fontsize=15)
+ax.set_xlim(-1.2, 17.2); ax.set_ylim(-1.4, 6.0)
+kaydet(fig, __file__)

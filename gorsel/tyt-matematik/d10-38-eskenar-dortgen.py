@@ -1,0 +1,31 @@
+import sys; sys.path.insert(0, "tools")
+from cizim import *
+
+# Deneme 10, Soru 38: eşkenar dörtgen, çevre 40, alan 96 => köşegenler 12 ve 16; |AC| = 16.
+A = np.array([-8.0, 0.0]); B = np.array([0.0, -6.0]); C = np.array([8.0, 0.0]); D = np.array([0.0, 6.0]); O = np.zeros(2)
+print("kenar", np.linalg.norm(A - B), "alan", 16 * 12 / 2)
+fig, ax = sekil(5.0, 4.4)
+ax.set_aspect("equal"); ax.axis("off")
+ax.add_patch(patches.Polygon([A, B, C, D], closed=True, facecolor=MAVI_ACIK, edgecolor="none", zorder=0))
+ax.plot(*zip(A, B, C, D, A), color=YAZI)
+ax.plot(*zip(A, C), color=KIRMIZI, lw=1.8, ls=(0, (5, 3)))
+ax.plot(*zip(B, D), color=SOLUK, lw=1.4, ls=(0, (5, 3)))
+for P in (A, B, C, D): nokta(ax, *P)
+nokta(ax, *O, renk=SOLUK)
+r = 0.6; ax.plot([r, r, 0], [0, r, r], color=YAZI, lw=1.3)
+def cizik(P, Q):
+    M = (P + Q) / 2; u = (Q - P) / np.linalg.norm(Q - P); v = np.array([-u[1], u[0]])
+    ax.plot(*zip(M - v * 0.4, M + v * 0.4), color=MAVI, lw=1.6)
+for P, Q in ((A, B), (B, C), (C, D), (D, A)): cizik(P, Q)
+ax.text(A[0] - 0.4, 0, "A", ha="right", va="center")
+ax.text(B[0], B[1] - 0.4, "B", ha="center", va="top")
+ax.text(C[0] + 0.4, 0, "C", ha="left", va="center")
+ax.text(D[0], D[1] + 0.4, "D", ha="center", va="bottom")
+ax.text(-0.4, -0.35, "O", ha="right", va="top", color=SOLUK, fontsize=12)
+# |AC| = ?: köşegenin tamamı için altta ölçü oku (yalnızca OC yarısına bağlanmasın)
+yo = -8.2
+for X in (A, C): ax.plot([X[0], X[0]], [-0.7, yo - 0.4], color=SOLUK, lw=1.0, ls=(0, (2, 2)))
+ax.annotate("", xy=(A[0], yo), xytext=(C[0], yo), arrowprops=dict(arrowstyle="<->", color=KIRMIZI, lw=1.4, shrinkA=0, shrinkB=0))
+ax.text(0, yo - 0.3, "?", ha="center", va="top", color=KIRMIZI, fontsize=15)
+ax.set_xlim(-9.5, 9.5); ax.set_ylim(-10.0, 7.3)
+kaydet(fig, __file__)

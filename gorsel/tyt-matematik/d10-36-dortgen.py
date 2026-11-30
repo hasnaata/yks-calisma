@@ -1,0 +1,30 @@
+import sys; sys.path.insert(0, "tools")
+from cizim import *
+
+# Deneme 10, Soru 36: ABCD dörtgeni; B ve C açıortayları E'de kesişir. m(A) = 118, m(BEC) = 105 => m(D) = 92.
+# Çizimde m(B) = 70, m(C) = 80.
+u = lambda t: np.array([np.cos(np.radians(t)), np.sin(np.radians(t))])
+B = np.array([0.0, 0.0]); C = np.array([7.0, 0.0]); A = B + 4.2 * u(70)
+# D: A'dan 8° yönündeki ışın ile C'den 100° yönündeki ışının kesişimi
+M = np.column_stack([u(8), -u(100)]); s, t = np.linalg.solve(M, C - A); D = A + s * u(8)
+M2 = np.column_stack([u(35), -u(140)]); p, q = np.linalg.solve(M2, C - B); E = B + p * u(35)
+ang = lambda k, a, b: np.degrees(np.arccos(np.dot(a - k, b - k) / np.linalg.norm(a - k) / np.linalg.norm(b - k)))
+print("A", ang(A, B, D), "B", ang(B, A, C), "C", ang(C, B, D), "D", ang(D, A, C), "BEC", ang(E, B, C))
+fig, ax = sekil(5.4, 4.0)
+ax.set_aspect("equal"); ax.axis("off")
+ax.plot(*zip(A, B, C, D, A), color=YAZI)
+ax.plot(*zip(B, E, C), color=MAVI, lw=1.8)
+for P in (A, B, C, D): nokta(ax, *P)
+nokta(ax, *E, renk=MAVI)
+aci(ax, B, C, E, r=1.0, renk=MAVI); aci(ax, B, E, A, r=1.15, renk=MAVI)
+aci(ax, C, E, B, r=1.0, renk=YESIL); aci(ax, C, D, E, r=1.15, renk=YESIL)
+aci(ax, A, D, B, r=0.55, renk=YAZI); ax.text(A[0] + 0.55, A[1] - 0.55, "118°", ha="left", va="center", fontsize=12)
+aci(ax, E, C, B, r=0.45, renk=MAVI); ax.text(E[0], E[1] - 0.75, "105°", ha="center", va="center", color=MAVI, fontsize=12)
+aci(ax, D, A, C, r=0.5, renk=KIRMIZI); ax.text(D[0] - 0.75, D[1] - 0.6, "?", ha="center", va="center", color=KIRMIZI, fontsize=15)
+ax.text(A[0] - 0.15, A[1] + 0.3, "A", ha="center", va="bottom")
+ax.text(B[0] - 0.3, B[1], "B", ha="right", va="center")
+ax.text(C[0] + 0.3, C[1], "C", ha="left", va="center")
+ax.text(D[0] + 0.25, D[1] + 0.25, "D", ha="left", va="bottom")
+ax.text(E[0], E[1] + 0.35, "E", ha="center", va="bottom", color=MAVI)
+ax.set_xlim(-1.0, 8.0); ax.set_ylim(-0.6, 5.3)
+kaydet(fig, __file__)

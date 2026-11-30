@@ -140,6 +140,16 @@ Kurallar:
   Gerçek çıkmış sorular için site MEBİ'nin "Çıkmış Sorular" testine ve ÖSYM'nin resmî kitapçıklarına bağlantı verir.
 - MEB konu özetlerini de kopyalama; kaynak olarak kullan, kendi cümlelerinle yaz.
 
+## Deneme sınavları (`denemeler/<ders-id>/NN.md`)
+
+Her dersin sonunda, gerçek sınavdaki **soru sayısı ve konu dağılımıyla** kurulmuş süreli denemeler bulunur (veli isteği, 2026-11). Sayfa: `deneme.html?d=denemeler/<ders-id>/NN` (kapak, süre sayacı, optik form, net = doğru − yanlış ÷ 4, konu dökümü, yazdırma düzeni).
+
+- Ön madde: `baslik` ("Deneme 3"), `ders`, `test` (kapaktaki test adı, örn. "Temel Matematik Testi"), `soru`, `sure` (dk), `guncelleme`.
+- Gövde yalnızca sorulardan oluşur; biçim alıştırmalarla aynıdır, başlık **`### Soru N · Konu`** olur (konu, sınav bitene kadar gizlenir; sonuç tablosunda hangi derse dönüleceğini gösterir). Bölüm başlığı (`##`) yazma.
+- Konu dağılımı son yılların TYT dağılımına göre kurulur (TYT Matematik: 30 matematik + 10 geometri, bunun 11'i problem; TYT Biyoloji: 6 soru). Zorluk gerçek sınav gibidir: çoğu orta, birkaç kolay, birkaç seçici.
+- Sorular **özgündür**; ÖSYM çıkmış soruları kopyalanmaz, dersteki alıştırma soruları da tekrar edilmez. Şekiller `gorsel/<ders-id>/dNN-<soru no>-<ad>` adıyla, derslerdeki kurallarla çizilir.
+- Kör denetim: `python3 tools/kor.py denemeler/<ders-id>/NN`. Biçim: `python3 tools/denetle.py`.
+
 ## Gizlilik
 
 Site herkese açıktır. Öğrencilerin adını, yaşını ya da kişisel bilgisini repoya yazma. İlerleme yalnızca öğrencinin tarayıcısında tutulur.

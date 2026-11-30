@@ -1,0 +1,26 @@
+import sys; sys.path.insert(0, "tools")
+from cizim import *
+
+# Deneme 2, Soru 37: 8 × 6 dikdörtgen kâğıt, C köşesi A'ya gelecek biçimde katlanıyor; kat izi EF (|EF| = 7,5).
+A = np.array([0.0, 0.0]); B = np.array([8.0, 0.0]); C = np.array([8.0, 6.0]); D = np.array([0.0, 6.0])
+E = np.array([6.25, 0.0]); F = np.array([1.75, 6.0])
+print("EA", np.linalg.norm(E - A), "EC", np.linalg.norm(E - C), "EF", np.linalg.norm(E - F))
+fig, ax = sekil(5.2, 4.2)
+ax.set_aspect("equal"); ax.axis("off")
+ax.add_patch(patches.Polygon([A, B, C, D], closed=True, facecolor=SARI_ACIK, edgecolor=YAZI, lw=2.2))
+ax.plot(*zip(E, F), color=KIRMIZI, lw=2.0, ls=(0, (5, 3)))
+for P in (A, B, C, D): nokta(ax, *P)
+nokta(ax, *E, renk=KIRMIZI); nokta(ax, *F, renk=KIRMIZI)
+ax.text(A[0] - 0.25, A[1] - 0.2, "A", ha="right", va="top")
+ax.text(B[0] + 0.25, B[1] - 0.2, "B", ha="left", va="top")
+ax.text(C[0] + 0.25, C[1] + 0.2, "C", ha="left", va="bottom")
+ax.text(D[0] - 0.25, D[1] + 0.2, "D", ha="right", va="bottom")
+ax.text(E[0], E[1] - 0.3, "E", ha="center", va="top", color=KIRMIZI)
+ax.text(F[0], F[1] + 0.3, "F", ha="center", va="bottom", color=KIRMIZI)
+ax.text(3.2, -0.35, "8 cm", ha="center", va="top")
+ax.text(-0.35, 3.0, "6 cm", ha="right", va="center")
+ax.text(4.45, 3.35, "?", ha="center", va="center", color=KIRMIZI, fontsize=14)
+ax.annotate("", xy=(0.7, 0.55), xytext=(7.3, 5.45),
+            arrowprops=dict(arrowstyle="-|>", color=MAVI, lw=1.4, connectionstyle="arc3,rad=0.35", shrinkA=0, shrinkB=0))
+ax.set_xlim(-1.6, 9.2); ax.set_ylim(-1.0, 7.0)
+kaydet(fig, __file__)
