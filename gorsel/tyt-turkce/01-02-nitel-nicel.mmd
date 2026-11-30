@@ -1,0 +1,11 @@
+flowchart TD
+  S([Varlığı anlatan sözcük]) --> O{Ölçülür ya da<br/>sayılır mı?}
+  O -- Evet --> N[Nicel<br/>uzun, derin, beş]
+  O -- Hayır --> R{Renk, biçim ya da<br/>durum mu?}
+  R -- Evet --> T[Nitel<br/>kırmızı, yuvarlak, mutlu]
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  class S kok
+  class N yesil
+  class T sari

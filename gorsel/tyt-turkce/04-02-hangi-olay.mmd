@@ -1,0 +1,18 @@
+flowchart TD
+  S{Ek gelince<br/>ne oldu?} -- Değişti --> D{Nerede<br/>değişti?}
+  S -- Eklendi --> E{Ünsüz<br/>ikilendi mi?}
+  S -- Düştü --> F[Düşme<br/>ufacık]
+  D -- Kökte --> Y[Yumuşama<br/>kitabı]
+  D -- Ekte --> B[Benzeşme<br/>kitapçı]
+  E -- Evet --> T[Türeme<br/>hakkı]
+  E -- Hayır --> K[Kaynaştırma<br/>odaya]
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  classDef kirmizi fill:#fbe9e7,stroke:#b3261e
+  class S kok
+  class D,E mavi
+  class Y,B sari
+  class T,K yesil
+  class F kirmizi

@@ -1,0 +1,11 @@
+flowchart TD
+  A{"-(ı)m eki alan<br/>sözcük yüklem mi?"} -- Evet --> K["Kişi eki<br/>Ben öğretmenim."]
+  A -- Hayır --> B["İyelik eki<br/>Öğretmenim geldi."]
+  K --> K2["Başına ben gelir"]
+  B --> B2["Başına benim gelir"]
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  class A kok
+  class K,K2 yesil
+  class B,B2 sari

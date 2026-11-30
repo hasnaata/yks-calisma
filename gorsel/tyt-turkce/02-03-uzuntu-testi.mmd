@@ -1,0 +1,16 @@
+flowchart TD
+  A[Cümlede üzüntü<br>ya da şikâyet] --> B{Birine kırgın<br>mı?}
+  B -- Evet --> S[Sitem]
+  B -- Hayır --> C{Kendi davranışı<br>mı?}
+  C -- Hayır --> Y[Yakınma]
+  C -- Evet --> D{Ne oldu?}
+  D -- "Yaptı, kötü sonuç" --> P[Pişmanlık]
+  D -- "Fırsatı kaçırdı" --> H[Hayıflanma]
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef kirmizi fill:#fbe9e7,stroke:#b3261e
+  class S kirmizi
+  class Y sari
+  class P mavi
+  class H yesil

@@ -1,0 +1,13 @@
+flowchart TD
+  A[bu, şu, o, kimi, ne...] --> B{Hemen ardından<br>isim var mı?}
+  B -->|Evet, ismi belirtiyor| C[Sıfat:<br>bu kalem]
+  B -->|Hayır, ismin yerinde| D[Zamir:<br>bunu aldım]
+  D --> E{Bir kişiyi mi<br>gösteriyor?}
+  E -->|Evet: o, onlar| F[Kişi zamiri]
+  E -->|Hayır| G[İşaret zamiri]
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  class A,B,E mavi
+  class C sari
+  class D,F,G yesil

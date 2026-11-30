@@ -1,0 +1,9 @@
+flowchart TD
+  A{"mi, -ınca anlamında mı?"} -->|Evet| X["Soru işareti konmaz"]
+  A -->|Hayır| B{"Cümle cevap bekliyor mu?"}
+  B -->|Hayır| X
+  B -->|Evet| C["Soru işareti en sona"]
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef kirmizi fill:#fbe9e7,stroke:#b3261e
+  class C yesil
+  class X kirmizi

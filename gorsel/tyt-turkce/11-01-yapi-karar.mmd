@@ -1,0 +1,15 @@
+flowchart TD
+  A{"Kaç temel yargı var?"} -- "Bir" --> B{"Yardımcı yargı var mı?"}
+  A -- "İki ya da daha çok" --> C{"Neyle bağlanmış?"}
+  B -- "Yok" --> D["Basit cümle"]
+  B -- "Var" --> E["Birleşik cümle"]
+  C -- "Virgül, noktalı virgül" --> F["Sıralı cümle"]
+  C -- "Bağlaç" --> G["Bağlı cümle"]
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  class A kok
+  class B,C mavi
+  class D,E yesil
+  class F,G sari

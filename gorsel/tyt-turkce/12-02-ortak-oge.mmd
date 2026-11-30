@@ -1,0 +1,11 @@
+flowchart TD
+  A[Ortak sözü bul] --> B[Her yükleme<br>ayrı bağla]
+  B --> C{Ek her yükleme<br>uyuyor mu?}
+  C -->|Evet| D[Bozukluk yok]
+  C -->|Hayır| E[Ögeyi ayrıca yaz]
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef kirmizi fill:#fbe9e7,stroke:#b3261e
+  class A,B,C mavi
+  class D yesil
+  class E kirmizi

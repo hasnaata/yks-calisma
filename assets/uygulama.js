@@ -91,7 +91,10 @@ function md(kaynak, satirIci = false) {
   const sakla = (tex, blok) => { parcalar.push({ tex, blok }); return `\u0000M${parcalar.length - 1}\u0000`; };
   let s = kaynak.replace(/\$\$([\s\S]+?)\$\$/g, (_, t) => sakla(t, true))
                 .replace(/\$(?!\s)([^$\n]+?)\$/g, (_, t) => sakla(t.trim(), false));
+  s = s.replace(/\*\*([^\p{L}\p{N}\s*]{1,3})\*\*/gu, '<b>$1</b>'); // kalın noktalama işareti: bitti**.**
   s = satirIci ? marked.parseInline(s) : marked.parse(s);
+  /* Noktalama işaretine bitişik kalın (ör. bitti**.**) Markdown kuralına takılır; kalan **…** çiftlerini elle kalın yap. */
+  s = s.replace(/\*\*([^*<>\n]{1,80}?)\*\*/g, '<strong>$1</strong>');
   /* Tek başına duran görsel -> <figure>. Başlık (title) alt yazı olur; .svg şemalar yana kayabilir. */
   s = s.replace(/<p>(<img [^>]*>)<\/p>/g, (_, img) => {
     const alt = (/alt="([^"]*)"/.exec(img) || [])[1] || '', baslik = (/title="([^"]*)"/.exec(img) || [])[1] || '';

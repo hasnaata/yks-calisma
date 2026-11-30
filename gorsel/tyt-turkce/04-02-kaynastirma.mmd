@@ -1,0 +1,12 @@
+flowchart TD
+  S([İki ünlü<br/>yan yana]) --> E{Gelen ek ne?}
+  E -- Üleştirme -ar/-er --> SS[ş<br/>altışar]
+  E -- 3. kişi iyeliği --> S2[s<br/>kapısı]
+  E -- Tamlayan ya da<br/>iyelikten sonra hâl --> N[n<br/>kapının, kapısına]
+  E -- Öteki ekler --> Y[y<br/>kapıya]
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  class S kok
+  class E mavi
+  class SS,S2,N,Y yesil

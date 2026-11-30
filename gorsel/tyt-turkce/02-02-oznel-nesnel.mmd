@@ -1,0 +1,9 @@
+flowchart TD
+  S1{Ölçülebilir, kanıtlanabilir mi?} -->|Hayır| O1[Öznel]
+  S1 -->|Evet| S2{Değer yargısı var mı?}
+  S2 -->|Evet| O2[Öznel]
+  S2 -->|Hayır| N[Nesnel]
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  class O1,O2 sari
+  class N yesil

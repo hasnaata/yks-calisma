@@ -1,0 +1,15 @@
+flowchart TD
+  A["Cümle türleri"] --> Y["Yüklemin türü"]
+  A --> D["Öge dizilişi"]
+  A --> N["Anlam"]
+  A --> P["Yapı"]
+  Y --> Y1["Fiil · İsim"]
+  D --> D1["Kurallı<br/>Devrik<br/>Eksiltili"]
+  N --> N1["Olumlu<br/>Olumsuz<br/>Soru · Ünlem"]
+  P --> P1["Basit<br/>Birleşik<br/>Sıralı · Bağlı"]
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  class A kok
+  class Y,D,N,P mavi
+  class Y1,D1,N1,P1 yesil

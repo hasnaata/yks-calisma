@@ -1,0 +1,11 @@
+flowchart TD
+  P[Paragraf:<br>tek konu] --> G[Giriş]
+  P --> GE[Gelişme]
+  P --> S[Sonuç]
+  G --> G2[Konuyu açar,<br>genel yargı]
+  GE --> GE2[Örnekler, açıklamalar,<br>yardımcı düşünceler]
+  S --> S2[Toparlar,<br>bitirir]
+  classDef ana fill:#e8f0fc,stroke:#1f5fbf
+  classDef bol fill:#e3f4e9,stroke:#1c7c45
+  class P ana
+  class G,GE,S bol

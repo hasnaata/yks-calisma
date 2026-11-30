@@ -1,0 +1,17 @@
+flowchart LR
+  K([Sözcükte Anlam 2]) --> A[İki sözcük<br/>karşılaştırılır]
+  K --> B[Tek sözcüğün<br/>özelliğine bakılır]
+  A --> A1[Eş · yakın · zıt<br/>anlam]
+  A --> A2[Sesteş<br/>sözcükler]
+  B --> B1[Somut / soyut]
+  B --> B2[Nitel / nicel]
+  B --> B3[Genel / özel]
+  B --> B4[Yansıma]
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  class K kok
+  class A,B mavi
+  class A1,A2 yesil
+  class B1,B2,B3,B4 sari

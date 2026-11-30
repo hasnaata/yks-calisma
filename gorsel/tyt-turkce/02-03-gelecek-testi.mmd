@@ -1,0 +1,16 @@
+flowchart TD
+  A[Henüz olmamış<br>bir durum] --> B{Konuşanın kendi<br>planı mı?}
+  B -- Evet --> T[Tasarı]
+  B -- Hayır --> C{Görmeden peşin<br>hüküm mü?}
+  C -- Evet --> O[Ön yargı]
+  C -- Hayır --> D{Belirsizlik mi,<br>fikir yürütme mi?}
+  D -- "-ebilir" --> L[Olasılık]
+  D -- "bence, -acak" --> H[Tahmin]
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef kirmizi fill:#fbe9e7,stroke:#b3261e
+  class T yesil
+  class O kirmizi
+  class L mavi
+  class H sari

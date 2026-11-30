@@ -1,0 +1,12 @@
+flowchart TD
+  A[İki yargı<br>arasındaki bağ] --> B{Şarta mı<br>bağlı?}
+  B -- Evet --> K[Koşul]
+  B -- Hayır --> C{Ön kısım<br>gerçekleşmiş mi?}
+  C -- Evet --> N[Neden-sonuç]
+  C -- "Hayır, hedef" --> M[Amaç-sonuç]
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  class K sari
+  class N mavi
+  class M yesil

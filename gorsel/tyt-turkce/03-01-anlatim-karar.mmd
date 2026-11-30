@@ -1,0 +1,9 @@
+flowchart TD
+  S1{Olaylar sırayla mı anlatılıyor?} -->|Evet| O[Öyküleyici]
+  S1 -->|Hayır| S2{Görüntü mü canlandırılıyor?}
+  S2 -->|Evet| B[Betimleyici]
+  S2 -->|Hayır| S3{Okur ikna mı ediliyor?}
+  S3 -->|Evet| T[Tartışmacı]
+  S3 -->|Hayır| A[Açıklayıcı]
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  class O,B,T,A yesil

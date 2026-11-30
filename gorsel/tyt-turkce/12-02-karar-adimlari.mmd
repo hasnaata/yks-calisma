@@ -1,0 +1,13 @@
+flowchart TD
+  S1{Ortak öge her<br>yükleme uyuyor mu?} -->|Hayır| R1[Öge eksikliği]
+  S1 -->|Evet| S2{Özne ile yüklem<br>uyumlu mu?}
+  S2 -->|Hayır| R2[Özne-yüklem<br>uyumsuzluğu]
+  S2 -->|Evet| S3{Etken ve edilgen<br>karışık mı?}
+  S3 -->|Evet| R3[Çatı uyumsuzluğu]
+  S3 -->|Hayır| R4[Eklere tek<br>tek bak]
+  classDef soru fill:#e8f0fc,stroke:#1f5fbf
+  classDef sonuc fill:#fdf3d8,stroke:#8a5a00
+  classDef son fill:#e3f4e9,stroke:#1c7c45
+  class S1,S2,S3 soru
+  class R1,R2,R3 sonuc
+  class R4 son

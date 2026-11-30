@@ -1,0 +1,9 @@
+flowchart TD
+  S1{Özel adın parçası mı?} -->|Hayır| K1[Küçük: Konya ili]
+  S1 -->|Evet| S2{ve, ile, ki, mi?}
+  S2 -->|Evet| K2[Küçük: Mai ve Siyah]
+  S2 -->|Hayır| B[Büyük: Ağrı Dağı]
+  classDef kirmizi fill:#fbe9e7,stroke:#b3261e
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  class K1,K2 kirmizi
+  class B yesil

@@ -1,0 +1,15 @@
+flowchart TD
+  A{"-ebil, -iver,<br/>-akal, -eyaz mı?"} -- "Evet" --> K["Kurallı birleşik<br/>bakakaldı"]
+  A -- "Hayır" --> B{"İsim + et/ol<br/>kıl/eyle mi?"}
+  B -- "Evet" --> Y["Yardımcı eylemli<br/>kaybetti"]
+  B -- "Hayır" --> C["Anlamca kaynaşmış<br/>kulak verdi"]
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  classDef kirmizi fill:#fbe9e7,stroke:#b3261e
+  class A kok
+  class B mavi
+  class K sari
+  class Y yesil
+  class C kirmizi

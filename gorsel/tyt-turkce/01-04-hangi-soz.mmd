@@ -1,0 +1,13 @@
+flowchart TD
+  S1{Kalıplaşmış bir söz mü?} -->|Hayır| N[Serbest söz]
+  S1 -->|Evet| S2{İki sözcük eş görevli mi?}
+  S2 -->|Evet| I[İkileme]
+  S2 -->|Hayır| S3{Genel yargı ya da öğüt?}
+  S3 -->|Evet| A[Atasözü]
+  S3 -->|Hayır| D[Deyim]
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  class A mavi
+  class D yesil
+  class I sari

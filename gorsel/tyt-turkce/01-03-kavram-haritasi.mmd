@@ -1,0 +1,14 @@
+flowchart TD
+  A[Anlam olayları] --> B[Aktarmalar]
+  A --> C[Dolaylı<br>söyleyişler]
+  A --> D[Zamanla<br>anlam<br>değişmesi]
+  B --> B1[Ad<br>aktarması]
+  B --> B2[Deyim<br>aktarması]
+  C --> C1[Dolaylama,<br>güzel<br>adlandırma]
+  C --> C2[Kinaye, tariz,<br>somutlama]
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  class B,B1,B2 mavi
+  class C,C1,C2 yesil
+  class D sari

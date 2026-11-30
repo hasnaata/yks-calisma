@@ -5564,8 +5564,8 @@
       "pdf": "2785b79bf5",
       "mebi": "f9e30103-a839-42b0-057d-08dcd0c59898",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 2,
@@ -5574,8 +5574,8 @@
       "pdf": "620af01446",
       "mebi": "e53c3cde-41c9-4bc7-fbbc-08dcd0c6d012",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 3,
@@ -5584,8 +5584,8 @@
       "pdf": "b271308b1a",
       "mebi": "6a3c46e1-9bb4-405b-fbbd-08dcd0c6d012",
       "cikmis": false,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 4,
@@ -5594,8 +5594,8 @@
       "pdf": "18039b45a0",
       "mebi": "cca8f75f-1640-4eaa-fbbe-08dcd0c6d012",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      }
     ],
     "slug": "01-sozcukte-anlam"
@@ -5611,8 +5611,8 @@
       "pdf": "0771225b7b",
       "mebi": "6ee548d8-9eaf-4958-4dcb-08dc086aa5c7",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 2,
@@ -5621,8 +5621,8 @@
       "pdf": "e10bc5fc40",
       "mebi": "36d2e89d-fd46-446b-4dcc-08dc086aa5c7",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 3,
@@ -5631,8 +5631,8 @@
       "pdf": "6a5dedb9e1",
       "mebi": "07ce389f-b7cc-4465-4dcd-08dc086aa5c7",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      }
     ],
     "slug": "02-cumlede-anlam"
@@ -5648,8 +5648,8 @@
       "pdf": "bbc5ef5a37",
       "mebi": "e65cabe4-531b-42bd-7b1b-08dc08725919",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 2,
@@ -5658,8 +5658,8 @@
       "pdf": "7a0b72f15d",
       "mebi": "3e75c332-0cd6-4db9-7b1c-08dc08725919",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 3,
@@ -5668,8 +5668,8 @@
       "pdf": "b4a84242b0",
       "mebi": "7d097f3d-4d46-41de-7b1d-08dc08725919",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 4,
@@ -5678,8 +5678,8 @@
       "pdf": "8903ee328d",
       "mebi": "39abd433-d9d5-4e09-7b1e-08dc08725919",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      }
     ],
     "slug": "03-paragrafta-anlam"
@@ -5695,8 +5695,8 @@
       "pdf": "070244e232",
       "mebi": "11b486d5-1f5f-4831-7b1f-08dc08725919",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 2,
@@ -5705,8 +5705,8 @@
       "pdf": "9336b32c59",
       "mebi": "380bc714-6181-4aec-7b20-08dc08725919",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      }
     ],
     "slug": "04-ses-bilgisi"
@@ -5722,8 +5722,8 @@
       "pdf": "665883121d",
       "mebi": "9a4cb5d5-71e5-41dd-7b21-08dc08725919",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 2,
@@ -5732,8 +5732,8 @@
       "pdf": "51c6f9e023",
       "mebi": "613127e1-4441-40d3-7b22-08dc08725919",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 3,
@@ -5742,8 +5742,8 @@
       "pdf": "1a5669c1ed",
       "mebi": "f6680a95-ffc2-49e3-7b23-08dc08725919",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      }
     ],
     "slug": "05-yazim-kurallari"
@@ -5759,8 +5759,8 @@
       "pdf": "622de15320",
       "mebi": "f64f944d-2473-4732-7b25-08dc08725919",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 2,
@@ -5769,8 +5769,8 @@
       "pdf": "e8fb7096e0",
       "mebi": "6a6cee21-946c-4293-7b26-08dc08725919",
       "cikmis": false,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 3,
@@ -5779,8 +5779,8 @@
       "pdf": "da3649e9ef",
       "mebi": "93d85818-a2f8-4f55-7b27-08dc08725919",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      }
     ],
     "slug": "06-noktalama-isaretleri"
@@ -5796,8 +5796,8 @@
       "pdf": "385a32aea7",
       "mebi": "f04af8a4-8e2f-45fd-7b29-08dc08725919",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 2,
@@ -5806,8 +5806,8 @@
       "pdf": "2b1197fe28",
       "mebi": "5b182fb1-1a43-425f-7b2a-08dc08725919",
       "cikmis": false,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      }
     ],
     "slug": "07-bicim-bilgisi"
@@ -5823,8 +5823,8 @@
       "pdf": "578a79a6c5",
       "mebi": "1ea85fc9-c662-4b20-7b2b-08dc08725919",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 2,
@@ -5833,8 +5833,8 @@
       "pdf": "d899cae25c",
       "mebi": "492dce7a-901f-491d-7b2c-08dc08725919",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 3,
@@ -5843,8 +5843,8 @@
       "pdf": "f0343b4a88",
       "mebi": "615fd38a-d7ea-43af-7b2d-08dc08725919",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 4,
@@ -5853,8 +5853,8 @@
       "pdf": "1863a56680",
       "mebi": "1bf6837a-7a58-4914-7b2e-08dc08725919",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 5,
@@ -5863,8 +5863,8 @@
       "pdf": "12a70f98df",
       "mebi": "cc00a6a4-d3ab-48ec-7b2f-08dc08725919",
       "cikmis": false,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 6,
@@ -5873,8 +5873,8 @@
       "pdf": "b20130dc83",
       "mebi": "22baeaf9-d9d6-44b0-7b31-08dc08725919",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      }
     ],
     "slug": "08-sozcuk-turleri"
@@ -5890,8 +5890,8 @@
       "pdf": "8a1eddea26",
       "mebi": "dabe3a5b-7697-49ed-7b32-08dc08725919",
       "cikmis": false,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 2,
@@ -5900,8 +5900,8 @@
       "pdf": "c928399298",
       "mebi": "597ebca8-9308-412f-7b33-08dc08725919",
       "cikmis": false,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 3,
@@ -5910,8 +5910,8 @@
       "pdf": "2a0c56846e",
       "mebi": "49cf446a-861e-48d6-7b34-08dc08725919",
       "cikmis": false,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 4,
@@ -5920,8 +5920,8 @@
       "pdf": "690180b259",
       "mebi": "0c1d00a7-c990-4ce8-7b35-08dc08725919",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 5,
@@ -5930,8 +5930,8 @@
       "pdf": "ea5efd8e3d",
       "mebi": "73b58517-1879-4d95-7b36-08dc08725919",
       "cikmis": false,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      }
     ],
     "slug": "09-fiiller"
@@ -5947,8 +5947,8 @@
       "pdf": "7f23c0a98b",
       "mebi": "52809184-af78-429c-7b37-08dc08725919",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      }
     ],
     "slug": "10-cumlenin-ogeleri"
@@ -5964,8 +5964,8 @@
       "pdf": "337dd73b0b",
       "mebi": "3c7c3622-1db1-4803-7b39-08dc08725919",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      }
     ],
     "slug": "11-cumle-turleri"
@@ -5981,8 +5981,8 @@
       "pdf": "260a1b2a0e",
       "mebi": "0fb9d339-de10-437b-7b3b-08dc08725919",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 2,
@@ -5991,8 +5991,8 @@
       "pdf": "fbe9576114",
       "mebi": "a954c054-e8ac-4e0a-7b3c-08dc08725919",
       "cikmis": false,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      }
     ],
     "slug": "12-anlatim-bozukluklari"

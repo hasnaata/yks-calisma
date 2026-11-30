@@ -1,0 +1,17 @@
+flowchart TD
+  A{Hâl eki<br/>almış mı?} -- Evet --> I[İsim<br/>aşağıda, akşamı]
+  A -- Hayır --> B{Arkasında isim<br/>var mı?}
+  B -- Evet --> S[Sıfat<br/>aşağı kat]
+  B -- Hayır --> C{Fiili mi<br/>belirtiyor?}
+  C -- Evet --> Z[Zarf<br/>aşağı indi]
+  C -- Hayır --> N[İsim<br/>Akşam güzeldi.]
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  classDef kirmizi fill:#fbe9e7,stroke:#b3261e
+  class A kok
+  class B,C mavi
+  class Z yesil
+  class S sari
+  class I,N kirmizi

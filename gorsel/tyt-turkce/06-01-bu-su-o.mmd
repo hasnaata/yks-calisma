@@ -1,0 +1,14 @@
+flowchart TD
+  S{bu · şu · o'dan<br/>sonra ne geliyor?} --> Q{Onu niteleyen<br/>bir isim mi?}
+  Q -- Evet --> S1[Sıfat<br/>virgül konmaz]
+  Q -- Hayır --> Z[Zamir ve özne<br/>virgül konur]
+  S1 --> S2[Bu kitap<br/>çok eski.]
+  Z --> Z2[Bu, beni<br/>çok üzdü.]
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  class S kok
+  class Q mavi
+  class S1,S2 sari
+  class Z,Z2 yesil

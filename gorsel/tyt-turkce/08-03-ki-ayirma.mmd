@@ -1,0 +1,12 @@
+flowchart TD
+  A[Cümlede ki var] --> B{Ayrı mı<br>yazılmış?}
+  B -->|Evet| C[Bağlaç:<br>öyle yoruldu ki]
+  B -->|Hayır, bitişik| D{Önünde tamlayan<br>eki var mı?}
+  D -->|Evet: -ın, -in| E[İlgi zamiri:<br>seninki]
+  D -->|Hayır: -de, zaman| F[Sıfat yapan ek:<br>evdeki, yarınki]
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  class A,B,D mavi
+  class E yesil
+  class C,F sari

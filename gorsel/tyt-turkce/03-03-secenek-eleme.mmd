@@ -1,0 +1,13 @@
+flowchart TD
+  S1{Parçada söyleniyor mu?} -->|Hayır| X[Ele: dış yorum]
+  S1 -->|Evet| S2{Bir yargı mı?}
+  S2 -->|Hayır| K[Konu]
+  S2 -->|Evet| S3{Bütün parçayı kapsıyor mu?}
+  S3 -->|Hayır| Y[Yardımcı düşünce]
+  S3 -->|Evet| A[Ana düşünce]
+  classDef kirmizi fill:#fbe9e7,stroke:#b3261e
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  class X kirmizi
+  class K,Y sari
+  class A yesil

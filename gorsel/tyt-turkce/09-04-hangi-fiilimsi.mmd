@@ -1,0 +1,13 @@
+flowchart TD
+  A{"Fiilden türemiş<br/>sözcük ne yapıyor?"} -- "Varlığı karşılıyor" --> I["İsim-fiil<br/>Yüzmek sağlıklıdır."]
+  A -- "İsmi niteliyor" --> S["Sıfat-fiil<br/>Koşan çocuk"]
+  A -- "Fiili niteliyor" --> Z["Zarf-fiil<br/>Koşarak geldi."]
+  S --> S2["İsim düştüyse<br/>adlaşmış sıfat-fiil"]
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  classDef kirmizi fill:#fbe9e7,stroke:#b3261e
+  class A kok
+  class I yesil
+  class S,S2 sari
+  class Z kirmizi

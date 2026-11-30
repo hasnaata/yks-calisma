@@ -1,0 +1,13 @@
+flowchart TD
+  A{Arkasında isim<br/>var mı?} -- Evet --> S[Soru sıfatı<br/>ne iş, nasıl bir]
+  A -- Hayır --> B{Cevabı bir<br/>şey mi?}
+  B -- Evet --> Z[Soru zamiri<br/>Ne aldın?]
+  B -- Hayır --> R[Soru zarfı<br/>Ne bağırıyorsun?]
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  class A kok
+  class B mavi
+  class R yesil
+  class S,Z sari

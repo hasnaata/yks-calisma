@@ -1,0 +1,15 @@
+flowchart TD
+  S1{Bir alanın kavramı mı?} -->|Evet| T[Terim anlam]
+  S1 -->|Hayır| S2{İlk akla gelen anlam mı?}
+  S2 -->|Evet| G[Gerçek anlam]
+  S2 -->|Hayır| S3{Somut benzerlik sürüyor mu?}
+  S3 -->|Evet| Y[Yan anlam]
+  S3 -->|Hayır| M[Mecaz anlam]
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  classDef kirmizi fill:#fbe9e7,stroke:#b3261e
+  class G mavi
+  class Y yesil
+  class M kirmizi
+  class T sari

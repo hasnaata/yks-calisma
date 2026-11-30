@@ -1,0 +1,13 @@
+flowchart TD
+  A{İkinci sözcükte<br/>iyelik eki var mı?} -- Hayır --> S[Sıfat tamlaması<br/>geniş bahçe]
+  A -- Evet --> B{Birinci sözcükte<br/>-ın eki var mı?}
+  B -- Evet --> L[Belirtili<br/>okulun bahçesi]
+  B -- Hayır --> M[Belirtisiz<br/>okul bahçesi]
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  class A kok
+  class B mavi
+  class L,M yesil
+  class S sari

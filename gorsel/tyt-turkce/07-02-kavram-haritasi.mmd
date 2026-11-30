@@ -1,0 +1,17 @@
+flowchart TD
+  K([Sözcüğün yapısı]) --> B[Basit<br/>kitaplar]
+  K --> T[Türemiş<br/>kitapçı]
+  K --> R[Birleşik]
+  R --> I[Birleşik isim<br/>Akdeniz]
+  R --> F[Birleşik fiil]
+  F --> F1[Anlamca kaynaşmış<br/>göz yum-]
+  F --> F2[Yardımcı eylemli<br/>yardım et-]
+  F --> F3[Kurallı<br/>gidiver-]
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  class K kok
+  class B,T,R mavi
+  class I,F yesil
+  class F1,F2,F3 sari

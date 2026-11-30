@@ -1,0 +1,14 @@
+flowchart TD
+  K[Noktalama<br>İşaretleri 2] --> S[Cümle<br>sonunda]
+  K --> I[Cümle<br>içinde]
+  S --> S1["Soru<br>işareti ?"]
+  S --> S2["Ünlem<br>işareti !"]
+  S --> S3["Üç<br>nokta ..."]
+  I --> I1["İki<br>nokta :"]
+  I --> I2["Uzun ve<br>kısa çizgi"]
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  class K mavi
+  class S,S1,S2,S3 yesil
+  class I,I1,I2 sari

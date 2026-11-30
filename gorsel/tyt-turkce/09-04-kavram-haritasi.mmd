@@ -1,0 +1,13 @@
+flowchart TD
+  K["Fiilimsi<br/>fiil + yapım eki"] --> I["İsim-fiil<br/>isim gibi"]
+  K --> S["Sıfat-fiil<br/>sıfat gibi"]
+  K --> Z["Zarf-fiil<br/>zarf gibi"]
+  I --> I1["-ma, -ış, -mak<br/>yüzmek, gülüş"]
+  S --> S1["-an, -ası, -mez, -ar<br/>-dık, -acak, -mış"]
+  Z --> Z1["-ıp, -arak, -ken<br/>-madan, -ınca..."]
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  class K kok
+  class I,S,Z mavi
+  class I1,S1,Z1 yesil

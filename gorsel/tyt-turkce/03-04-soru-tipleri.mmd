@@ -1,0 +1,11 @@
+flowchart TD
+  P[Yapı soruları] --> A[Sıralama]
+  P --> B[Yer<br>değiştirme]
+  P --> C[Akışı<br>bozan]
+  P --> D[İkiye<br>bölme]
+  P --> E[Cümle<br>ekleme]
+  A & B & C & D & E --> K[Hepsinde: konu,<br>bağlayıcı, anahtar sözcük]
+  classDef ana fill:#e8f0fc,stroke:#1f5fbf
+  classDef ipucu fill:#fdf3d8,stroke:#8a5a00
+  class P ana
+  class K ipucu

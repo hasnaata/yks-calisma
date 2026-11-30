@@ -1,0 +1,14 @@
+flowchart TD
+  S([Aynı görünen<br/>iki sözcük]) --> Y{Okunuşu da<br/>tam aynı mı?}
+  Y -- Hayır --> F[Farklı sözcük<br/>hala / hâlâ]
+  Y -- Evet --> B{Anlamlar<br/>bağlantılı mı?}
+  B -- Evet --> C[Çok anlamlı<br/>yan / mecaz]
+  B -- Hayır --> E[Sesteş<br/>yaz / yaz]
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  classDef kirmizi fill:#fbe9e7,stroke:#b3261e
+  class S kok
+  class E yesil
+  class C sari
+  class F kirmizi

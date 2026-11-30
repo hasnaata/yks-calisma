@@ -1,0 +1,14 @@
+flowchart TD
+  K[Yazım Kuralları 1] --> B[Büyük harf]
+  K --> S[Sayılar]
+  B --> B1[Cümle,<br>dize başı]
+  B --> B2[Özel<br>adlar]
+  B --> B3[Tarih,<br>tabela]
+  S --> S1[Rakam mı,<br>yazı mı?]
+  S --> S2[Ayrı mı,<br>bitişik mi?]
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  class K mavi
+  class B,B1,B2,B3 yesil
+  class S,S1,S2 sari

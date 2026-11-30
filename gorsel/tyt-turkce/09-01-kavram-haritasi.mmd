@@ -1,0 +1,15 @@
+flowchart TD
+  K[Fiilde kip] --> H[Haber kipleri<br/>zaman bildirir]
+  K --> D[Dilek kipleri<br/>zaman bildirmez]
+  H --> H1[Geçmiş zaman<br/>-dı, -mış]
+  H --> H2[Şimdiki, gelecek,<br/>geniş zaman<br/>-yor, -acak, -r]
+  D --> D1[İstek, şart<br/>-a, -sa]
+  D --> D2[Gereklilik, emir<br/>-malı, ek yok]
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  class K kok
+  class H,D mavi
+  class H1,H2 yesil
+  class D1,D2 sari

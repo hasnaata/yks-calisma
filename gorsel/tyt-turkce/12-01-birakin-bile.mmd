@@ -1,0 +1,12 @@
+flowchart TD
+  A["bırakın X'i,<br>Y bile ..."] --> B{Yargı olumsuz mu?}
+  B -->|Evet| C[X zor, Y kolay]
+  B -->|Hayır| D[X kolay, Y zor]
+  C --> E[bile: en şaşırtıcı uç]
+  D --> E
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  classDef kirmizi fill:#fbe9e7,stroke:#b3261e
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  class A,B mavi
+  class C kirmizi
+  class D yesil

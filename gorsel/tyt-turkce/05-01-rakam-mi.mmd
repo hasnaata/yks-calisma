@@ -1,0 +1,11 @@
+flowchart TD
+  S1{Saat, para, ölçü, istatistik?} -->|Evet| R[Rakam: 25 kilogram]
+  S1 -->|Hayır| S2{Üleştirme sayısı mı?}
+  S2 -->|Evet| Y[Yazıyla: ikişer]
+  S2 -->|Hayır| H[İkisi de olur]
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  class R mavi
+  class Y yesil
+  class H sari

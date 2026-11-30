@@ -1,0 +1,15 @@
+flowchart TD
+  S1{Bir ünlü kayboldu mu?} -->|Evet| D[Ünlü düşmesi]
+  S1 -->|Hayır| S2{Yeni ünlü eklendi mi?}
+  S2 -->|Evet| T[Ünlü türemesi]
+  S2 -->|Hayır| S3{a, e daraldı mı?}
+  S3 -->|Evet| R[Ünlü daralması]
+  S3 -->|Hayır| G[Ünlü değişimi: bana, sana]
+  classDef kirmizi fill:#fbe9e7,stroke:#b3261e
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  class D kirmizi
+  class T yesil
+  class R sari
+  class G mavi

@@ -1,0 +1,13 @@
+flowchart TD
+  A{"Fiilde -l / -n<br/>çatı eki var mı?"} -- "Hayır, kökte" --> E["Etken<br/>Anahtarı buldu."]
+  A -- "Evet" --> B{"İşi kim yapıyor?"}
+  B -- "Özne kendine" --> D["Dönüşlü<br/>Ali yıkandı."]
+  B -- "Belli değil" --> F["Edilgen<br/>Araba yıkandı."]
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  classDef kirmizi fill:#fbe9e7,stroke:#b3261e
+  class A,B kok
+  class E yesil
+  class D sari
+  class F kirmizi

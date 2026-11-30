@@ -1,0 +1,20 @@
+flowchart TD
+  K([Yazım Kuralları 2]) --> A[Ayrı yazılır]
+  K --> B[Bitişik yazılır]
+  K --> C[İkisi de olur]
+  K --> D[Kısaltmalar]
+  A --> A1[de · ki · mi<br/>ikilemeler]
+  B --> B1[Pekiştirmeler<br/>belki · sanki]
+  C --> C1[Ek-fiil<br/>idi · imiş<br/>ise · iken]
+  D --> D1[Ek okunuşa<br/>göre gelir]
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  classDef kirmizi fill:#fbe9e7,stroke:#b3261e
+  class K kok
+  class A,B,C,D mavi
+  class A1 kirmizi
+  class B1 yesil
+  class C1 sari
+  class D1 yesil

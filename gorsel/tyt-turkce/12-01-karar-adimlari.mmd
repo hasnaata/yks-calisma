@@ -1,0 +1,13 @@
+flowchart TD
+  S1{Söz atılınca<br>anlam aynı?} -->|Evet| R1[Gereksiz sözcük]
+  S1 -->|Hayır| S2{Kesin ve olası<br>birlikte mi?}
+  S2 -->|Evet| R2[Çelişen sözler]
+  S2 -->|Hayır| S3{İki türlü<br>okunuyor mu?}
+  S3 -->|Evet| R3[Anlam belirsizliği]
+  S3 -->|Hayır| S4{Yer değişince<br>düzeliyor mu?}
+  S4 -->|Evet| R4[Yanlış yer]
+  S4 -->|Hayır| R5[Yanlış anlam<br>ya da bağlaç]
+  classDef soru fill:#e8f0fc,stroke:#1f5fbf
+  classDef sonuc fill:#fdf3d8,stroke:#8a5a00
+  class S1,S2,S3,S4 soru
+  class R1,R2,R3,R4,R5 sonuc

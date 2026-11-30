@@ -1,0 +1,14 @@
+flowchart TD
+  S{Özel ada<br/>ek geliyor} --> Q1{Yapım ya da<br/>çokluk eki mi?}
+  Q1 -- Evet --> Y1[Kesme yok<br/>Türkler, İzmirli]
+  Q1 -- Hayır --> Q2{Kurum ya da<br/>kuruluş adı mı?}
+  Q2 -- Evet --> Y2[Kesme yok<br/>Bakanlığına]
+  Q2 -- Hayır --> V[Kesme var<br/>Ankara'ya, Ali'nin]
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef kirmizi fill:#fbe9e7,stroke:#b3261e
+  class S kok
+  class Q1,Q2 mavi
+  class Y1,Y2 kirmizi
+  class V yesil

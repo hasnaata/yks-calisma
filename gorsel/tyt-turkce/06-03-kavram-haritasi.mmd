@@ -1,0 +1,20 @@
+flowchart TD
+  K([Noktalama İşaretleri 3]) --> A["Eğik çizgi /<br/>ters eğik #92;"]
+  K --> B["Tırnaklar<br/>ve denden"]
+  K --> C["Yay ayraç ( )"]
+  K --> D["Kesme işareti '"]
+  A --> A1[Dize · adres<br/>tarih · dizin]
+  B --> B1[Alıntı · vurgu<br/>eser adı]
+  C --> C1[Ek bilgi<br/>şüphe · alay]
+  D --> D1[Özel ada<br/>gelen ekler]
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  classDef kirmizi fill:#fbe9e7,stroke:#b3261e
+  class K kok
+  class A,B,C,D mavi
+  class A1 yesil
+  class B1 sari
+  class C1 yesil
+  class D1 kirmizi

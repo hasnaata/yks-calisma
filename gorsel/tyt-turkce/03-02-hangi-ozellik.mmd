@@ -1,0 +1,11 @@
+flowchart TD
+  Q1{Kural hatası<br>var mı?} -->|Evet| S[Sağlamlık]
+  Q1 -->|Hayır| Q2{Yargılar<br>çelişiyor mu?}
+  Q2 -->|Evet| T[Tutarlılık]
+  Q2 -->|Hayır| Q3{Gereksiz söz<br>var mı?}
+  Q3 -->|Evet| D[Duruluk]
+  Q3 -->|Hayır| Q4{İki anlama<br>geliyor mu?}
+  Q4 -->|Evet| A[Açıklık]
+  Q4 -->|Hayır| Y[Süslü, ağır söz:<br>yalınlık]
+  classDef sonuc fill:#e8f0fc,stroke:#1f5fbf
+  class S,T,D,A,Y sonuc

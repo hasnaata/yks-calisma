@@ -1,0 +1,13 @@
+flowchart TD
+  S1{Tek heceli mi?} -->|Evet| X[Uyum aranmaz]
+  S1 -->|Hayır| S2{Birleşik sözcük mü?}
+  S2 -->|Evet| X
+  S2 -->|Hayır| S3{Hep kalın / hep ince?}
+  S3 -->|Evet| U[Uyar]
+  S3 -->|Hayır| N[Uymaz]
+  classDef kirmizi fill:#fbe9e7,stroke:#b3261e
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  class X sari
+  class U yesil
+  class N kirmizi

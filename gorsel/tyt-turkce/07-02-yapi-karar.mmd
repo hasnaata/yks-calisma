@@ -1,0 +1,15 @@
+flowchart TD
+  S{İki sözcük<br/>birleşmiş mi?} -- Evet --> R[Birleşik<br/>hanımeli]
+  S -- Hayır --> Y{Yapım eki<br/>var mı?}
+  Y -- Evet --> T[Türemiş<br/>sevgili]
+  Y -- Hayır --> B[Basit<br/>evlerimizden]
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  classDef kirmizi fill:#fbe9e7,stroke:#b3261e
+  class S kok
+  class Y mavi
+  class R yesil
+  class T sari
+  class B kirmizi

@@ -1,0 +1,13 @@
+flowchart TD
+  K[Sözcüğün<br>parçaları] --> A[Kök]
+  K --> E[Ekler]
+  A --> A1[İsim kökü<br>göz, yol]
+  A --> A2[Fiil kökü<br>gel-, sev-]
+  E --> E1[Yapım eki<br>yeni sözcük]
+  E --> E2[Çekim eki<br>cümleye bağlar]
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  class K mavi
+  class A,A1,A2 yesil
+  class E,E1,E2 sari

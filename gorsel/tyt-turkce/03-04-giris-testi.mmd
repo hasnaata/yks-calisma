@@ -1,0 +1,11 @@
+flowchart TD
+  Q1{Bağlayıcıyla mı<br>başlıyor?} -->|Evet| X[Giriş olamaz]
+  Q1 -->|Hayır| Q2{Önceki cümleyi<br>gösteriyor mu?}
+  Q2 -->|Evet| X
+  Q2 -->|Hayır| Q3{Genel, açılabilir<br>bir yargı mı?}
+  Q3 -->|Evet| G[Giriş cümlesi]
+  Q3 -->|Hayır| Y[Gelişme ya da sonuç]
+  classDef olumsuz fill:#fbe9e7,stroke:#b3261e
+  classDef olumlu fill:#e3f4e9,stroke:#1c7c45
+  class X olumsuz
+  class G olumlu

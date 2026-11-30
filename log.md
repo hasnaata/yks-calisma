@@ -33,3 +33,5 @@ Her derse 3–5 görsel eklendi: toplam 237 (Pele şemaları, Wikimedia Commons'
 ## [2026-11-18] ders yaz | TYT Matematik tamamlandı (128/128): son 19 geometri dersi (Opus yazım + kör çözüm + editör; anahtar değişikliği yok), Arapça giriş kutuları okundu, 256 sayfa işleme denetiminden geçti
 
 ## [2026-11-30] deneme | Veli geri bildirimi: deneme sınavı sayfası (deneme.html: kapak, süre, optik form, net, konu dökümü, yazdırma) ve 20 deneme: TYT Matematik 10 x 40 soru, TYT Biyoloji 10 x 6 soru (Opus yazım + kör çözüm: 460 soruda anahtar uyuşmazlığı yok; 5 soru ve 16 şekil düzeltildi). Konu dağılımı 2018-2025 TYT dağılımlarına (ikincil kaynak) göre.
+
+## [2026-12-01] ders yaz | TYT Türkçe tamamlandı (36/36): Opus yazım + kör çözüm; 25 derste editör düzeltmesi (tartışmalı seçenekler değiştirildi), Arapça giriş kutuları okundu (2 düzeltme), 105 şema. Site: kalın noktalama işaretlerinin işlenmesi düzeltildi (assets/uygulama.js).

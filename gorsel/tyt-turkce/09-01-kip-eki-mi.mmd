@@ -1,0 +1,15 @@
+flowchart TD
+  A{Ek bir fiil<br/>köküne mi geldi?} -- Hayır --> E[Ek-fiil<br/>öğrenci-ydi]
+  A -- Evet --> B{Arkasında isim<br/>var mı?}
+  B -- Evet --> F[Fiilimsi<br/>gelecek yıl]
+  B -- Hayır --> C{Yüklem olmuş<br/>mu?}
+  C -- Evet --> K[Kip eki<br/>Yarın gelecek.]
+  C -- Hayır --> F2[İsim<br/>Gelecek bizim.]
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef kirmizi fill:#fbe9e7,stroke:#b3261e
+  class A kok
+  class B,C mavi
+  class K yesil
+  class E,F,F2 kirmizi

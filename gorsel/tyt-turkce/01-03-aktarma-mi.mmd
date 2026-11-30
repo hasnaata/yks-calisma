@@ -1,0 +1,13 @@
+flowchart TD
+  S1{Gerçek anlamda mı?} -->|Evet| N[Aktarma yok]
+  S1 -->|Hayır| S2{Benzetme var mı?}
+  S2 -->|Hayır| AD[Ad aktarması]
+  S2 -->|Evet| S3{Bir duyudan ötekine mi?}
+  S3 -->|Evet| DU[Duyular arası aktarma]
+  S3 -->|Hayır| DE[Öteki deyim aktarmaları]
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  class AD mavi
+  class DU yesil
+  class DE sari

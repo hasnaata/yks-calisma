@@ -1,0 +1,16 @@
+flowchart TD
+  S([Kısaltmaya ek gelecek]) --> N{Sonunda nokta var mı?}
+  N -- Evet --> N1[Kesme yok<br/>vb.leri · Alm.dan]
+  N -- Hayır --> B{Büyük harfli mi?}
+  B -- Hayır --> B1[Kelimenin okunuşu<br/>kg'dan · cm'yi]
+  B -- Evet --> W{Kelime gibi<br/>okunuyor mu?}
+  W -- Evet --> W1[Okunuşa göre<br/>NATO'dan]
+  W -- Hayır --> W2[Son harfe göre<br/>TDK'ye · THY'de]
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  class S kok
+  class N,B,W mavi
+  class N1,B1 sari
+  class W1,W2 yesil

@@ -1,0 +1,11 @@
+flowchart TD
+  S1{Ses olayı var mı?} -->|Evet| B1[Bitişik: affetmek]
+  S1 -->|Hayır| S2{Anlam değişmiş mi?}
+  S2 -->|Evet| B2[Bitişik: aslanağzı]
+  S2 -->|Hayır| S3{Kalıplaşmış mı?}
+  S3 -->|Evet| B3[Bitişik: gökdelen]
+  S3 -->|Hayır| A[Ayrı: ateş böceği]
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  class B1,B2,B3 yesil
+  class A sari

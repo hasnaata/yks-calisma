@@ -1,0 +1,10 @@
+flowchart TD
+  A["İki noktadan sonrası"] --> B{"Yüklemli tam cümle mi?"}
+  B -->|Evet| C["Büyük harfle başla"]
+  B -->|Hayır| D["Küçük harfle başla"]
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  class A mavi
+  class C yesil
+  class D sari

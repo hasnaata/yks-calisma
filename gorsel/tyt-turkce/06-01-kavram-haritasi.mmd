@@ -1,0 +1,17 @@
+flowchart TD
+  K([Noktalama İşaretleri 1]) --> A["Nokta ( . )"]
+  K --> B["Virgül ( , )"]
+  K --> C["Noktalı virgül ( ; )"]
+  A --> A1[Cümle sonu<br/>sıra sayısı<br/>tarih · saat]
+  B --> B1[Sıralama · ara söz<br/>hitap · ret onay]
+  C --> C1[Virgüllü grupları<br/>birbirinden ayırır]
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  classDef kirmizi fill:#fbe9e7,stroke:#b3261e
+  class K kok
+  class A,B,C mavi
+  class A1 yesil
+  class B1 sari
+  class C1 kirmizi

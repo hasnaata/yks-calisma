@@ -1,0 +1,11 @@
+flowchart TD
+  U[alt, üst, üzeri] --> S{Somut yer mi?}
+  S -->|Evet| A[Ayrı: deri altı]
+  S -->|Hayır| B[Bitişik: bilinçaltı]
+  D[dış, iç, sıra] --> A2[Hep ayrı: yasa dışı]
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  class U,D mavi
+  class B yesil
+  class A,A2 sari

@@ -1,0 +1,14 @@
+flowchart TD
+  A[Kip ekini bul] --> B[Ek hangi kipin?]
+  B --> C[Cümle hangi zamanı<br/>anlatıyor?]
+  C --> D{İkisi aynı mı?}
+  D -- Evet --> E[Kayma yok<br/>Dün geldim.]
+  D -- Hayır --> F[Kip kayması var<br/>Yarın geliyorum.]
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  class A kok
+  class B,C,D mavi
+  class E yesil
+  class F sari

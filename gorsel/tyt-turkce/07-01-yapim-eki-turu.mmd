@@ -1,0 +1,11 @@
+flowchart TD
+  A{"Ek neye eklendi?"} -->|İsme| B{"Sonuç fiil mi?"}
+  A -->|Fiile| C{"Sonuç fiil mi?"}
+  B -->|Evet| B1["İsimden fiil<br>su-la-"]
+  B -->|Hayır| B2["İsimden isim<br>tuz-luk"]
+  C -->|Evet| C1["Fiilden fiil<br>yaz-dır-"]
+  C -->|Hayır| C2["Fiilden isim<br>sev-gi"]
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  class B1,B2 yesil
+  class C1,C2 sari

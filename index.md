@@ -1,7 +1,7 @@
 # İçerik Kataloğu (index.md)
 
 Bu dosyayı `tools/mufredat.py` üretir; elle düzenleme. ✅ = ders ve alıştırma hazır, ⬜ = sırada.
-**Toplam: 178/740 ders hazır.** Son güncelleme: 2026-11-30
+**Toplam: 214/740 ders hazır.** Son güncelleme: 2026-12-01
 
 ## TYT Biyoloji (50/50)
 
@@ -597,56 +597,56 @@ Bu dosyayı `tools/mufredat.py` üretir; elle düzenleme. ✅ = ders ve alışt�
   - ⬜ Atatürk İlkeleri, Siyasi ve Hukuk Alanındaki Gelişmeler — `dersler/tyt-tarih/19-ataturkculuk-ve-turk-inkilabi/01-ataturk-ilkeleri-siyasi-ve-hukuk-alanindaki-gelismeler.md`
   - ⬜ Atatürk Dönemi'nde Yapılan İnkılaplar — `dersler/tyt-tarih/19-ataturkculuk-ve-turk-inkilabi/02-ataturk-donemi-nde-yapilan-inkilaplar.md`
 
-## TYT Türkçe (0/36)
+## TYT Türkçe (36/36)
 
 - **1. Sözcükte Anlam**
-  - ⬜ Sözcükte Anlam 1 — `dersler/tyt-turkce/01-sozcukte-anlam/01-sozcukte-anlam-1.md`
-  - ⬜ Sözcükte Anlam 2 — `dersler/tyt-turkce/01-sozcukte-anlam/02-sozcukte-anlam-2.md`
-  - ⬜ Sözcükte Anlam 3 — `dersler/tyt-turkce/01-sozcukte-anlam/03-sozcukte-anlam-3.md`
-  - ⬜ Sözcükte Anlam 4 — `dersler/tyt-turkce/01-sozcukte-anlam/04-sozcukte-anlam-4.md`
+  - ✅ [Sözcükte Anlam 1](dersler/tyt-turkce/01-sozcukte-anlam/01-sozcukte-anlam-1.md) · [alıştırma](dersler/tyt-turkce/01-sozcukte-anlam/01-sozcukte-anlam-1.alistirma.md)
+  - ✅ [Sözcükte Anlam 2](dersler/tyt-turkce/01-sozcukte-anlam/02-sozcukte-anlam-2.md) · [alıştırma](dersler/tyt-turkce/01-sozcukte-anlam/02-sozcukte-anlam-2.alistirma.md)
+  - ✅ [Sözcükte Anlam 3](dersler/tyt-turkce/01-sozcukte-anlam/03-sozcukte-anlam-3.md) · [alıştırma](dersler/tyt-turkce/01-sozcukte-anlam/03-sozcukte-anlam-3.alistirma.md)
+  - ✅ [Sözcükte Anlam 4](dersler/tyt-turkce/01-sozcukte-anlam/04-sozcukte-anlam-4.md) · [alıştırma](dersler/tyt-turkce/01-sozcukte-anlam/04-sozcukte-anlam-4.alistirma.md)
 - **2. Cümlede Anlam**
-  - ⬜ Cümlede Anlam 1 — `dersler/tyt-turkce/02-cumlede-anlam/01-cumlede-anlam-1.md`
-  - ⬜ Cümlede Anlam 2 — `dersler/tyt-turkce/02-cumlede-anlam/02-cumlede-anlam-2.md`
-  - ⬜ Cümlede Anlam 3 — `dersler/tyt-turkce/02-cumlede-anlam/03-cumlede-anlam-3.md`
+  - ✅ [Cümlede Anlam 1](dersler/tyt-turkce/02-cumlede-anlam/01-cumlede-anlam-1.md) · [alıştırma](dersler/tyt-turkce/02-cumlede-anlam/01-cumlede-anlam-1.alistirma.md)
+  - ✅ [Cümlede Anlam 2](dersler/tyt-turkce/02-cumlede-anlam/02-cumlede-anlam-2.md) · [alıştırma](dersler/tyt-turkce/02-cumlede-anlam/02-cumlede-anlam-2.alistirma.md)
+  - ✅ [Cümlede Anlam 3](dersler/tyt-turkce/02-cumlede-anlam/03-cumlede-anlam-3.md) · [alıştırma](dersler/tyt-turkce/02-cumlede-anlam/03-cumlede-anlam-3.alistirma.md)
 - **3. Paragrafta Anlam**
-  - ⬜ Paragrafta Anlam 1 — `dersler/tyt-turkce/03-paragrafta-anlam/01-paragrafta-anlam-1.md`
-  - ⬜ Paragrafta Anlam 2 — `dersler/tyt-turkce/03-paragrafta-anlam/02-paragrafta-anlam-2.md`
-  - ⬜ Paragrafta Anlam 3 — `dersler/tyt-turkce/03-paragrafta-anlam/03-paragrafta-anlam-3.md`
-  - ⬜ Paragrafın Yapısı — `dersler/tyt-turkce/03-paragrafta-anlam/04-paragrafin-yapisi.md`
+  - ✅ [Paragrafta Anlam 1](dersler/tyt-turkce/03-paragrafta-anlam/01-paragrafta-anlam-1.md) · [alıştırma](dersler/tyt-turkce/03-paragrafta-anlam/01-paragrafta-anlam-1.alistirma.md)
+  - ✅ [Paragrafta Anlam 2](dersler/tyt-turkce/03-paragrafta-anlam/02-paragrafta-anlam-2.md) · [alıştırma](dersler/tyt-turkce/03-paragrafta-anlam/02-paragrafta-anlam-2.alistirma.md)
+  - ✅ [Paragrafta Anlam 3](dersler/tyt-turkce/03-paragrafta-anlam/03-paragrafta-anlam-3.md) · [alıştırma](dersler/tyt-turkce/03-paragrafta-anlam/03-paragrafta-anlam-3.alistirma.md)
+  - ✅ [Paragrafın Yapısı](dersler/tyt-turkce/03-paragrafta-anlam/04-paragrafin-yapisi.md) · [alıştırma](dersler/tyt-turkce/03-paragrafta-anlam/04-paragrafin-yapisi.alistirma.md)
 - **4. Ses Bilgisi**
-  - ⬜ Ses Bilgisi-1 — `dersler/tyt-turkce/04-ses-bilgisi/01-ses-bilgisi-1.md`
-  - ⬜ Ses Bilgisi-2 — `dersler/tyt-turkce/04-ses-bilgisi/02-ses-bilgisi-2.md`
+  - ✅ [Ses Bilgisi-1](dersler/tyt-turkce/04-ses-bilgisi/01-ses-bilgisi-1.md) · [alıştırma](dersler/tyt-turkce/04-ses-bilgisi/01-ses-bilgisi-1.alistirma.md)
+  - ✅ [Ses Bilgisi-2](dersler/tyt-turkce/04-ses-bilgisi/02-ses-bilgisi-2.md) · [alıştırma](dersler/tyt-turkce/04-ses-bilgisi/02-ses-bilgisi-2.alistirma.md)
 - **5. Yazım Kuralları**
-  - ⬜ Yazım Kuralları-1 — `dersler/tyt-turkce/05-yazim-kurallari/01-yazim-kurallari-1.md`
-  - ⬜ Yazım Kuralları-2 — `dersler/tyt-turkce/05-yazim-kurallari/02-yazim-kurallari-2.md`
-  - ⬜ Yazım Kuralları-3 — `dersler/tyt-turkce/05-yazim-kurallari/03-yazim-kurallari-3.md`
+  - ✅ [Yazım Kuralları-1](dersler/tyt-turkce/05-yazim-kurallari/01-yazim-kurallari-1.md) · [alıştırma](dersler/tyt-turkce/05-yazim-kurallari/01-yazim-kurallari-1.alistirma.md)
+  - ✅ [Yazım Kuralları-2](dersler/tyt-turkce/05-yazim-kurallari/02-yazim-kurallari-2.md) · [alıştırma](dersler/tyt-turkce/05-yazim-kurallari/02-yazim-kurallari-2.alistirma.md)
+  - ✅ [Yazım Kuralları-3](dersler/tyt-turkce/05-yazim-kurallari/03-yazim-kurallari-3.md) · [alıştırma](dersler/tyt-turkce/05-yazim-kurallari/03-yazim-kurallari-3.alistirma.md)
 - **6. Noktalama İşaretleri**
-  - ⬜ Noktalama İşaretleri-1 — `dersler/tyt-turkce/06-noktalama-isaretleri/01-noktalama-isaretleri-1.md`
-  - ⬜ Noktalama İşaretleri-2 — `dersler/tyt-turkce/06-noktalama-isaretleri/02-noktalama-isaretleri-2.md`
-  - ⬜ Noktalama İşaretleri-3 — `dersler/tyt-turkce/06-noktalama-isaretleri/03-noktalama-isaretleri-3.md`
+  - ✅ [Noktalama İşaretleri-1](dersler/tyt-turkce/06-noktalama-isaretleri/01-noktalama-isaretleri-1.md) · [alıştırma](dersler/tyt-turkce/06-noktalama-isaretleri/01-noktalama-isaretleri-1.alistirma.md)
+  - ✅ [Noktalama İşaretleri-2](dersler/tyt-turkce/06-noktalama-isaretleri/02-noktalama-isaretleri-2.md) · [alıştırma](dersler/tyt-turkce/06-noktalama-isaretleri/02-noktalama-isaretleri-2.alistirma.md)
+  - ✅ [Noktalama İşaretleri-3](dersler/tyt-turkce/06-noktalama-isaretleri/03-noktalama-isaretleri-3.md) · [alıştırma](dersler/tyt-turkce/06-noktalama-isaretleri/03-noktalama-isaretleri-3.alistirma.md)
 - **7. Biçim Bilgisi**
-  - ⬜ Biçim Bilgisi 1 — `dersler/tyt-turkce/07-bicim-bilgisi/01-bicim-bilgisi-1.md`
-  - ⬜ Biçim Bilgisi 2 — `dersler/tyt-turkce/07-bicim-bilgisi/02-bicim-bilgisi-2.md`
+  - ✅ [Biçim Bilgisi 1](dersler/tyt-turkce/07-bicim-bilgisi/01-bicim-bilgisi-1.md) · [alıştırma](dersler/tyt-turkce/07-bicim-bilgisi/01-bicim-bilgisi-1.alistirma.md)
+  - ✅ [Biçim Bilgisi 2](dersler/tyt-turkce/07-bicim-bilgisi/02-bicim-bilgisi-2.md) · [alıştırma](dersler/tyt-turkce/07-bicim-bilgisi/02-bicim-bilgisi-2.alistirma.md)
 - **8. Sözcük Türleri**
-  - ⬜ İsim — `dersler/tyt-turkce/08-sozcuk-turleri/01-isim.md`
-  - ⬜ Sıfat — `dersler/tyt-turkce/08-sozcuk-turleri/02-sifat.md`
-  - ⬜ Zamir — `dersler/tyt-turkce/08-sozcuk-turleri/03-zamir.md`
-  - ⬜ İsim ve Sıfat Tamlamaları — `dersler/tyt-turkce/08-sozcuk-turleri/04-isim-ve-sifat-tamlamalari.md`
-  - ⬜ Zarf — `dersler/tyt-turkce/08-sozcuk-turleri/05-zarf.md`
-  - ⬜ Edat, Bağlaç ve Ünlem — `dersler/tyt-turkce/08-sozcuk-turleri/06-edat-baglac-ve-unlem.md`
+  - ✅ [İsim](dersler/tyt-turkce/08-sozcuk-turleri/01-isim.md) · [alıştırma](dersler/tyt-turkce/08-sozcuk-turleri/01-isim.alistirma.md)
+  - ✅ [Sıfat](dersler/tyt-turkce/08-sozcuk-turleri/02-sifat.md) · [alıştırma](dersler/tyt-turkce/08-sozcuk-turleri/02-sifat.alistirma.md)
+  - ✅ [Zamir](dersler/tyt-turkce/08-sozcuk-turleri/03-zamir.md) · [alıştırma](dersler/tyt-turkce/08-sozcuk-turleri/03-zamir.alistirma.md)
+  - ✅ [İsim ve Sıfat Tamlamaları](dersler/tyt-turkce/08-sozcuk-turleri/04-isim-ve-sifat-tamlamalari.md) · [alıştırma](dersler/tyt-turkce/08-sozcuk-turleri/04-isim-ve-sifat-tamlamalari.alistirma.md)
+  - ✅ [Zarf](dersler/tyt-turkce/08-sozcuk-turleri/05-zarf.md) · [alıştırma](dersler/tyt-turkce/08-sozcuk-turleri/05-zarf.alistirma.md)
+  - ✅ [Edat, Bağlaç ve Ünlem](dersler/tyt-turkce/08-sozcuk-turleri/06-edat-baglac-ve-unlem.md) · [alıştırma](dersler/tyt-turkce/08-sozcuk-turleri/06-edat-baglac-ve-unlem.alistirma.md)
 - **9. Fiiller**
-  - ⬜ Fiilde Kip — `dersler/tyt-turkce/09-fiiller/01-fiilde-kip.md`
-  - ⬜ Ek-Fiil — `dersler/tyt-turkce/09-fiiller/02-ek-fiil.md`
-  - ⬜ Fiilde Yapı — `dersler/tyt-turkce/09-fiiller/03-fiilde-yapi.md`
-  - ⬜ Fiilimsiler — `dersler/tyt-turkce/09-fiiller/04-fiilimsiler.md`
-  - ⬜ Fiilde Çatı — `dersler/tyt-turkce/09-fiiller/05-fiilde-cati.md`
+  - ✅ [Fiilde Kip](dersler/tyt-turkce/09-fiiller/01-fiilde-kip.md) · [alıştırma](dersler/tyt-turkce/09-fiiller/01-fiilde-kip.alistirma.md)
+  - ✅ [Ek-Fiil](dersler/tyt-turkce/09-fiiller/02-ek-fiil.md) · [alıştırma](dersler/tyt-turkce/09-fiiller/02-ek-fiil.alistirma.md)
+  - ✅ [Fiilde Yapı](dersler/tyt-turkce/09-fiiller/03-fiilde-yapi.md) · [alıştırma](dersler/tyt-turkce/09-fiiller/03-fiilde-yapi.alistirma.md)
+  - ✅ [Fiilimsiler](dersler/tyt-turkce/09-fiiller/04-fiilimsiler.md) · [alıştırma](dersler/tyt-turkce/09-fiiller/04-fiilimsiler.alistirma.md)
+  - ✅ [Fiilde Çatı](dersler/tyt-turkce/09-fiiller/05-fiilde-cati.md) · [alıştırma](dersler/tyt-turkce/09-fiiller/05-fiilde-cati.alistirma.md)
 - **10. Cümlenin Ögeleri**
-  - ⬜ Cümlenin Ögeleri — `dersler/tyt-turkce/10-cumlenin-ogeleri/01-cumlenin-ogeleri.md`
+  - ✅ [Cümlenin Ögeleri](dersler/tyt-turkce/10-cumlenin-ogeleri/01-cumlenin-ogeleri.md) · [alıştırma](dersler/tyt-turkce/10-cumlenin-ogeleri/01-cumlenin-ogeleri.alistirma.md)
 - **11. Cümle Türleri**
-  - ⬜ Cümle Türleri — `dersler/tyt-turkce/11-cumle-turleri/01-cumle-turleri.md`
+  - ✅ [Cümle Türleri](dersler/tyt-turkce/11-cumle-turleri/01-cumle-turleri.md) · [alıştırma](dersler/tyt-turkce/11-cumle-turleri/01-cumle-turleri.alistirma.md)
 - **12. Anlatım Bozuklukları**
-  - ⬜ Anlama Dayalı Bozukluklar — `dersler/tyt-turkce/12-anlatim-bozukluklari/01-anlama-dayali-bozukluklar.md`
-  - ⬜ Yapıya Dayalı Bozukluklar — `dersler/tyt-turkce/12-anlatim-bozukluklari/02-yapiya-dayali-bozukluklar.md`
+  - ✅ [Anlama Dayalı Bozukluklar](dersler/tyt-turkce/12-anlatim-bozukluklari/01-anlama-dayali-bozukluklar.md) · [alıştırma](dersler/tyt-turkce/12-anlatim-bozukluklari/01-anlama-dayali-bozukluklar.alistirma.md)
+  - ✅ [Yapıya Dayalı Bozukluklar](dersler/tyt-turkce/12-anlatim-bozukluklari/02-yapiya-dayali-bozukluklar.md) · [alıştırma](dersler/tyt-turkce/12-anlatim-bozukluklari/02-yapiya-dayali-bozukluklar.alistirma.md)
 
 ## AYT Coğrafya (0/34)
 
