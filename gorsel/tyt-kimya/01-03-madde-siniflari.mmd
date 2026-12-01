@@ -1,0 +1,14 @@
+flowchart TD
+  M([Madde])
+  M --> S[Saf madde]
+  M --> K[Karışım<br/>formülü yok]
+  S --> E[Element<br/>sembol: Na, He]
+  S --> B[Bileşik<br/>formül: H₂O, CO]
+  K --> HO[Homojen<br/>çözelti]
+  K --> HE[Heterojen]
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  class M kok
+  class S,E,B yesil
+  class K,HO,HE sari

@@ -1,0 +1,25 @@
+import sys; sys.path.insert(0, "tools")
+from cizim import *
+
+# Suyun buhar basıncı - sıcaklık grafiği (Antoine denklemi; MEB tablosundaki değerlerle uyumlu)
+P = lambda T: 10 ** (8.07131 - 1730.63 / (233.426 + T))
+fig, ax = sekil(6, 4.2)
+T = np.linspace(0, 104, 300)
+ax.plot(T, P(T), color=MAVI)
+veri = [(0, 4.6), (25, 23.8), (50, 92.5), (70, 233.7), (90, 525.8), (100, 760.0)]
+for t, p in veri:
+    ax.plot(t, p, "o", color=MAVI, markersize=6, zorder=5)
+# 760 mmHg çizgisi (deniz seviyesi)
+ax.plot([0, 100], [760, 760], "--", color=KIRMIZI, lw=1.4)
+ax.plot([100, 100], [0, 760], "--", color=KIRMIZI, lw=1.4)
+ax.text(3, 775, "dış basınç 760 mmHg (deniz seviyesi)", color=KIRMIZI, fontsize=10.5, va="bottom")
+# 526 mmHg (yaklaşık 3000 m)
+ax.plot([0, 90], [526, 526], "--", color=SARI, lw=1.4)
+ax.plot([90, 90], [0, 526], "--", color=SARI, lw=1.4)
+ax.text(3, 541, "dış basınç 526 mmHg (yaklaşık 3000 m)", color=SARI, fontsize=10.5, va="bottom")
+ax.set_xlim(0, 108); ax.set_ylim(0, 860)
+ax.set_xticks([0, 25, 50, 70, 90, 100]); ax.set_yticks([0, 200, 400, 600, 800])
+ax.set_xlabel("Sıcaklık (°C)"); ax.set_ylabel("Buhar basıncı (mmHg)")
+for s in ("top", "right"): ax.spines[s].set_visible(False)
+ax.grid(True, color=CIZGI, lw=0.6, alpha=0.7); ax.set_axisbelow(True)
+kaydet(fig, __file__)

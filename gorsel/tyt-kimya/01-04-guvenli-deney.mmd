@@ -1,0 +1,12 @@
+flowchart TD
+  A["Etiketi oku, donanımı giy"]:::ana
+  A --> C{"Gaz çıkışı?"}
+  C -- Evet --> D["Çeker ocakta çalış"]
+  C -- Hayır --> E["Deneyi yap"]
+  D --> E
+  E --> F{"Temas oldu mu?"}
+  F -- Evet --> G["Bol suyla yıka"]:::uyari
+  G --> H["Haber ver, gerekirse 112"]:::uyari
+  F -- Hayır --> I["Su, gaz, elektrik kontrolü"]
+  classDef ana fill:#e8f0fc,stroke:#1f5fbf,color:#1f5fbf
+  classDef uyari fill:#fbe9e7,stroke:#b3261e,color:#b3261e

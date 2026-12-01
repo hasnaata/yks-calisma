@@ -1,0 +1,17 @@
+flowchart TD
+  D([Bir değişim])
+  D --> S{Yeni madde<br/>oluştu mu?}
+  S -->|Hayır| F[Fiziksel değişim]
+  S -->|Evet| K[Kimyasal değişim]
+  F --> F2[Formül aynı kalır]
+  K --> K2[Formül değişir]
+  F2 --> F3[Genellikle zayıf<br/>etkileşim kopar]
+  K2 --> K3[Güçlü ve zayıf<br/>etkileşim kopar]
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef soru fill:#e8f0fc,stroke:#1f5fbf
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef kirmizi fill:#fbe9e7,stroke:#b3261e
+  class D kok
+  class S soru
+  class F,F2,F3 yesil
+  class K,K2,K3 kirmizi

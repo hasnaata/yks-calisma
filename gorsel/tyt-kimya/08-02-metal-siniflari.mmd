@@ -1,0 +1,16 @@
+flowchart TD
+  S1{{HCl'de H₂ çıkar mı?}}
+  S1 -- Evet --> S2{{NaOH'ta H₂ çıkar mı?}}
+  S1 -- Hayır --> S3{{HNO₃ ile tepkime?}}
+  S2 -- Evet --> AM[Amfoter<br/>Zn, Al, Pb, Cr]
+  S2 -- Hayır --> AK[Aktif<br/>Mg, Fe]
+  S3 -- Evet --> YS[Yarı soy<br/>Cu, Hg, Ag]
+  S3 -- Hayır --> SO[Soy<br/>Au, Pt]
+  classDef soru fill:#e8f0fc,stroke:#1f5fbf
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  classDef kirmizi fill:#fbe9e7,stroke:#b3261e
+  class S1,S2,S3 soru
+  class AM,AK yesil
+  class YS sari
+  class SO kirmizi

@@ -1,0 +1,16 @@
+flowchart TD
+  B([İki bileşik])
+  B --> S1{Aynı iki<br/>element mi?}
+  S1 -->|Hayır| Y[Katlı oran yok]
+  S1 -->|Evet| S2{Basit formüller<br/>farklı mı?}
+  S2 -->|Hayır| Y
+  S2 -->|Evet| E[Bir elementi eşitle]
+  E --> O[Diğerinin oranı<br/>katlı orandır]
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef soru fill:#e8f0fc,stroke:#1f5fbf
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef kirmizi fill:#fbe9e7,stroke:#b3261e
+  class B kok
+  class S1,S2 soru
+  class E,O yesil
+  class Y kirmizi

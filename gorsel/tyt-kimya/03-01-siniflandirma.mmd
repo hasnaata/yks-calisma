@@ -1,0 +1,12 @@
+flowchart TD
+  E([Türler arası etkileşimler])
+  E --> G[Güçlü etkileşimler<br/>kimyasal bağ]
+  E --> Z[Zayıf etkileşimler<br/>fiziksel bağ]
+  G --> GL[İyonik bağ<br/>Kovalent bağ<br/>Metalik bağ]
+  Z --> ZL[Van der Waals<br/>Hidrojen bağı]
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef kirmizi fill:#fbe9e7,stroke:#b3261e
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  class E kok
+  class G,GL kirmizi
+  class Z,ZL yesil

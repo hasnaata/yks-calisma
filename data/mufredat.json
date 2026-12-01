@@ -2971,8 +2971,8 @@
       "pdf": "f56d278546",
       "mebi": "236c298e-8ac6-4038-c9dd-08dc090fb628",
       "cikmis": false,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 2,
@@ -2981,8 +2981,8 @@
       "pdf": "30bfcf6706",
       "mebi": "b1948423-b059-49ee-c9de-08dc090fb628",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 3,
@@ -2991,8 +2991,8 @@
       "pdf": "ed1f88f6b4",
       "mebi": "2805121a-cc2f-4d35-c9df-08dc090fb628",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 4,
@@ -3001,8 +3001,8 @@
       "pdf": "69756fea77",
       "mebi": "e9a935cf-d3b7-4c62-c9e0-08dc090fb628",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      }
     ],
     "slug": "01-kimya-bilimi"
@@ -3018,8 +3018,8 @@
       "pdf": "2d5ef731f8",
       "mebi": "9fa17fef-7016-4794-8d33-08dc09119ceb",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 2,
@@ -3028,8 +3028,8 @@
       "pdf": "82df427921",
       "mebi": "1348853e-e969-4324-8d34-08dc09119ceb",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 3,
@@ -3038,8 +3038,8 @@
       "pdf": "e63839e3f5",
       "mebi": "345ee2ec-f036-4174-8d35-08dc09119ceb",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 4,
@@ -3048,8 +3048,8 @@
       "pdf": "f17431a2ae",
       "mebi": "6e249abe-6956-4f61-8d36-08dc09119ceb",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 5,
@@ -3058,8 +3058,8 @@
       "pdf": "403725de32",
       "mebi": "59418b14-6066-4f19-8d37-08dc09119ceb",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      }
     ],
     "slug": "02-atom-ve-periyodik-sistem"
@@ -3075,8 +3075,8 @@
       "pdf": "32e4d35f37",
       "mebi": "342a64fb-b0a7-43cc-11f3-08dc091a2912",
       "cikmis": false,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 2,
@@ -3085,8 +3085,8 @@
       "pdf": "9250b36ace",
       "mebi": "0070fe9c-ee31-4c34-11f4-08dc091a2912",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 3,
@@ -3095,8 +3095,8 @@
       "pdf": "09d2ac9b93",
       "mebi": "cf713ac2-f63e-4d1a-11f5-08dc091a2912",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 4,
@@ -3105,8 +3105,8 @@
       "pdf": "53d5c1dc72",
       "mebi": "f16641e0-a822-49f1-5880-08dc091a472a",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      }
     ],
     "slug": "03-kimyasal-turler-arasi-etkilesimler"
@@ -3122,8 +3122,8 @@
       "pdf": "dd2019bafb",
       "mebi": "85d5f9d1-e823-4efc-c599-08dc090e19dd",
       "cikmis": false,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 2,
@@ -3132,8 +3132,8 @@
       "pdf": "b0bf6abb81",
       "mebi": "fcf04b0e-a720-4d91-c59a-08dc090e19dd",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 3,
@@ -3142,8 +3142,8 @@
       "pdf": "10ca361488",
       "mebi": "48e6852a-b4ed-4ae7-c59b-08dc090e19dd",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      }
     ],
     "slug": "04-maddenin-halleri"
@@ -3159,8 +3159,8 @@
       "pdf": "f86701d0a2",
       "mebi": "ede20d03-f290-4f95-c597-08dc090e19dd",
       "cikmis": false,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 2,
@@ -3169,8 +3169,8 @@
       "pdf": "e5a20a8cb1",
       "mebi": "b77f0ee5-7db1-455f-c598-08dc090e19dd",
       "cikmis": false,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      }
     ],
     "slug": "05-doga-ve-kimya"
@@ -3186,8 +3186,8 @@
       "pdf": "08e94c837a",
       "mebi": "6e4620b7-beaa-4847-5881-08dc091a472a",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 2,
@@ -3196,8 +3196,8 @@
       "pdf": "ae25fdc6b1",
       "mebi": "e56b8a3e-a1b7-467a-5882-08dc091a472a",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 3,
@@ -3206,8 +3206,8 @@
       "pdf": "ae20a70d73",
       "mebi": "9ff84b93-c48f-4e44-5883-08dc091a472a",
       "cikmis": false,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 4,
@@ -3216,8 +3216,8 @@
       "pdf": "d7220bd898",
       "mebi": "1435dccd-a67d-490e-5884-08dc091a472a",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      }
     ],
     "slug": "06-kimyanin-temel-kanunlari-ve-kimyasal-hesaplamalar"
@@ -3233,8 +3233,8 @@
       "pdf": "18d594c4e4",
       "mebi": "9c016dea-8fb1-4d42-5885-08dc091a472a",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 2,
@@ -3243,8 +3243,8 @@
       "pdf": "58d86e1408",
       "mebi": "6c1a925d-9906-4872-5886-08dc091a472a",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 3,
@@ -3253,8 +3253,8 @@
       "pdf": "2c66556393",
       "mebi": "16e1131a-38dd-4476-5887-08dc091a472a",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      }
     ],
     "slug": "07-karisimlar"
@@ -3270,8 +3270,8 @@
       "pdf": "5182bf439a",
       "mebi": "4a81d4f9-cea4-4d69-5888-08dc091a472a",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 2,
@@ -3280,8 +3280,8 @@
       "pdf": "6ba5d5524d",
       "mebi": "739ff489-30be-4db7-5889-08dc091a472a",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 3,
@@ -3290,8 +3290,8 @@
       "pdf": "fa9775a4a7",
       "mebi": "fcdf4a30-1972-4911-7eb2-08dc091bb6a9",
       "cikmis": false,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      }
     ],
     "slug": "08-asitler-bazlar-ve-tuzlar"
@@ -3307,8 +3307,8 @@
       "pdf": "f4e4f9e481",
       "mebi": "99a56fe7-b0f2-4675-7eb3-08dc091bb6a9",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 2,
@@ -3317,8 +3317,8 @@
       "pdf": "5d035a55bb",
       "mebi": "a4b654aa-a9b9-47ee-7eb4-08dc091bb6a9",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      }
     ],
     "slug": "09-kimya-her-yerde"

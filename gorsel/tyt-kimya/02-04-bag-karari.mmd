@@ -1,0 +1,12 @@
+flowchart TD
+  A[İki element birleşiyor] --> B{İkisi de metal mi?}
+  B -->|Evet| C[Bileşik yok: alaşım]
+  B -->|Hayır| D{Biri metal mi?}
+  D -->|Evet| E[İyonik bağ]
+  D -->|Hayır, ikisi ametal| F[Kovalent bağ]
+  classDef vurgu fill:#e8f0fc,stroke:#1f5fbf,color:#1d1f24
+  classDef sonuc fill:#e3f4e9,stroke:#1c7c45,color:#1d1f24
+  classDef uyari fill:#fdf3d8,stroke:#8a5a00,color:#1d1f24
+  class B,D vurgu
+  class E,F sonuc
+  class C uyari

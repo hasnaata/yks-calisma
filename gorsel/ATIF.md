@@ -135,3 +135,38 @@ Bu sitedeki fotoğraf ve çizimler Wikimedia Commons'tan alınmıştır. Şemala
 | `gorsel/tyt-biyoloji/17-01-kabuk-renkleri.jpg` | [Coquina variation3.jpg](https://commons.wikimedia.org/wiki/File:Coquina_variation3.jpg) | Debivort | CC BY-SA 3.0 |
 | `gorsel/tyt-biyoloji/17-01-inci-kefali.jpg` | [Inci kefali 3.jpg](https://commons.wikimedia.org/wiki/File:Inci_kefali_3.jpg) | Rotadefterim | CC BY-SA 4.0 |
 | `gorsel/tyt-biyoloji/17-01-tohum-bankasi.jpg` | [Seedbank.jpg](https://commons.wikimedia.org/wiki/File:Seedbank.jpg) | R. C. Johnson | CC BY 2.5 |
+| `gorsel/tyt-fizik/02-03-karinca.jpg` | [Leafcutter ant carrying leaf.jpg](https://commons.wikimedia.org/wiki/File:Leafcutter_ant_carrying_leaf.jpg) | Alex Wild | CC0 |
+| `gorsel/tyt-fizik/02-04-atas.jpg` | [Surface Tension 01.jpg](https://commons.wikimedia.org/wiki/File:Surface_Tension_01.jpg) | Kuebi Armin Kübelbeck | CC BY-SA 3.0 |
+| `gorsel/tyt-fizik/03-04-kurek.jpg` | [Rowing on the Ouse in York Apr26.jpg](https://commons.wikimedia.org/wiki/File:Rowing_on_the_Ouse_in_York_Apr26.jpg) | Malcolmxl5 | CC0 |
+| `gorsel/tyt-fizik/04-04-ruzgar-santrali.jpg` | [Wind Turbines and Power Lines, East Sussex, England - April 2009.jpg](https://commons.wikimedia.org/wiki/File:Wind_Turbines_and_Power_Lines,_East_Sussex,_England_-_April_2009.jpg) | Diliff | CC BY-SA 3.0 |
+| `gorsel/tyt-fizik/05-03-kiragi.jpg` | [Hoar frost on a lilac leaf in Tuntorp 4.jpg](https://commons.wikimedia.org/wiki/File:Hoar_frost_on_a_lilac_leaf_in_Tuntorp_4.jpg) | W.carter | CC BY-SA 4.0 |
+| `gorsel/tyt-kimya/01-02-aritma-tesisi.jpg` | [Daugavgrīva wastewater treatment plant, 2022.jpg](https://commons.wikimedia.org/wiki/File:Daugavgr%C4%ABva_wastewater_treatment_plant,_2022.jpg) | Photographer: Mosbatho | CC BY 4.0 |
+| `gorsel/tyt-kimya/01-01-imbik.jpg` | [Alembics owned by Joseph Black, National Museum of Scotland.jpg](https://commons.wikimedia.org/wiki/File:Alembics_owned_by_Joseph_Black,_National_Museum_of_Scotland.jpg) | Stephencdickson | CC BY-SA 4.0 |
+| `gorsel/tyt-kimya/02-01-ocak-alevi.jpg` | [Sodium flame color.jpg](https://commons.wikimedia.org/wiki/File:Sodium_flame_color.jpg) | Nefronus | CC BY-SA 4.0 |
+| `gorsel/tyt-fizik/07-05-demir-tozu.jpg` | [Bar-magnet-iron-filings max.jpg](https://commons.wikimedia.org/wiki/File:Bar-magnet-iron-filings_max.jpg) | MikeRun, Vera Wurmsdobler | CC BY-SA 4.0 |
+| `gorsel/tyt-kimya/02-04-civa.jpg` | [Hg Mercury.jpg](https://commons.wikimedia.org/wiki/File:Hg_Mercury.jpg) | А | Public domain |
+| `gorsel/tyt-fizik/08-01-kar-ayakkabisi.jpg` | [Snowshoes (6000454673).jpg](https://commons.wikimedia.org/wiki/File:Snowshoes_(6000454673).jpg) | Matt Boulton | CC BY-SA 2.0 |
+| `gorsel/tyt-kimya/03-03-kertenkele-ayak.jpg` | [Gecko foot on glass.JPG](https://commons.wikimedia.org/wiki/File:Gecko_foot_on_glass.JPG) | Bjørn Christian Tørrissen | CC BY-SA 3.0 |
+| `gorsel/tyt-fizik/08-03-duduklu-tencere.jpg` | [Pressure cooker oval lid.jpg](https://commons.wikimedia.org/wiki/File:Pressure_cooker_oval_lid.jpg) | Hustvedt | CC BY-SA 3.0 |
+| `gorsel/tyt-kimya/03-04-mum.jpg` | [Agglomeration of melted candle wax, plus burning candles, in a Tallinn restaurant.jpg](https://commons.wikimedia.org/wiki/File:Agglomeration_of_melted_candle_wax,_plus_burning_candles,_in_a_Tallinn_restaurant.jpg) | Steve Jurvetson | CC BY 2.0 |
+| `gorsel/tyt-fizik/08-05-sicak-hava-balonu.jpg` | [Hot air balloon in Cappadocia 02.jpg](https://commons.wikimedia.org/wiki/File:Hot_air_balloon_in_Cappadocia_02.jpg) | Bernard Gagnon | CC BY-SA 3.0 |
+| `gorsel/tyt-kimya/04-02-bal.jpg` | [Runny hunny.jpg](https://commons.wikimedia.org/wiki/File:Runny_hunny.jpg) | Scott Bauer, USDA ARS | Public domain |
+| `gorsel/tyt-kimya/04-03-plazma-topu.jpg` | [Plasma globe 2009-16-1.JPG](https://commons.wikimedia.org/wiki/File:Plasma_globe_2009-16-1.JPG) | Supportstorm | Public domain |
+| `gorsel/tyt-kimya/05-01-kirec.jpg` | [Limescale.in.cookware.JPG](https://commons.wikimedia.org/wiki/File:Limescale.in.cookware.JPG) | Julo | Public domain |
+| `gorsel/tyt-kimya/05-02-asit-yagmuru-heykel.jpg` | [- Acid rain damaged gargoyle -.jpg](https://commons.wikimedia.org/wiki/File:-_Acid_rain_damaged_gargoyle_-.jpg) | User:Nino Barbieri | CC BY 2.5 |
+| `gorsel/tyt-fizik/09-04-dalgakiran.jpg` | [Holyhead breakwater - geograph.org.uk - 108854.jpg](https://commons.wikimedia.org/wiki/File:Holyhead_breakwater_-_geograph.org.uk_-_108854.jpg) | Nigel Williams | CC BY-SA 2.0 |
+| `gorsel/tyt-kimya/06-03-pamukkale.jpg` | [The travertine terraces of Pamukkale 4.jpg](https://commons.wikimedia.org/wiki/File:The_travertine_terraces_of_Pamukkale_4.jpg) | Slyronit | CC BY-SA 4.0 |
+| `gorsel/tyt-fizik/09-05-kiyi.jpg` | [Refracted waves at Porth Nefyn - geograph.org.uk - 653651.jpg](https://commons.wikimedia.org/wiki/File:Refracted_waves_at_Porth_Nefyn_-_geograph.org.uk_-_653651.jpg) | Eric Jones | CC BY-SA 2.0 |
+| `gorsel/tyt-fizik/09-07-izolator.jpg` | [Seismic isolator for buildings, based on Teflon, exhibited in Nara.jpg](https://commons.wikimedia.org/wiki/File:Seismic_isolator_for_buildings,_based_on_Teflon,_exhibited_in_Nara.jpg) | Syced | CC0 |
+| `gorsel/tyt-kimya/07-01-isik-huzmesi.jpg` | [Tyndall effect in air.jpg](https://commons.wikimedia.org/wiki/File:Tyndall_effect_in_air.jpg) | Saral Shots | CC0 |
+| `gorsel/tyt-fizik/10-02-halkali-tutulma.jpg` | [Solar Eclipse May 20,2012.jpg](https://commons.wikimedia.org/wiki/File:Solar_Eclipse_May_20,2012.jpg) | Brocken Inaglory | CC BY-SA 3.0 |
+| `gorsel/tyt-kimya/07-03-savurma.jpg` | [بركة الحصاد.jpg](https://commons.wikimedia.org/wiki/File:%D8%A8%D8%B1%D9%83%D8%A9_%D8%A7%D9%84%D8%AD%D8%B5%D8%A7%D8%AF.jpg) | Loaizedan8 | CC BY-SA 4.0 |
+| `gorsel/tyt-kimya/08-03-asinmis-heykel.jpg` | [- Acid rain damaged gargoyle -.jpg](https://commons.wikimedia.org/wiki/File:-_Acid_rain_damaged_gargoyle_-.jpg) | User:Nino Barbieri | CC BY 2.5 |
+| `gorsel/tyt-kimya/08-02-magnezyum-hcl.jpg` | [HCl & magnesium.jpg](https://commons.wikimedia.org/wiki/File:HCl_%26_magnesium.jpg) | Dr.T | CC BY-SA 3.0 |
+| `gorsel/tyt-fizik/10-05-kavsak-aynasi.jpg` | [Convex traffic mirror by a bend at Ford - geograph.org.uk - 6059314.jpg](https://commons.wikimedia.org/wiki/File:Convex_traffic_mirror_by_a_bend_at_Ford_-_geograph.org.uk_-_6059314.jpg) | Neil Theasby | CC BY-SA 2.0 |
+| `gorsel/tyt-kimya/09-01-pet-balya.jpg` | [Bales of PET bottles closeup.jpg](https://commons.wikimedia.org/wiki/File:Bales_of_PET_bottles_closeup.jpg) | Grendelkhan | CC BY-SA 4.0 |
+| `gorsel/tyt-fizik/10-06-bardakta-kalem.jpg` | [Pencil in glass of water showing refraction (cropped).JPG](https://commons.wikimedia.org/wiki/File:Pencil_in_glass_of_water_showing_refraction_(cropped).JPG) | Meganbeckett27 | CC BY-SA 3.0 |
+| `gorsel/tyt-fizik/10-07-deney-tupu.jpg` | [Total internal reflection on a water filled test tube.jpg](https://commons.wikimedia.org/wiki/File:Total_internal_reflection_on_a_water_filled_test_tube.jpg) | Tanver Hossain Refat | CC BY 4.0 |
+| `gorsel/tyt-fizik/10-09-buyutec-cicek.jpg` | [Magnifying glass with Hibiscus flower.jpg](https://commons.wikimedia.org/wiki/File:Magnifying_glass_with_Hibiscus_flower.jpg) | Pragadeeshwaran Mech | CC BY 4.0 |
+| `gorsel/tyt-fizik/10-11-ekran-pikselleri.jpg` | [Red-Square-sub-pixel-weirdness.jpg](https://commons.wikimedia.org/wiki/File:Red-Square-sub-pixel-weirdness.jpg) | librsvg2.40, Lommes | CC0 |
+| `gorsel/tyt-fizik/10-10-prizma-tayf.jpg` | [Prism flat rainbow (cropped).jpg](https://commons.wikimedia.org/wiki/File:Prism_flat_rainbow_(cropped).jpg) | User:Kelvinsong | CC0 |

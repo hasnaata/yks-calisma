@@ -1,0 +1,16 @@
+flowchart LR
+  H[Hazır gıda]
+  H --> K[Katkı maddeleri]
+  H --> I[Uygulanan işlemler]
+  K --> K1[Koruyucu:<br/>bozulmayı geciktirir]
+  K --> K2[Renklendirici:<br/>çekici gösterir]
+  K --> K3[Emülgatör:<br/>homojen görüntü]
+  K --> K4[Tatlandırıcı:<br/>tatlı yapar]
+  I --> I1[Pastörizasyon]
+  I --> I2[UHT]
+  classDef ana fill:#e8f0fc,stroke:#1f5fbf
+  classDef katki fill:#fdf3d8,stroke:#8a5a00
+  classDef islem fill:#e3f4e9,stroke:#1c7c45
+  class H ana
+  class K,K1,K2,K3,K4 katki
+  class I,I1,I2 islem
