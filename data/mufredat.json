@@ -5998,7 +5998,78 @@
     "slug": "12-anlatim-bozukluklari"
    }
   ],
-  "denemeler": []
+  "denemeler": [
+   {
+    "no": 1,
+    "yol": "denemeler/tyt-turkce/01",
+    "baslik": "Deneme 1",
+    "soru": 40,
+    "sure": 45
+   },
+   {
+    "no": 2,
+    "yol": "denemeler/tyt-turkce/02",
+    "baslik": "Deneme 2",
+    "soru": 40,
+    "sure": 45
+   },
+   {
+    "no": 3,
+    "yol": "denemeler/tyt-turkce/03",
+    "baslik": "Deneme 3",
+    "soru": 40,
+    "sure": 45
+   },
+   {
+    "no": 4,
+    "yol": "denemeler/tyt-turkce/04",
+    "baslik": "Deneme 4",
+    "soru": 40,
+    "sure": 45
+   },
+   {
+    "no": 5,
+    "yol": "denemeler/tyt-turkce/05",
+    "baslik": "Deneme 5",
+    "soru": 40,
+    "sure": 45
+   },
+   {
+    "no": 6,
+    "yol": "denemeler/tyt-turkce/06",
+    "baslik": "Deneme 6",
+    "soru": 40,
+    "sure": 45
+   },
+   {
+    "no": 7,
+    "yol": "denemeler/tyt-turkce/07",
+    "baslik": "Deneme 7",
+    "soru": 40,
+    "sure": 45
+   },
+   {
+    "no": 8,
+    "yol": "denemeler/tyt-turkce/08",
+    "baslik": "Deneme 8",
+    "soru": 40,
+    "sure": 45
+   },
+   {
+    "no": 9,
+    "yol": "denemeler/tyt-turkce/09",
+    "baslik": "Deneme 9",
+    "soru": 40,
+    "sure": 45
+   },
+   {
+    "no": 10,
+    "yol": "denemeler/tyt-turkce/10",
+    "baslik": "Deneme 10",
+    "soru": 40,
+    "sure": 45
+   }
+  ]
  },
  {
   "id": "ayt-cografya",
