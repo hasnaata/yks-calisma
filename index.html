@@ -1,13 +1,14 @@
 <!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="assets/stil.css?v=8">
+<link rel="stylesheet" href="assets/stil.css?v=9">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
 <script src="https://cdn.jsdelivr.net/npm/marked@12.0.2/marked.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
-<script src="assets/uygulama.js?v=8"></script>
+<script src="assets/uygulama.js?v=9"></script>
 <title>YKS Çalışma Sistemi</title></head><body>
 <main>
 <h1>YKS Çalışma Sistemi</h1>
 <p class="soluk">TYT ve AYT Eşit Ağırlık için konu anlatımı, alıştırma ve aralıklı tekrar. Müfredat MEBİ ile birebir aynı sırada.</p>
+<p class="gosterge ui"><span><i class="ornek hazir"></i> Renkli kart: dersleri hazır</span><span><i class="ornek bekliyor"></i> Gri kesikli kart: hazırlanıyor</span></p>
 <div class="sayac ui" id="sayac"></div>
 <div id="tekrar"></div>
 <div id="dersler"></div>
@@ -29,11 +30,14 @@ ustCubuk();
   let h = '';
   for (const sinav of ['TYT', 'AYT']) {
     h += `<h2>${sinav}${sinav == 'AYT' ? ' · Eşit Ağırlık' : ''}</h2><div class="izgara">`;
-    for (const d of m.filter(x => x.sinav == sinav)) {
-      const a = altKonular(d), hz = a.filter(hazir).length, bitti = a.filter(x => il[x.yol]?.son).length;
-      const g = dersGorsel(d.id);
-      h += `<a class="kart ders" style="--renk:${g.renk}" href="ders.html?d=${d.id}">${g.simge}<div><div class="ad">${d.ad}</div>
-        <div class="alt">${hz ? `${a.length} dersin ${hz} tanesi hazır · sen ${bitti} bitirdin` : `${a.length} ders · yakında`}</div></div>
+    const sirali = m.filter(x => x.sinav == sinav).map(d => ({ d, a: altKonular(d) })).map(x => ({ ...x, hz: x.a.filter(hazir).length }))
+      .sort((x, y) => (y.hz > 0) - (x.hz > 0));   // hazır dersler önce
+    for (const { d, a, hz } of sirali) {
+      const bitti = a.filter(x => il[x.yol]?.son).length, dn = (d.denemeler || []).length;
+      const g = dersGorsel(d.id), tam = hz == a.length;
+      h += `<a class="kart ders ${hz ? 'hazir' : 'bekliyor'}" style="--renk:${g.renk}" href="ders.html?d=${d.id}">${g.simge}<div><div class="ad">${d.ad}
+        <span class="rozet ${hz ? 'tamam' : 'bekle'}">${!hz ? 'Yakında' : tam ? 'Hazır' : 'Kısmen hazır'}</span></div>
+        <div class="alt">${hz ? `${hz}/${a.length} ders${dn ? ` · ${dn} deneme` : ''} · sen ${bitti} bitirdin` : `${a.length} ders hazırlanıyor`}</div></div>
         <div class="cubuk"><i style="width:${100 * bitti / a.length}%"></i></div></a>`;
     }
     h += '</div>';

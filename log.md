@@ -37,3 +37,5 @@ Her derse 3–5 görsel eklendi: toplam 237 (Pele şemaları, Wikimedia Commons'
 ## [2026-12-01] ders yaz | TYT Türkçe tamamlandı (36/36): Opus yazım + kör çözüm; 25 derste editör düzeltmesi (tartışmalı seçenekler değiştirildi), Arapça giriş kutuları okundu (2 düzeltme), 105 şema. Site: kalın noktalama işaretlerinin işlenmesi düzeltildi (assets/uygulama.js).
 
 ## [2026-12-01] deneme | TYT Türkçe: 10 deneme x 40 soru (Opus yazım + kör çözüm: 400 soruda 1 uyuşmazlık, anahtar doğru çıktı; 3 soru netleştirildi). Dağılım: 4 sözcük, 3 cümle, 26 paragraf, 2 yazım, 2 noktalama, 3 dil bilgisi.
+
+## [2026-12-01] site | Ana sayfa: dersleri hazır olan kartlar renkli ve "Hazır" rozetli, bekleyenler gri kesikli ve "Yakında" rozetli; hazır dersler önce sıralanır.

@@ -206,3 +206,17 @@ body.deneme:not(.dbasladi) .soru button.sec { cursor: default; }
   body.deneme .balon { display: inline-block !important; }
   body.deneme .optik .oizgara { grid-template-rows: repeat(20, auto); }
 }
+
+/* Ana sayfa: dersleri hazır olan kartlar renkli, bekleyenler gri ve kesikli çerçeveli */
+.kart.ders.hazir { background: color-mix(in srgb, var(--renk) 9%, #fff); border: 1px solid color-mix(in srgb, var(--renk) 45%, #fff); border-left: 5px solid var(--renk); }
+.kart.ders.bekliyor { background: transparent; border: 1px dashed #c9c5ba; }
+.kart.ders.bekliyor .simge { background: #c4c7cc; }
+.kart.ders.bekliyor .ad, .kart.ders.bekliyor .alt { color: var(--soluk); }
+.kart.ders.bekliyor .ad { font-weight: 550; }
+.kart.ders.bekliyor .cubuk { visibility: hidden; }
+.kart.ders .ad .rozet { margin-left: 4px; vertical-align: 2px; }
+.gosterge { font-size: .82rem; color: var(--soluk); display: flex; gap: 6px 10px; align-items: center; flex-wrap: wrap; margin: 4px 0 0; }
+.gosterge > span { display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; }
+.gosterge .ornek { width: 26px; height: 14px; border-radius: 4px; display: inline-block; }
+.gosterge .ornek.hazir { background: #e3f4e9; border: 1px solid #1c7c45; border-left: 4px solid #1c7c45; }
+.gosterge .ornek.bekliyor { border: 1px dashed #c9c5ba; }
