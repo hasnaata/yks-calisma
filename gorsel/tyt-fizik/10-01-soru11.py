@@ -1,0 +1,23 @@
+import sys; sys.path.insert(0, "tools")
+from cizim import *
+
+# Soru 11: lamba K noktasının 3 m tam üstünde; L noktası K'den 4 m uzakta.
+fig, ax = sekil(5.2, 3.8)
+ax.set_aspect("equal"); ax.axis("off")
+ax.fill_between([-1.2, 5.4], -0.3, 0, color=SARI_ACIK)
+ax.plot([-1.2, 5.4], [0, 0], color=SARI, lw=1.6)
+ax.text(5.35, -0.15, "zemin", ha="right", va="center", fontsize=11, color=SARI)
+ax.plot([0, 0], [3, 3.6], color=SOLUK, lw=1.2)
+ax.plot([-0.5, 0.5], [3.6, 3.6], color=SOLUK, lw=2)
+ax.plot([0, 0], [0, 3], color=SOLUK, lw=1.2, ls="--")
+ax.plot([0.22, 0.22, 0], [0, 0.22, 0.22], color=SOLUK, lw=1)
+ax.plot(0, 3, "o", color=SARI, markersize=14, zorder=5)
+ax.text(0.3, 3.05, "lamba", ha="left", va="center", fontsize=11)
+nokta(ax, 0, 0, ""); nokta(ax, 4, 0, "")
+ax.text(0, -0.5, "K", ha="center", va="top", fontsize=13)
+ax.text(4, -0.5, "L", ha="center", va="top", fontsize=13)
+ax.text(-0.15, 1.5, "3 m", ha="right", va="center", fontsize=12)
+ax.annotate("", xy=(4, -1.2), xytext=(0, -1.2), arrowprops=dict(arrowstyle="<->", color=YAZI, lw=1.2))
+ax.text(2, -1.35, "4 m", ha="center", va="top", fontsize=12)
+ax.set_xlim(-1.3, 5.5); ax.set_ylim(-1.9, 4.0)
+kaydet(fig, __file__)

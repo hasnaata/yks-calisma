@@ -1,0 +1,26 @@
+import sys; sys.path.insert(0, "tools")
+from cizim import *
+
+# Havadan (n1 = 1) cama (n2 = √3) i = 60° ile gelen ışın r = 30° ile kırılır (sin 60° = √3 · sin 30°).
+fig, ax = sekil(5.6, 4.2)
+ax.set_aspect("equal"); ax.axis("off")
+ax.fill_between([-3, 3], -2.8, 0, color=MAVI_ACIK)
+ax.plot([-3, 3], [0, 0], color=MAVI, lw=2)
+ax.plot([0, 0], [-2.8, 2.8], color=KIRMIZI, lw=1.3, ls="--")
+ax.text(0.1, 2.85, "N (normal)", ha="left", va="bottom", fontsize=11, color=KIRMIZI)
+i, r, L = np.radians(60), np.radians(30), 2.9
+A = (-L * np.sin(i), L * np.cos(i)); B = (2.9 * np.sin(r), -2.9 * np.cos(r))
+ax.annotate("", xy=(0, 0), xytext=A, arrowprops=dict(arrowstyle="-|>", color=SARI, lw=2.2, mutation_scale=16))
+ax.annotate("", xy=B, xytext=(0, 0), arrowprops=dict(arrowstyle="-|>", color=SARI, lw=2.2, mutation_scale=16))
+ax.plot([0, 2.6 * np.sin(i)], [0, -2.6 * np.cos(i)], color=SOLUK, lw=1.2, ls=":")
+ax.text(2.35, -1.05, "kırılmasaydı", ha="left", va="center", fontsize=10, color=SOLUK)
+ax.text(A[0], A[1] + 0.12, "gelen ışın", ha="center", va="bottom", fontsize=11)
+ax.text(B[0] + 0.12, B[1] + 0.1, "kırılan ışın", ha="left", va="center", fontsize=11)
+aci(ax, (0, 0), (0, 1), A, r=0.9, ad="", renk=KIRMIZI)
+aci(ax, (0, 0), (0, -1), B, r=0.9, ad="", renk=KIRMIZI)
+ax.text(-0.15, 1.3, "i = 60°", ha="right", va="center", fontsize=12, color=KIRMIZI)
+ax.text(-0.15, -1.1, "r = 30°", ha="right", va="center", fontsize=12, color=KIRMIZI)
+ax.text(2.9, 0.15, "hava  (n₁ = 1)", ha="right", va="bottom", fontsize=12)
+ax.text(-2.9, -0.2, "cam  (n₂ = √3)", ha="left", va="top", fontsize=12, color=MAVI)
+ax.set_xlim(-3.1, 3.3); ax.set_ylim(-2.9, 3.2)
+kaydet(fig, __file__)

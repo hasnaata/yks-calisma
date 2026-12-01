@@ -2373,8 +2373,8 @@
       "pdf": "6722c23d61",
       "mebi": "a74851b7-ead8-4edf-152c-08dc17ff7dd4",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      }
     ],
     "slug": "01-fizik-bilimine-giris"
@@ -2390,8 +2390,8 @@
       "pdf": "9117ccf4fd",
       "mebi": "f1f9d908-9756-416e-9cc2-08dc086eb842",
       "cikmis": false,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 2,
@@ -2400,8 +2400,8 @@
       "pdf": "d497096e91",
       "mebi": "5cd32219-a4a1-478f-9cf9-08dc086eb842",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 3,
@@ -2410,8 +2410,8 @@
       "pdf": "619002261b",
       "mebi": "25c397b8-3d3f-4117-9cfa-08dc086eb842",
       "cikmis": false,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 4,
@@ -2420,8 +2420,8 @@
       "pdf": "6c4461a1e1",
       "mebi": "278780d6-a908-4685-9cfb-08dc086eb842",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      }
     ],
     "slug": "02-madde-ve-ozellikleri"
@@ -2437,8 +2437,8 @@
       "pdf": "2d35af54b2",
       "mebi": "62ac11b7-314c-435d-9cc6-08dc086eb842",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 2,
@@ -2447,8 +2447,8 @@
       "pdf": "fb1f1065d3",
       "mebi": "6db3313d-7385-482d-9cfc-08dc086eb842",
       "cikmis": false,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 3,
@@ -2457,8 +2457,8 @@
       "pdf": "ae58af0a0c",
       "mebi": "3a5cc4d6-abc9-420f-9cfd-08dc086eb842",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 4,
@@ -2467,8 +2467,8 @@
       "pdf": "b86f4f3d9e",
       "mebi": "4b775802-0c05-4b4a-9cfe-08dc086eb842",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 5,
@@ -2477,8 +2477,8 @@
       "pdf": "91c3da4d28",
       "mebi": "f624f565-a9f5-4dc2-9cff-08dc086eb842",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      }
     ],
     "slug": "03-hareket-ve-kuvvet"
@@ -2494,8 +2494,8 @@
       "pdf": "6c7e8d8c4f",
       "mebi": "a8c8dcd6-2489-4fa8-9d00-08dc086eb842",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 2,
@@ -2504,8 +2504,8 @@
       "pdf": "bc780d6413",
       "mebi": "5c5444ff-3601-440f-9d01-08dc086eb842",
       "cikmis": false,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 3,
@@ -2514,8 +2514,8 @@
       "pdf": "98edfad872",
       "mebi": "7ce7b6a4-3f70-428a-9d02-08dc086eb842",
       "cikmis": false,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 4,
@@ -2524,8 +2524,8 @@
       "pdf": "4acfd255ce",
       "mebi": "3ef6c69d-e0d7-447e-9d03-08dc086eb842",
       "cikmis": false,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      }
     ],
     "slug": "04-enerji"
@@ -2541,8 +2541,8 @@
       "pdf": "b4ab632c83",
       "mebi": "23fc75b2-6a60-473c-9ccf-08dc086eb842",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 2,
@@ -2551,8 +2551,8 @@
       "pdf": "b3a10a2273",
       "mebi": "de7109a0-22c0-4fdb-9d05-08dc086eb842",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 3,
@@ -2561,8 +2561,8 @@
       "pdf": "d02ca5378a",
       "mebi": "3020d8bb-2164-4afb-9d06-08dc086eb842",
       "cikmis": false,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 4,
@@ -2571,8 +2571,8 @@
       "pdf": "775b6d9fc9",
       "mebi": "81881a8b-9b28-4c58-9d07-08dc086eb842",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 5,
@@ -2581,8 +2581,8 @@
       "pdf": "fc9908d2d0",
       "mebi": "73086710-43e0-4c5b-9d08-08dc086eb842",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 6,
@@ -2591,8 +2591,8 @@
       "pdf": "c210ef1a97",
       "mebi": "6eed2d95-2bbd-4b77-9d0a-08dc086eb842",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      }
     ],
     "slug": "05-isi-ve-sicaklik"
@@ -2608,8 +2608,8 @@
       "pdf": "6f9c188977",
       "mebi": "ba3ec29e-43af-44b2-9cd6-08dc086eb842",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 2,
@@ -2618,8 +2618,8 @@
       "pdf": "b052abb00d",
       "mebi": "8201424f-4ef6-4143-9d0c-08dc086eb842",
       "cikmis": false,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 3,
@@ -2628,8 +2628,8 @@
       "pdf": "c65005211a",
       "mebi": "f730f63d-7429-475d-9d0d-08dc086eb842",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      }
     ],
     "slug": "06-elektrostatik"
@@ -2645,8 +2645,8 @@
       "pdf": "9eec58f6dc",
       "mebi": "027e84ab-c211-4fff-9d0e-08dc086eb842",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 2,
@@ -2655,8 +2655,8 @@
       "pdf": "849ac711be",
       "mebi": "e1d60dec-45a6-48ae-9d0f-08dc086eb842",
       "cikmis": false,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 3,
@@ -2665,8 +2665,8 @@
       "pdf": "bc1f79a6be",
       "mebi": "4189c832-481f-481e-9d10-08dc086eb842",
       "cikmis": false,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 4,
@@ -2675,8 +2675,8 @@
       "pdf": "129f0d7902",
       "mebi": "cde775ea-1730-4709-9d11-08dc086eb842",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 5,
@@ -2685,8 +2685,8 @@
       "pdf": "00d222dc7d",
       "mebi": "5ebd1a19-1258-471c-9d12-08dc086eb842",
       "cikmis": false,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 6,
@@ -2695,8 +2695,8 @@
       "pdf": "69c5d7efc3",
       "mebi": "6d37589a-dfc6-4b5e-9d13-08dc086eb842",
       "cikmis": false,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      }
     ],
     "slug": "07-elektrik-ve-manyetizma"
@@ -2712,8 +2712,8 @@
       "pdf": "07bb4061a4",
       "mebi": "c48fca6f-e5c8-492c-9cdf-08dc086eb842",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 2,
@@ -2722,8 +2722,8 @@
       "pdf": "665930e772",
       "mebi": "f4923265-b43d-4802-9d15-08dc086eb842",
       "cikmis": false,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 3,
@@ -2732,8 +2732,8 @@
       "pdf": "db9e8fba55",
       "mebi": "a425dbcc-d785-49bd-9d16-08dc086eb842",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 4,
@@ -2742,8 +2742,8 @@
       "pdf": "206d81ab26",
       "mebi": "7231e917-e35e-4613-9d17-08dc086eb842",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 5,
@@ -2752,8 +2752,8 @@
       "pdf": "f8a3d12691",
       "mebi": "ebe6760e-a93a-4448-9d18-08dc086eb842",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      }
     ],
     "slug": "08-basinc-ve-kaldirma-kuvveti"
@@ -2769,8 +2769,8 @@
       "pdf": "c2dd01fba2",
       "mebi": "abe8fbdb-94e4-42e8-9ce4-08dc086eb842",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 2,
@@ -2779,8 +2779,8 @@
       "pdf": "715230e0a1",
       "mebi": "99c5ce98-a689-437a-9d1a-08dc086eb842",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 3,
@@ -2789,8 +2789,8 @@
       "pdf": "189682471a",
       "mebi": "31a48106-9d76-4026-9d1b-08dc086eb842",
       "cikmis": false,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 4,
@@ -2799,8 +2799,8 @@
       "pdf": "aa01a35c23",
       "mebi": "c2eb5895-7923-4eb4-9d1c-08dc086eb842",
       "cikmis": false,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 5,
@@ -2809,8 +2809,8 @@
       "pdf": "17c2801927",
       "mebi": "f66a2052-eead-4f4c-9d1d-08dc086eb842",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 6,
@@ -2819,8 +2819,8 @@
       "pdf": "6c0b3846d2",
       "mebi": "ee415160-edff-4135-9d1e-08dc086eb842",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 7,
@@ -2829,8 +2829,8 @@
       "pdf": "1d9dd0be45",
       "mebi": "2b7bc55d-61c9-474c-9d1f-08dc086eb842",
       "cikmis": false,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      }
     ],
     "slug": "09-dalgalar"
@@ -2846,8 +2846,8 @@
       "pdf": "9267e611e5",
       "mebi": "e4110177-c5e1-40b2-9cec-08dc086eb842",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 2,
@@ -2856,8 +2856,8 @@
       "pdf": "a7ac86c586",
       "mebi": "8d1938ed-2e9d-4bdd-9d20-08dc086eb842",
       "cikmis": false,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 3,
@@ -2866,8 +2866,8 @@
       "pdf": "953bff0a4b",
       "mebi": "b40b7540-e7b4-43c1-9d21-08dc086eb842",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 4,
@@ -2876,8 +2876,8 @@
       "pdf": "ae7df41d29",
       "mebi": "e02f14b7-83e9-4f55-9d23-08dc086eb842",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 5,
@@ -2886,8 +2886,8 @@
       "pdf": "c5f7dbf683",
       "mebi": "dbb1a626-25c9-4f72-9d24-08dc086eb842",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 6,
@@ -2896,8 +2896,8 @@
       "pdf": "70f4a49deb",
       "mebi": "589d8ce2-379f-4a9c-9d25-08dc086eb842",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 7,
@@ -2906,8 +2906,8 @@
       "pdf": "2b19e80ff2",
       "mebi": "a7b9ec6d-7370-43ee-9d26-08dc086eb842",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 8,
@@ -2916,8 +2916,8 @@
       "pdf": "59260e38a7",
       "mebi": "cc9cf725-d629-4dbc-9d27-08dc086eb842",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 9,
@@ -2926,8 +2926,8 @@
       "pdf": "528ed7a1c7",
       "mebi": "ff99e87d-21e7-4aa5-9d28-08dc086eb842",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 10,
@@ -2936,8 +2936,8 @@
       "pdf": "3ddaeaab6b",
       "mebi": "9882b4ff-3c2a-448f-9d29-08dc086eb842",
       "cikmis": false,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 11,
@@ -2946,8 +2946,8 @@
       "pdf": "496defd693",
       "mebi": "fcaa1342-aeac-47c7-9d2a-08dc086eb842",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      }
     ],
     "slug": "10-optik"

@@ -1,0 +1,9 @@
+flowchart TD
+    K["Konum – zaman"] -->|"eğim"| H["Hız – zaman"]
+    H -->|"eğim"| I["İvme – zaman"]
+    I -->|"alan"| DV["Hız değişimi"]
+    H -->|"alan"| DX["Yer değiştirme"]
+    classDef ana fill:#e8f0fc,stroke:#1f5fbf,color:#1d1f24
+    classDef son fill:#e3f4e9,stroke:#1c7c45,color:#1d1f24
+    class K,H,I ana
+    class DV,DX son

@@ -1,0 +1,13 @@
+flowchart TD
+    B["Fiziksel büyüklük"] --> S1{"Başka büyüklüklerle<br/>tanımlanıyor mu?"}
+    S1 -->|"Hayır"| TM["Temel büyüklük<br/>(hepsi skaler)"]
+    S1 -->|"Evet"| TR["Türetilmiş büyüklük"]
+    TR --> S2{"Yönü var mı?"}
+    S2 -->|"Hayır"| SK["Skaler<br/>enerji, basınç, hacim"]
+    S2 -->|"Evet"| VE["Vektörel<br/>kuvvet, hız, ivme"]
+    classDef ana fill:#e8f0fc,stroke:#1f5fbf,color:#1d1f24
+    classDef sk fill:#e3f4e9,stroke:#1c7c45,color:#1d1f24
+    classDef ve fill:#fdf3d8,stroke:#8a5a00,color:#1d1f24
+    class B,S1,S2,TR ana
+    class TM,SK sk
+    class VE ve

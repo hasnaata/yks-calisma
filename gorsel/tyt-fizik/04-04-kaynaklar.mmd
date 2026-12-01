@@ -1,0 +1,12 @@
+flowchart LR
+  A[Enerji kaynakları] --> B[Yenilenemez]
+  A --> C[Yenilenebilir]
+  B --> D[Fosil yakıtlar]
+  B --> E[Nükleer enerji]
+  C --> F[Güneş, rüzgâr,<br>hidroelektrik]
+  C --> G[Jeotermal, dalga,<br>gelgit]
+  C --> H[Biyokütle, hidrojen]
+  classDef yok fill:#fbe9e7,stroke:#b3261e,color:#b3261e
+  classDef var fill:#e3f4e9,stroke:#1c7c45,color:#1c7c45
+  class B,D,E yok
+  class C,F,G,H var

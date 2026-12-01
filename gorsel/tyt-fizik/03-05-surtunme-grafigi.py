@@ -1,0 +1,20 @@
+import sys; sys.path.insert(0, "tools")
+from cizim import *
+
+# m = 5 kg, ks = 0,4, kk = 0,3, g = 10: Fs,max = 20 N, Fk = 15 N.
+fig, ax = sekil(6, 4.2)
+ax.set_xlim(0, 40); ax.set_ylim(0, 26)
+for s in ("top", "right"): ax.spines[s].set_visible(False)
+ax.axvspan(0, 20, color=MAVI_ACIK, zorder=0); ax.axvspan(20, 40, color=SARI_ACIK, zorder=0)
+ax.plot([0, 20], [0, 20], color=MAVI, lw=2.6)
+x = np.linspace(20, 23, 30); ax.plot(x, 15 + 5 * np.exp(-(x - 20) * 1.6), color=SARI, lw=2.6)
+ax.plot([23, 40], [15 + 5 * np.exp(-4.8), 15], color=SARI, lw=2.6)
+ax.plot([0, 20], [20, 20], ":", color=SOLUK, lw=1.2); ax.plot([20, 20], [0, 20], ":", color=SOLUK, lw=1.2)
+ax.set_xticks([0, 10, 20, 30, 40]); ax.set_yticks([0, 5, 10, 15, 20, 25])
+ax.set_xlabel("Uygulanan kuvvet F (N)"); ax.set_ylabel("Sürtünme kuvveti (N)")
+ax.text(10, 23.5, "Statik bölge\ncisim durur", ha="center", va="center", color=MAVI, fontsize=12)
+ax.text(30, 23.5, "Kinetik bölge\ncisim kayar", ha="center", va="center", color=SARI, fontsize=12)
+ax.text(11, 7.5, "Fs = F", color=MAVI, fontsize=12, rotation=33)
+ax.text(30, 13.2, "Fk = kk · N = 15 N", ha="center", color=SARI, fontsize=12)
+ax.text(0.6, 20.6, "Fs,max = 20 N", color=YAZI, fontsize=11)
+kaydet(fig, __file__)

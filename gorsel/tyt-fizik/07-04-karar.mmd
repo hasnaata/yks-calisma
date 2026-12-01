@@ -1,0 +1,12 @@
+flowchart TD
+    B["Hangi lamba daha parlak?"] --> S1{"Lambalar özdeş mi?"}
+    S1 -->|"Evet"| OZ["Akımı ya da<br/>gerilimi büyük olan"]
+    S1 -->|"Hayır"| S2{"Nasıl bağlı?"}
+    S2 -->|"Seri"| SE["Akım aynı:<br/>büyük direnç parlak"]
+    S2 -->|"Paralel"| PA["Gerilim aynı:<br/>küçük direnç parlak"]
+    classDef ana fill:#e8f0fc,stroke:#1f5fbf,color:#1d1f24
+    classDef sk fill:#e3f4e9,stroke:#1c7c45,color:#1d1f24
+    classDef ve fill:#fdf3d8,stroke:#8a5a00,color:#1d1f24
+    class B,S1,S2 ana
+    class OZ sk
+    class SE,PA ve

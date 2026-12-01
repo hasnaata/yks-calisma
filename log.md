@@ -43,3 +43,5 @@ Her derse 3–5 görsel eklendi: toplam 237 (Pele şemaları, Wikimedia Commons'
 ## [2026-12-01] ders yaz | TYT Kimya tamamlandı (30/30): Opus yazım + kör çözüm + editör (anahtar hatası yok; belirsiz yargılar ve şekiller düzeltildi), 189 görsel, Arapça giriş kutuları okundu (3 terim düzeltmesi). Site: I-II-III yargıları alt alta gösteriliyor (assets/uygulama.js).
 
 ## [2026-12-01] deneme | TYT Kimya: 10 deneme x 7 soru (Opus yazım + kör çözüm: 70 soruda anahtar uyuşmazlığı yok).
+
+## [2026-12-01] ders yaz | TYT Fizik tamamlandı (52/52): Opus yazım + kör çözüm + editör (624 soruda kör çözüm ile son anahtar birebir uyumlu; şekil ve anlatım düzeltmeleri), 408 görsel, Arapça giriş kutuları okundu (1 terim düzeltmesi), 104 sayfa işleme denetiminden geçti.

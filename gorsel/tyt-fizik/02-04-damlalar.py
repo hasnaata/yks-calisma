@@ -1,0 +1,31 @@
+import sys; sys.path.insert(0, "tools")
+from cizim import *
+
+# Temiz cam üzerinde su damlası (yayılır) ve cıva damlası (toplanır)
+fig, ax = sekil(6, 2.9)
+ax.set_aspect("equal"); ax.axis("off")
+# cam levha
+ax.add_patch(patches.Rectangle((0, -0.35), 10, 0.35, facecolor="#eef3f6", edgecolor=SOLUK, lw=1.2))
+ax.text(5, -0.75, "Temiz cam levha", ha="center", va="top", color=SOLUK, fontsize=12)
+
+# su: basık kubbe (dairesel kesit parçası, temas açısı ~25 derece)
+R, th = 3.0, np.radians(25)
+yc = -R * np.cos(th); t = np.linspace(-th, th, 100)
+xs, ys = 2.5 + R * np.sin(t), yc + R * np.cos(t)
+ax.fill(np.r_[xs, xs[0]], np.r_[ys, 0], facecolor=MAVI_ACIK, edgecolor=MAVI, lw=2)
+ax.text(2.5, 1.45, "Su", ha="center", fontsize=14, color=MAVI, fontweight="bold")
+ax.text(2.5, 2.3, "Adezyon > Kohezyon", ha="center", fontsize=12, color=YAZI)
+ax.text(2.5, 1.9, "yayılır, camı ıslatır", ha="center", fontsize=12, color=YESIL)
+
+# cıva: neredeyse küre (temas açısı ~140 derece)
+r, phi = 0.75, np.radians(140)
+yc2 = r * np.cos(np.pi - phi)
+t2 = np.linspace(-phi, phi, 120)
+xs2, ys2 = 7.5 + r * np.sin(t2), yc2 + r * np.cos(t2)
+ax.fill(xs2, ys2, facecolor="#d5d8dd", edgecolor="#555b66", lw=2)
+ax.add_patch(patches.Ellipse((7.25, yc2 + 0.35), 0.28, 0.16, facecolor="white", edgecolor="none"))
+ax.text(7.5, 1.45, "Cıva", ha="center", fontsize=14, color="#555b66", fontweight="bold")
+ax.text(7.5, 2.3, "Kohezyon > Adezyon", ha="center", fontsize=12, color=YAZI)
+ax.text(7.5, 1.9, "toplanır, ıslatmaz", ha="center", fontsize=12, color=KIRMIZI)
+ax.set_xlim(-0.2, 10.2); ax.set_ylim(-1.2, 2.6)
+kaydet(fig, __file__)

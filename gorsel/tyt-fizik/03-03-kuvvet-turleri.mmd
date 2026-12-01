@@ -1,0 +1,15 @@
+flowchart LR
+    K["KUVVET"] --> T["Temas gerektiren"]
+    K --> U["Temas gerektirmeyen"]
+    T --> T1["İtme, çekme, kas"]
+    T --> T2["Sürtünme, hava direnci"]
+    T --> T3["Kaldırma, rüzgâr, buhar"]
+    U --> U1["Kütle çekim"]
+    U --> U2["Elektriksel, manyetik"]
+    U --> U3["Nükleer kuvvetler"]
+    classDef ana fill:#e8f0fc,stroke:#1f5fbf,color:#1d1f24
+    classDef tem fill:#fdf3d8,stroke:#8a5a00,color:#1d1f24
+    classDef alan fill:#e3f4e9,stroke:#1c7c45,color:#1d1f24
+    class K ana
+    class T,T1,T2,T3 tem
+    class U,U1,U2,U3 alan

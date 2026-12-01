@@ -1,0 +1,21 @@
+import sys; sys.path.insert(0, "tools")
+from cizim import *
+
+# Bir noktanın uzanım-zaman grafiği: genlik A, periyot T.
+fig, ax = sekil(6.0, 3.2)
+t = np.linspace(0, 1.25, 400)
+ax.plot(t, np.sin(2 * np.pi * t), color=MAVI)
+for s in ("top", "right"): ax.spines[s].set_visible(False)
+ax.spines["bottom"].set_position("zero")
+ax.set_xlim(0, 1.45); ax.set_ylim(-1.35, 1.6)
+ax.set_xticks([0.25, 0.5, 0.75, 1.0]); ax.set_xticklabels(["T/4", "T/2", "3T/4", "T"])
+ax.set_yticks([-1, 0, 1]); ax.set_yticklabels(["−A", "0", "A"])
+for lab in ax.get_xticklabels(): lab.set_y(-0.02)
+ax.axhline(1, color=CIZGI, ls="--", lw=1); ax.axhline(-1, color=CIZGI, ls="--", lw=1)
+ax.annotate("", xy=(0.25, 0.97), xytext=(0.25, 0.03), arrowprops=dict(arrowstyle="<->", color=SARI, lw=1.5))
+ax.text(0.28, 0.2, "genlik", color=SARI, fontsize=11, va="center")
+ax.annotate("", xy=(1.0, 1.28), xytext=(0, 1.28), arrowprops=dict(arrowstyle="<->", color=YESIL, lw=1.4))
+ax.text(0.5, 1.33, "bir periyot (T)", color=YESIL, fontsize=11, ha="center", va="bottom")
+ax.text(1.44, 0.08, "zaman", ha="right", va="bottom", fontsize=11, color=SOLUK)
+ax.text(0, 1.62, "uzanım", fontsize=11, color=SOLUK, va="bottom", ha="center")
+kaydet(fig, __file__)

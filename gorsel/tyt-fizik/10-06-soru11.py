@@ -1,0 +1,20 @@
+import sys; sys.path.insert(0, "tools")
+from cizim import *
+
+# Soru 11: havadan X ortamına. Gelen ışın yüzeyle 30° (i = 60°), kırılan ışın yüzeyle 60° (r = 30°).
+fig, ax = sekil(5.0, 3.8)
+ax.set_aspect("equal"); ax.axis("off")
+ax.fill_between([-2.6, 2.6], -2.2, 0, color=MAVI_ACIK)
+ax.plot([-2.6, 2.6], [0, 0], color=MAVI, lw=2)
+i, r = np.radians(60), np.radians(30)
+A = (-2.5 * np.sin(i), 2.5 * np.cos(i)); B = (2.3 * np.sin(r), -2.3 * np.cos(r))
+ax.annotate("", xy=(0, 0), xytext=A, arrowprops=dict(arrowstyle="-|>", color=SARI, lw=2.2, mutation_scale=15))
+ax.annotate("", xy=B, xytext=(0, 0), arrowprops=dict(arrowstyle="-|>", color=SARI, lw=2.2, mutation_scale=15))
+aci(ax, (0, 0), (-1, 0), A, r=0.8, renk=YESIL)
+ax.text(-1.15, 0.28, "30°", ha="center", va="center", fontsize=12, color=YESIL)
+aci(ax, (0, 0), B, (1, 0), r=0.6, renk=YESIL)
+ax.text(0.85, -0.5, "60°", ha="left", va="center", fontsize=12, color=YESIL)
+ax.text(2.5, 0.12, "hava", ha="right", va="bottom", fontsize=12)
+ax.text(-2.5, -0.15, "X", ha="left", va="top", fontsize=14, color=MAVI)
+ax.set_xlim(-2.65, 2.65); ax.set_ylim(-2.25, 1.45)
+kaydet(fig, __file__)

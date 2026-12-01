@@ -1,0 +1,20 @@
+import sys; sys.path.insert(0, "tools")
+from cizim import *
+
+# Soru 5: birbirine dik iki ayna. Işın yatay R aynasına yüzeyle 30° açı yaparak geliyor.
+fig, ax = sekil(4.6, 3.6)
+ax.set_aspect("equal"); ax.axis("off")
+ax.plot([0, 4.2], [0, 0], color=MAVI, lw=4); ax.plot([0, 0], [0, 3.2], color=MAVI, lw=4)
+for x in np.arange(0.1, 4.2, 0.25): ax.plot([x, x + 0.15], [-0.02, -0.18], color=MAVI, lw=1)
+for y in np.arange(0.1, 3.2, 0.25): ax.plot([-0.02, -0.18], [y, y + 0.15], color=MAVI, lw=1)
+ax.text(4.2, -0.3, "R aynası", ha="right", va="top", fontsize=11, color=MAVI)
+ax.text(-0.3, 3.2, "P aynası", ha="right", va="top", fontsize=11, color=MAVI, rotation=90)
+t = np.radians(30); H = np.array([2.4, 0.0])
+bas = H + 2.0 * np.array([np.cos(t), np.sin(t)])
+ax.annotate("", xy=H, xytext=bas, arrowprops=dict(arrowstyle="-|>", color=SARI, lw=2, mutation_scale=15))
+aci(ax, tuple(H), (4.2, 0), tuple(bas), r=0.7, ad="30°", renk=KIRMIZI)
+ax.text(bas[0] + 0.05, bas[1] + 0.12, "ışın", ha="center", va="bottom", fontsize=11)
+ax.plot(0, 0, "s", color=MAVI, markersize=0)
+ax.plot([0.22, 0.22, 0], [0, 0.22, 0.22], color=YAZI, lw=1)
+ax.set_xlim(-0.6, 4.4); ax.set_ylim(-0.7, 3.4)
+kaydet(fig, __file__)

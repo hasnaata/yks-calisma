@@ -1,0 +1,20 @@
+import sys; sys.path.insert(0, "tools")
+from cizim import *
+
+# v = karekök(F/μ): hafif yay μ = 0,1 kg/m, ağır yay μ = 0,4 kg/m.
+fig, ax = sekil(5.6, 3.8)
+F = np.linspace(0, 50, 300)
+ax.plot(F, np.sqrt(F / 0.1), color=MAVI, label="hafif yay (μ = 0,1 kg/m)")
+ax.plot(F, np.sqrt(F / 0.4), color=KIRMIZI, label="ağır yay (μ = 0,4 kg/m)")
+ax.set_xlim(0, 50); ax.set_ylim(0, 24)
+ax.set_xticks(range(0, 51, 10)); ax.set_yticks(range(0, 25, 5))
+ax.grid(True, color=CIZGI, lw=0.6, alpha=0.7); ax.set_axisbelow(True)
+for s in ("top", "right"): ax.spines[s].set_visible(False)
+ax.set_xlabel("Yayı geren kuvvet F (N)"); ax.set_ylabel("Atmanın hızı v (m/s)")
+ax.vlines(40, 0, 20, color=SOLUK, ls="--", lw=1)
+ax.hlines([20, 10], 0, 40, color=SOLUK, ls="--", lw=1)
+ax.plot([40, 40], [20, 10], "o", color=YAZI, ms=6, zorder=5)
+ax.text(41, 18.3, "20 m/s", va="center", fontsize=11, color=MAVI)
+ax.text(41, 8.3, "10 m/s", va="center", fontsize=11, color=KIRMIZI)
+ax.legend(loc="upper left", fontsize=10, frameon=False)
+kaydet(fig, __file__)

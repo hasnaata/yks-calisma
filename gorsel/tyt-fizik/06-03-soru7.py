@@ -1,0 +1,15 @@
+import sys; sys.path.insert(0, "tools")
+from cizim import *
+
+fig, ax = sekil(5.4, 3.8)
+q = np.array([0, 4.4])
+ax.plot(q, 0.3 * q, color=KIRMIZI); ax.plot(q, 0.075 * q, color=MAVI)
+ax.set_xlim(0, 4.6); ax.set_ylim(0, 0.7)
+ax.set_xticks([1, 2, 3, 4]); ax.set_xticklabels(["1", "2", "3", "4"])
+ax.set_yticks([0.1, 0.2, 0.3, 0.4, 0.5, 0.6]); ax.set_yticklabels(["0,1", "0,2", "0,3", "0,4", "0,5", "0,6"])
+ax.grid(True, color=CIZGI, lw=0.6, alpha=0.7); ax.set_axisbelow(True)
+for s in ("top", "right"): ax.spines[s].set_visible(False)
+ax.set_xlabel(r"Deneme yükü $q_0$ ($10^{-6}$ C)"); ax.set_ylabel("Kuvvet F (N)")
+ax.text(0.2, 0.55, "K noktası", color=KIRMIZI, fontsize=12.5, fontweight="bold")
+ax.text(3.3, 0.33, "L noktası", color=MAVI, fontsize=12.5, fontweight="bold")
+kaydet(fig, __file__)

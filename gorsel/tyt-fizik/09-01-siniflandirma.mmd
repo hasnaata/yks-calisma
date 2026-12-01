@@ -1,0 +1,15 @@
+flowchart TD
+  D[Dalgalar] --> E[Enerjiye göre]
+  D --> T[Titreşime göre]
+  E --> M["Mekanik<br/>ortam gerekir"]
+  E --> EM["Elektromanyetik<br/>ortam gerekmez"]
+  T --> EN["Enine<br/>dik titreşim"]
+  T --> B["Boyuna<br/>paralel titreşim"]
+  classDef ana fill:#1f5fbf,color:#ffffff,stroke:#1f5fbf
+  classDef ara fill:#e8f0fc,stroke:#1f5fbf,color:#1d1f24
+  classDef yes fill:#e3f4e9,stroke:#1c7c45,color:#1d1f24
+  classDef sar fill:#fdf3d8,stroke:#8a5a00,color:#1d1f24
+  class D ana
+  class E,T ara
+  class M,EM yes
+  class EN,B sar

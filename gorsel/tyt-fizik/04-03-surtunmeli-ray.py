@@ -1,0 +1,28 @@
+import sys; sys.path.insert(0, "tools")
+from cizim import *
+
+# Sürtünmeli ray: 1 kg cisim A'dan (4 m) bırakılıyor, karşı tarafta en çok D'ye (3 m) çıkıyor.
+fig, ax = sekil(6, 3.4)
+ax.set_aspect("equal"); ax.axis("off")
+x = np.linspace(-3, 3, 300); y = 4 * (x / 3) ** 2
+ax.plot(x, y, color=YAZI, lw=2.2)
+ax.plot([-3.6, 3.6], [0, 0], color=SOLUK, lw=1.4)
+for xx in np.arange(-3.5, 3.6, 0.25): ax.plot([xx, xx - 0.15], [0, -0.15], color=CIZGI, lw=1)
+xa, xd = -3, 3 * np.sqrt(3 / 4)
+ax.add_patch(patches.Rectangle((xa - 0.2, 4), 0.4, 0.35, facecolor=SARI_ACIK, edgecolor=SARI, lw=1.4, zorder=5))
+ax.text(xa - 0.35, 4.15, "A", ha="right", va="center", fontsize=13)
+ax.text(xa + 0.3, 4.55, "$v_0 = 0$", fontsize=10)
+nokta(ax, xd, 3, "", renk=KIRMIZI)
+ax.text(xd - 0.25, 3.0, "D", ha="right", va="center", fontsize=13, color=KIRMIZI)
+ax.text(xd - 0.25, 2.5, "$v = 0$", ha="right", va="center", fontsize=10, color=KIRMIZI)
+ax.plot([xa, 3.3], [4, 4], ls=":", color=SOLUK, lw=1)
+ax.plot([xd, 3.3], [3, 3], ls=":", color=SOLUK, lw=1)
+ax.annotate("", xy=(-3.4, 4), xytext=(-3.4, 0), arrowprops=dict(arrowstyle="<->", color=MAVI, lw=1.3))
+ax.text(-3.5, 2, "4 m", ha="right", va="center", color=MAVI, fontsize=11)
+ax.annotate("", xy=(3.4, 3), xytext=(3.4, 0), arrowprops=dict(arrowstyle="<->", color=MAVI, lw=1.3))
+ax.text(3.5, 1.5, "3 m", va="center", color=MAVI, fontsize=11)
+ax.annotate("", xy=(3.4, 4), xytext=(3.4, 3), arrowprops=dict(arrowstyle="<->", color=KIRMIZI, lw=1.3))
+ax.text(3.5, 3.5, "1 m", va="center", color=KIRMIZI, fontsize=11)
+ax.text(0, -0.55, "yer (sürtünmeli ray)", ha="center", fontsize=10, color=SOLUK)
+ax.set_xlim(-4.3, 4.6); ax.set_ylim(-0.8, 4.8)
+kaydet(fig, __file__)

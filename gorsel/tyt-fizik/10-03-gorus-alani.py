@@ -1,0 +1,22 @@
+import sys; sys.path.insert(0, "tools")
+from cizim import *
+
+# Görüş alanı: ayna x = 0, y = 1..3; göz G(−2, 0); gözün görüntüsü G'(2, 0).
+fig, ax = sekil(5.6, 4.2)
+ax.set_aspect("equal"); ax.axis("off")
+for x in range(-5, 4): ax.plot([x, x], [-1, 5], color=CIZGI, lw=0.6)
+for y in range(-1, 6): ax.plot([-5, 3], [y, y], color=CIZGI, lw=0.6)
+ax.fill([0, 0, -4/3, -5, -5], [1, 3, 5, 5, 3.5], color=YESIL_ACIK, zorder=1)
+ax.plot([0, 0], [1, 3], color=MAVI, lw=5, zorder=4)
+ax.text(0.15, 3.15, "ayna", ha="left", va="bottom", fontsize=11, color=MAVI)
+ax.plot([0, -5], [1, 3.5], color=YESIL, lw=1.5, zorder=3)
+ax.plot([0, -4/3], [3, 5], color=YESIL, lw=1.5, zorder=3)
+ax.plot([2, 0], [0, 1], color=SOLUK, lw=1.5, ls="--", zorder=3.5)
+ax.plot([2, 0], [0, 3], color=SOLUK, lw=1.5, ls="--", zorder=3.5)
+ax.plot(-2, 0, "o", color=YAZI, markersize=8, zorder=5); ax.text(-2, -0.25, "G (göz)", ha="center", va="top", fontsize=11)
+ax.plot(2, 0, "o", color=SOLUK, markersize=8, zorder=5); ax.text(2, -0.25, "G'", ha="center", va="top", fontsize=12, color=SOLUK)
+ax.text(-3.3, 4.2, "görüş\nalanı", ha="center", va="center", fontsize=12, color=YESIL)
+nokta(ax, -1, 3, "K", dx=0.12, dy=0.1, renk=MAVI)
+nokta(ax, -4, 0, "L", dx=0.12, dy=0.1, renk=KIRMIZI)
+ax.set_xlim(-5.1, 3.1); ax.set_ylim(-1.1, 5.1)
+kaydet(fig, __file__)

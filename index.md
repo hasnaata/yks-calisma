@@ -1,7 +1,7 @@
 # İçerik Kataloğu (index.md)
 
 Bu dosyayı `tools/mufredat.py` üretir; elle düzenleme. ✅ = ders ve alıştırma hazır, ⬜ = sırada.
-**Toplam: 214/740 ders hazır.** Son güncelleme: 2026-12-01
+**Toplam: 296/740 ders hazır.** Son güncelleme: 2026-12-01
 
 ## TYT Biyoloji (50/50)
 
@@ -257,112 +257,112 @@ Bu dosyayı `tools/mufredat.py` üretir; elle düzenleme. ✅ = ders ve alışt�
   - ⬜ Görüş Analizi: F. Nietzsche, H. Bergson, J. P. Sartre ve T. Kuhn — `dersler/tyt-felsefe/15-20-yuzyil-felsefesi/05-gorus-analizi-f-nietzsche-h-bergson-j-p-sartre-ve-t-kuhn.md`
   - ⬜ N. Topçu, T. Mengüşoğlu ve K. Popper’ın Görüşlerinin Tartışılması — `dersler/tyt-felsefe/15-20-yuzyil-felsefesi/06-n-topcu-t-mengusoglu-ve-k-popper-in-goruslerinin-tartisilmas.md`
 
-## TYT Fizik (0/52)
+## TYT Fizik (52/52)
 
 - **1. Fizik Bilimine Giriş**
-  - ⬜ Fizik Bilimine Giriş — `dersler/tyt-fizik/01-fizik-bilimine-giris/01-fizik-bilimine-giris.md`
+  - ✅ [Fizik Bilimine Giriş](dersler/tyt-fizik/01-fizik-bilimine-giris/01-fizik-bilimine-giris.md) · [alıştırma](dersler/tyt-fizik/01-fizik-bilimine-giris/01-fizik-bilimine-giris.alistirma.md)
 - **2. Madde ve Özellikleri**
-  - ⬜ Kütle ve Hacim — `dersler/tyt-fizik/02-madde-ve-ozellikleri/01-kutle-ve-hacim.md`
-  - ⬜ Özkütle — `dersler/tyt-fizik/02-madde-ve-ozellikleri/02-ozkutle.md`
-  - ⬜ Dayanıklılık — `dersler/tyt-fizik/02-madde-ve-ozellikleri/03-dayaniklilik.md`
-  - ⬜ Adezyon, Kohezyon, Yüzey Gerilimi ve Kılcallık — `dersler/tyt-fizik/02-madde-ve-ozellikleri/04-adezyon-kohezyon-yuzey-gerilimi-ve-kilcallik.md`
+  - ✅ [Kütle ve Hacim](dersler/tyt-fizik/02-madde-ve-ozellikleri/01-kutle-ve-hacim.md) · [alıştırma](dersler/tyt-fizik/02-madde-ve-ozellikleri/01-kutle-ve-hacim.alistirma.md)
+  - ✅ [Özkütle](dersler/tyt-fizik/02-madde-ve-ozellikleri/02-ozkutle.md) · [alıştırma](dersler/tyt-fizik/02-madde-ve-ozellikleri/02-ozkutle.alistirma.md)
+  - ✅ [Dayanıklılık](dersler/tyt-fizik/02-madde-ve-ozellikleri/03-dayaniklilik.md) · [alıştırma](dersler/tyt-fizik/02-madde-ve-ozellikleri/03-dayaniklilik.alistirma.md)
+  - ✅ [Adezyon, Kohezyon, Yüzey Gerilimi ve Kılcallık](dersler/tyt-fizik/02-madde-ve-ozellikleri/04-adezyon-kohezyon-yuzey-gerilimi-ve-kilcallik.md) · [alıştırma](dersler/tyt-fizik/02-madde-ve-ozellikleri/04-adezyon-kohezyon-yuzey-gerilimi-ve-kilcallik.alistirma.md)
 - **3. Hareket ve Kuvvet**
-  - ⬜ Hareket Kavramları — `dersler/tyt-fizik/03-hareket-ve-kuvvet/01-hareket-kavramlari.md`
-  - ⬜ İvme Kavramı — `dersler/tyt-fizik/03-hareket-ve-kuvvet/02-ivme-kavrami.md`
-  - ⬜ Kuvvet Kavramı — `dersler/tyt-fizik/03-hareket-ve-kuvvet/03-kuvvet-kavrami.md`
-  - ⬜ Newton'ın Hareket Yasaları — `dersler/tyt-fizik/03-hareket-ve-kuvvet/04-newton-in-hareket-yasalari.md`
-  - ⬜ Sürtünme Kuvveti — `dersler/tyt-fizik/03-hareket-ve-kuvvet/05-surtunme-kuvveti.md`
+  - ✅ [Hareket Kavramları](dersler/tyt-fizik/03-hareket-ve-kuvvet/01-hareket-kavramlari.md) · [alıştırma](dersler/tyt-fizik/03-hareket-ve-kuvvet/01-hareket-kavramlari.alistirma.md)
+  - ✅ [İvme Kavramı](dersler/tyt-fizik/03-hareket-ve-kuvvet/02-ivme-kavrami.md) · [alıştırma](dersler/tyt-fizik/03-hareket-ve-kuvvet/02-ivme-kavrami.alistirma.md)
+  - ✅ [Kuvvet Kavramı](dersler/tyt-fizik/03-hareket-ve-kuvvet/03-kuvvet-kavrami.md) · [alıştırma](dersler/tyt-fizik/03-hareket-ve-kuvvet/03-kuvvet-kavrami.alistirma.md)
+  - ✅ [Newton'ın Hareket Yasaları](dersler/tyt-fizik/03-hareket-ve-kuvvet/04-newton-in-hareket-yasalari.md) · [alıştırma](dersler/tyt-fizik/03-hareket-ve-kuvvet/04-newton-in-hareket-yasalari.alistirma.md)
+  - ✅ [Sürtünme Kuvveti](dersler/tyt-fizik/03-hareket-ve-kuvvet/05-surtunme-kuvveti.md) · [alıştırma](dersler/tyt-fizik/03-hareket-ve-kuvvet/05-surtunme-kuvveti.alistirma.md)
 - **4. Enerji**
-  - ⬜ İş, Enerji ve Güç Kavramı — `dersler/tyt-fizik/04-enerji/01-is-enerji-ve-guc-kavrami.md`
-  - ⬜ Enerji Çeşitleri ve Mekanik Enerji — `dersler/tyt-fizik/04-enerji/02-enerji-cesitleri-ve-mekanik-enerji.md`
-  - ⬜ Enerji Korunumu — `dersler/tyt-fizik/04-enerji/03-enerji-korunumu.md`
-  - ⬜ Verim ve Enerji Kaynakları — `dersler/tyt-fizik/04-enerji/04-verim-ve-enerji-kaynaklari.md`
+  - ✅ [İş, Enerji ve Güç Kavramı](dersler/tyt-fizik/04-enerji/01-is-enerji-ve-guc-kavrami.md) · [alıştırma](dersler/tyt-fizik/04-enerji/01-is-enerji-ve-guc-kavrami.alistirma.md)
+  - ✅ [Enerji Çeşitleri ve Mekanik Enerji](dersler/tyt-fizik/04-enerji/02-enerji-cesitleri-ve-mekanik-enerji.md) · [alıştırma](dersler/tyt-fizik/04-enerji/02-enerji-cesitleri-ve-mekanik-enerji.alistirma.md)
+  - ✅ [Enerji Korunumu](dersler/tyt-fizik/04-enerji/03-enerji-korunumu.md) · [alıştırma](dersler/tyt-fizik/04-enerji/03-enerji-korunumu.alistirma.md)
+  - ✅ [Verim ve Enerji Kaynakları](dersler/tyt-fizik/04-enerji/04-verim-ve-enerji-kaynaklari.md) · [alıştırma](dersler/tyt-fizik/04-enerji/04-verim-ve-enerji-kaynaklari.alistirma.md)
 - **5. Isı ve Sıcaklık**
-  - ⬜ Isı ve Sıcaklık Kavramları, Termometreler — `dersler/tyt-fizik/05-isi-ve-sicaklik/01-isi-ve-sicaklik-kavramlari-termometreler.md`
-  - ⬜ Isı Alışverişi — `dersler/tyt-fizik/05-isi-ve-sicaklik/02-isi-alisverisi.md`
-  - ⬜ Hal Değişimi — `dersler/tyt-fizik/05-isi-ve-sicaklik/03-hal-degisimi.md`
-  - ⬜ Isıl Denge — `dersler/tyt-fizik/05-isi-ve-sicaklik/04-isil-denge.md`
-  - ⬜ Enerji İletim Yolları — `dersler/tyt-fizik/05-isi-ve-sicaklik/05-enerji-iletim-yollari.md`
-  - ⬜ Genleşme — `dersler/tyt-fizik/05-isi-ve-sicaklik/06-genlesme.md`
+  - ✅ [Isı ve Sıcaklık Kavramları, Termometreler](dersler/tyt-fizik/05-isi-ve-sicaklik/01-isi-ve-sicaklik-kavramlari-termometreler.md) · [alıştırma](dersler/tyt-fizik/05-isi-ve-sicaklik/01-isi-ve-sicaklik-kavramlari-termometreler.alistirma.md)
+  - ✅ [Isı Alışverişi](dersler/tyt-fizik/05-isi-ve-sicaklik/02-isi-alisverisi.md) · [alıştırma](dersler/tyt-fizik/05-isi-ve-sicaklik/02-isi-alisverisi.alistirma.md)
+  - ✅ [Hal Değişimi](dersler/tyt-fizik/05-isi-ve-sicaklik/03-hal-degisimi.md) · [alıştırma](dersler/tyt-fizik/05-isi-ve-sicaklik/03-hal-degisimi.alistirma.md)
+  - ✅ [Isıl Denge](dersler/tyt-fizik/05-isi-ve-sicaklik/04-isil-denge.md) · [alıştırma](dersler/tyt-fizik/05-isi-ve-sicaklik/04-isil-denge.alistirma.md)
+  - ✅ [Enerji İletim Yolları](dersler/tyt-fizik/05-isi-ve-sicaklik/05-enerji-iletim-yollari.md) · [alıştırma](dersler/tyt-fizik/05-isi-ve-sicaklik/05-enerji-iletim-yollari.alistirma.md)
+  - ✅ [Genleşme](dersler/tyt-fizik/05-isi-ve-sicaklik/06-genlesme.md) · [alıştırma](dersler/tyt-fizik/05-isi-ve-sicaklik/06-genlesme.alistirma.md)
 - **6. Elektrostatik**
-  - ⬜ Elektrik Yüklerinin Özellikleri ve Elektrikle Yüklenme Çeşitleri — `dersler/tyt-fizik/06-elektrostatik/01-elektrik-yuklerinin-ozellikleri-ve-elektrikle-yuklenme-cesit.md`
-  - ⬜ İletken ve Yalıtkanlarda Yük Dağılımı — `dersler/tyt-fizik/06-elektrostatik/02-iletken-ve-yalitkanlarda-yuk-dagilimi.md`
-  - ⬜ Elektriksel Kuvvet ve Elektrik Alan — `dersler/tyt-fizik/06-elektrostatik/03-elektriksel-kuvvet-ve-elektrik-alan.md`
+  - ✅ [Elektrik Yüklerinin Özellikleri ve Elektrikle Yüklenme Çeşitleri](dersler/tyt-fizik/06-elektrostatik/01-elektrik-yuklerinin-ozellikleri-ve-elektrikle-yuklenme-cesit.md) · [alıştırma](dersler/tyt-fizik/06-elektrostatik/01-elektrik-yuklerinin-ozellikleri-ve-elektrikle-yuklenme-cesit.alistirma.md)
+  - ✅ [İletken ve Yalıtkanlarda Yük Dağılımı](dersler/tyt-fizik/06-elektrostatik/02-iletken-ve-yalitkanlarda-yuk-dagilimi.md) · [alıştırma](dersler/tyt-fizik/06-elektrostatik/02-iletken-ve-yalitkanlarda-yuk-dagilimi.alistirma.md)
+  - ✅ [Elektriksel Kuvvet ve Elektrik Alan](dersler/tyt-fizik/06-elektrostatik/03-elektriksel-kuvvet-ve-elektrik-alan.md) · [alıştırma](dersler/tyt-fizik/06-elektrostatik/03-elektriksel-kuvvet-ve-elektrik-alan.alistirma.md)
 - **7. Elektrik ve Manyetizma**
-  - ⬜ Elektrik Akımı ve Direnç — `dersler/tyt-fizik/07-elektrik-ve-manyetizma/01-elektrik-akimi-ve-direnc.md`
-  - ⬜ Ohm Yasası ve Dirençlerin Bağlanması — `dersler/tyt-fizik/07-elektrik-ve-manyetizma/02-ohm-yasasi-ve-direnclerin-baglanmasi.md`
-  - ⬜ Üreteçler — `dersler/tyt-fizik/07-elektrik-ve-manyetizma/03-uretecler.md`
-  - ⬜ Elektrik Enerjisi, Elektriksel Güç ve Lamba Parlaklıkları — `dersler/tyt-fizik/07-elektrik-ve-manyetizma/04-elektrik-enerjisi-elektriksel-guc-ve-lamba-parlakliklari.md`
-  - ⬜ Mıknatıslar ve Manyetik Alan — `dersler/tyt-fizik/07-elektrik-ve-manyetizma/05-miknatislar-ve-manyetik-alan.md`
-  - ⬜ Akım ve Manyetik Alan — `dersler/tyt-fizik/07-elektrik-ve-manyetizma/06-akim-ve-manyetik-alan.md`
+  - ✅ [Elektrik Akımı ve Direnç](dersler/tyt-fizik/07-elektrik-ve-manyetizma/01-elektrik-akimi-ve-direnc.md) · [alıştırma](dersler/tyt-fizik/07-elektrik-ve-manyetizma/01-elektrik-akimi-ve-direnc.alistirma.md)
+  - ✅ [Ohm Yasası ve Dirençlerin Bağlanması](dersler/tyt-fizik/07-elektrik-ve-manyetizma/02-ohm-yasasi-ve-direnclerin-baglanmasi.md) · [alıştırma](dersler/tyt-fizik/07-elektrik-ve-manyetizma/02-ohm-yasasi-ve-direnclerin-baglanmasi.alistirma.md)
+  - ✅ [Üreteçler](dersler/tyt-fizik/07-elektrik-ve-manyetizma/03-uretecler.md) · [alıştırma](dersler/tyt-fizik/07-elektrik-ve-manyetizma/03-uretecler.alistirma.md)
+  - ✅ [Elektrik Enerjisi, Elektriksel Güç ve Lamba Parlaklıkları](dersler/tyt-fizik/07-elektrik-ve-manyetizma/04-elektrik-enerjisi-elektriksel-guc-ve-lamba-parlakliklari.md) · [alıştırma](dersler/tyt-fizik/07-elektrik-ve-manyetizma/04-elektrik-enerjisi-elektriksel-guc-ve-lamba-parlakliklari.alistirma.md)
+  - ✅ [Mıknatıslar ve Manyetik Alan](dersler/tyt-fizik/07-elektrik-ve-manyetizma/05-miknatislar-ve-manyetik-alan.md) · [alıştırma](dersler/tyt-fizik/07-elektrik-ve-manyetizma/05-miknatislar-ve-manyetik-alan.alistirma.md)
+  - ✅ [Akım ve Manyetik Alan](dersler/tyt-fizik/07-elektrik-ve-manyetizma/06-akim-ve-manyetik-alan.md) · [alıştırma](dersler/tyt-fizik/07-elektrik-ve-manyetizma/06-akim-ve-manyetik-alan.alistirma.md)
 - **8. Basınç ve Kaldırma Kuvveti**
-  - ⬜ Basınç Kavramı, Katılarda Basınç ve Basınç Kuvveti — `dersler/tyt-fizik/08-basinc-ve-kaldirma-kuvveti/01-basinc-kavrami-katilarda-basinc-ve-basinc-kuvveti.md`
-  - ⬜ Durgun Sıvılarda Basınç ve Basınç Kuvveti, Pascal Prensibi — `dersler/tyt-fizik/08-basinc-ve-kaldirma-kuvveti/02-durgun-sivilarda-basinc-ve-basinc-kuvveti-pascal-prensibi.md`
-  - ⬜ Gaz Basıncı, Atmosfer Basıncı ve Basınç Ölçen Aletler — `dersler/tyt-fizik/08-basinc-ve-kaldirma-kuvveti/03-gaz-basinci-atmosfer-basinci-ve-basinc-olcen-aletler.md`
-  - ⬜ Akışkan Basıncı (Bernoulli İlkesi) — `dersler/tyt-fizik/08-basinc-ve-kaldirma-kuvveti/04-akiskan-basinci-bernoulli-ilkesi.md`
-  - ⬜ Kaldırma Kuvveti — `dersler/tyt-fizik/08-basinc-ve-kaldirma-kuvveti/05-kaldirma-kuvveti.md`
+  - ✅ [Basınç Kavramı, Katılarda Basınç ve Basınç Kuvveti](dersler/tyt-fizik/08-basinc-ve-kaldirma-kuvveti/01-basinc-kavrami-katilarda-basinc-ve-basinc-kuvveti.md) · [alıştırma](dersler/tyt-fizik/08-basinc-ve-kaldirma-kuvveti/01-basinc-kavrami-katilarda-basinc-ve-basinc-kuvveti.alistirma.md)
+  - ✅ [Durgun Sıvılarda Basınç ve Basınç Kuvveti, Pascal Prensibi](dersler/tyt-fizik/08-basinc-ve-kaldirma-kuvveti/02-durgun-sivilarda-basinc-ve-basinc-kuvveti-pascal-prensibi.md) · [alıştırma](dersler/tyt-fizik/08-basinc-ve-kaldirma-kuvveti/02-durgun-sivilarda-basinc-ve-basinc-kuvveti-pascal-prensibi.alistirma.md)
+  - ✅ [Gaz Basıncı, Atmosfer Basıncı ve Basınç Ölçen Aletler](dersler/tyt-fizik/08-basinc-ve-kaldirma-kuvveti/03-gaz-basinci-atmosfer-basinci-ve-basinc-olcen-aletler.md) · [alıştırma](dersler/tyt-fizik/08-basinc-ve-kaldirma-kuvveti/03-gaz-basinci-atmosfer-basinci-ve-basinc-olcen-aletler.alistirma.md)
+  - ✅ [Akışkan Basıncı (Bernoulli İlkesi)](dersler/tyt-fizik/08-basinc-ve-kaldirma-kuvveti/04-akiskan-basinci-bernoulli-ilkesi.md) · [alıştırma](dersler/tyt-fizik/08-basinc-ve-kaldirma-kuvveti/04-akiskan-basinci-bernoulli-ilkesi.alistirma.md)
+  - ✅ [Kaldırma Kuvveti](dersler/tyt-fizik/08-basinc-ve-kaldirma-kuvveti/05-kaldirma-kuvveti.md) · [alıştırma](dersler/tyt-fizik/08-basinc-ve-kaldirma-kuvveti/05-kaldirma-kuvveti.alistirma.md)
 - **9. Dalgalar**
-  - ⬜ Dalgalarda Temel Kavramlar ve Özellikleri — `dersler/tyt-fizik/09-dalgalar/01-dalgalarda-temel-kavramlar-ve-ozellikleri.md`
-  - ⬜ Yay Dalgalarının Hızı ve Yansıması — `dersler/tyt-fizik/09-dalgalar/02-yay-dalgalarinin-hizi-ve-yansimasi.md`
-  - ⬜ Yay Dalgalarının Farklı Ortamlara Geçişi ve Yay Dalgalarının Girişimi — `dersler/tyt-fizik/09-dalgalar/03-yay-dalgalarinin-farkli-ortamlara-gecisi-ve-yay-dalgalarinin.md`
-  - ⬜ Su Dalgalarının Özellikleri ve Yansıması — `dersler/tyt-fizik/09-dalgalar/04-su-dalgalarinin-ozellikleri-ve-yansimasi.md`
-  - ⬜ Su Dalgalarının Hızı ve Kırılması — `dersler/tyt-fizik/09-dalgalar/05-su-dalgalarinin-hizi-ve-kirilmasi.md`
-  - ⬜ Ses Dalgaları — `dersler/tyt-fizik/09-dalgalar/06-ses-dalgalari.md`
-  - ⬜ Deprem Dalgaları — `dersler/tyt-fizik/09-dalgalar/07-deprem-dalgalari.md`
+  - ✅ [Dalgalarda Temel Kavramlar ve Özellikleri](dersler/tyt-fizik/09-dalgalar/01-dalgalarda-temel-kavramlar-ve-ozellikleri.md) · [alıştırma](dersler/tyt-fizik/09-dalgalar/01-dalgalarda-temel-kavramlar-ve-ozellikleri.alistirma.md)
+  - ✅ [Yay Dalgalarının Hızı ve Yansıması](dersler/tyt-fizik/09-dalgalar/02-yay-dalgalarinin-hizi-ve-yansimasi.md) · [alıştırma](dersler/tyt-fizik/09-dalgalar/02-yay-dalgalarinin-hizi-ve-yansimasi.alistirma.md)
+  - ✅ [Yay Dalgalarının Farklı Ortamlara Geçişi ve Yay Dalgalarının Girişimi](dersler/tyt-fizik/09-dalgalar/03-yay-dalgalarinin-farkli-ortamlara-gecisi-ve-yay-dalgalarinin.md) · [alıştırma](dersler/tyt-fizik/09-dalgalar/03-yay-dalgalarinin-farkli-ortamlara-gecisi-ve-yay-dalgalarinin.alistirma.md)
+  - ✅ [Su Dalgalarının Özellikleri ve Yansıması](dersler/tyt-fizik/09-dalgalar/04-su-dalgalarinin-ozellikleri-ve-yansimasi.md) · [alıştırma](dersler/tyt-fizik/09-dalgalar/04-su-dalgalarinin-ozellikleri-ve-yansimasi.alistirma.md)
+  - ✅ [Su Dalgalarının Hızı ve Kırılması](dersler/tyt-fizik/09-dalgalar/05-su-dalgalarinin-hizi-ve-kirilmasi.md) · [alıştırma](dersler/tyt-fizik/09-dalgalar/05-su-dalgalarinin-hizi-ve-kirilmasi.alistirma.md)
+  - ✅ [Ses Dalgaları](dersler/tyt-fizik/09-dalgalar/06-ses-dalgalari.md) · [alıştırma](dersler/tyt-fizik/09-dalgalar/06-ses-dalgalari.alistirma.md)
+  - ✅ [Deprem Dalgaları](dersler/tyt-fizik/09-dalgalar/07-deprem-dalgalari.md) · [alıştırma](dersler/tyt-fizik/09-dalgalar/07-deprem-dalgalari.alistirma.md)
 - **10. Optik**
-  - ⬜ Işık, Işık Şiddeti, Işık Akısı ve Aydınlanma Şiddeti — `dersler/tyt-fizik/10-optik/01-isik-isik-siddeti-isik-akisi-ve-aydinlanma-siddeti.md`
-  - ⬜ Gölge — `dersler/tyt-fizik/10-optik/02-golge.md`
-  - ⬜ Işığın Yansıması ve Düzlem Aynalar — `dersler/tyt-fizik/10-optik/03-isigin-yansimasi-ve-duzlem-aynalar.md`
-  - ⬜ Küresel Aynaların Özellikleri ve Küresel Aynalarda Özel Işınlar — `dersler/tyt-fizik/10-optik/04-kuresel-aynalarin-ozellikleri-ve-kuresel-aynalarda-ozel-isin.md`
-  - ⬜ Küresel Aynalarda Görüntü Oluşumu — `dersler/tyt-fizik/10-optik/05-kuresel-aynalarda-goruntu-olusumu.md`
-  - ⬜ Işığın Kırılması — `dersler/tyt-fizik/10-optik/06-isigin-kirilmasi.md`
-  - ⬜ Tam Yansıma, Sınır Açısı ve Görünür Uzaklık — `dersler/tyt-fizik/10-optik/07-tam-yansima-sinir-acisi-ve-gorunur-uzaklik.md`
-  - ⬜ Merceklerin Özellikleri ve Merceklerde Özel Işınlar — `dersler/tyt-fizik/10-optik/08-merceklerin-ozellikleri-ve-merceklerde-ozel-isinlar.md`
-  - ⬜ Merceklerde Görüntü Oluşumu — `dersler/tyt-fizik/10-optik/09-merceklerde-goruntu-olusumu.md`
-  - ⬜ Işık Prizmaları — `dersler/tyt-fizik/10-optik/10-isik-prizmalari.md`
-  - ⬜ Renk — `dersler/tyt-fizik/10-optik/11-renk.md`
+  - ✅ [Işık, Işık Şiddeti, Işık Akısı ve Aydınlanma Şiddeti](dersler/tyt-fizik/10-optik/01-isik-isik-siddeti-isik-akisi-ve-aydinlanma-siddeti.md) · [alıştırma](dersler/tyt-fizik/10-optik/01-isik-isik-siddeti-isik-akisi-ve-aydinlanma-siddeti.alistirma.md)
+  - ✅ [Gölge](dersler/tyt-fizik/10-optik/02-golge.md) · [alıştırma](dersler/tyt-fizik/10-optik/02-golge.alistirma.md)
+  - ✅ [Işığın Yansıması ve Düzlem Aynalar](dersler/tyt-fizik/10-optik/03-isigin-yansimasi-ve-duzlem-aynalar.md) · [alıştırma](dersler/tyt-fizik/10-optik/03-isigin-yansimasi-ve-duzlem-aynalar.alistirma.md)
+  - ✅ [Küresel Aynaların Özellikleri ve Küresel Aynalarda Özel Işınlar](dersler/tyt-fizik/10-optik/04-kuresel-aynalarin-ozellikleri-ve-kuresel-aynalarda-ozel-isin.md) · [alıştırma](dersler/tyt-fizik/10-optik/04-kuresel-aynalarin-ozellikleri-ve-kuresel-aynalarda-ozel-isin.alistirma.md)
+  - ✅ [Küresel Aynalarda Görüntü Oluşumu](dersler/tyt-fizik/10-optik/05-kuresel-aynalarda-goruntu-olusumu.md) · [alıştırma](dersler/tyt-fizik/10-optik/05-kuresel-aynalarda-goruntu-olusumu.alistirma.md)
+  - ✅ [Işığın Kırılması](dersler/tyt-fizik/10-optik/06-isigin-kirilmasi.md) · [alıştırma](dersler/tyt-fizik/10-optik/06-isigin-kirilmasi.alistirma.md)
+  - ✅ [Tam Yansıma, Sınır Açısı ve Görünür Uzaklık](dersler/tyt-fizik/10-optik/07-tam-yansima-sinir-acisi-ve-gorunur-uzaklik.md) · [alıştırma](dersler/tyt-fizik/10-optik/07-tam-yansima-sinir-acisi-ve-gorunur-uzaklik.alistirma.md)
+  - ✅ [Merceklerin Özellikleri ve Merceklerde Özel Işınlar](dersler/tyt-fizik/10-optik/08-merceklerin-ozellikleri-ve-merceklerde-ozel-isinlar.md) · [alıştırma](dersler/tyt-fizik/10-optik/08-merceklerin-ozellikleri-ve-merceklerde-ozel-isinlar.alistirma.md)
+  - ✅ [Merceklerde Görüntü Oluşumu](dersler/tyt-fizik/10-optik/09-merceklerde-goruntu-olusumu.md) · [alıştırma](dersler/tyt-fizik/10-optik/09-merceklerde-goruntu-olusumu.alistirma.md)
+  - ✅ [Işık Prizmaları](dersler/tyt-fizik/10-optik/10-isik-prizmalari.md) · [alıştırma](dersler/tyt-fizik/10-optik/10-isik-prizmalari.alistirma.md)
+  - ✅ [Renk](dersler/tyt-fizik/10-optik/11-renk.md) · [alıştırma](dersler/tyt-fizik/10-optik/11-renk.alistirma.md)
 
-## TYT Kimya (0/30)
+## TYT Kimya (30/30)
 
 - **1. Kimya Bilimi**
-  - ⬜ Simyadan Kimyaya — `dersler/tyt-kimya/01-kimya-bilimi/01-simyadan-kimyaya.md`
-  - ⬜ Kimya Disiplinleri ve Kimyacıların Çalışma Alanları — `dersler/tyt-kimya/01-kimya-bilimi/02-kimya-disiplinleri-ve-kimyacilarin-calisma-alanlari.md`
-  - ⬜ Kimyanın Sembolik Dili — `dersler/tyt-kimya/01-kimya-bilimi/03-kimyanin-sembolik-dili.md`
-  - ⬜ Kimya Uygulamalarında İş Sağlığı ve Güvenliği — `dersler/tyt-kimya/01-kimya-bilimi/04-kimya-uygulamalarinda-is-sagligi-ve-guvenligi.md`
+  - ✅ [Simyadan Kimyaya](dersler/tyt-kimya/01-kimya-bilimi/01-simyadan-kimyaya.md) · [alıştırma](dersler/tyt-kimya/01-kimya-bilimi/01-simyadan-kimyaya.alistirma.md)
+  - ✅ [Kimya Disiplinleri ve Kimyacıların Çalışma Alanları](dersler/tyt-kimya/01-kimya-bilimi/02-kimya-disiplinleri-ve-kimyacilarin-calisma-alanlari.md) · [alıştırma](dersler/tyt-kimya/01-kimya-bilimi/02-kimya-disiplinleri-ve-kimyacilarin-calisma-alanlari.alistirma.md)
+  - ✅ [Kimyanın Sembolik Dili](dersler/tyt-kimya/01-kimya-bilimi/03-kimyanin-sembolik-dili.md) · [alıştırma](dersler/tyt-kimya/01-kimya-bilimi/03-kimyanin-sembolik-dili.alistirma.md)
+  - ✅ [Kimya Uygulamalarında İş Sağlığı ve Güvenliği](dersler/tyt-kimya/01-kimya-bilimi/04-kimya-uygulamalarinda-is-sagligi-ve-guvenligi.md) · [alıştırma](dersler/tyt-kimya/01-kimya-bilimi/04-kimya-uygulamalarinda-is-sagligi-ve-guvenligi.alistirma.md)
 - **2. Atom ve Periyodik Sistem**
-  - ⬜ Atom Modelleri — `dersler/tyt-kimya/02-atom-ve-periyodik-sistem/01-atom-modelleri.md`
-  - ⬜ Atomun Yapısı — `dersler/tyt-kimya/02-atom-ve-periyodik-sistem/02-atomun-yapisi.md`
-  - ⬜ Elementlerin Periyodik Sistemdeki Yerleşim Esasları — `dersler/tyt-kimya/02-atom-ve-periyodik-sistem/03-elementlerin-periyodik-sistemdeki-yerlesim-esaslari.md`
-  - ⬜ Elementlerin Sınıflandırılması — `dersler/tyt-kimya/02-atom-ve-periyodik-sistem/04-elementlerin-siniflandirilmasi.md`
-  - ⬜ Periyodik Özelliklerin Değişme Eğilimleri — `dersler/tyt-kimya/02-atom-ve-periyodik-sistem/05-periyodik-ozelliklerin-degisme-egilimleri.md`
+  - ✅ [Atom Modelleri](dersler/tyt-kimya/02-atom-ve-periyodik-sistem/01-atom-modelleri.md) · [alıştırma](dersler/tyt-kimya/02-atom-ve-periyodik-sistem/01-atom-modelleri.alistirma.md)
+  - ✅ [Atomun Yapısı](dersler/tyt-kimya/02-atom-ve-periyodik-sistem/02-atomun-yapisi.md) · [alıştırma](dersler/tyt-kimya/02-atom-ve-periyodik-sistem/02-atomun-yapisi.alistirma.md)
+  - ✅ [Elementlerin Periyodik Sistemdeki Yerleşim Esasları](dersler/tyt-kimya/02-atom-ve-periyodik-sistem/03-elementlerin-periyodik-sistemdeki-yerlesim-esaslari.md) · [alıştırma](dersler/tyt-kimya/02-atom-ve-periyodik-sistem/03-elementlerin-periyodik-sistemdeki-yerlesim-esaslari.alistirma.md)
+  - ✅ [Elementlerin Sınıflandırılması](dersler/tyt-kimya/02-atom-ve-periyodik-sistem/04-elementlerin-siniflandirilmasi.md) · [alıştırma](dersler/tyt-kimya/02-atom-ve-periyodik-sistem/04-elementlerin-siniflandirilmasi.alistirma.md)
+  - ✅ [Periyodik Özelliklerin Değişme Eğilimleri](dersler/tyt-kimya/02-atom-ve-periyodik-sistem/05-periyodik-ozelliklerin-degisme-egilimleri.md) · [alıştırma](dersler/tyt-kimya/02-atom-ve-periyodik-sistem/05-periyodik-ozelliklerin-degisme-egilimleri.alistirma.md)
 - **3. Kimyasal Türler Arası Etkileşimler**
-  - ⬜ Kimyasal Tür ve Kimyasal Türler Arası Etkileşimlerin Sınıflandırılması — `dersler/tyt-kimya/03-kimyasal-turler-arasi-etkilesimler/01-kimyasal-tur-ve-kimyasal-turler-arasi-etkilesimlerin-sinifla.md`
-  - ⬜ Güçlü Etkileşimler — `dersler/tyt-kimya/03-kimyasal-turler-arasi-etkilesimler/02-guclu-etkilesimler.md`
-  - ⬜ Zayıf Etkileşimler — `dersler/tyt-kimya/03-kimyasal-turler-arasi-etkilesimler/03-zayif-etkilesimler.md`
-  - ⬜ Fiziksel ve Kimyasal Değişimler — `dersler/tyt-kimya/03-kimyasal-turler-arasi-etkilesimler/04-fiziksel-ve-kimyasal-degisimler.md`
+  - ✅ [Kimyasal Tür ve Kimyasal Türler Arası Etkileşimlerin Sınıflandırılması](dersler/tyt-kimya/03-kimyasal-turler-arasi-etkilesimler/01-kimyasal-tur-ve-kimyasal-turler-arasi-etkilesimlerin-sinifla.md) · [alıştırma](dersler/tyt-kimya/03-kimyasal-turler-arasi-etkilesimler/01-kimyasal-tur-ve-kimyasal-turler-arasi-etkilesimlerin-sinifla.alistirma.md)
+  - ✅ [Güçlü Etkileşimler](dersler/tyt-kimya/03-kimyasal-turler-arasi-etkilesimler/02-guclu-etkilesimler.md) · [alıştırma](dersler/tyt-kimya/03-kimyasal-turler-arasi-etkilesimler/02-guclu-etkilesimler.alistirma.md)
+  - ✅ [Zayıf Etkileşimler](dersler/tyt-kimya/03-kimyasal-turler-arasi-etkilesimler/03-zayif-etkilesimler.md) · [alıştırma](dersler/tyt-kimya/03-kimyasal-turler-arasi-etkilesimler/03-zayif-etkilesimler.alistirma.md)
+  - ✅ [Fiziksel ve Kimyasal Değişimler](dersler/tyt-kimya/03-kimyasal-turler-arasi-etkilesimler/04-fiziksel-ve-kimyasal-degisimler.md) · [alıştırma](dersler/tyt-kimya/03-kimyasal-turler-arasi-etkilesimler/04-fiziksel-ve-kimyasal-degisimler.alistirma.md)
 - **4. Maddenin Hâlleri**
-  - ⬜ Maddenin Fiziksel Hâlleri — `dersler/tyt-kimya/04-maddenin-halleri/01-maddenin-fiziksel-halleri.md`
-  - ⬜ Katılar ve Sıvılar — `dersler/tyt-kimya/04-maddenin-halleri/02-katilar-ve-sivilar.md`
-  - ⬜ Gazlar ve Plazma — `dersler/tyt-kimya/04-maddenin-halleri/03-gazlar-ve-plazma.md`
+  - ✅ [Maddenin Fiziksel Hâlleri](dersler/tyt-kimya/04-maddenin-halleri/01-maddenin-fiziksel-halleri.md) · [alıştırma](dersler/tyt-kimya/04-maddenin-halleri/01-maddenin-fiziksel-halleri.alistirma.md)
+  - ✅ [Katılar ve Sıvılar](dersler/tyt-kimya/04-maddenin-halleri/02-katilar-ve-sivilar.md) · [alıştırma](dersler/tyt-kimya/04-maddenin-halleri/02-katilar-ve-sivilar.alistirma.md)
+  - ✅ [Gazlar ve Plazma](dersler/tyt-kimya/04-maddenin-halleri/03-gazlar-ve-plazma.md) · [alıştırma](dersler/tyt-kimya/04-maddenin-halleri/03-gazlar-ve-plazma.alistirma.md)
 - **5. Doğa ve Kimya**
-  - ⬜ Su ve Hayat — `dersler/tyt-kimya/05-doga-ve-kimya/01-su-ve-hayat.md`
-  - ⬜ Çevre Kimyası — `dersler/tyt-kimya/05-doga-ve-kimya/02-cevre-kimyasi.md`
+  - ✅ [Su ve Hayat](dersler/tyt-kimya/05-doga-ve-kimya/01-su-ve-hayat.md) · [alıştırma](dersler/tyt-kimya/05-doga-ve-kimya/01-su-ve-hayat.alistirma.md)
+  - ✅ [Çevre Kimyası](dersler/tyt-kimya/05-doga-ve-kimya/02-cevre-kimyasi.md) · [alıştırma](dersler/tyt-kimya/05-doga-ve-kimya/02-cevre-kimyasi.alistirma.md)
 - **6. Kimyanın Temel Kanunları ve Kimyasal Hesaplamalar**
-  - ⬜ Kimyanın Temel Kanunları — `dersler/tyt-kimya/06-kimyanin-temel-kanunlari-ve-kimyasal-hesaplamalar/01-kimyanin-temel-kanunlari.md`
-  - ⬜ Mol Kavramı — `dersler/tyt-kimya/06-kimyanin-temel-kanunlari-ve-kimyasal-hesaplamalar/02-mol-kavrami.md`
-  - ⬜ Kimyasal Tepkimeler ve Denklemler — `dersler/tyt-kimya/06-kimyanin-temel-kanunlari-ve-kimyasal-hesaplamalar/03-kimyasal-tepkimeler-ve-denklemler.md`
-  - ⬜ Kimyasal Tepkimelerde Hesaplamalar — `dersler/tyt-kimya/06-kimyanin-temel-kanunlari-ve-kimyasal-hesaplamalar/04-kimyasal-tepkimelerde-hesaplamalar.md`
+  - ✅ [Kimyanın Temel Kanunları](dersler/tyt-kimya/06-kimyanin-temel-kanunlari-ve-kimyasal-hesaplamalar/01-kimyanin-temel-kanunlari.md) · [alıştırma](dersler/tyt-kimya/06-kimyanin-temel-kanunlari-ve-kimyasal-hesaplamalar/01-kimyanin-temel-kanunlari.alistirma.md)
+  - ✅ [Mol Kavramı](dersler/tyt-kimya/06-kimyanin-temel-kanunlari-ve-kimyasal-hesaplamalar/02-mol-kavrami.md) · [alıştırma](dersler/tyt-kimya/06-kimyanin-temel-kanunlari-ve-kimyasal-hesaplamalar/02-mol-kavrami.alistirma.md)
+  - ✅ [Kimyasal Tepkimeler ve Denklemler](dersler/tyt-kimya/06-kimyanin-temel-kanunlari-ve-kimyasal-hesaplamalar/03-kimyasal-tepkimeler-ve-denklemler.md) · [alıştırma](dersler/tyt-kimya/06-kimyanin-temel-kanunlari-ve-kimyasal-hesaplamalar/03-kimyasal-tepkimeler-ve-denklemler.alistirma.md)
+  - ✅ [Kimyasal Tepkimelerde Hesaplamalar](dersler/tyt-kimya/06-kimyanin-temel-kanunlari-ve-kimyasal-hesaplamalar/04-kimyasal-tepkimelerde-hesaplamalar.md) · [alıştırma](dersler/tyt-kimya/06-kimyanin-temel-kanunlari-ve-kimyasal-hesaplamalar/04-kimyasal-tepkimelerde-hesaplamalar.alistirma.md)
 - **7. Karışımlar**
-  - ⬜ Homojen-Heterojen Karışımlar (I) — `dersler/tyt-kimya/07-karisimlar/01-homojen-heterojen-karisimlar-i.md`
-  - ⬜ Homojen-Heterojen Karışımlar (II) — `dersler/tyt-kimya/07-karisimlar/02-homojen-heterojen-karisimlar-ii.md`
-  - ⬜ Ayırma ve Saflaştırma Teknikleri — `dersler/tyt-kimya/07-karisimlar/03-ayirma-ve-saflastirma-teknikleri.md`
+  - ✅ [Homojen-Heterojen Karışımlar (I)](dersler/tyt-kimya/07-karisimlar/01-homojen-heterojen-karisimlar-i.md) · [alıştırma](dersler/tyt-kimya/07-karisimlar/01-homojen-heterojen-karisimlar-i.alistirma.md)
+  - ✅ [Homojen-Heterojen Karışımlar (II)](dersler/tyt-kimya/07-karisimlar/02-homojen-heterojen-karisimlar-ii.md) · [alıştırma](dersler/tyt-kimya/07-karisimlar/02-homojen-heterojen-karisimlar-ii.alistirma.md)
+  - ✅ [Ayırma ve Saflaştırma Teknikleri](dersler/tyt-kimya/07-karisimlar/03-ayirma-ve-saflastirma-teknikleri.md) · [alıştırma](dersler/tyt-kimya/07-karisimlar/03-ayirma-ve-saflastirma-teknikleri.alistirma.md)
 - **8. Asitler, Bazlar ve Tuzlar**
-  - ⬜ Asitlerin ve Bazların Özellikleri — `dersler/tyt-kimya/08-asitler-bazlar-ve-tuzlar/01-asitlerin-ve-bazlarin-ozellikleri.md`
-  - ⬜ Asitlerin ve Bazların Tepkimeleri — `dersler/tyt-kimya/08-asitler-bazlar-ve-tuzlar/02-asitlerin-ve-bazlarin-tepkimeleri.md`
-  - ⬜ Asitler ve Bazlar - Tuzlar — `dersler/tyt-kimya/08-asitler-bazlar-ve-tuzlar/03-asitler-ve-bazlar-tuzlar.md`
+  - ✅ [Asitlerin ve Bazların Özellikleri](dersler/tyt-kimya/08-asitler-bazlar-ve-tuzlar/01-asitlerin-ve-bazlarin-ozellikleri.md) · [alıştırma](dersler/tyt-kimya/08-asitler-bazlar-ve-tuzlar/01-asitlerin-ve-bazlarin-ozellikleri.alistirma.md)
+  - ✅ [Asitlerin ve Bazların Tepkimeleri](dersler/tyt-kimya/08-asitler-bazlar-ve-tuzlar/02-asitlerin-ve-bazlarin-tepkimeleri.md) · [alıştırma](dersler/tyt-kimya/08-asitler-bazlar-ve-tuzlar/02-asitlerin-ve-bazlarin-tepkimeleri.alistirma.md)
+  - ✅ [Asitler ve Bazlar - Tuzlar](dersler/tyt-kimya/08-asitler-bazlar-ve-tuzlar/03-asitler-ve-bazlar-tuzlar.md) · [alıştırma](dersler/tyt-kimya/08-asitler-bazlar-ve-tuzlar/03-asitler-ve-bazlar-tuzlar.alistirma.md)
 - **9. Kimya Her Yerde**
-  - ⬜ Yaygın Günlük Hayat Kimyasalları — `dersler/tyt-kimya/09-kimya-her-yerde/01-yaygin-gunluk-hayat-kimyasallari.md`
-  - ⬜ Kozmetikler-İlaçlar-Gıdalar — `dersler/tyt-kimya/09-kimya-her-yerde/02-kozmetikler-ilaclar-gidalar.md`
+  - ✅ [Yaygın Günlük Hayat Kimyasalları](dersler/tyt-kimya/09-kimya-her-yerde/01-yaygin-gunluk-hayat-kimyasallari.md) · [alıştırma](dersler/tyt-kimya/09-kimya-her-yerde/01-yaygin-gunluk-hayat-kimyasallari.alistirma.md)
+  - ✅ [Kozmetikler-İlaçlar-Gıdalar](dersler/tyt-kimya/09-kimya-her-yerde/02-kozmetikler-ilaclar-gidalar.md) · [alıştırma](dersler/tyt-kimya/09-kimya-her-yerde/02-kozmetikler-ilaclar-gidalar.alistirma.md)
 
 ## TYT Matematik (128/128)
 

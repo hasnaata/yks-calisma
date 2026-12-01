@@ -1,0 +1,15 @@
+import sys; sys.path.insert(0, "tools")
+from cizim import *
+
+# Suyun özkütle–sıcaklık grafiği (0–10 °C, ölçülmüş değerlere uydurulmuş eğri)
+T = np.arange(0, 11)
+rho = np.array([0.99984, 0.99990, 0.99994, 0.99997, 0.99997, 0.99996, 0.99994, 0.99990, 0.99985, 0.99978, 0.99970])
+Ti = np.linspace(0, 10, 200); ri = np.polyval(np.polyfit(T, rho, 4), Ti)
+fig, ax = sekil(4.6, 3.0)
+for s in ("top", "right"): ax.spines[s].set_visible(False)
+ax.plot(Ti, ri, color=KIRMIZI)
+ax.axvline(4, color=SOLUK, ls=":", lw=1.3)
+ax.set_xticks([0, 4, 8]); ax.set_xticklabels(["0", "+4", "8"]); ax.set_yticks([])
+ax.set_xlabel("Sıcaklık (°C)"); ax.set_ylabel("Özkütle")
+ax.set_xlim(0, 10.3)
+kaydet(fig, __file__)

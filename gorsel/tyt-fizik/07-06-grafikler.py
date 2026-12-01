@@ -1,0 +1,25 @@
+import sys; sys.path.insert(0, "tools")
+from cizim import *
+
+# Sol: akım sabitken B–uzaklık; sağ: uzaklık sabitken B–akım
+fig, (a1, a2) = plt.subplots(1, 2, figsize=(6.4, 3.3))
+for ax in (a1, a2):
+    for s in ("top", "right"): ax.spines[s].set_visible(False)
+    ax.grid(True, color=CIZGI, lw=0.6, alpha=0.7); ax.set_axisbelow(True)
+d = np.linspace(0.45, 4.3, 200)
+a1.plot(d, 1 / d, color=MAVI)
+for x, y in ((1, 1), (2, 0.5), (4, 0.25)): a1.plot(x, y, "o", color=MAVI, markersize=7, zorder=5)
+a1.set_xlim(0, 4.6); a1.set_ylim(0, 2.3)
+a1.set_xticks([1, 2, 3, 4]); a1.set_xticklabels(["d", "2d", "3d", "4d"])
+a1.set_yticks([0.25, 0.5, 1]); a1.set_yticklabels(["B/4", "B/2", "B"])
+a1.set_xlabel("Telden uzaklık"); a1.set_ylabel("Manyetik alan")
+a1.set_title("Akım sabit", fontsize=12.5)
+i = np.linspace(0, 3.3, 50)
+a2.plot(i, i, color=YESIL)
+for x in (1, 2, 3): a2.plot(x, x, "o", color=YESIL, markersize=7, zorder=5)
+a2.set_xlim(0, 3.6); a2.set_ylim(0, 3.6)
+a2.set_xticks([1, 2, 3]); a2.set_xticklabels(["i", "2i", "3i"])
+a2.set_yticks([1, 2, 3]); a2.set_yticklabels(["B", "2B", "3B"])
+a2.set_xlabel("Akım şiddeti"); a2.set_title("Uzaklık sabit", fontsize=12.5)
+fig.tight_layout(w_pad=2.0)
+kaydet(fig, __file__)
