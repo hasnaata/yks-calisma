@@ -2953,7 +2953,78 @@
     "slug": "10-optik"
    }
   ],
-  "denemeler": []
+  "denemeler": [
+   {
+    "no": 1,
+    "yol": "denemeler/tyt-fizik/01",
+    "baslik": "Deneme 1",
+    "soru": 7,
+    "sure": 10
+   },
+   {
+    "no": 2,
+    "yol": "denemeler/tyt-fizik/02",
+    "baslik": "Deneme 2",
+    "soru": 7,
+    "sure": 10
+   },
+   {
+    "no": 3,
+    "yol": "denemeler/tyt-fizik/03",
+    "baslik": "Deneme 3",
+    "soru": 7,
+    "sure": 10
+   },
+   {
+    "no": 4,
+    "yol": "denemeler/tyt-fizik/04",
+    "baslik": "Deneme 4",
+    "soru": 7,
+    "sure": 10
+   },
+   {
+    "no": 5,
+    "yol": "denemeler/tyt-fizik/05",
+    "baslik": "Deneme 5",
+    "soru": 7,
+    "sure": 10
+   },
+   {
+    "no": 6,
+    "yol": "denemeler/tyt-fizik/06",
+    "baslik": "Deneme 6",
+    "soru": 7,
+    "sure": 10
+   },
+   {
+    "no": 7,
+    "yol": "denemeler/tyt-fizik/07",
+    "baslik": "Deneme 7",
+    "soru": 7,
+    "sure": 10
+   },
+   {
+    "no": 8,
+    "yol": "denemeler/tyt-fizik/08",
+    "baslik": "Deneme 8",
+    "soru": 7,
+    "sure": 10
+   },
+   {
+    "no": 9,
+    "yol": "denemeler/tyt-fizik/09",
+    "baslik": "Deneme 9",
+    "soru": 7,
+    "sure": 10
+   },
+   {
+    "no": 10,
+    "yol": "denemeler/tyt-fizik/10",
+    "baslik": "Deneme 10",
+    "soru": 7,
+    "sure": 10
+   }
+  ]
  },
  {
   "id": "tyt-kimya",
