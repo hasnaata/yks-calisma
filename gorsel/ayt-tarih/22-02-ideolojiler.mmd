@@ -1,0 +1,24 @@
+flowchart TD
+  K([İki savaş arası<br/>ideolojiler])
+  T[Totaliter]
+  E[Ortak<br/>mülkiyetçi]
+  O[Özgürlükçü]
+  F[Faşizm<br/>İtalya]
+  N[Nazizm<br/>Almanya]
+  S[Sosyalizm<br/>Komünizm<br/>SSCB]
+  L[Liberalizm<br/>Kapitalizm<br/>ABD, İngiltere]
+  K --> T
+  K --> E
+  K --> O
+  T --> F
+  T --> N
+  E --> S
+  O --> L
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef tot fill:#fbe9e7,stroke:#b3261e
+  classDef ort fill:#fdf3d8,stroke:#8a5a00
+  classDef ozg fill:#e3f4e9,stroke:#1c7c45
+  class K kok
+  class T,F,N tot
+  class E,S ort
+  class O,L ozg

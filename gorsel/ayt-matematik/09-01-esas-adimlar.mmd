@@ -1,0 +1,18 @@
+flowchart TD
+  S([Açının esas ölçüsü])
+  S --> B{Birim ne?}
+  B -->|Derece| D[360° katlarını at]
+  B -->|Radyan| R[2π katlarını at]
+  D --> N{Sonuç negatif mi?}
+  R --> N
+  N -->|Evet| E[Bir tur ekle:<br/>+360° ya da +2π]
+  N -->|Hayır| K[Esas ölçü bulundu]
+  E --> K
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  class S kok
+  class D,R mavi
+  class E sari
+  class K yesil

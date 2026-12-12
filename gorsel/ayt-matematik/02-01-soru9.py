@@ -1,0 +1,16 @@
+import sys; sys.path.insert(0, "tools")
+from cizim import *
+
+# f(x) = −x² + 2x + 3: (−1, 0), (3, 0), (0, 3)
+fig, ax = sekil(5.0, 4.4)
+eksenler(ax, x=(-2.6, 4.8), y=(-3.4, 5.0), izgara=False); ax.set_aspect(0.8)
+ax.set_xticks([]); ax.set_yticks([])
+xs = np.linspace(-1.75, 3.75, 300); ax.plot(xs, -xs**2 + 2*xs + 3, color=MAVI)
+kutu = dict(facecolor="white", edgecolor="none", pad=1.0, alpha=0.9)
+nokta(ax, -1, 0, renk=YAZI); nokta(ax, 3, 0, renk=YAZI); nokta(ax, 0, 3, renk=YAZI)
+ax.text(-1.4, -0.15, "−1", ha="right", va="top", fontsize=13, bbox=kutu)
+ax.text(3.4, -0.15, "3", ha="left", va="top", fontsize=13, bbox=kutu)
+ax.text(-0.15, 3.25, "3", ha="right", va="bottom", fontsize=13, bbox=kutu)
+ax.text(-0.25, -0.3, "O", ha="right", va="top", fontsize=12)
+ax.text(3.9, 2.5, "y = f(x)", color=MAVI, fontsize=13, ha="center", bbox=kutu)
+kaydet(fig, __file__)

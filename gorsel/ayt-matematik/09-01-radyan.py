@@ -1,0 +1,22 @@
+import sys; sys.path.insert(0, "tools")
+from cizim import *
+
+# Yarıçapı r olan çemberde r uzunluğundaki AB yayını gören merkez açı 1 radyandır (≈ 57,3°).
+fig, ax = sekil(4.6, 4.2)
+ax.set_aspect("equal"); ax.axis("off"); ax.set_xlim(-1.35, 1.65); ax.set_ylim(-1.25, 1.3)
+u = np.linspace(0, 2 * np.pi, 400)
+ax.plot(np.cos(u), np.sin(u), color=SOLUK, lw=1.6)
+v = np.linspace(0, 1, 100)
+ax.plot(np.cos(v), np.sin(v), color=KIRMIZI, lw=4)
+ax.plot([0, 1], [0, 0], color=MAVI, lw=2.2)
+ax.plot([0, np.cos(1)], [0, np.sin(1)], color=MAVI, lw=2.2)
+ax.plot(0, 0, "o", color=YAZI, markersize=5)
+ax.text(-0.08, -0.06, "O", ha="right", va="top", fontsize=13)
+ax.text(1.06, -0.04, "A", ha="left", va="top", fontsize=13)
+ax.text(np.cos(1) + 0.05, np.sin(1) + 0.05, "B", ha="left", va="bottom", fontsize=13)
+ax.text(0.5, -0.1, "r", color=MAVI, ha="center", va="top", fontsize=14, style="italic")
+ax.text(0.5 * np.cos(1) - 0.1, 0.5 * np.sin(1) + 0.03, "r", color=MAVI, ha="right", fontsize=14, style="italic")
+ax.text(1.12 * np.cos(0.5), 1.12 * np.sin(0.5), "yay = r", color=KIRMIZI, ha="left", va="center", fontsize=13)
+aci(ax, (0, 0), (1, 0), (np.cos(1), np.sin(1)), r=0.25, renk=YESIL)
+ax.text(0.31, 0.15, "1 radyan", color=YESIL, ha="left", va="center", fontsize=11)
+kaydet(fig, __file__)

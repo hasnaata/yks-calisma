@@ -1,0 +1,17 @@
+import sys; sys.path.insert(0, "tools")
+from cizim import *
+
+# Kökler −1 ve 3, A(0, −6): f(x) = 2(x + 1)(x − 3)
+fig, ax = sekil(5.0, 4.8)
+eksenler(ax, x=(-2.5, 4.5), y=(-9, 5))
+ax.set_xticks(range(-2, 5)); ax.set_yticks(range(-8, 5, 2))
+ax.set_xticklabels(["−2", "−1", "", "1", "2", "3", "4"]); ax.set_yticklabels(["−8", "−6", "−4", "−2", "", "2", "4"])
+ax.tick_params(labelsize=10)
+xs = np.linspace(-1.6, 3.6, 200); ax.plot(xs, 2 * (xs + 1) * (xs - 3), color=MAVI)
+kutu = dict(facecolor="white", edgecolor="none", pad=1.2, alpha=0.9)
+nokta(ax, -1, 0, renk=KIRMIZI); nokta(ax, 3, 0, renk=KIRMIZI)
+ax.text(-1.2, 0.6, "x₁ = −1", color=KIRMIZI, fontsize=12, ha="right", bbox=kutu)
+ax.text(3.2, 0.6, "x₂ = 3", color=KIRMIZI, fontsize=12, bbox=kutu)
+nokta(ax, 0, -6, renk=YESIL); ax.text(-0.2, -6.4, "A(0, −6)", color=YESIL, fontsize=12, ha="right", va="top", bbox=kutu)
+ax.text(3.5, 3.6, "f", color=MAVI, fontsize=15, fontweight="bold")
+kaydet(fig, __file__)

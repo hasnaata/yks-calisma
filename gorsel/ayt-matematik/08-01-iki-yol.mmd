@@ -1,0 +1,17 @@
+flowchart TD
+  S([Bir olayın olasılığı])
+  S --> T[Teorik:<br/>deney yapmadan hesap]
+  S --> D[Deneysel:<br/>deneyi n kez yap]
+  T --> T1[İstenen sonuçlar ÷<br/>tüm sonuçlar]
+  D --> D1[Görülme sayısı ÷<br/>deneme sayısı]
+  T1 --> Y{n büyüdükçe}
+  D1 --> Y
+  Y --> Z[Deneysel değer<br/>teoriğe yaklaşır]
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  class S kok
+  class T,T1 mavi
+  class D,D1 sari
+  class Z yesil

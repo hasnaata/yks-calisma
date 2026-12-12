@@ -34,6 +34,10 @@ Yanlış bulunan soru ya da bilgi için yalnızca ilgili dosyayı düzelt (cerra
 ### Denetle (lint)
 `python3 tools/denetle.py`: biçim, cevap anahtarı dağılımı, eksik dosya. Ayrıca istenirse içerik denetimi: derslerde çelişki, kaynakla uyumsuzluk, eksik çapraz bağlantı.
 
+### Toplu üretim (alt ajanlarla)
+Çok sayıda ders ya da deneme yazılacaksa iş `.claude/uretim/` altındaki hatla yürür: **yazar** (`yazar.md`; ortak kaynaklı AYT Tarih derslerinde `uyarlama.md`; denemede `deneme.md`) → **denetçi** (kör çözüm + editör: `denetci.md`, `deneme-denetci.md`) → **yönetmen** (sen: katalog, denetim, yayın).
+Görev blokları `gorev.py` ve `deneme_plan.py` ile, işleme denetimi `node .claude/uretim/isleme.cjs` ile, ara yayın `yayinla.py` ile yapılır; iş akışı betikleri `ders-uretim.js`, `uyarlama-uretim.js`, `deneme-uretim.js` dosyalarıdır.
+
 ### Öğret (/teach)
 Öğrenci soru sorduğunda `.claude/skills/teach/SKILL.md` geçerlidir. Bu repoya özgü farklar:
 dersler HTML değil **Markdown**'dır ve `dersler/` altındadır; görünüm `assets/` bileşenlerinden gelir.
@@ -146,7 +150,7 @@ Her dersin sonunda, gerçek sınavdaki **soru sayısı ve konu dağılımıyla**
 
 - Ön madde: `baslik` ("Deneme 3"), `ders`, `test` (kapaktaki test adı, örn. "Temel Matematik Testi"), `soru`, `sure` (dk), `guncelleme`.
 - Gövde yalnızca sorulardan oluşur; biçim alıştırmalarla aynıdır, başlık **`### Soru N · Konu`** olur (konu, sınav bitene kadar gizlenir; sonuç tablosunda hangi derse dönüleceğini gösterir). Bölüm başlığı (`##`) yazma.
-- Konu dağılımı son yılların TYT dağılımına göre kurulur (TYT Matematik: 30 matematik + 10 geometri, bunun 11'i problem; TYT Biyoloji: 6 soru). Zorluk gerçek sınav gibidir: çoğu orta, birkaç kolay, birkaç seçici.
+- Konu dağılımı son yılların TYT ve AYT dağılımına göre kurulur (TYT Matematik: 30 matematik + 10 geometri, bunun 11'i problem; TYT Biyoloji: 6 soru). TYT Tarih, Coğrafya, Felsefe, Din Kültürü (5'er soru) ile AYT Matematik (40), Edebiyat (24), Tarih-1 (10) ve Coğrafya-1 (6) denemelerinin süresi ve deneme başına konu planı `.claude/uretim/deneme_plan.py` içindedir: `python3 .claude/uretim/deneme_plan.py <ders-id> [NN]`. Zorluk gerçek sınav gibidir: çoğu orta, birkaç kolay, birkaç seçici.
 - Sorular **özgündür**; ÖSYM çıkmış soruları kopyalanmaz, dersteki alıştırma soruları da tekrar edilmez. Şekiller `gorsel/<ders-id>/dNN-<soru no>-<ad>` adıyla, derslerdeki kurallarla çizilir.
 - Kör denetim: `python3 tools/kor.py denemeler/<ders-id>/NN`. Biçim: `python3 tools/denetle.py`.
 

@@ -1,0 +1,14 @@
+flowchart TD
+  A([90°'den büyük açı])
+  A --> B[Bölgeyi bul,<br/>işareti koy]
+  B --> C{Hangi eksenle<br/>yazıldı?}
+  C -->|180° ya da 360°| D[Fonksiyon aynı kalır]
+  C -->|90° ya da 270°| E[Fonksiyon değişir]
+  D --> F([Dar açının<br/>değerini yaz])
+  E --> F
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  class A kok
+  class D yesil
+  class E sari

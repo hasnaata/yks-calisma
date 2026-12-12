@@ -1,0 +1,16 @@
+flowchart TD
+  S([Ne verildi?])
+  S --> T[Tepe noktası<br/>ve bir nokta]
+  S --> K[Kökler<br/>ve bir nokta]
+  S --> U[Herhangi<br/>üç nokta]
+  T --> T1["a(x − r)² + k"]
+  K --> K1["a(x − x₁)(x − x₂)"]
+  U --> U1["ax² + bx + c<br/>üç denklem"]
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  class S kok
+  class T,T1 mavi
+  class K,K1 yesil
+  class U,U1 sari

@@ -1,0 +1,18 @@
+flowchart TD
+  S(["Denklem sistemi"])
+  S --> A{"Bir bilinmeyen<br/>yalnız kalıyor mu?"}
+  A -->|evet| B["Yerine koyma<br/>tek bilinmeyene indir"]
+  A -->|hayır| C{"x² ya da y²<br/>yok edilebilir mi?"}
+  C -->|evet| D["Yok etme<br/>taraf tarafa topla"]
+  C -->|hayır| E["x + y, xy<br/>ya da çarpanlara ayır"]
+  B --> F["Bulunanı geri yaz<br/>ikilileri kontrol et"]
+  D --> F
+  E --> F
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  class S kok
+  class A,C mavi
+  class B,D,E yesil
+  class F sari

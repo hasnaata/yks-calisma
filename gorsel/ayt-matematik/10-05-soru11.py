@@ -1,0 +1,27 @@
+import sys; sys.path.insert(0, "tools")
+from cizim import *
+
+# Dönme dolap: merkez O, yarıçap 10 m; kabinler doğu yönünden saat yönünün tersine 30°, 70° ve 200° açıda.
+fig, ax = sekil(5.4, 5.0)
+ax.axis("off"); ax.set_aspect("equal")
+ax.set_xlim(-1.45, 1.6); ax.set_ylim(-1.35, 1.35)
+t = np.linspace(0, 2 * np.pi, 400)
+ax.plot(np.cos(t), np.sin(t), color=MAVI)
+ax.plot([-1.3, 1.35], [0, 0], color=SOLUK, lw=1.1, ls="--")
+ax.plot([0, 0], [-1.25, 1.25], color=SOLUK, lw=1.1, ls="--")
+ax.text(1.37, 0, "doğu", color=SOLUK, fontsize=10.5, va="center")
+nokta(ax, 0, 0, renk=YAZI); ax.text(-0.06, -0.09, "O", ha="right", va="top", fontsize=12)
+for (u, ad, dx, dy) in ((30, "K₁", 0.07, 0.02), (70, "K₂", 0.07, 0.05), (200, "K₃", -0.2, -0.24)):
+    x, y = np.cos(np.radians(u)), np.sin(np.radians(u))
+    ax.plot([0, x], [0, y], color=SOLUK, lw=1.3)
+    ax.add_patch(patches.FancyBboxPatch((x - 0.07, y - 0.07), 0.14, 0.14, boxstyle="round,pad=0.01", facecolor=SARI_ACIK, edgecolor=SARI, lw=1.6, zorder=4))
+    ax.text(x + dx + 0.04, y + dy, ad, color=SARI, fontsize=13, fontweight="bold")
+ax.add_patch(patches.Arc((0, 0), 0.44, 0.44, theta1=0, theta2=30, color=YESIL, lw=1.5))
+ax.text(0.37 * np.cos(np.radians(13)), 0.37 * np.sin(np.radians(13)), "30°", color=YESIL, fontsize=10.5, ha="center", va="center")
+ax.add_patch(patches.Arc((0, 0), 1.0, 1.0, theta1=0, theta2=70, color=KIRMIZI, lw=1.5))
+ax.text(0.61 * np.cos(np.radians(50)), 0.61 * np.sin(np.radians(50)), "70°", color=KIRMIZI, fontsize=10.5, ha="center", va="center")
+ax.add_patch(patches.Arc((0, 0), 1.44, 1.44, theta1=0, theta2=200, color=MAVI, lw=1.5))
+ax.text(0.86 * np.cos(np.radians(148)), 0.86 * np.sin(np.radians(148)), "200°", color=MAVI, fontsize=10.5, ha="center", va="center")
+ax.text(0.5, -0.55, "10 m", color=YAZI, fontsize=11)
+ax.plot([0, np.cos(np.radians(-50))], [0, np.sin(np.radians(-50))], color=CIZGI, lw=1)
+kaydet(fig, __file__)

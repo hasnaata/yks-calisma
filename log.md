@@ -53,3 +53,7 @@ Her derse 3–5 görsel eklendi: toplam 237 (Pele şemaları, Wikimedia Commons'
 ## [2026-12-12] düzelt | TYT Matematik 12.3: alt metnindeki köşeli parantez yüzünden işlenmeyen görsel düzeltildi (işleme denetimi 642 dosyada tek sorun buldu). TYT Türkçe 1.1, 1.3, 3.2: üçüncü görsel eklendi.
 
 ## [2026-12-12] ders yaz | Kalan derslerin ilk 12'si: TYT Felsefe 1.1–1.3, TYT Din Kültürü 1.1–1.3, TYT Tarih 1.1–1.2, TYT Coğrafya 2.1–2.2, AYT Matematik 1.1–1.2 (Opus yazım + kör çözüm + editör: 124 soruda anahtar uyuşmazlığı yok; 6 soru, 4 Arapça giriş kutusu ve 2 şekil düzeltildi).
+
+## [2026-12-12] araç | `tools/gorsel.py`: Wikimedia'nın 2026 API sınırına (iletişim bilgisi olmayan istemciye dakikada 10 istek) uyan ortak sıra, arama ve dosya bilgisi önbelleği; `bak` uzun şemaları kırpmadan gösteriyor. Deneme hattı eklendi: `.claude/uretim/deneme_plan.py` (dersine göre soru sayısı, süre ve deneme başına konu planı), `deneme.md`, `deneme-denetci.md` ve iş akışı betikleri. `deneme.html` kapağı sınav adını (TYT/AYT) dersten alıyor.
+
+## [2026-12-12] ders yaz | AYT Matematik 1.3–2.4, 3.1–10.6, 21.1–21.2 (24 ders) ve AYT Tarih 2.1–3.1, 22.1–22.3, 26.2 (10 ders). Kör çözümde 34 dersin 32'sinde bütün cevaplar anahtarla aynı çıktı; denetçiler dersteki örnekle aynı sayıları kullanan ya da cevabı derste hazır bulunan soruları yeniden yazdı, eğrinin üstüne binen şekil etiketlerini düzeltti. AYT Tarih 2.2–2.3: Kral Yolu'nun Lidya ticareti ve Pers yönetimiyle ilişkisi tek cümleyle bağlandı; 2.5 alıştırma Soru 7–8 yeniden yazıldı.

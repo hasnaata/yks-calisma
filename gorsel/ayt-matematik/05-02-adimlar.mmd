@@ -1,0 +1,20 @@
+flowchart TD
+  A([Sağ tarafı 0 yap])
+  A --> B[Kesir ya da<br/>çarpım yap]
+  B --> C[Pay ve paydanın<br/>köklerini bul]
+  C --> D[En sağ işaret:<br/>başkatsayılar çarpımı]
+  D --> E[Sola doğru ilerle]
+  E --> F[Tek katta<br/>işaret değişir]
+  E --> G[Çift katta<br/>işaret değişmez]
+  F --> H[Seç; payda<br/>kökü hariç]
+  G --> H
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  classDef kirmizi fill:#fbe9e7,stroke:#b3261e
+  class A kok
+  class B,C,D mavi
+  class E,F yesil
+  class G kirmizi
+  class H sari

@@ -1,0 +1,16 @@
+flowchart TD
+  S(["∫ f(x)dx, a'dan b'ye"])
+  S --> F["Ters türev F bul<br/>F′(x) = f(x)"]
+  F --> Q{Değişken<br/>değiştirdin mi?}
+  Q -- Evet --> D[Sınırları da<br/>yeni değişkene çevir]
+  Q -- Hayır --> H["F(b) ve F(a)<br/>hesapla"]
+  D --> H
+  H --> R["Sonuç: F(b) − F(a)<br/>c yazılmaz"]
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  class S kok
+  class F,H mavi
+  class Q,D sari
+  class R yesil

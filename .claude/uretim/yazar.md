@@ -28,6 +28,7 @@ Görev iletisinde art arda gelen birkaç ders bulunur. Her ders için: `yol`, `p
 - **Kapsam kaynaktır.** MEBİ özetindeki her bilgi derste yer alır. Konuyu anlamak ya da tipik sınav sorusunu çözmek için gereken, MEB ders kitabı düzeyindeki bilgiyi ekleyebilirsin; kazanımın dışına çıkma. Emin olmadığın bilgiyi (tarih, sayı, ad, eser–yazar eşleşmesi) yazma.
 - **Kaynak hatalı olabilir.** MEBİ özetinde yanlış ya da eksik gördüğün bilgiyi doğrusuyla yaz ve raporunda belirt.
 - **Kopyalama yok.** MEB cümlelerini ve ÖSYM çıkmış sorularını kopyalama; kendi cümlelerinle yaz, sorular özgün olsun.
+- Ders metninde kaynağa atıf yapma ("Kaynak üç başlıkta toplar", "MEBİ özetine göre" gibi cümleler yazma); bilgiyi doğrudan anlat. Aynı konunun dersleri arasında gösterim ve terim birliğini koru (önceki dersi buna göre oku).
 - **Düzey.** TYT konuları öğrenciler için tekrardır: yoğun, soru çözmeye dönük anlat. AYT konuları çoğunlukla yenidir: önce kavramı kur, sonra sınav kalıbına geç.
 - **Süre.** `sure` alanı gerçek okuma ve "Kendini dene" süresidir: 15, 20 ya da 25 dk. Kaynağı çok kısa olan ders 15 dk olabilir; yine de eksiksiz bir ders olur.
 - Sınav kutusu TYT derslerinde `> **TYT'de yeri:** …`, AYT derslerinde `> **AYT'de yeri:** …` diye başlar ve o konudan gelen soru kalıbını söyler.
@@ -45,6 +46,9 @@ Görev iletisinde art arda gelen birkaç ders bulunur. Her ders için: `yol`, `p
 - Çözüm 2–4 cümledir: doğru cevabın neden doğru olduğunu ve güçlü çeldiricilerin neden yanlış olduğunu söyler.
 - "Kendini dene" soruları (derste 3 soru) ile alıştırma soruları birbirini tekrar etmez: ders içi soru, alıştırmada sorulmamış bir açıdan sorar (kısa derslerde buna özellikle dikkat et).
 - "Kendini dene" sorusu dersteki çözümlü örneğin aynısı olmaz; derste bir örnek ya da tablo satırı da bir sorunun cevabını önceden vermez.
+- Dersteki çözümlü örnekler ve sınav kutusundaki örnek, alıştırma sorularıyla aynı sayıları, aynı parçayı ya da aynı kurguyu kullanmaz.
+- Sayısal soruda yanlış bir yolun da doğru sonuca çıkmadığını denetle (örn. "üçü de" ile "yalnız biri" aynı sayıyı veriyorsa sayıları değiştir). Çeldiriciler bilinen hatalardan gelir; rastgele sayı yazma.
+- Seçeneklerin dizilişi cevabı ele vermesin (örn. tarih sırasına dizilmiş olaylarda ilk ya da son seçeneğin doğru olması).
 - Sayısal her sonucu yazmadan önce hesapla (`.venv/bin/python`, gerekiyorsa `sympy`).
 
 Alıştırma dosyasının başı:
@@ -104,7 +108,8 @@ Kurallar CLAUDE.md "Görseller" bölümündedir. Bu makinede bütün araçları 
 - Alıştırma sorusuna ait şekil: `gorsel/<ders-id>/<KK>-<AA>-soru<N>.<uzantı>`.
 - Her görseli eklemeden önce **gör**. Yazı okunmuyor, taşıyor, üst üste biniyor ya da dersle çelişiyorsa düzelt ya da kullanma. Üzerinde Türkçe olmayan yazı bulunan çizim ve haritayı kullanma.
 - CC BY ve CC BY-SA görsellerde alt yazının sonuna `Görsel: Yazar, Lisans.` ekle. Alt yazıda çift tırnak kullanma.
-- Wikimedia istekleri araçta sıraya girer; yoğunlukta (429) araç kendisi bekleyip yeniden dener. `ara` ve `indir` bir iki dakika sürebilir: bekle, komutu art arda yeniden çalıştırma.
+- **Wikimedia sırası yavaştır.** Wikimedia arama isteklerini sınırlar ve bütün ajanlar aynı sırayı paylaşır: `ara` komutu (ve aranmamış bir dosyanın `indir` komutu) sırada dakikalarca bekleyebilir. Komutu art arda yeniden çalıştırma; araç bekleyip kendisi dener ve sonucu önbelleğe alır. Arama beklerken dersi yazmaya devam et (komut uzarsa arka plana geçer, bitince haber gelir). Arama sonucunda çıkan dosyanın `indir` komutu sıra beklemez.
+- Aramayı tutumlu kullan: ders başına en çok 2 arama, özgül İngilizce sorguyla (örn. "Hagia Sophia interior dome"). Fotoğraf şart değildir: "şema olmayan" görsel bir matplotlib grafiği, zaman şeridi, ölçülü çizim ya da `tools/harita.py` haritası olabilir. Fotoğrafı, gerçek bir yeri, yapıyı, eseri ya da kişiyi göstermek dersi belirgin biçimde güçlendiriyorsa ara; iki arama sonuç vermediyse görseli kendin üret.
 - Görselin alt metninde köşeli parantez (`[`, `]`) kullanma; aralığı sözle yaz ("−2 dahil, 1 hariç"). Köşeli parantez görsel satırını bozar.
 - Resim dosyasını başka yoldan (curl, tarayıcı) indirme: denetim, `gorsel/ATIF.md` içinde satırı olmayan resmi hata sayar.
 - Fotoğrafta güncel siyasetçi, parti afişi ya da reklam bulunmasın.

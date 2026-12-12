@@ -1,0 +1,20 @@
+flowchart TD
+  P([Paris Barış<br/>Konferansı 1919])
+  M[Milletler<br/>Cemiyeti 1920]
+  L[Locarno<br/>Antlaşması 1925]
+  B[Briand-Kellogg<br/>Paktı 1928]
+  S[Japonya Mançurya'ya<br/>İtalya Habeşistan'a]
+  I([Barış sistemi<br/>işlevsiz kaldı])
+  P --> M
+  P --> L
+  P --> B
+  M --> S
+  L --> S
+  B --> S
+  S --> I
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef adim fill:#e3f4e9,stroke:#1c7c45
+  classDef tehdit fill:#fbe9e7,stroke:#b3261e
+  class P kok
+  class M,L,B adim
+  class S,I tehdit

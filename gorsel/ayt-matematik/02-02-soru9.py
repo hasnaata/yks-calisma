@@ -1,0 +1,18 @@
+import sys; sys.path.insert(0, "tools")
+from cizim import *
+
+# f(x) = x² − 4x + 3: y eksenini 3'te kesiyor, tepe T(2, −1)
+fig, ax = sekil(4.8, 4.4)
+eksenler(ax, x=(-1.6, 5.2), y=(-2.4, 5.4), izgara=False); ax.set_aspect(0.8)
+ax.set_xticks([]); ax.set_yticks([])
+xs = np.linspace(-0.6, 4.6, 300); ax.plot(xs, xs**2 - 4*xs + 3, color=MAVI)
+kutu = dict(facecolor="white", edgecolor="none", pad=1.0, alpha=0.9)
+nokta(ax, 0, 3, renk=YAZI); nokta(ax, 2, -1, renk=KIRMIZI)
+ax.plot([2, 2], [0, -1], ":", color=SOLUK, lw=1.2); ax.plot([0, 2], [-1, -1], ":", color=SOLUK, lw=1.2)
+ax.text(-0.15, 3, "3", ha="right", va="center", fontsize=13, bbox=kutu)
+ax.text(-0.15, -1, "−1", ha="right", va="center", fontsize=13, bbox=kutu)
+ax.text(2, 0.15, "2", ha="center", va="bottom", fontsize=13, bbox=kutu)
+ax.text(2.2, -1.6, "T", color=KIRMIZI, fontsize=13)
+ax.text(-0.2, -0.15, "O", ha="right", va="top", fontsize=12)
+ax.text(2.0, 3.0, "y = f(x)", color=MAVI, fontsize=13, ha="center", bbox=kutu)
+kaydet(fig, __file__)

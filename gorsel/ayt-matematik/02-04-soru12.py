@@ -1,0 +1,20 @@
+import sys; sys.path.insert(0, "tools")
+from cizim import *
+
+# f(x) = −(x − 3)(x + 3) = 9 − x²; ABCD dikdörtgeni: A(−2, 0), B(2, 0), C(2, 5), D(−2, 5)
+fig, ax = sekil(5.0, 4.6)
+eksenler(ax, x=(-4.2, 4.2), y=(-1.5, 10.5), izgara=False)
+ax.set_xticks([]); ax.set_yticks([])
+xs = np.linspace(-3.3, 3.3, 200); ax.plot(xs, 9 - xs**2, color=MAVI)
+ax.add_patch(patches.Rectangle((-2, 0), 4, 5, facecolor=SARI_ACIK, edgecolor=SARI, lw=1.6))
+kutu = dict(facecolor="white", edgecolor="none", pad=1.0, alpha=0.9)
+for (px, py, ad, ha, va) in [(-2, 0, "A", "right", "top"), (2, 0, "B", "left", "top"), (2, 5, "C", "left", "bottom"), (-2, 5, "D", "right", "bottom")]:
+    nokta(ax, px, py)
+    ax.text(px + (0.15 if ha == "left" else -0.15), py + (0.2 if va == "bottom" else -0.25), ad, ha=ha, va=va, fontsize=13)
+nokta(ax, -3, 0); nokta(ax, 3, 0); nokta(ax, 0, 9, renk=KIRMIZI)
+ax.text(-3.15, 0.3, "−3", ha="right", va="bottom", fontsize=12)
+ax.text(3.15, 0.3, "3", ha="left", va="bottom", fontsize=12)
+ax.text(0.2, 9.2, "T(0, 9)", color=KIRMIZI, fontsize=12, bbox=kutu)
+ax.text(-0.25, -0.3, "O", color=SOLUK, fontsize=12, ha="right", va="top")
+ax.text(3.0, 6.5, "y = f(x)", color=MAVI, fontsize=13, bbox=kutu)
+kaydet(fig, __file__)

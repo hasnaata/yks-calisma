@@ -17,17 +17,18 @@ ustCubuk();
   const { bilgi, govde } = onMadde(ham), { sorular } = sorulariAyir(govde), n = sorular.length;
   const sure = +bilgi.sure || Math.round(n * 1.4), cevap = Array(n).fill(null);
   const sayi = (x) => x.toFixed(2).replace('.', ',');
+  const sinav = d ? d.sinav : (bilgi.ders || 'tyt').split('-')[0].toUpperCase();   // TYT ya da AYT
   document.title = bilgi.baslik || 'Deneme';
   $('#ust').innerHTML = d ? `<p class="kucuk ui"><a href="ders.html?d=${d.id}">← ${d.sinav} ${d.ad}</a></p>` : '';
 
   const optik = () => `<div class="optik" aria-label="Optik form"><div class="obas">CEVAP KÂĞIDI <span>${bilgi.test || ''}</span></div><div class="oizgara">${
     sorular.map((_, i) => `<div class="osatir" data-i="${i}"><b>${i + 1}</b>${'ABCDE'.split('').map(h => `<button class="balon" data-h="${h}" aria-label="Soru ${i + 1} ${h}">${h}</button>`).join('')}</div>`).join('')}</div></div>`;
-  const kapak = `<section class="kapak"><p class="kust">TYT DENEME SINAVI</p><h1>${bilgi.test || bilgi.baslik}</h1><p class="kno">${bilgi.baslik || ''}</p>
+  const kapak = `<section class="kapak"><p class="kust">${sinav} DENEME SINAVI</p><h1>${bilgi.test || bilgi.baslik}</h1><p class="kno">${bilgi.baslik || ''}</p>
     <ol><li>Bu testte <b>${n}</b> soru vardır.</li><li>Bu test için önerilen süre <b>${sure} dakikadır</b>.</li>
     <li>Her sorunun tek doğru cevabı vardır. Cevaplarını <b>optik forma</b> işaretle.</li>
     <li>Dört yanlış bir doğruyu götürür: <b>Net = Doğru − Yanlış ÷ 4</b>. Emin olmadığın soruyu boş bırakabilirsin.</li>
     <li>Hesap makinesi, telefon ve not kullanma; gerçek sınavdaki gibi tek oturuşta çöz.</li></ol>
-    <p class="kalt">Bu deneme ÖSYM tarafından hazırlanmamıştır. Sorular özgündür; konu dağılımı son yılların TYT sınavlarına göre kurulmuştur.</p></section>`;
+    <p class="kalt">Bu deneme ÖSYM tarafından hazırlanmamıştır. Sorular özgündür; konu dağılımı son yılların ${sinav} sınavlarına göre kurulmuştur.</p></section>`;
 
   ic.innerHTML = kapak + `<p class="ui dbasla"><button class="ana" id="basla">Sınavı başlat</button>
     <button class="ikincil" id="yazdir">Yazdır, kâğıtta çöz</button></p>

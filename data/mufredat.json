@@ -6688,8 +6688,8 @@
       "pdf": "7f9fca1811",
       "mebi": "42d2ec5c-4e7f-44c8-8b94-08dc0b6b07fd",
       "cikmis": false,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 4,
@@ -6698,8 +6698,8 @@
       "pdf": "93ac92eeec",
       "mebi": "da67c3b6-3065-499f-3206-08dc0b6b4f46",
       "cikmis": false,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      }
     ],
     "slug": "01-fonksiyonlar-ile-ilgili-uygulamalar"
@@ -6715,8 +6715,8 @@
       "pdf": "08e4900732",
       "mebi": "5f1d1ad4-f3e1-4602-2290-08dc0b6af052",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 2,
@@ -6725,8 +6725,8 @@
       "pdf": "919e6428c4",
       "mebi": "2c316fcd-4ecb-4193-320b-08dc0b6b4f46",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 3,
@@ -6735,8 +6735,8 @@
       "pdf": "f1b9771572",
       "mebi": "54931179-dc3e-4938-9d5c-08dc69047b62",
       "cikmis": false,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 4,
@@ -6745,8 +6745,8 @@
       "pdf": "1f809f117a",
       "mebi": "846d8ae0-4ea9-4984-afa3-08dc0b6afc03",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 5,
@@ -6782,8 +6782,8 @@
       "pdf": "66ecf7e615",
       "mebi": "3cc65133-f826-4af0-afa4-08dc0b6afc03",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      }
     ],
     "slug": "03-fonksiyon-donusumleri"
@@ -6799,8 +6799,8 @@
       "pdf": "cbb59f226c",
       "mebi": "d7c339b2-7301-4a98-2291-08dc0b6af052",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      }
     ],
     "slug": "04-ikinci-dereceden-iki-bilinmeyenli-denklem-sistemleri"
@@ -6816,8 +6816,8 @@
       "pdf": "5fcffe057c",
       "mebi": "bcba3167-faa3-41b0-b905-08dc0c395ea3",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 2,
@@ -6826,8 +6826,8 @@
       "pdf": "9d38b4fc8c",
       "mebi": "14cb499c-729d-41a7-b906-08dc0c395ea3",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      }
     ],
     "slug": "05-ikinci-dereceden-bir-bilinmeyenli-esitsizlikler"
@@ -6843,8 +6843,8 @@
       "pdf": "b7c9ce5f6e",
       "mebi": "49803d81-dece-4431-b6ca-08dc0b6b444a",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      }
     ],
     "slug": "06-ikinci-dereceden-bir-bilinmeyenli-esitsizlik-sistemleri"
@@ -6860,8 +6860,8 @@
       "pdf": "3d131ad7a5",
       "mebi": "7e06d3ab-64e9-40e5-5fbd-08dc0b6b6139",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 2,
@@ -6870,8 +6870,8 @@
       "pdf": "3415a414a4",
       "mebi": "99732f75-dcd2-45af-b907-08dc0c395ea3",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 3,
@@ -6880,8 +6880,8 @@
       "pdf": "f0e7a0be9a",
       "mebi": "362bc702-3cc6-4f7b-b908-08dc0c395ea3",
       "cikmis": false,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      }
     ],
     "slug": "07-kosullu-olasilik"
@@ -6897,8 +6897,8 @@
       "pdf": "790af5500d",
       "mebi": "6c90763a-badc-4d38-b909-08dc0c395ea3",
       "cikmis": false,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      }
     ],
     "slug": "08-deneysel-ve-teorik-olasilik"
@@ -6914,8 +6914,8 @@
       "pdf": "b615bb8042",
       "mebi": "e5d4fa03-cd5f-4b43-e9f0-08dc0b6ad494",
       "cikmis": false,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      }
     ],
     "slug": "09-yonlu-acilar"
@@ -6931,8 +6931,8 @@
       "pdf": "752ef9ee33",
       "mebi": "ec5fe873-35da-4a56-b90a-08dc0c395ea3",
       "cikmis": false,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 2,
@@ -6941,8 +6941,8 @@
       "pdf": "48f8e6254a",
       "mebi": "29857cb9-6fb0-421e-5fbe-08dc0b6b6139",
       "cikmis": false,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 3,
@@ -6951,8 +6951,8 @@
       "pdf": "4129c36f71",
       "mebi": "228d9191-d2ef-4e8a-e9f1-08dc0b6ad494",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 4,
@@ -6961,8 +6961,8 @@
       "pdf": "8458925885",
       "mebi": "7677dbce-d3e6-49df-5fbf-08dc0b6b6139",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 5,
@@ -6971,8 +6971,8 @@
       "pdf": "860b2ec28f",
       "mebi": "5a9d91d2-2c21-4ee5-3221-08dc0b6b4f46",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 6,
@@ -6981,8 +6981,8 @@
       "pdf": "438a95cf74",
       "mebi": "ad51ef17-3ecd-47e0-3220-08dc0b6b4f46",
       "cikmis": false,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 7,
@@ -7448,8 +7448,8 @@
       "pdf": "91e8f500a1",
       "mebi": "4c90cd87-e04d-41f6-5df9-08dc0b758099",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 2,
@@ -7458,8 +7458,8 @@
       "pdf": "52ccdf8f12",
       "mebi": "0830ca30-8386-4a4c-e9fb-08dc0b6ad494",
       "cikmis": false,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 3,
@@ -7876,8 +7876,8 @@
       "pdf": "8248edb784",
       "mebi": "1056aec3-fbf0-460a-5792-08dc12a4d276",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 2,
@@ -7886,8 +7886,8 @@
       "pdf": "0c43f2868e",
       "mebi": "986338a9-a5ea-4b61-5793-08dc12a4d276",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 3,
@@ -7896,8 +7896,8 @@
       "pdf": "9d9f6feb3a",
       "mebi": "51f85086-5e19-48aa-5794-08dc12a4d276",
       "cikmis": false,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 4,
@@ -7906,8 +7906,8 @@
       "pdf": "d487198764",
       "mebi": "c9c0f52e-d2ca-4dd4-5795-08dc12a4d276",
       "cikmis": false,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 5,
@@ -7916,8 +7916,8 @@
       "pdf": "ce7d33c702",
       "mebi": "7ca950e9-6bb8-44e5-5796-08dc12a4d276",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      }
     ],
     "slug": "02-insanligin-ilk-donemleri"
@@ -7933,8 +7933,8 @@
       "pdf": "92315451d8",
       "mebi": "2a50be8b-d62e-450c-5797-08dc12a4d276",
       "cikmis": false,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 2,
@@ -8626,8 +8626,8 @@
       "pdf": "bd5737df67",
       "mebi": "ea1452c4-7da4-4681-9595-08dc12ae4f95",
       "cikmis": false,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 2,
@@ -8636,8 +8636,8 @@
       "pdf": "92891c68d4",
       "mebi": "c4b30216-312e-4ea4-9596-08dc12ae4f95",
       "cikmis": false,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 3,
@@ -8646,8 +8646,8 @@
       "pdf": "c7900e0be3",
       "mebi": "0cbbf3e6-840a-4db5-30a9-08dc44f49d58",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      }
     ],
     "slug": "22-iki-savas-arasindaki-donemde-turkiye-ve-dunya"
@@ -8744,8 +8744,8 @@
       "pdf": "a86d703878",
       "mebi": "0c2bfac3-76e7-4604-73e2-08dc12a9e7a8",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      }
     ],
     "slug": "26-xxi-yuzyilin-esiginde-turkiye-ve-dunya"

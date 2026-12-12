@@ -1,0 +1,17 @@
+flowchart TD
+  A([Her şeyi bir tarafa topla])
+  A --> C{"Δ = b² − 4ac"}
+  C -->|Δ > 0| D[İki kök<br/>arada a'ya ters]
+  C -->|Δ = 0| E[Çift kök<br/>işaret değişmez]
+  C -->|Δ < 0| F[Kök yok<br/>hep a'nın işareti]
+  D --> G[İstenen işareti<br/>seç, uçlara bak]
+  E --> G
+  F --> G
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  class A kok
+  class C mavi
+  class D,E,F yesil
+  class G sari

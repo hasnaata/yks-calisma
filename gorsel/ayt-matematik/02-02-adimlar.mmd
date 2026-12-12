@@ -1,0 +1,14 @@
+flowchart TD
+  B([r = −b/2a, k = f#40;r#41;])
+  B --> S{Tanım kümesi ℝ mi?}
+  S -->|evet| A1["a > 0 ise #91;k, ∞#41;"]
+  S -->|evet| A2["a < 0 ise #40;−∞, k#93;"]
+  S -->|aralık| R{r aralıkta mı?}
+  R -->|evet| E1[k ve uç değerler]
+  R -->|hayır| E2[Yalnız uç değerler]
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  class B kok
+  class A1,A2 yesil
+  class E1,E2 sari

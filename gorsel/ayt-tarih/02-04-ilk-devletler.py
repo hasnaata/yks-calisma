@@ -1,0 +1,21 @@
+import sys; sys.path.insert(0, "tools")
+from cizim import *
+from harita import *
+
+# İlk Çağ'da şehir devletleri ve imparatorlukların merkezleri (sınır çizilmez; yalnızca nokta)
+# Ok: Makedon Kralı İskender'in seferinin genel yönü (Makedonya'dan Pencap'a)
+fig, ax = sekil(6.5, 3.5)
+harita(ax, 10, 78, 24, 46)
+yer(ax, 12.5, 41.9, "Roma", dx=0, dy=6)
+yer(ax, 23.73, 37.98, "Atina", dx=-4, dy=6)
+yer(ax, 22.43, 37.07, "Sparta", dx=-30, dy=-12)
+yer(ax, 28.04, 38.49, "Sard", dx=4, dy=4)
+yer(ax, 31.25, 29.85, "Memfis", dx=-6, dy=-12)
+yer(ax, 44.42, 32.54, "Babil", dx=-7, dy=-5)
+yer(ax, 46.1, 30.96, "Ur", dx=4, dy=-12)
+yer(ax, 52.89, 29.93, "Persepolis", dx=4, dy=-12)
+yer(ax, 73.0, 31.5, "Pencap", dx=-20, dy=8)
+ok(ax, (23.5, 40.0), (72.2, 31.8), egri=0.12)
+yazi(ax, 22, 32.8, "Akdeniz", egik=True, boyut=11)
+yazi(ax, 50.5, 41.5, "Hazar\nDenizi", egik=True, boyut=11)
+kaydet(fig, __file__)

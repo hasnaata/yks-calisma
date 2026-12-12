@@ -1,0 +1,15 @@
+flowchart TD
+  S(["f(x) = ax² + bx + c"])
+  S --> A[1. a'nın işareti<br/>kollar yukarı/aşağı]
+  A --> T["2. Tepe noktası<br/>T(r, k)"]
+  T --> Y["3. y ekseni<br/>(0, c)"]
+  Y --> X["4. x ekseni<br/>f(x) = 0 kökleri"]
+  X --> K[5. Simetrik noktayı<br/>işaretle, birleştir]
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  class S kok
+  class A,T mavi
+  class Y,X yesil
+  class K sari

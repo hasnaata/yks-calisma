@@ -1,0 +1,15 @@
+flowchart TD
+  T([İtalya ve Almanya<br/>yayılmacılığı])
+  B[Balkan Antantı 1934<br/>batı sınırı]
+  M[Montrö 1936<br/>Boğazlar]
+  S[Sadabat Paktı 1937<br/>doğu sınırı]
+  G([Türkiye'nin güvenliği<br/>ve barış])
+  T --> B --> G
+  T --> M --> G
+  T --> S --> G
+  classDef tehdit fill:#fbe9e7,stroke:#b3261e
+  classDef adim fill:#e3f4e9,stroke:#1c7c45
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  class T tehdit
+  class B,M,S adim
+  class G kok

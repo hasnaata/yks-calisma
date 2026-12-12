@@ -1,0 +1,19 @@
+flowchart TD
+  S(["Nokta P(x, y)"])
+  S --> H["x² + y² değerini<br/>hesapla"]
+  H --> E["Toplam = 1"]
+  H --> K["Toplam < 1"]
+  H --> B["Toplam > 1"]
+  E --> E2[Çemberin üzerinde]
+  K --> K2[Çemberin içinde]
+  B --> B2[Çemberin dışında]
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  classDef kirmizi fill:#fbe9e7,stroke:#b3261e
+  class S kok
+  class H,E,K,B mavi
+  class E2 yesil
+  class K2 sari
+  class B2 kirmizi

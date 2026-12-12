@@ -1,0 +1,35 @@
+import sys; sys.path.insert(0, "tools")
+from cizim import *
+
+# Tanjant doğrusu x = 1 ve kotanjant doğrusu y = 1: açı büyüdükçe tan artar, cot azalır.
+fig, ax = sekil(5.6, 5.4)
+eksenler(ax, x=(-0.25, 1.75), y=(-0.25, 1.95), izgara=False)
+ax.set_aspect("equal"); ax.set_xticks([]); ax.set_yticks([])
+t = np.linspace(0, np.pi / 2, 200)
+ax.plot(np.cos(t), np.sin(t), color=MAVI, lw=1.6, alpha=0.7)
+ax.plot([1, 1], [-0.15, 1.9], color=SOLUK, lw=1.3, ls="--")
+ax.plot([-0.15, 1.7], [1, 1], color=SOLUK, lw=1.3, ls="--")
+ax.text(1.03, -0.12, "x = 1", color=SOLUK, fontsize=10.5)
+ax.text(1.6, 1.04, "y = 1", color=SOLUK, fontsize=10.5, ha="right", va="bottom")
+a, q = np.radians(35), np.radians(60)
+for (u, renk) in ((a, YESIL), (q, KIRMIZI)):
+    L = max(1 / np.cos(u), 1 / np.sin(u))
+    ax.plot([0, L * np.cos(u)], [0, L * np.sin(u)], color=renk, lw=1.8)
+    nokta(ax, 1, np.tan(u), renk=renk)
+    nokta(ax, 1 / np.tan(u), 1, renk=renk)
+# tan uzunlukları x = 1 doğrusunun sağında
+ax.plot([1.0, 1.0], [0, np.tan(q)], color=KIRMIZI, lw=3.2, alpha=0.5)
+ax.plot([1.0, 1.0], [0, np.tan(a)], color=YESIL, lw=4, alpha=0.9)
+ax.text(1.05, np.tan(a) / 2, "tan α", color=YESIL, fontsize=11.5, va="center")
+ax.text(1.05, 1.62, "tan θ", color=KIRMIZI, fontsize=11.5, va="center")
+# cot uzunlukları y = 1 doğrusunun üstünde
+ax.annotate("", xy=(1 / np.tan(q), 1.1), xytext=(0, 1.1), arrowprops=dict(arrowstyle="<->", color=KIRMIZI, lw=1.4))
+ax.text(1 / np.tan(q) / 2, 1.14, "cot θ", color=KIRMIZI, fontsize=11.5, ha="center", va="bottom")
+ax.annotate("", xy=(1 / np.tan(a), 1.3), xytext=(0, 1.3), arrowprops=dict(arrowstyle="<->", color=YESIL, lw=1.4))
+ax.text(1 / np.tan(a) / 2 - 0.25, 1.34, "cot α", color=YESIL, fontsize=11.5, ha="center", va="bottom")
+ax.add_patch(patches.Arc((0, 0), 0.36, 0.36, theta1=0, theta2=35, color=YESIL, lw=1.6))
+ax.text(0.25 * np.cos(np.radians(16)), 0.25 * np.sin(np.radians(16)), "α", color=YESIL, fontsize=12, ha="center", va="center")
+ax.add_patch(patches.Arc((0, 0), 0.66, 0.66, theta1=0, theta2=60, color=KIRMIZI, lw=1.6))
+ax.text(0.42 * np.cos(np.radians(48)), 0.42 * np.sin(np.radians(48)), "θ", color=KIRMIZI, fontsize=12, ha="center", va="center")
+ax.text(-0.04, -0.04, "O", ha="right", va="top", fontsize=11.5)
+kaydet(fig, __file__)

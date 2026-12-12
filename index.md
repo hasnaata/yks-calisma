@@ -1,7 +1,7 @@
 # İçerik Kataloğu (index.md)
 
 Bu dosyayı `tools/mufredat.py` üretir; elle düzenleme. ✅ = ders ve alıştırma hazır, ⬜ = sırada.
-**Toplam: 308/740 ders hazır.** Son güncelleme: 2026-12-12
+**Toplam: 342/740 ders hazır.** Son güncelleme: 2026-12-12
 
 ## TYT Biyoloji (50/50)
 
@@ -698,44 +698,44 @@ Bu dosyayı `tools/mufredat.py` üretir; elle düzenleme. ✅ = ders ve alışt�
 - **13. Doğal Çevrenin Sınırlılığı, Çevresel Örgüt ve Anlaşmalar**
   - ⬜ Doğal Çevrenin Sınırlılığı, Çevresel Örgüt ve Anlaşmalar — `dersler/ayt-cografya/13-dogal-cevrenin-sinirliligi-cevresel-orgut-ve-anlasmalar/01-dogal-cevrenin-sinirliligi-cevresel-orgut-ve-anlasmalar.md`
 
-## AYT Matematik (2/97)
+## AYT Matematik (26/97)
 
 - **1. Fonksiyonlar ile İlgili Uygulamalar**
   - ✅ [Fonksiyonun Grafikleri ile İlgili Uygulamalar](dersler/ayt-matematik/01-fonksiyonlar-ile-ilgili-uygulamalar/01-fonksiyonun-grafikleri-ile-ilgili-uygulamalar.md) · [alıştırma](dersler/ayt-matematik/01-fonksiyonlar-ile-ilgili-uygulamalar/01-fonksiyonun-grafikleri-ile-ilgili-uygulamalar.alistirma.md)
   - ✅ [Fonksiyon Grafiğinin Eksenleri Kestiği Noktalar, Fonksiyonun Pozitif ve Negatif Olduğu Aralıklar](dersler/ayt-matematik/01-fonksiyonlar-ile-ilgili-uygulamalar/02-fonksiyon-grafiginin-eksenleri-kestigi-noktalar-fonksiyonun.md) · [alıştırma](dersler/ayt-matematik/01-fonksiyonlar-ile-ilgili-uygulamalar/02-fonksiyon-grafiginin-eksenleri-kestigi-noktalar-fonksiyonun.alistirma.md)
-  - ⬜ Fonksiyonun Artan ve Azalan Olduğu Aralıklar, Bir Fonksiyonun Maksimum ve Minimum Değerleri — `dersler/ayt-matematik/01-fonksiyonlar-ile-ilgili-uygulamalar/03-fonksiyonun-artan-ve-azalan-oldugu-araliklar-bir-fonksiyonun.md`
-  - ⬜ Ortalama Değişim Hızı — `dersler/ayt-matematik/01-fonksiyonlar-ile-ilgili-uygulamalar/04-ortalama-degisim-hizi.md`
+  - ✅ [Fonksiyonun Artan ve Azalan Olduğu Aralıklar, Bir Fonksiyonun Maksimum ve Minimum Değerleri](dersler/ayt-matematik/01-fonksiyonlar-ile-ilgili-uygulamalar/03-fonksiyonun-artan-ve-azalan-oldugu-araliklar-bir-fonksiyonun.md) · [alıştırma](dersler/ayt-matematik/01-fonksiyonlar-ile-ilgili-uygulamalar/03-fonksiyonun-artan-ve-azalan-oldugu-araliklar-bir-fonksiyonun.alistirma.md)
+  - ✅ [Ortalama Değişim Hızı](dersler/ayt-matematik/01-fonksiyonlar-ile-ilgili-uygulamalar/04-ortalama-degisim-hizi.md) · [alıştırma](dersler/ayt-matematik/01-fonksiyonlar-ile-ilgili-uygulamalar/04-ortalama-degisim-hizi.alistirma.md)
 - **2. İkinci Dereceden Fonksiyon ve Grafikleri**
-  - ⬜ İkinci Dereceden Bir Değişkenli Fonksiyonun Grafiğinin Çizimi — `dersler/ayt-matematik/02-ikinci-dereceden-fonksiyon-ve-grafikleri/01-ikinci-dereceden-bir-degiskenli-fonksiyonun-grafiginin-cizim.md`
-  - ⬜ Parabolün Tepe Noktası, Simetri Ekseni ve Görüntü Kümesi ile İlgili Uygulamalar — `dersler/ayt-matematik/02-ikinci-dereceden-fonksiyon-ve-grafikleri/02-parabolun-tepe-noktasi-simetri-ekseni-ve-goruntu-kumesi-ile.md`
-  - ⬜ Parabolün Grafik Çizimi — `dersler/ayt-matematik/02-ikinci-dereceden-fonksiyon-ve-grafikleri/03-parabolun-grafik-cizimi.md`
-  - ⬜ Bazı Elemanları Verilen Parabol Denklemini Yazma — `dersler/ayt-matematik/02-ikinci-dereceden-fonksiyon-ve-grafikleri/04-bazi-elemanlari-verilen-parabol-denklemini-yazma.md`
+  - ✅ [İkinci Dereceden Bir Değişkenli Fonksiyonun Grafiğinin Çizimi](dersler/ayt-matematik/02-ikinci-dereceden-fonksiyon-ve-grafikleri/01-ikinci-dereceden-bir-degiskenli-fonksiyonun-grafiginin-cizim.md) · [alıştırma](dersler/ayt-matematik/02-ikinci-dereceden-fonksiyon-ve-grafikleri/01-ikinci-dereceden-bir-degiskenli-fonksiyonun-grafiginin-cizim.alistirma.md)
+  - ✅ [Parabolün Tepe Noktası, Simetri Ekseni ve Görüntü Kümesi ile İlgili Uygulamalar](dersler/ayt-matematik/02-ikinci-dereceden-fonksiyon-ve-grafikleri/02-parabolun-tepe-noktasi-simetri-ekseni-ve-goruntu-kumesi-ile.md) · [alıştırma](dersler/ayt-matematik/02-ikinci-dereceden-fonksiyon-ve-grafikleri/02-parabolun-tepe-noktasi-simetri-ekseni-ve-goruntu-kumesi-ile.alistirma.md)
+  - ✅ [Parabolün Grafik Çizimi](dersler/ayt-matematik/02-ikinci-dereceden-fonksiyon-ve-grafikleri/03-parabolun-grafik-cizimi.md) · [alıştırma](dersler/ayt-matematik/02-ikinci-dereceden-fonksiyon-ve-grafikleri/03-parabolun-grafik-cizimi.alistirma.md)
+  - ✅ [Bazı Elemanları Verilen Parabol Denklemini Yazma](dersler/ayt-matematik/02-ikinci-dereceden-fonksiyon-ve-grafikleri/04-bazi-elemanlari-verilen-parabol-denklemini-yazma.md) · [alıştırma](dersler/ayt-matematik/02-ikinci-dereceden-fonksiyon-ve-grafikleri/04-bazi-elemanlari-verilen-parabol-denklemini-yazma.alistirma.md)
   - ⬜ Bir Parabol ile Bir Doğrunun Birbirlerine Göre Durumları — `dersler/ayt-matematik/02-ikinci-dereceden-fonksiyon-ve-grafikleri/05-bir-parabol-ile-bir-dogrunun-birbirlerine-gore-durumlari.md`
   - ⬜ İkinci Dereceden Fonksiyonlarla Modellenebilen Problemler — `dersler/ayt-matematik/02-ikinci-dereceden-fonksiyon-ve-grafikleri/06-ikinci-dereceden-fonksiyonlarla-modellenebilen-problemler.md`
 - **3. Fonksiyon Dönüşümleri**
-  - ⬜ Tek ve Çift Fonksiyonların Grafiklerinin Simetri Özellikleri — `dersler/ayt-matematik/03-fonksiyon-donusumleri/01-tek-ve-cift-fonksiyonlarin-grafiklerinin-simetri-ozellikleri.md`
+  - ✅ [Tek ve Çift Fonksiyonların Grafiklerinin Simetri Özellikleri](dersler/ayt-matematik/03-fonksiyon-donusumleri/01-tek-ve-cift-fonksiyonlarin-grafiklerinin-simetri-ozellikleri.md) · [alıştırma](dersler/ayt-matematik/03-fonksiyon-donusumleri/01-tek-ve-cift-fonksiyonlarin-grafiklerinin-simetri-ozellikleri.alistirma.md)
 - **4. İkinci Dereceden İki Bilinmeyenli Denklem Sistemleri**
-  - ⬜ İkinci Dereceden İki Bilinmeyenli Denklem Sistemleri — `dersler/ayt-matematik/04-ikinci-dereceden-iki-bilinmeyenli-denklem-sistemleri/01-ikinci-dereceden-iki-bilinmeyenli-denklem-sistemleri.md`
+  - ✅ [İkinci Dereceden İki Bilinmeyenli Denklem Sistemleri](dersler/ayt-matematik/04-ikinci-dereceden-iki-bilinmeyenli-denklem-sistemleri/01-ikinci-dereceden-iki-bilinmeyenli-denklem-sistemleri.md) · [alıştırma](dersler/ayt-matematik/04-ikinci-dereceden-iki-bilinmeyenli-denklem-sistemleri/01-ikinci-dereceden-iki-bilinmeyenli-denklem-sistemleri.alistirma.md)
 - **5. İkinci Dereceden Bir Bilinmeyenli Eşitsizlikler**
-  - ⬜ İkinci Dereceden Bir Bilinmeyenli Eşitsizliklerin Çözüm Kümesi — `dersler/ayt-matematik/05-ikinci-dereceden-bir-bilinmeyenli-esitsizlikler/01-ikinci-dereceden-bir-bilinmeyenli-esitsizliklerin-cozum-kume.md`
-  - ⬜ İki İfadenin Çarpımı ve Bölümü Şeklinde Verilen Eşitsizliklerin Çözüm Kümesi — `dersler/ayt-matematik/05-ikinci-dereceden-bir-bilinmeyenli-esitsizlikler/02-iki-ifadenin-carpimi-ve-bolumu-seklinde-verilen-esitsizlikle.md`
+  - ✅ [İkinci Dereceden Bir Bilinmeyenli Eşitsizliklerin Çözüm Kümesi](dersler/ayt-matematik/05-ikinci-dereceden-bir-bilinmeyenli-esitsizlikler/01-ikinci-dereceden-bir-bilinmeyenli-esitsizliklerin-cozum-kume.md) · [alıştırma](dersler/ayt-matematik/05-ikinci-dereceden-bir-bilinmeyenli-esitsizlikler/01-ikinci-dereceden-bir-bilinmeyenli-esitsizliklerin-cozum-kume.alistirma.md)
+  - ✅ [İki İfadenin Çarpımı ve Bölümü Şeklinde Verilen Eşitsizliklerin Çözüm Kümesi](dersler/ayt-matematik/05-ikinci-dereceden-bir-bilinmeyenli-esitsizlikler/02-iki-ifadenin-carpimi-ve-bolumu-seklinde-verilen-esitsizlikle.md) · [alıştırma](dersler/ayt-matematik/05-ikinci-dereceden-bir-bilinmeyenli-esitsizlikler/02-iki-ifadenin-carpimi-ve-bolumu-seklinde-verilen-esitsizlikle.alistirma.md)
 - **6. İkinci Dereceden Bir Bilinmeyenli Eşitsizlik Sistemleri**
-  - ⬜ İkinci Dereceden Bir Bilinmeyenli Eşitsizlik Sistemleri — `dersler/ayt-matematik/06-ikinci-dereceden-bir-bilinmeyenli-esitsizlik-sistemleri/01-ikinci-dereceden-bir-bilinmeyenli-esitsizlik-sistemleri.md`
+  - ✅ [İkinci Dereceden Bir Bilinmeyenli Eşitsizlik Sistemleri](dersler/ayt-matematik/06-ikinci-dereceden-bir-bilinmeyenli-esitsizlik-sistemleri/01-ikinci-dereceden-bir-bilinmeyenli-esitsizlik-sistemleri.md) · [alıştırma](dersler/ayt-matematik/06-ikinci-dereceden-bir-bilinmeyenli-esitsizlik-sistemleri/01-ikinci-dereceden-bir-bilinmeyenli-esitsizlik-sistemleri.alistirma.md)
 - **7. Koşullu Olasılık**
-  - ⬜ Koşullu Olasılık — `dersler/ayt-matematik/07-kosullu-olasilik/01-kosullu-olasilik.md`
-  - ⬜ Bağımlı ve Bağımsız Olayların Olasılıkları — `dersler/ayt-matematik/07-kosullu-olasilik/02-bagimli-ve-bagimsiz-olaylarin-olasiliklari.md`
-  - ⬜ Bileşik Olayların Olasılığı — `dersler/ayt-matematik/07-kosullu-olasilik/03-bilesik-olaylarin-olasiligi.md`
+  - ✅ [Koşullu Olasılık](dersler/ayt-matematik/07-kosullu-olasilik/01-kosullu-olasilik.md) · [alıştırma](dersler/ayt-matematik/07-kosullu-olasilik/01-kosullu-olasilik.alistirma.md)
+  - ✅ [Bağımlı ve Bağımsız Olayların Olasılıkları](dersler/ayt-matematik/07-kosullu-olasilik/02-bagimli-ve-bagimsiz-olaylarin-olasiliklari.md) · [alıştırma](dersler/ayt-matematik/07-kosullu-olasilik/02-bagimli-ve-bagimsiz-olaylarin-olasiliklari.alistirma.md)
+  - ✅ [Bileşik Olayların Olasılığı](dersler/ayt-matematik/07-kosullu-olasilik/03-bilesik-olaylarin-olasiligi.md) · [alıştırma](dersler/ayt-matematik/07-kosullu-olasilik/03-bilesik-olaylarin-olasiligi.alistirma.md)
 - **8. Deneysel ve Teorik Olasılık**
-  - ⬜ Deneysel ve Teorik Olasılık — `dersler/ayt-matematik/08-deneysel-ve-teorik-olasilik/01-deneysel-ve-teorik-olasilik.md`
+  - ✅ [Deneysel ve Teorik Olasılık](dersler/ayt-matematik/08-deneysel-ve-teorik-olasilik/01-deneysel-ve-teorik-olasilik.md) · [alıştırma](dersler/ayt-matematik/08-deneysel-ve-teorik-olasilik/01-deneysel-ve-teorik-olasilik.alistirma.md)
 - **9. Yönlü Açılar**
-  - ⬜ Yönlü Açılar ve Esas ölçü — `dersler/ayt-matematik/09-yonlu-acilar/01-yonlu-acilar-ve-esas-olcu.md`
+  - ✅ [Yönlü Açılar ve Esas ölçü](dersler/ayt-matematik/09-yonlu-acilar/01-yonlu-acilar-ve-esas-olcu.md) · [alıştırma](dersler/ayt-matematik/09-yonlu-acilar/01-yonlu-acilar-ve-esas-olcu.alistirma.md)
 - **10. Trigonometrik Fonksiyonlar**
-  - ⬜ Birim Çember — `dersler/ayt-matematik/10-trigonometrik-fonksiyonlar/01-birim-cember.md`
-  - ⬜ Sinüs ve Kosinüs Fonksiyonları — `dersler/ayt-matematik/10-trigonometrik-fonksiyonlar/02-sinus-ve-kosinus-fonksiyonlari.md`
-  - ⬜ Tanjant ve Kotanjant Fonksiyonları — `dersler/ayt-matematik/10-trigonometrik-fonksiyonlar/03-tanjant-ve-kotanjant-fonksiyonlari.md`
-  - ⬜ Sekant ve Kosekant Fonksiyonları — `dersler/ayt-matematik/10-trigonometrik-fonksiyonlar/04-sekant-ve-kosekant-fonksiyonlari.md`
-  - ⬜ Trigonometrik Fonksiyonların Açı Değerlerine Göre Sıralanması — `dersler/ayt-matematik/10-trigonometrik-fonksiyonlar/05-trigonometrik-fonksiyonlarin-aci-degerlerine-gore-siralanmas.md`
-  - ⬜ Bir Açının Trigonometrik Değerlerinin Dar Açı Cinsinden Yazılması — `dersler/ayt-matematik/10-trigonometrik-fonksiyonlar/06-bir-acinin-trigonometrik-degerlerinin-dar-aci-cinsinden-yazi.md`
+  - ✅ [Birim Çember](dersler/ayt-matematik/10-trigonometrik-fonksiyonlar/01-birim-cember.md) · [alıştırma](dersler/ayt-matematik/10-trigonometrik-fonksiyonlar/01-birim-cember.alistirma.md)
+  - ✅ [Sinüs ve Kosinüs Fonksiyonları](dersler/ayt-matematik/10-trigonometrik-fonksiyonlar/02-sinus-ve-kosinus-fonksiyonlari.md) · [alıştırma](dersler/ayt-matematik/10-trigonometrik-fonksiyonlar/02-sinus-ve-kosinus-fonksiyonlari.alistirma.md)
+  - ✅ [Tanjant ve Kotanjant Fonksiyonları](dersler/ayt-matematik/10-trigonometrik-fonksiyonlar/03-tanjant-ve-kotanjant-fonksiyonlari.md) · [alıştırma](dersler/ayt-matematik/10-trigonometrik-fonksiyonlar/03-tanjant-ve-kotanjant-fonksiyonlari.alistirma.md)
+  - ✅ [Sekant ve Kosekant Fonksiyonları](dersler/ayt-matematik/10-trigonometrik-fonksiyonlar/04-sekant-ve-kosekant-fonksiyonlari.md) · [alıştırma](dersler/ayt-matematik/10-trigonometrik-fonksiyonlar/04-sekant-ve-kosekant-fonksiyonlari.alistirma.md)
+  - ✅ [Trigonometrik Fonksiyonların Açı Değerlerine Göre Sıralanması](dersler/ayt-matematik/10-trigonometrik-fonksiyonlar/05-trigonometrik-fonksiyonlarin-aci-degerlerine-gore-siralanmas.md) · [alıştırma](dersler/ayt-matematik/10-trigonometrik-fonksiyonlar/05-trigonometrik-fonksiyonlarin-aci-degerlerine-gore-siralanmas.alistirma.md)
+  - ✅ [Bir Açının Trigonometrik Değerlerinin Dar Açı Cinsinden Yazılması](dersler/ayt-matematik/10-trigonometrik-fonksiyonlar/06-bir-acinin-trigonometrik-degerlerinin-dar-aci-cinsinden-yazi.md) · [alıştırma](dersler/ayt-matematik/10-trigonometrik-fonksiyonlar/06-bir-acinin-trigonometrik-degerlerinin-dar-aci-cinsinden-yazi.alistirma.md)
   - ⬜ Kosinüs Teoremi — `dersler/ayt-matematik/10-trigonometrik-fonksiyonlar/07-kosinus-teoremi.md`
   - ⬜ Sinüs Teoremi — `dersler/ayt-matematik/10-trigonometrik-fonksiyonlar/08-sinus-teoremi.md`
   - ⬜ Periyot ve Periyodik Fonksiyon — `dersler/ayt-matematik/10-trigonometrik-fonksiyonlar/09-periyot-ve-periyodik-fonksiyon.md`
@@ -785,8 +785,8 @@ Bu dosyayı `tools/mufredat.py` üretir; elle düzenleme. ✅ = ders ve alışt�
   - ⬜ Belirsiz İntegral ve İntegral Alma Kuralları — `dersler/ayt-matematik/20-belirsiz-integral/01-belirsiz-integral-ve-integral-alma-kurallari.md`
   - ⬜ Değişken Değiştirme Yöntemi — `dersler/ayt-matematik/20-belirsiz-integral/02-degisken-degistirme-yontemi.md`
 - **21. Belirli İntegral ve Uygulamaları**
-  - ⬜ Riemann Toplamı — `dersler/ayt-matematik/21-belirli-integral-ve-uygulamalari/01-riemann-toplami.md`
-  - ⬜ Belirli İntegral Kavramı — `dersler/ayt-matematik/21-belirli-integral-ve-uygulamalari/02-belirli-integral-kavrami.md`
+  - ✅ [Riemann Toplamı](dersler/ayt-matematik/21-belirli-integral-ve-uygulamalari/01-riemann-toplami.md) · [alıştırma](dersler/ayt-matematik/21-belirli-integral-ve-uygulamalari/01-riemann-toplami.alistirma.md)
+  - ✅ [Belirli İntegral Kavramı](dersler/ayt-matematik/21-belirli-integral-ve-uygulamalari/02-belirli-integral-kavrami.md) · [alıştırma](dersler/ayt-matematik/21-belirli-integral-ve-uygulamalari/02-belirli-integral-kavrami.alistirma.md)
   - ⬜ Belirli İntegralin Özellikleri — `dersler/ayt-matematik/21-belirli-integral-ve-uygulamalari/03-belirli-integralin-ozellikleri.md`
   - ⬜ Belirli İntegral ile Alan Hesabı — `dersler/ayt-matematik/21-belirli-integral-ve-uygulamalari/04-belirli-integral-ile-alan-hesabi.md`
   - ⬜ İki Fonksiyonun Grafiği Arasında Kalan Sınırlı Bölgenin Alanı — `dersler/ayt-matematik/21-belirli-integral-ve-uygulamalari/05-iki-fonksiyonun-grafigi-arasinda-kalan-sinirli-bolgenin-alan.md`
@@ -827,19 +827,19 @@ Bu dosyayı `tools/mufredat.py` üretir; elle düzenleme. ✅ = ders ve alışt�
   - ⬜ Dik Dairesel Konide Hacim — `dersler/ayt-matematik/29-kati-cisimler/04-dik-dairesel-konide-hacim.md`
   - ⬜ Kürede Uzunluk, Alan ve Hacim — `dersler/ayt-matematik/29-kati-cisimler/05-kurede-uzunluk-alan-ve-hacim.md`
 
-## AYT Tarih (0/73)
+## AYT Tarih (10/73)
 
 - **1. Tarih ve Zaman**
   - ⬜ İnsanlığın Hafızası Tarih — `dersler/ayt-tarih/01-tarih-ve-zaman/01-insanligin-hafizasi-tarih.md`
   - ⬜ Zamanın Taksimi — `dersler/ayt-tarih/01-tarih-ve-zaman/02-zamanin-taksimi.md`
 - **2. İnsanlığın İlk Dönemleri**
-  - ⬜ İnsanlığın İlk İzleri, Yazının İcadı — `dersler/ayt-tarih/02-insanligin-ilk-donemleri/01-insanligin-ilk-izleri-yazinin-icadi.md`
-  - ⬜ İlk Çağ’da Başlıca Medeniyet Havzaları — `dersler/ayt-tarih/02-insanligin-ilk-donemleri/02-ilk-cag-da-baslica-medeniyet-havzalari.md`
-  - ⬜ İnsan ve Göç — `dersler/ayt-tarih/02-insanligin-ilk-donemleri/03-insan-ve-goc.md`
-  - ⬜ Kabileden Devlete — `dersler/ayt-tarih/02-insanligin-ilk-donemleri/04-kabileden-devlete.md`
-  - ⬜ Kanunlar Doğuyor — `dersler/ayt-tarih/02-insanligin-ilk-donemleri/05-kanunlar-doguyor.md`
+  - ✅ [İnsanlığın İlk İzleri, Yazının İcadı](dersler/ayt-tarih/02-insanligin-ilk-donemleri/01-insanligin-ilk-izleri-yazinin-icadi.md) · [alıştırma](dersler/ayt-tarih/02-insanligin-ilk-donemleri/01-insanligin-ilk-izleri-yazinin-icadi.alistirma.md)
+  - ✅ [İlk Çağ’da Başlıca Medeniyet Havzaları](dersler/ayt-tarih/02-insanligin-ilk-donemleri/02-ilk-cag-da-baslica-medeniyet-havzalari.md) · [alıştırma](dersler/ayt-tarih/02-insanligin-ilk-donemleri/02-ilk-cag-da-baslica-medeniyet-havzalari.alistirma.md)
+  - ✅ [İnsan ve Göç](dersler/ayt-tarih/02-insanligin-ilk-donemleri/03-insan-ve-goc.md) · [alıştırma](dersler/ayt-tarih/02-insanligin-ilk-donemleri/03-insan-ve-goc.alistirma.md)
+  - ✅ [Kabileden Devlete](dersler/ayt-tarih/02-insanligin-ilk-donemleri/04-kabileden-devlete.md) · [alıştırma](dersler/ayt-tarih/02-insanligin-ilk-donemleri/04-kabileden-devlete.alistirma.md)
+  - ✅ [Kanunlar Doğuyor](dersler/ayt-tarih/02-insanligin-ilk-donemleri/05-kanunlar-doguyor.md) · [alıştırma](dersler/ayt-tarih/02-insanligin-ilk-donemleri/05-kanunlar-doguyor.alistirma.md)
 - **3. Orta Çağ’da Dünya**
-  - ⬜ Orta Çağ’da Siyasi Yapılar — `dersler/ayt-tarih/03-orta-cag-da-dunya/01-orta-cag-da-siyasi-yapilar.md`
+  - ✅ [Orta Çağ’da Siyasi Yapılar](dersler/ayt-tarih/03-orta-cag-da-dunya/01-orta-cag-da-siyasi-yapilar.md) · [alıştırma](dersler/ayt-tarih/03-orta-cag-da-dunya/01-orta-cag-da-siyasi-yapilar.alistirma.md)
   - ⬜ Tarımdan Ticarete Ekonomi — `dersler/ayt-tarih/03-orta-cag-da-dunya/02-tarimdan-ticarete-ekonomi.md`
   - ⬜ Orta Çağ’da Ordu — `dersler/ayt-tarih/03-orta-cag-da-dunya/03-orta-cag-da-ordu.md`
   - ⬜ Kanunlar Gelişiyor — `dersler/ayt-tarih/03-orta-cag-da-dunya/04-kanunlar-gelisiyor.md`
@@ -914,9 +914,9 @@ Bu dosyayı `tools/mufredat.py` üretir; elle düzenleme. ✅ = ders ve alışt�
   - ⬜ Atatürk İlkeleri-Siyasi ve Hukuk Alanındaki Gelişmeler — `dersler/ayt-tarih/21-ataturkculuk-ve-turk-inkilabi/01-ataturk-ilkeleri-siyasi-ve-hukuk-alanindaki-gelismeler.md`
   - ⬜ Atatürk Dönemi'nde Yapılan İnkılaplar — `dersler/ayt-tarih/21-ataturkculuk-ve-turk-inkilabi/02-ataturk-donemi-nde-yapilan-inkilaplar.md`
 - **22. İki Savaş Arasındaki Dönemde Türkiye ve Dünya**
-  - ⬜ Atatürk Dönemi İç Politikadaki Gelişmeler — `dersler/ayt-tarih/22-iki-savas-arasindaki-donemde-turkiye-ve-dunya/01-ataturk-donemi-ic-politikadaki-gelismeler.md`
-  - ⬜ İki Dünya Savaşı Arasındaki Dönemde Dünya — `dersler/ayt-tarih/22-iki-savas-arasindaki-donemde-turkiye-ve-dunya/02-iki-dunya-savasi-arasindaki-donemde-dunya.md`
-  - ⬜ Atatürk Dönemi Türk Dış Politikası — `dersler/ayt-tarih/22-iki-savas-arasindaki-donemde-turkiye-ve-dunya/03-ataturk-donemi-turk-dis-politikasi.md`
+  - ✅ [Atatürk Dönemi İç Politikadaki Gelişmeler](dersler/ayt-tarih/22-iki-savas-arasindaki-donemde-turkiye-ve-dunya/01-ataturk-donemi-ic-politikadaki-gelismeler.md) · [alıştırma](dersler/ayt-tarih/22-iki-savas-arasindaki-donemde-turkiye-ve-dunya/01-ataturk-donemi-ic-politikadaki-gelismeler.alistirma.md)
+  - ✅ [İki Dünya Savaşı Arasındaki Dönemde Dünya](dersler/ayt-tarih/22-iki-savas-arasindaki-donemde-turkiye-ve-dunya/02-iki-dunya-savasi-arasindaki-donemde-dunya.md) · [alıştırma](dersler/ayt-tarih/22-iki-savas-arasindaki-donemde-turkiye-ve-dunya/02-iki-dunya-savasi-arasindaki-donemde-dunya.alistirma.md)
+  - ✅ [Atatürk Dönemi Türk Dış Politikası](dersler/ayt-tarih/22-iki-savas-arasindaki-donemde-turkiye-ve-dunya/03-ataturk-donemi-turk-dis-politikasi.md) · [alıştırma](dersler/ayt-tarih/22-iki-savas-arasindaki-donemde-turkiye-ve-dunya/03-ataturk-donemi-turk-dis-politikasi.alistirma.md)
 - **23. II. Dünya Savaşı Sürecinde Türkiye ve Dünya**
   - ⬜ II. Dünya Savaşı Sürecinde Türkiye ve Savaşı’nın Sonuçları — `dersler/ayt-tarih/23-ii-dunya-savasi-surecinde-turkiye-ve-dunya/01-ii-dunya-savasi-surecinde-turkiye-ve-savasi-nin-sonuclari.md`
 - **24. II. Dünya Savaşı Sonrasında Türkiye ve Dünya**
@@ -927,7 +927,7 @@ Bu dosyayı `tools/mufredat.py` üretir; elle düzenleme. ✅ = ders ve alışt�
   - ⬜ Türkiye’deki Siyasi, Ekonomik, Sosyokültürel Hayat — `dersler/ayt-tarih/25-toplumsal-devrim-caginda-dunya-ve-turkiye/03-turkiye-deki-siyasi-ekonomik-sosyokulturel-hayat.md`
 - **26. XXI. Yüzyılın Eşiğinde Türkiye ve Dünya**
   - ⬜ 1990 Sonrasında Türkiye — `dersler/ayt-tarih/26-xxi-yuzyilin-esiginde-turkiye-ve-dunya/01-1990-sonrasinda-turkiye.md`
-  - ⬜ 1990 Sonrasında Meydana Gelen Siyasi Gelişmelerin Türkiye’ye Etkileri — `dersler/ayt-tarih/26-xxi-yuzyilin-esiginde-turkiye-ve-dunya/02-1990-sonrasinda-meydana-gelen-siyasi-gelismelerin-turkiye-ye.md`
+  - ✅ [1990 Sonrasında Meydana Gelen Siyasi Gelişmelerin Türkiye’ye Etkileri](dersler/ayt-tarih/26-xxi-yuzyilin-esiginde-turkiye-ve-dunya/02-1990-sonrasinda-meydana-gelen-siyasi-gelismelerin-turkiye-ye.md) · [alıştırma](dersler/ayt-tarih/26-xxi-yuzyilin-esiginde-turkiye-ve-dunya/02-1990-sonrasinda-meydana-gelen-siyasi-gelismelerin-turkiye-ye.alistirma.md)
 
 ## AYT Türk Dili ve Edebiyatı (0/49)
 

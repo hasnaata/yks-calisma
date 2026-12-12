@@ -1,0 +1,16 @@
+flowchart TD
+  S([Eşitsizlik sistemi])
+  S --> A[Her eşitsizliği<br/>sıfıra göre düzenle]
+  A --> B[Bütün kökleri<br/>sayı doğrusuna diz]
+  B --> C[Her satırın<br/>işaretini yaz]
+  C --> D[İstenen işaretleri<br/>satır satır seç]
+  D --> E[Ortak aralığı al:<br/>kesişim]
+  E --> F[Uç noktaları<br/>tek tek denetle]
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  class S kok
+  class A,B,C mavi
+  class D,E yesil
+  class F sari

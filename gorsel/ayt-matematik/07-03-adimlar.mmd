@@ -1,0 +1,17 @@
+flowchart TD
+  S([Bileşik olay])
+  S --> A1[1. Aşamaları sırala]
+  A1 --> A2[2. Dalları çiz<br/>olasılıkları yaz]
+  A2 --> A3[3. Yol boyunca çarp]
+  A3 --> A4[4. İstenen yolları topla]
+  A4 --> K{Koşul verilmiş mi?}
+  K -->|Evet| B[İstenen yol ÷<br/>koşulun toplamı]
+  K -->|Hayır| C[Sonuç]
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  class S kok
+  class A1,A2,A3,A4 mavi
+  class C yesil
+  class B sari
