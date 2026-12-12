@@ -1,7 +1,7 @@
 # İçerik Kataloğu (index.md)
 
 Bu dosyayı `tools/mufredat.py` üretir; elle düzenleme. ✅ = ders ve alıştırma hazır, ⬜ = sırada.
-**Toplam: 296/740 ders hazır.** Son güncelleme: 2026-12-01
+**Toplam: 308/740 ders hazır.** Son güncelleme: 2026-12-12
 
 ## TYT Biyoloji (50/50)
 
@@ -73,14 +73,14 @@ Bu dosyayı `tools/mufredat.py` üretir; elle düzenleme. ✅ = ders ve alışt�
 - **17. Biyolojik Çeşitliliğin Korunması**
   - ✅ [Biyolojik Çeşitliliğin Yaşam İçin Önemi ve Korunması](dersler/tyt-biyoloji/17-biyolojik-cesitliligin-korunmasi/01-biyolojik-cesitliligin-yasam-icin-onemi-ve-korunmasi.md) · [alıştırma](dersler/tyt-biyoloji/17-biyolojik-cesitliligin-korunmasi/01-biyolojik-cesitliligin-yasam-icin-onemi-ve-korunmasi.alistirma.md)
 
-## TYT Coğrafya (0/38)
+## TYT Coğrafya (2/38)
 
 - **1. Coğrafya Bilimi, İnsan ve Doğa**
   - ⬜ Doğa ve İnsan Etkileşimi — `dersler/tyt-cografya/01-cografya-bilimi-insan-ve-doga/01-doga-ve-insan-etkilesimi.md`
   - ⬜ Coğrafyanın Konusu ve Bölümleri — `dersler/tyt-cografya/01-cografya-bilimi-insan-ve-doga/02-cografyanin-konusu-ve-bolumleri.md`
 - **2. Dünya'nın Şekli ve Hareketleri**
-  - ⬜ Dünya'nın Şekli ve Günlük Hareketi — `dersler/tyt-cografya/02-dunya-nin-sekli-ve-hareketleri/01-dunya-nin-sekli-ve-gunluk-hareketi.md`
-  - ⬜ Dünya'nın Yıllık Hareketi ve Eksen Eğikliği — `dersler/tyt-cografya/02-dunya-nin-sekli-ve-hareketleri/02-dunya-nin-yillik-hareketi-ve-eksen-egikligi.md`
+  - ✅ [Dünya'nın Şekli ve Günlük Hareketi](dersler/tyt-cografya/02-dunya-nin-sekli-ve-hareketleri/01-dunya-nin-sekli-ve-gunluk-hareketi.md) · [alıştırma](dersler/tyt-cografya/02-dunya-nin-sekli-ve-hareketleri/01-dunya-nin-sekli-ve-gunluk-hareketi.alistirma.md)
+  - ✅ [Dünya'nın Yıllık Hareketi ve Eksen Eğikliği](dersler/tyt-cografya/02-dunya-nin-sekli-ve-hareketleri/02-dunya-nin-yillik-hareketi-ve-eksen-egikligi.md) · [alıştırma](dersler/tyt-cografya/02-dunya-nin-sekli-ve-hareketleri/02-dunya-nin-yillik-hareketi-ve-eksen-egikligi.alistirma.md)
 - **3. Yer ve Zaman, Koordinat Sistemi**
   - ⬜ Koordinat Sistemi — `dersler/tyt-cografya/03-yer-ve-zaman-koordinat-sistemi/01-koordinat-sistemi.md`
   - ⬜ Yerel Saat ve Ulusal Saat — `dersler/tyt-cografya/03-yer-ve-zaman-koordinat-sistemi/02-yerel-saat-ve-ulusal-saat.md`
@@ -127,12 +127,12 @@ Bu dosyayı `tools/mufredat.py` üretir; elle düzenleme. ✅ = ders ve alışt�
   - ⬜ Deprem, Tsunami ve Volkanik Faaliyetler, Kütle Hareketleri, Erozyon — `dersler/tyt-cografya/13-afetler/02-deprem-tsunami-ve-volkanik-faaliyetler-kutle-hareketleri-ero.md`
   - ⬜ Şiddetli Rüzgârlar, Sel ve Taşkın, Çığ, Orman Yangınları, Salgın Hastalıklar — `dersler/tyt-cografya/13-afetler/03-siddetli-ruzgarlar-sel-ve-taskin-cig-orman-yanginlari-salgin.md`
 
-## TYT Din Kültürü ve Ahlak Bilgisi (0/49)
+## TYT Din Kültürü ve Ahlak Bilgisi (3/49)
 
 - **1. Bilgi ve İnanç**
-  - ⬜ İslam'da Bilgi Kaynakları — `dersler/tyt-din-kulturu-ve-ahlak-bilgisi/01-bilgi-ve-inanc/01-islam-da-bilgi-kaynaklari.md`
-  - ⬜ İslam İnancında İmanın Mahiyeti — `dersler/tyt-din-kulturu-ve-ahlak-bilgisi/01-bilgi-ve-inanc/02-islam-inancinda-imanin-mahiyeti.md`
-  - ⬜ Kur'an'dan Mesajlar: İsrâ Suresi 36. Ayet ve Mülk Suresi 23. Ayet — `dersler/tyt-din-kulturu-ve-ahlak-bilgisi/01-bilgi-ve-inanc/03-kur-an-dan-mesajlar-isra-suresi-36-ayet-ve-mulk-suresi-23-ay.md`
+  - ✅ [İslam'da Bilgi Kaynakları](dersler/tyt-din-kulturu-ve-ahlak-bilgisi/01-bilgi-ve-inanc/01-islam-da-bilgi-kaynaklari.md) · [alıştırma](dersler/tyt-din-kulturu-ve-ahlak-bilgisi/01-bilgi-ve-inanc/01-islam-da-bilgi-kaynaklari.alistirma.md)
+  - ✅ [İslam İnancında İmanın Mahiyeti](dersler/tyt-din-kulturu-ve-ahlak-bilgisi/01-bilgi-ve-inanc/02-islam-inancinda-imanin-mahiyeti.md) · [alıştırma](dersler/tyt-din-kulturu-ve-ahlak-bilgisi/01-bilgi-ve-inanc/02-islam-inancinda-imanin-mahiyeti.alistirma.md)
+  - ✅ [Kur'an'dan Mesajlar: İsrâ Suresi 36. Ayet ve Mülk Suresi 23. Ayet](dersler/tyt-din-kulturu-ve-ahlak-bilgisi/01-bilgi-ve-inanc/03-kur-an-dan-mesajlar-isra-suresi-36-ayet-ve-mulk-suresi-23-ay.md) · [alıştırma](dersler/tyt-din-kulturu-ve-ahlak-bilgisi/01-bilgi-ve-inanc/03-kur-an-dan-mesajlar-isra-suresi-36-ayet-ve-mulk-suresi-23-ay.alistirma.md)
 - **2. Din ve İslam**
   - ⬜ Dinin Tanımı ve Kaynağı — `dersler/tyt-din-kulturu-ve-ahlak-bilgisi/02-din-ve-islam/01-dinin-tanimi-ve-kaynagi.md`
   - ⬜ İnsanın Doğası ve Din — `dersler/tyt-din-kulturu-ve-ahlak-bilgisi/02-din-ve-islam/02-insanin-dogasi-ve-din.md`
@@ -189,12 +189,12 @@ Bu dosyayı `tools/mufredat.py` üretir; elle düzenleme. ✅ = ders ve alışt�
   - ⬜ İslam Düşüncesinde Fıkhi Yorumlar — `dersler/tyt-din-kulturu-ve-ahlak-bilgisi/10-islam-dusuncesinde-itikadi-siyasi-ve-fikhi-yorumlar/04-islam-dusuncesinde-fikhi-yorumlar.md`
   - ⬜ Kur'an'dan Mesajlar: Nisâ Suresi 59. Ayet — `dersler/tyt-din-kulturu-ve-ahlak-bilgisi/10-islam-dusuncesinde-itikadi-siyasi-ve-fikhi-yorumlar/05-kur-an-dan-mesajlar-nisa-suresi-59-ayet.md`
 
-## TYT Felsefe (0/50)
+## TYT Felsefe (3/50)
 
 - **1. Felsefeyi Tanıma**
-  - ⬜ Felsefenin Anlamı — `dersler/tyt-felsefe/01-felsefeyi-tanima/01-felsefenin-anlami.md`
-  - ⬜ Felsefi Düşüncenin Ortaya Çıkışı ve Özellikleri - Felsefe Sorusu Nedir? — `dersler/tyt-felsefe/01-felsefeyi-tanima/02-felsefi-dusuncenin-ortaya-cikisi-ve-ozellikleri-felsefe-soru.md`
-  - ⬜ Felsefenin İnsan ve Toplum Hayatı Üzerindeki Rolü — `dersler/tyt-felsefe/01-felsefeyi-tanima/03-felsefenin-insan-ve-toplum-hayati-uzerindeki-rolu.md`
+  - ✅ [Felsefenin Anlamı](dersler/tyt-felsefe/01-felsefeyi-tanima/01-felsefenin-anlami.md) · [alıştırma](dersler/tyt-felsefe/01-felsefeyi-tanima/01-felsefenin-anlami.alistirma.md)
+  - ✅ [Felsefi Düşüncenin Ortaya Çıkışı ve Özellikleri - Felsefe Sorusu Nedir?](dersler/tyt-felsefe/01-felsefeyi-tanima/02-felsefi-dusuncenin-ortaya-cikisi-ve-ozellikleri-felsefe-soru.md) · [alıştırma](dersler/tyt-felsefe/01-felsefeyi-tanima/02-felsefi-dusuncenin-ortaya-cikisi-ve-ozellikleri-felsefe-soru.alistirma.md)
+  - ✅ [Felsefenin İnsan ve Toplum Hayatı Üzerindeki Rolü](dersler/tyt-felsefe/01-felsefeyi-tanima/03-felsefenin-insan-ve-toplum-hayati-uzerindeki-rolu.md) · [alıştırma](dersler/tyt-felsefe/01-felsefeyi-tanima/03-felsefenin-insan-ve-toplum-hayati-uzerindeki-rolu.alistirma.md)
 - **2. Felsefe ile Düşünme**
   - ⬜ Düşünme ve Akıl Yürütmeye İlişkin Kavramlar — `dersler/tyt-felsefe/02-felsefe-ile-dusunme/01-dusunme-ve-akil-yurutmeye-iliskin-kavramlar.md`
   - ⬜ Düşünme ve Dil İlişkisi - Felsefi Bir Görüşü veya Argümanı Sorgulama — `dersler/tyt-felsefe/02-felsefe-ile-dusunme/02-dusunme-ve-dil-iliskisi-felsefi-bir-gorusu-veya-argumani-sor.md`
@@ -521,11 +521,11 @@ Bu dosyayı `tools/mufredat.py` üretir; elle düzenleme. ✅ = ders ve alışt�
   - ✅ [Dik Piramitler](dersler/tyt-matematik/26-kati-cisimler/03-dik-piramitler.md) · [alıştırma](dersler/tyt-matematik/26-kati-cisimler/03-dik-piramitler.alistirma.md)
   - ✅ [Düzgün Dört Yüzlü](dersler/tyt-matematik/26-kati-cisimler/04-duzgun-dort-yuzlu.md) · [alıştırma](dersler/tyt-matematik/26-kati-cisimler/04-duzgun-dort-yuzlu.alistirma.md)
 
-## TYT Tarih (0/54)
+## TYT Tarih (2/54)
 
 - **1. Tarih ve Zaman**
-  - ⬜ İnsanlığın Hafızası Tarih — `dersler/tyt-tarih/01-tarih-ve-zaman/01-insanligin-hafizasi-tarih.md`
-  - ⬜ Zamanın Taksimi — `dersler/tyt-tarih/01-tarih-ve-zaman/02-zamanin-taksimi.md`
+  - ✅ [İnsanlığın Hafızası Tarih](dersler/tyt-tarih/01-tarih-ve-zaman/01-insanligin-hafizasi-tarih.md) · [alıştırma](dersler/tyt-tarih/01-tarih-ve-zaman/01-insanligin-hafizasi-tarih.alistirma.md)
+  - ✅ [Zamanın Taksimi](dersler/tyt-tarih/01-tarih-ve-zaman/02-zamanin-taksimi.md) · [alıştırma](dersler/tyt-tarih/01-tarih-ve-zaman/02-zamanin-taksimi.alistirma.md)
 - **2. İlk ve Orta Çağlarda Türk Dünyası**
   - ⬜ Avrasya’da İlk Türk İzleri-Coğrafya ile Oluşan Yaşam Tarzı — `dersler/tyt-tarih/02-ilk-ve-orta-caglarda-turk-dunyasi/01-avrasya-da-ilk-turk-izleri-cografya-ile-olusan-yasam-tarzi.md`
   - ⬜ Boylardan Devlete-I — `dersler/tyt-tarih/02-ilk-ve-orta-caglarda-turk-dunyasi/02-boylardan-devlete-i.md`
@@ -698,11 +698,11 @@ Bu dosyayı `tools/mufredat.py` üretir; elle düzenleme. ✅ = ders ve alışt�
 - **13. Doğal Çevrenin Sınırlılığı, Çevresel Örgüt ve Anlaşmalar**
   - ⬜ Doğal Çevrenin Sınırlılığı, Çevresel Örgüt ve Anlaşmalar — `dersler/ayt-cografya/13-dogal-cevrenin-sinirliligi-cevresel-orgut-ve-anlasmalar/01-dogal-cevrenin-sinirliligi-cevresel-orgut-ve-anlasmalar.md`
 
-## AYT Matematik (0/97)
+## AYT Matematik (2/97)
 
 - **1. Fonksiyonlar ile İlgili Uygulamalar**
-  - ⬜ Fonksiyonun Grafikleri ile İlgili Uygulamalar — `dersler/ayt-matematik/01-fonksiyonlar-ile-ilgili-uygulamalar/01-fonksiyonun-grafikleri-ile-ilgili-uygulamalar.md`
-  - ⬜ Fonksiyon Grafiğinin Eksenleri Kestiği Noktalar, Fonksiyonun Pozitif ve Negatif Olduğu Aralıklar — `dersler/ayt-matematik/01-fonksiyonlar-ile-ilgili-uygulamalar/02-fonksiyon-grafiginin-eksenleri-kestigi-noktalar-fonksiyonun.md`
+  - ✅ [Fonksiyonun Grafikleri ile İlgili Uygulamalar](dersler/ayt-matematik/01-fonksiyonlar-ile-ilgili-uygulamalar/01-fonksiyonun-grafikleri-ile-ilgili-uygulamalar.md) · [alıştırma](dersler/ayt-matematik/01-fonksiyonlar-ile-ilgili-uygulamalar/01-fonksiyonun-grafikleri-ile-ilgili-uygulamalar.alistirma.md)
+  - ✅ [Fonksiyon Grafiğinin Eksenleri Kestiği Noktalar, Fonksiyonun Pozitif ve Negatif Olduğu Aralıklar](dersler/ayt-matematik/01-fonksiyonlar-ile-ilgili-uygulamalar/02-fonksiyon-grafiginin-eksenleri-kestigi-noktalar-fonksiyonun.md) · [alıştırma](dersler/ayt-matematik/01-fonksiyonlar-ile-ilgili-uygulamalar/02-fonksiyon-grafiginin-eksenleri-kestigi-noktalar-fonksiyonun.alistirma.md)
   - ⬜ Fonksiyonun Artan ve Azalan Olduğu Aralıklar, Bir Fonksiyonun Maksimum ve Minimum Değerleri — `dersler/ayt-matematik/01-fonksiyonlar-ile-ilgili-uygulamalar/03-fonksiyonun-artan-ve-azalan-oldugu-araliklar-bir-fonksiyonun.md`
   - ⬜ Ortalama Değişim Hızı — `dersler/ayt-matematik/01-fonksiyonlar-ile-ilgili-uygulamalar/04-ortalama-degisim-hizi.md`
 - **2. İkinci Dereceden Fonksiyon ve Grafikleri**

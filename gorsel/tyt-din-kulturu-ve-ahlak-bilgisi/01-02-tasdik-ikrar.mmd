@@ -1,0 +1,13 @@
+flowchart TD
+  S{Kalpte tasdik<br/>var mı?}
+  S -->|Evet, dil<br/>söyleyemese de| M[Mümin]
+  S -->|Hayır, dil<br/>söylese de| N[Mümin sayılmaz]
+  K[Dil ile ikrar] --> MM[Müslüman muamelesi<br/>görür]
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef kirmizi fill:#fbe9e7,stroke:#b3261e
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  class S kok
+  class M yesil
+  class N kirmizi
+  class K,MM mavi

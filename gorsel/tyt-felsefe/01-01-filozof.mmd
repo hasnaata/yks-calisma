@@ -1,0 +1,19 @@
+flowchart TD
+  M([Merak eder])
+  S[Sorgular ve eleştirir]
+  C[Akılcı cevap arar]
+  T[Tutarlı sistem kurar]
+  Y[Yeni soru doğar]
+  M --> S
+  S --> C
+  C --> T
+  T --> Y
+  Y -->|yolda olmak| S
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  class M kok
+  class S,C mavi
+  class T yesil
+  class Y sari

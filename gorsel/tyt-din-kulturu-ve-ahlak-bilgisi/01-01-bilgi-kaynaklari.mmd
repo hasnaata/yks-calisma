@@ -1,0 +1,16 @@
+flowchart TD
+  B([Bilgi kaynakları])
+  B --> N[Nesnel<br/>herkes için geçerli]
+  B --> O[Öznel<br/>herkesi bağlamaz]
+  N --> A[Selim akıl]
+  N --> H[Sadık haber]
+  N --> D[Salim duyular]
+  O --> S[Sezgi, rüya<br/>keşif, ilham]
+  H --> M[Mütevatir haber]
+  H --> P[Peygamberden<br/>gelen haber]
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  class B kok
+  class N,A,H,D,M,P yesil
+  class O,S sari

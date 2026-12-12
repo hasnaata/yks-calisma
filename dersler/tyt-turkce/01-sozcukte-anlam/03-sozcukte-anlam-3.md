@@ -3,7 +3,7 @@ baslik: Sözcükte Anlam 3
 ders: tyt-turkce
 sure: 20 dk
 kaynak: MEBİ Konu Özeti b271308b1a
-guncelleme: 2026-11-30
+guncelleme: 2026-12-12
 ---
 # Sözcükte Anlam 3
 
@@ -155,6 +155,8 @@ Sözcüklerin anlamı yüzyıllar içinde değişebilir.
 | Anlam kötüleşmesi | bayağı | eskisi gibi, olağan → kalitesiz, adi |
 
 **Kural:** Kapsam büyüdüyse genişleme, küçüldüyse daralma; anlam olumlu yöne gittiyse iyileşme, olumsuz yöne gittiyse kötüleşme. Sınav bu konuda tanım verir; sözcüklerin tarihini ezberlemen beklenmez.
+
+![Zamanla anlam değişmesi iki kola ayrılır. Kapsam değiştiyse: büyüdüyse genişleme (ödül), küçüldüyse daralma (oğul). Değer değiştiyse: olumluysa iyileşme (emek), olumsuzsa kötüleşme (bayağı).](gorsel/tyt-turkce/01-03-anlam-degismesi.svg "Önce neyin değiştiğine bak: kapsam mı, değer mi? Sonra yönüne bak.")
 
 ## ÖSYM tuzakları
 

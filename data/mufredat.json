@@ -740,8 +740,8 @@
       "pdf": "39ad845b79",
       "mebi": "759babd7-23e1-4ee9-9beb-08dc0a909075",
       "cikmis": false,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 2,
@@ -750,8 +750,8 @@
       "pdf": "079264a825",
       "mebi": "3719333a-718d-4009-9bec-08dc0a909075",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      }
     ],
     "slug": "02-dunya-nin-sekli-ve-hareketleri"
@@ -1192,8 +1192,8 @@
       "pdf": "252527163f",
       "mebi": "ead21ed7-c814-43ab-f51b-08dce6df7543",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 2,
@@ -1202,8 +1202,8 @@
       "pdf": "cc7b0e931a",
       "mebi": "2e79adeb-8807-4665-f51c-08dce6df7543",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 3,
@@ -1212,8 +1212,8 @@
       "pdf": "a34b7a4792",
       "mebi": "4cf2cba2-d76b-4bdb-f51d-08dce6df7543",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      }
     ],
     "slug": "01-bilgi-ve-inanc"
@@ -1760,8 +1760,8 @@
       "pdf": "d689bfa7d4",
       "mebi": "d941d850-0cc9-4810-5fcb-08dc0b6b6139",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 2,
@@ -1770,8 +1770,8 @@
       "pdf": "0d21c70fc9",
       "mebi": "ceb39dc5-b451-4714-5fcc-08dc0b6b6139",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 3,
@@ -1780,8 +1780,8 @@
       "pdf": "477e5b6d29",
       "mebi": "4810b0bb-c15f-4496-5fcd-08dc0b6b6139",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      }
     ],
     "slug": "01-felsefeyi-tanima"
@@ -5025,8 +5025,8 @@
       "pdf": "b8f6c6376b",
       "mebi": "ec3d47b0-574d-4eb9-be97-08dc086e2d92",
       "cikmis": false,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 2,
@@ -5035,8 +5035,8 @@
       "pdf": "11718a62d2",
       "mebi": "0cf1782a-b13d-4f2c-be98-08dc086e2d92",
       "cikmis": false,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      }
     ],
     "slug": "01-tarih-ve-zaman"
@@ -6668,8 +6668,8 @@
       "pdf": "7987b08086",
       "mebi": "3e8541fe-2066-44c6-5fba-08dc0b6b6139",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 2,
@@ -6678,8 +6678,8 @@
       "pdf": "26c23bee21",
       "mebi": "c55912c8-14b6-46cc-228f-08dc0b6af052",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 3,

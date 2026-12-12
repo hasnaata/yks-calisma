@@ -3,7 +3,7 @@ baslik: Fonksiyon Grafikleri ile İlgili Uygulamalar
 ders: tyt-matematik
 sure: 25 dk
 kaynak: MEBİ Konu Özeti 4ea6fcd12f
-guncelleme: 2026-11-18
+guncelleme: 2026-12-12
 ---
 # Fonksiyon Grafikleri ile İlgili Uygulamalar
 
@@ -78,7 +78,7 @@ $f(x) > 0$, grafiğin **x ekseninin üstünde** olduğu yerdir. Grafik $x = -1$'
 
 Burada $x$, $f^{-1}$'in **girdisi**, yani $f$'nin bir **görüntüsü**dür. $f^{-1}(x) = t$ dersen $f(t) = x$ olur. İstenen $t < 0$: grafiğin $t \in [-3, 0)$ olan parçasına bak ve bu parçanın **y değerlerini** oku.
 
-![Aynı grafik. x ekseninde −3 ile 0 arası yeşil bantla boyanmış, grafiğin bu kısmı kırmızı: (−3, −2) dolu noktasından (0, 1) içi boş noktasına. y ekseninde −2 ile 1 arası sarı bant. Yanında x ∈ [−2, 1) yazıyor.](gorsel/tyt-matematik/12-03-ters-isaret.svg "f⁻¹ değerleri x ekseninde (yeşil), aranan x'ler y ekseninde (sarı). Kırmızı parça ikisini birbirine bağlar.")
+![Aynı grafik. x ekseninde −3 ile 0 arası yeşil bantla boyanmış, grafiğin bu kısmı kırmızı: (−3, −2) dolu noktasından (0, 1) içi boş noktasına. y ekseninde −2 ile 1 arası sarı bant. Yanında x için −2 dahil, 1 hariç aralığı yazıyor.](gorsel/tyt-matematik/12-03-ters-isaret.svg "f⁻¹ değerleri x ekseninde (yeşil), aranan x'ler y ekseninde (sarı). Kırmızı parça ikisini birbirine bağlar.")
 
 $t = -3$ için $x = -2$, $t$ sıfıra yaklaşırken $x$ değeri $1$'e yaklaşır ama $t = 0$ dahil değil. Sonuç $x \in [-2, 1)$.
 

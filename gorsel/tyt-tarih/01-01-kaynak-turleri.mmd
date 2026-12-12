@@ -1,0 +1,18 @@
+flowchart LR
+  K([Tarihî kaynak])
+  K --> Z[Zamana göre]
+  K --> T[Türüne göre]
+  Z --> B[Birinci el<br/>olayın döneminden]
+  Z --> I[İkinci el<br/>sonradan yazılmış]
+  T --> S[Sözlü<br/>destan, efsane]
+  T --> Y[Yazılı<br/>kitabe, ferman]
+  T --> G[Sesli, görüntülü<br/>fotoğraf, film]
+  T --> E[Gerçek eşya<br/>arkeolojik buluntu]
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  class K kok
+  class Z,T mavi
+  class B,I yesil
+  class S,Y,G,E sari

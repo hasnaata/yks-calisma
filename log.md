@@ -47,3 +47,9 @@ Her derse 3–5 görsel eklendi: toplam 237 (Pele şemaları, Wikimedia Commons'
 ## [2026-12-01] ders yaz | TYT Fizik tamamlandı (52/52): Opus yazım + kör çözüm + editör (624 soruda kör çözüm ile son anahtar birebir uyumlu; şekil ve anlatım düzeltmeleri), 408 görsel, Arapça giriş kutuları okundu (1 terim düzeltmesi), 104 sayfa işleme denetiminden geçti.
 
 ## [2026-12-01] deneme | TYT Fizik: 10 deneme x 7 soru (Opus yazım + kör çözüm: 70 sorunun 69unda uyum; kalan soru dersteki kuralla tutarlı bulundu, 1 ifade netleştirildi).
+
+## [2026-12-12] araç | Üretim hattı `.claude/uretim/` altında toplandı (yazar, denetçi ve uyarlama görevleri; görev bloğu, işleme denetimi ve yayın betikleri). `tools/harita.py`: Türkçe etiketli haritalar (Natural Earth). `tools/gorsel.py`: Wikimedia istekleri sıraya girer, yoğunlukta bekleyip yeniden dener; `sil` komutu. `tools/denetle.py`: ders yapısı, görsel ve atıf denetimi. `tools/kor.py --anahtar`.
+
+## [2026-12-12] düzelt | TYT Matematik 12.3: alt metnindeki köşeli parantez yüzünden işlenmeyen görsel düzeltildi (işleme denetimi 642 dosyada tek sorun buldu). TYT Türkçe 1.1, 1.3, 3.2: üçüncü görsel eklendi.
+
+## [2026-12-12] ders yaz | Kalan derslerin ilk 12'si: TYT Felsefe 1.1–1.3, TYT Din Kültürü 1.1–1.3, TYT Tarih 1.1–1.2, TYT Coğrafya 2.1–2.2, AYT Matematik 1.1–1.2 (Opus yazım + kör çözüm + editör: 124 soruda anahtar uyuşmazlığı yok; 6 soru, 4 Arapça giriş kutusu ve 2 şekil düzeltildi).

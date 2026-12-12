@@ -3,7 +3,7 @@ baslik: Paragrafta Anlam 2
 ders: tyt-turkce
 sure: 20 dk
 kaynak: "MEBİ Konu Özeti 7a0b72f15d"
-guncelleme: 2026-11-30
+guncelleme: 2026-12-12
 ---
 # Paragrafta Anlam 2
 
@@ -100,6 +100,8 @@ Bu dersteki dokuz özellik, iyi bir anlatımın taşıması gereken niteliklerdi
 | Örnek | Geri iade ettim. (bozuk) | Söz, dinleyende olgunlaşır. | Projeyi proje öğretmenime ... (bozuk) |
 
 > **Şunu sor:** "Bir sözcüğü atınca **anlam değişmiyor** mu?" Duruluk bozuktur. "Cümle kısa ama **çok şey** mi söylüyor?" Özlüdür. "Okurken **dilim takılıyor** mu?" Akıcılık bozuktur.
+
+![Karar şeması. Bir sözcük atılabilir mi? Evetse duruluk bozuk. Hayırsa: okurken dilin takılıyor mu? Evetse akıcılık bozuk. Hayırsa: az sözle çok anlam var mı? Evetse duru ve özlü, hayırsa duru ama özlü değil.](gorsel/tyt-turkce/03-02-soz-fazlasi.svg "Atılabilir derken anlamı değiştirmeden atılabilen sözcük kastediliyor. Son iki kutu: duru her cümle özlü değildir.")
 
 ## 3. Dil: sade ve kurallı
 

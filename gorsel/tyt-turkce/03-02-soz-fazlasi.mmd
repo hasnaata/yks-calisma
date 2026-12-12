@@ -1,0 +1,13 @@
+flowchart TD
+  Q1{Bir sözcük<br>atılabilir mi?} -->|Evet| D[Duruluk bozuk]
+  Q1 -->|Hayır| Q2{Okurken dilin<br>takılıyor mu?}
+  Q2 -->|Evet| A[Akıcılık bozuk]
+  Q2 -->|Hayır| Q3{Az sözle<br>çok anlam?}
+  Q3 -->|Evet| O[Duru ve özlü]
+  Q3 -->|Hayır| N[Duru, özlü değil]
+  classDef kirmizi fill:#fbe9e7,stroke:#b3261e
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  class D,A kirmizi
+  class O yesil
+  class N sari

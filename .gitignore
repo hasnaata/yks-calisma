@@ -3,3 +3,4 @@ raw/mebi/pdf/
 raw/mebi/metin/
 raw/osym/*.pdf
 .venv/
+__pycache__/

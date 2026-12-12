@@ -1,0 +1,23 @@
+flowchart TD
+  T[Verimli, bereketli topraklar]
+  C[Deniz ticareti]
+  Z[Ekonomik refah]
+  K[Komşu kültürlerden birikim]
+  S[Serbest zaman]
+  D[Demokrasi ve agora]
+  F([Felsefe doğar<br/>MÖ 6. yüzyıl])
+  T --> Z
+  C --> Z
+  C --> K
+  Z --> S
+  S --> F
+  K --> F
+  D --> F
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  class F kok
+  class T,C mavi
+  class Z,S yesil
+  class K,D sari

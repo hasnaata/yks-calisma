@@ -3,7 +3,7 @@ baslik: Sözcükte Anlam 1
 ders: tyt-turkce
 sure: 20 dk
 kaynak: MEBİ Konu Özeti 2785b79bf5
-guncelleme: 2026-12-01
+guncelleme: 2026-12-12
 ---
 # Sözcükte Anlam 1
 
@@ -47,6 +47,8 @@ Evet. Örneğin <b>göz</b>: "Gözüm yanıyor." (bakma organı) ve "Dolabın al
 - Göç yıllarında çok sıkıntı **çekti**.
 
 Dört cümlede dört farklı anlam: güç uygulamak, görüntü almak, benzemek, katlanmak. Sözcük aynı, anlamı **cümle** belirliyor. Buna **çok anlamlılık** denir.
+
+![Çekmek sözcüğünden dört kol çıkar: İpi çekti, güç uygulamak; Fotoğraf çekti, görüntü almak; Annesine çekmiş, benzemek; Sıkıntı çekti, katlanmak.](gorsel/tyt-turkce/01-01-cekmek.svg "Sözcük hep aynı: çekmek. Her kutuda anlamı değiştiren şey cümlenin geri kalanı.")
 
 Çok anlamlı bir sözcüğün anlamları dört başlıkta toplanır:
 

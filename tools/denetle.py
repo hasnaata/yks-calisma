@@ -5,12 +5,28 @@ K = pathlib.Path(__file__).resolve().parent.parent
 hata, sayac = [], collections.Counter()
 def sorular(metin):
     return re.split(r"^### Soru[^\n]*\n", metin, flags=re.M)[1:]
+BOLUMLER = ('<div class="giris" dir="rtl" lang="ar">', "**Bu dersin sonunda:**", "## Önce hatırla", "## ÖSYM tuzakları",
+            "## Kendini dene", "## Özet kartı", "## Sonraki adım")
+GORSEL = re.compile(r"!\[[^\]]*\]\(([^ )]+)")
+def gorselleri_denetle(ad, metin):
+    for g in GORSEL.findall(metin):
+        if not (K / g).exists(): hata.append(f"{ad}: görsel dosyası yok ({g})")
 for d in json.loads((K / "data/mufredat.json").read_text(encoding="utf8")):
     for k in d["konular"]:
         for a in k["altkonular"]:
             ders, alis = K / (a["yol"] + ".md"), K / (a["yol"] + ".alistirma.md")
             if ders.exists() != alis.exists():
                 hata.append(f"{a['yol']}: ders ve alıştırma birlikte olmalı")
+            if ders.exists():   # ders yapısı: ön madde, Arapça giriş kutusu, bölümler, görsel sayısı
+                m = ders.read_text(encoding="utf8"); on = m.split("---\n")[1] if m.startswith("---\n") else ""
+                for anahtar in ("baslik", "ders", "sure", "kaynak", "guncelleme"):
+                    if not re.search(rf"^{anahtar}:\s*\S", on, flags=re.M): hata.append(f"{ders.name}: ön maddede {anahtar} yok")
+                for bolum in BOLUMLER:
+                    if bolum not in m: hata.append(f"{ders.name}: '{bolum}' yok")
+                enaz_gorsel = 2 if "matematik" in d["id"] else 3
+                if len(GORSEL.findall(m)) < enaz_gorsel: hata.append(f"{ders.name}: {len(GORSEL.findall(m))} görsel var, en az {enaz_gorsel} olmalı")
+            for dosya in (ders, alis):
+                if dosya.exists(): gorselleri_denetle(dosya.name, dosya.read_text(encoding="utf8"))
             for dosya, enaz in ((ders, 3), (alis, 10)):
                 if not dosya.exists(): continue
                 m = dosya.read_text(encoding="utf8")
@@ -43,7 +59,15 @@ for dosya in sorted((K / "denemeler").glob("*/*.md")):
         else: harf[c.group(1)] += 1
         if "**Çözüm:**" not in b: hata.append(f"{ad} soru {i}: **Çözüm:** yok")
     if m.count("$") % 2: hata.append(f"{ad}: eşleşmeyen $ işareti")
+    gorselleri_denetle(ad, m)
     if len(s) >= 20 and harf and max(harf.values()) > 0.3 * len(s) + 1: hata.append(f"{ad}: cevap harfleri dengesiz {dict(harf)}")
+# Görsel atıfları: ATIF.md'deki her satırın dosyası var, indirilen her resmin satırı var (birleştirilmiş resimde birden çok satır olabilir)
+atif = set(re.findall(r"^\| `([^`]+)` \|", (K / "gorsel/ATIF.md").read_text(encoding="utf8"), flags=re.M))
+for g in sorted(atif):
+    if not (K / g).exists(): hata.append(f"ATIF.md: dosya yok ({g}); satırı 'tools/gorsel.py sil {g}' ile kaldır")
+for g in sorted(K.glob("gorsel/*/*")):
+    if g.suffix.lower() in (".jpg", ".jpeg", ".png", ".gif", ".webp") and str(g.relative_to(K)) not in atif:
+        hata.append(f"{g.relative_to(K)}: ATIF.md'de atıf satırı yok (resimler yalnızca 'tools/gorsel.py indir' ile alınır)")
 print("Cevap dağılımı:", dict(sorted(sayac.items())))
 if sayac and max(sayac.values()) > 0.3 * sum(sayac.values()) + 2:
     hata.append("Cevap harfleri dengesiz dağılmış")

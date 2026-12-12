@@ -1,0 +1,11 @@
+flowchart TD
+  A[Zamanla anlam<br>değişmesi] --> B[Kapsam<br>değişti]
+  A --> C[Değer<br>değişti]
+  B -->|büyüdü| B1[Genişleme<br>ödül]
+  B -->|küçüldü| B2[Daralma<br>oğul]
+  C -->|olumlu| C1[İyileşme<br>emek]
+  C -->|olumsuz| C2[Kötüleşme<br>bayağı]
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  class B,B1,B2 mavi
+  class C,C1,C2 yesil

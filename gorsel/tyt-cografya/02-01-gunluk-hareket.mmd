@@ -1,0 +1,18 @@
+flowchart TD
+  D([Günlük hareket<br/>batıdan doğuya])
+  D --> G[Gece ve gündüz<br/>ardalanır]
+  D --> S[Yerel saat<br/>farkları]
+  D --> M[Merkezkaç<br/>kuvveti]
+  G --> T[Günlük<br/>sıcaklık farkı]
+  T --> MT[Meltem<br/>rüzgârları]
+  T --> FA[Fiziksel<br/>ayrışma]
+  S --> S2[Doğuda saat<br/>ileride]
+  M --> R[Rüzgâr ve akıntılar<br/>sapar]
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef kirmizi fill:#fbe9e7,stroke:#b3261e
+  class D kok
+  class G,T,MT,FA sari
+  class S,S2 yesil
+  class M,R kirmizi
