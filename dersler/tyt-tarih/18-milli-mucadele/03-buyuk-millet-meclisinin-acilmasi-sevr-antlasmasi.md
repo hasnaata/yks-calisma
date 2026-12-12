@@ -82,13 +82,13 @@ Meclis ertesi gün şu kararları aldı:
 - Azınlıklar bağımsız devlet kurma hayali kuruyordu.
 - Bazı Kuvay-ı Millîye liderleri **düzenli orduya katılmak istemedi.**
 
-![Anadolu haritası: Pontus isyanı (azınlık), Anzavur isyanı (İstanbul Hükûmeti yanlısı), Düzce-Bolu, Yozgat, Koçgiri ve Konya isyanları (fetva ve dinî propaganda), Çerkez Ethem ve Demirci Mehmet Efe isyanları (düzenli orduya katılmayanlar) renklerle gösterilmiştir.](gorsel/tyt-tarih/18-03-isyanlar.svg "Ayaklanmalar Anadolu'nun hemen her yerine yayıldı. Renk, ayaklanmanın nedenini gösterir. Haritada devlet sınırları gösterilmemiştir.")
+![Anadolu haritası: Pontus isyanı (azınlık), Anzavur isyanı (İstanbul Hükûmeti yanlısı), Düzce-Bolu, Yozgat, Koçgiri ve Konya isyanları (İstanbul Hükûmeti ile İtilaf Devletlerinin kışkırtması), Çerkez Ethem ve Demirci Mehmet Efe isyanları (düzenli orduya katılmayanlar) renklerle gösterilmiştir.](gorsel/tyt-tarih/18-03-isyanlar.svg "Ayaklanmalar Anadolu'nun hemen her yerine yayıldı. Renk, ayaklanmanın nedenini gösterir. Haritada devlet sınırları gösterilmemiştir.")
 
 | Ayaklanmanın türü | Örnek |
 |---|---|
 | İtilaf destekli azınlık ayaklanmaları | Pontus (Rum), Ermeni ayaklanmaları |
 | İstanbul Hükûmeti yanlısı güçlerin ayaklanmaları | Ahmet Anzavur, Hilafet Ordusu |
-| Fetva ve dinî propagandayla çıkanlar | Düzce-Bolu-Hendek-Adapazarı, Yozgat (Çapanoğlu), Koçgiri, Konya (Bozkır) |
+| İstanbul Hükûmeti ile İtilaf Devletlerinin kışkırttığı ayaklanmalar (fetva ve propaganda etkili oldu) | Düzce-Bolu-Hendek-Adapazarı, Yozgat (Çapanoğlu), Koçgiri, Konya (Delibaş Mehmet) |
 | Düzenli orduya katılmak istemeyen Kuvay-ı Millîyeciler | Çerkez Ethem, Demirci Mehmet Efe |
 
 ### BMM'nin aldığı önlemler
@@ -100,6 +100,8 @@ Meclis ertesi gün şu kararları aldı:
 | **Karşı fetva** | Ankara Müftüsü **Rifat Börekçi** ve din adamları, şeyhülislamın fetvasının geçersiz olduğunu açıkladı |
 | **Anadolu Ajansı** ve **Hâkimiyet-i Millîye** gazetesi | Halkı doğru bilgilendirmek, propagandaya karşı koymak |
 | İstanbul ile resmî yazışmanın kesilmesi; İstanbul Hükûmetinin kararlarının geçersiz sayılması | Ülkede tek meşru otoritenin BMM olduğunu göstermek |
+
+Anadolu Ajansı (6 Nisan 1920) ve Hâkimiyet-i Millîye (Ocak 1920) meclis açılmadan önce, Heyet-i Temsiliye döneminde kurulmuştu. Ayaklanmalar sırasında BMM'nin propagandaya karşı en önemli araçları oldular. Bu yüzden ikisini "BMM açıldıktan sonra kurulan" kurumlar arasında sayma; önlem–amaç eşleştirmesinde ise propagandaya karşı araçlar olarak düşün.
 
 Ayaklanmaların sonucu iki yönlüdür: düzenli ordunun kurulmasını ve düşmana karşı mücadeleyi geciktirdi; ama BMM bunları bastırarak **otoritesini** bütün Anadolu'ya kabul ettirdi.
 
@@ -196,7 +198,7 @@ E) Yunan ordusunun ilerleyişinden sonra imzalanması
 - 16 Mart 1920 İstanbul'un işgali, 11 Nisan meclisin kapatılması, **23 Nisan 1920 BMM** (Şerif Bey açtı, başkan Mustafa Kemal).
 - 24 Nisan: padişah vekili yok (bağımsız meclis), meclisin üstünde güç yok (millî irade), yasama ve yürütme mecliste (**güçler birliği**).
 - BMM: Heyet-i Temsiliye'nin görevi bitti; olağanüstü yetkili, kurucu, millî egemenliğe dayalı.
-- Ayaklanmalar: azınlık, İstanbul yanlısı, fetva kaynaklı, düzenli orduya karşı. Önlemler: Hıyanet-i Vataniye, İstiklal Mahkemeleri, karşı fetva, Anadolu Ajansı, Hâkimiyet-i Millîye.
+- Ayaklanmalar: azınlık, İstanbul yanlısı, İstanbul ve İtilaf'ın kışkırttığı (fetva, propaganda), düzenli orduya karşı. Önlemler: Hıyanet-i Vataniye, İstiklal Mahkemeleri, karşı fetva, Anadolu Ajansı, Hâkimiyet-i Millîye.
 - Sevr (10 Ağustos 1920): San Remo'da hazırlandı, Saltanat Şûrası imza kararı verdi; Boğazlar Komisyonu, Ermenistan ve Kürdistan, Yunan ve İtalyan bölgeleri, 50.700 asker, kapitülasyonlar.
 - Sevr meclis onayı olmadığı için **hukuken geçersiz**; BMM reddetti, imzalayanlar vatan haini sayıldı.
 

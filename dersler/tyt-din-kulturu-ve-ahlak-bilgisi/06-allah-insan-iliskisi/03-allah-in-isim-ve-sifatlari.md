@@ -60,7 +60,7 @@ Kâinattaki her şey, karıncadan gök cisimlerine kadar, Allah'ın (cc) isim ve
 | Olay | Kendini gösteren isim |
 |---|---|
 | Bir bebeğin doğması | **Muhyi** (can veren) |
-| Bir annenin şefkati | **Rahman** (merhameti sonsuz olan) |
+| Bir annenin şefkati | **Rahman** (rahmeti sınırsız olan) |
 | Dalından koparılan bir elma | **Rezzak** (rızık veren) |
 | Bir hastanın iyileşmesi | **Şâfî** (şifa veren) |
 

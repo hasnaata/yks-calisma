@@ -87,7 +87,7 @@ DOKAP, Türkiye'nin kuzeydoğusundaki **doğal kaynakları değerlendirerek** ha
 | Beşerî ve kurumsal kapasite | Beşerî kapasite; dezavantajlı gruplar; sosyal ve kültürel hayat |
 
 - **Tarım:** Ana geçim kaynağı tarımdır; **çay ve fındık** üretiminde Türkiye'de **ilk sıradadır**.
-- **Su ürünleri:** Açık deniz avcılığında **hamsi, levrek ve çipura**, kültür balıkçılığında **alabalık** öne çıkar.
+- **Su ürünleri:** Deniz avcılığında **hamsi, levrek ve çipura**, kültür balıkçılığında **alabalık** öne çıkar.
 - **Sanayi:** Özellikle **Samsun, Trabzon ve Ordu**'da gıda, ağaç ve mantar ürünleri ile mobilya sanayisinde çok sayıda işletme vardır.
 - **Enerji:** Türkiye'de üretilen yenilenebilir enerjinin **%16,6**'sını karşılar (bol yağış ve eğimli arazideki akarsular).
 - **Turizm:** Türkiye Turizm Stratejisi 2023 Belgesi'nde **Yeşil Yol Projesi** ile **Samsun'dan Hopa'ya** uzanan, yayla ve doğa turizmini geliştirecek bir **yayla koridoru** önerilmiştir.

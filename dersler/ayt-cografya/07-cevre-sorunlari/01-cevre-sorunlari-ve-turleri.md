@@ -159,11 +159,11 @@ Bu gözleme yol açan çevre sorunu ve bu sorunun nedeni aşağıdakilerin hangi
 A) Ozon seyrelmesi – kloroflorokarbon gazları
 B) Küresel iklim değişikliği – sera gazları
 C) Asit yağışları – kükürt oksitleri
-D) Küresel iklim değişikliği – kloroflorokarbon gazları
+D) Ozon seyrelmesi – karbondioksit
 E) Su kirliliği – sanayi atıkları
 
 **Cevap:** B
-**Çözüm:** Deniz seviyesinin yükselmesi, sera gazlarının yol açtığı ısınmayla buzulların erimesinin sonucudur: küresel iklim değişikliği. A doğru bir eşleştirmedir ama ozon seyrelmesi ultraviyole ışınları artırır, deniz seviyesini değil; D iklim değişikliğini yanlış gaza bağlar.
+**Çözüm:** Deniz seviyesinin yükselmesi, sera gazlarının yol açtığı ısınmayla buzulların erimesinin sonucudur: küresel iklim değişikliği. A doğru bir eşleştirmedir ama ozon seyrelmesi ultraviyole ışınları artırır, deniz seviyesini değil; D ozon seyrelmesini yanlış gaza bağlar ve deniz yükselmesini açıklamaz.
 
 ## Özet kartı
 

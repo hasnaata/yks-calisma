@@ -20,7 +20,7 @@ D) Anadolu Ajansı
 E) Boğazlar Komisyonu
 
 **Cevap:** C
-**Çözüm:** Erzurum'da kurulup Sivas'ta yetkisi bütün ülkeye yayılan Heyet-i Temsiliye, BMM açılınca görevini meclise bıraktı. İstiklal Mahkemeleri ve Anadolu Ajansı BMM döneminde kuruldu; Boğazlar Komisyonu Sevr'in bir maddesidir.
+**Çözüm:** Erzurum'da kurulup Sivas'ta yetkisi bütün ülkeye yayılan Heyet-i Temsiliye, BMM açılınca görevini meclise bıraktı. İstiklal Mahkemeleri BMM döneminde kuruldu; Anadolu Ajansı meclis açılmadan az önce kuruldu ve çalışmasını sürdürdü; Boğazlar Komisyonu Sevr'in bir maddesidir.
 
 ### Soru 2 · Kolay
 Osmanlı Devleti ile yapılacak barış antlaşmasının maddeleri, İtilaf Devletleri'nin 18-26 Nisan 1920'de topladığı hangi toplantıda belirlenmiştir?
@@ -89,9 +89,9 @@ E) Heyet-i Temsiliye'nin yetkilerinin sürdüğünü
 ## ÖSYM tarzı
 
 ### Soru 7 · ÖSYM tarzı
-BMM, ayaklanmaların sürdüğü bir dönemde Anadolu Ajansı'nı kurmuş ve Hâkimiyet-i Millîye gazetesini yayımlamaya başlamıştır.
+BMM, ayaklanmaların sürdüğü dönemde Anadolu Ajansı'nın haberlerinden ve Hâkimiyet-i Millîye gazetesinden yararlanmıştır.
 
-Bu gelişmelerle BMM'nin aşağıdakilerden hangisini amaçladığı söylenebilir?
+BMM'nin bu yayın organlarından yararlanarak aşağıdakilerden hangisini amaçladığı söylenebilir?
 
 A) Ayaklananları yargılamayı
 B) İstanbul Hükûmeti ile uzlaşmayı
@@ -133,7 +133,7 @@ E) Antalya, Muğla, Aydın ve Afyon'un İtalyan nüfuz bölgesi olması
 ### Soru 10 · ÖSYM tarzı
 I. Hıyanet-i Vataniye Kanunu'nun çıkarılması
 II. İstiklal Mahkemelerinin kurulması
-III. Anadolu Ajansı'nın kurulması
+III. Anadolu Ajansı aracılığıyla halkın bilgilendirilmesi
 
 BMM'nin ayaklanmalara karşı aldığı bu önlemlerden hangileri ayaklananların cezalandırılmasına yöneliktir?
 

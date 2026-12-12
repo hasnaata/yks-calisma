@@ -107,7 +107,7 @@ Bu on yıl **bir muhtırayla başlar, bir askerî müdahaleyle biter**. Siyasal,
 
 1960'larda denenen iki tür sınavın en çok sorduğu konudur. İkisi de geleneksel tiyatroya karşı çıkar ama amaçları çok farklıdır.
 
-![Şema: 1960'larda yeni türler iki kola ayrılır. Absürt tiyatro: anlamsızlık, iletişimsizlik; örnek Canlı Maymun Lokantası. Epik tiyatro: yabancılaştırma efektiyle seyirci düşünür ve yargıya varır; örnek Keşanlı Ali Destanı.](gorsel/ayt-turk-dili-ve-edebiyati/27-02-absurt-epik.svg "Sarı kutular sınavın sorduğu iki ilk örnek. Absürt anlamsızlığı gösterir, epik seyirciyi düşündürür.")
+![Şema: 1960'larda yeni türler iki kola ayrılır. Absürt tiyatro: anlamsızlık, iletişimsizlik; örnek Canlı Maymun Lokantası. Epik tiyatro: yabancılaştırma efektiyle seyirci düşünür ve yargıya varır; örnek Keşanlı Ali Destanı.](gorsel/ayt-turk-dili-ve-edebiyati/27-02-absurt-epik.svg "Sarı kutular sınavın sorduğu iki örnek: epiğin ilki ve absürdün en bilineni. Absürt anlamsızlığı gösterir, epik seyirciyi düşündürür.")
 
 ### Absürt (uyumsuz) tiyatro
 

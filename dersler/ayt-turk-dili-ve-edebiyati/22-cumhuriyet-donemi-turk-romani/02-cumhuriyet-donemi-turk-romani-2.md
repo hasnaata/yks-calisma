@@ -108,7 +108,7 @@ Yazar dış dünyayı sırayla anlatmak yerine kişinin zihnine girer: **iç mon
 | Metinlerarasılık | Eserin başka eserlere göndermeler yapması, onlarla konuşması |
 | Kolaj | Farklı metin parçalarını (mektup, gazete haberi, belge) bir araya getirme |
 | Pastiş | Başka bir yazarın ya da türün üslubunu taklit ederek yeni bir metin kurma |
-| Parodi | Bilinen bir eseri ya da üslubu alaycı biçimde taklit etme |
+| Parodi | Daha önce yazılmış bir eseri içerik yönünden örnek alarak yeniden kurma |
 
 Metinlerarasılık, kolaj, pastiş ve parodi modernizmde de kullanılmıştı; postmodernistler bunları sürdürdü. Bu yüzden ayırt edici olan **üst kurmacadır**.
 

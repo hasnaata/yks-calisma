@@ -5,6 +5,7 @@
   deneme_plan.py ozet <yol>         bir dersin özeti: kazanım, özet kartı ve dersteki soruların kökleri (tekrar etmemek için)
   deneme_plan.py kokler <ders-id>   yazılmış denemelerin soru kökleri, konu etiketine göre gruplu (denemeler arası tekrar denetimi)
   deneme_plan.py denetle [ders-id]  yazılmış denemeleri planla karşılaştırır: ön madde (test, soru, sure) ve soru başlıkları birebir aynı olmalı
+  deneme_plan.py kartlar <ders-id>  dersin yazılmış bütün alt konularının özet kartları (dersler arası çelişki denetimi için)
 
 Plan: her soru bir "yuva"dır. Yuva, sırayla dönen konu seçeneklerinden oluşur; N. deneme (N-1). seçeneği alır.
 Böylece soru sayısı ve konu dağılımı gerçek sınavdaki gibi kalır, 10 deneme birlikte bütün konuları kapsar.
@@ -78,6 +79,12 @@ elif sys.argv[1] == "kokler":
             no, _, etiket = b.partition(" · ")
             grup[etiket].append(f"  D{f.stem} {no}: {k[:330]}")
     for etiket, satirlar in grup.items(): print(f"\n## {etiket} ({len(satirlar)} soru)\n" + "\n".join(satirlar))
+elif sys.argv[1] == "kartlar":
+    for k in M[sys.argv[2]]["konular"]:
+        for a in k["altkonular"]:
+            if not (K / (a["yol"] + ".md")).exists(): continue
+            x = re.search(r"^## Özet kartı\n(.*?)(?=^## |\Z)", govde(a["yol"] + ".md"), flags=re.S | re.M)
+            print(f"\n### {k['no']}.{a['no']} {a['ad']}  [{a['yol']}]\n" + (x.group(1).strip() if x else "(özet kartı yok)"))
 elif sys.argv[1] == "denetle":
     sorun = []
     for ders in sys.argv[2:] or list(PLAN):

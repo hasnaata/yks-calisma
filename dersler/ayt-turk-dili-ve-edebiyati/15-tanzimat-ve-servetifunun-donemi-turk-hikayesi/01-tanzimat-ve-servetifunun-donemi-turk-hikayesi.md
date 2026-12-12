@@ -90,7 +90,7 @@ Yazar burada hikâyenin içinden çıkıp okura bir şey öğretmeye girişiyor.
 - Özellikle betimlemelerinde **ağır** bir dil.
 - Hikâyeleri, romanı **Sergüzeşt**'e göre teknik açıdan daha güçlüdür.
 
-### Nabizâde Nazım (1863–1893)
+### Nabizâde Nazım (1862–1893)
 
 - İlk hikâyelerinde **romantizm**, sonrakilerde **realizm ve natüralizm**.
 - Hikâye konularını **İstanbul dışına** çıkardı. Antalya'da bir köylünün hayatını anlatan **Karabibik**, köy hayatını işleyen ilk örnek sayılır.
@@ -119,7 +119,7 @@ Tanzimat'ta betimleme çoğu zaman süs ya da bilgi aktarmaktı. Servetifünun'd
 
 ## Servetifünun'un hikâyecileri
 
-### Halit Ziya Uşaklıgil (1865–1945)
+### Halit Ziya Uşaklıgil (1866–1945)
 
 ![Halit Ziya Uşaklıgil'in koltukta oturan siyah beyaz portre fotoğrafı](gorsel/ayt-turk-dili-ve-edebiyati/15-01-halit-ziya.jpg "Halit Ziya Uşaklıgil. Servetifünun hikâyesinin ve romanının en güçlü adı. Görsel: Bilinmeyen fotoğrafçı, kamu malı.")
 

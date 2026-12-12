@@ -59,7 +59,7 @@ Her varlığın iki yönü vardır:
 
 ![Platon'da gerçek varlık duyusal dünyanın ötesindeki idealardır, bilgisi doğuştan akılla edinilir ve bu görüş idealizmdir. Aristoteles'te gerçek varlık madde ve formdan oluşan nesnelerdir, bilgisi algı ve akılla edinilir ve bu görüş realizmdir.](gorsel/tyt-felsefe/11-05-platon-aristoteles.svg "Hoca ile öğrenci aynı soruya iki farklı cevap verdi. Soldaki sütun idealizm, sağdaki realizm.")
 
-Aristoteles'in **realizmin öncüsü** sayılmasının nedeni budur: gerçek varlığı, duyular dünyasındaki madde ve maddenin içindeki form ile açıklar. Platon ise gerçek varlığı düşünsel idealarla açıkladığı için **idealizmin** öncüsüdür.
+Aristoteles'in **realizmin öncüsü** sayılmasının nedeni budur: gerçek varlığı, duyular dünyasındaki madde ve maddenin içindeki form ile açıklar. Platon ise gerçek varlığı düşünsel idealarla açıkladığı için **idealizmin** öncüsüdür. Varlığı idea (form) ile açıklayan filozoflar sayılırken Aristoteles de Platon'la birlikte anılır (Varlık Felsefesi dersi).
 
 ### Dört neden öğretisi
 

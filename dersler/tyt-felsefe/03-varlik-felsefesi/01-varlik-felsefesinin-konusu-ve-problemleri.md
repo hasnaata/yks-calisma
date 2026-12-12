@@ -104,7 +104,7 @@ Varlık durağan değil, **değişken ve dinamiktir**. Temsilcileri: İlk Çağ'
 
 ### B) Varlık ideadır (idealizm)
 
-Varlığın **idea**dan oluştuğunu savunan görüştür. Önemli temsilcileri: **Platon, Aristoteles, Fârâbî, Hegel**.
+Varlığın **idea**dan oluştuğunu savunan görüştür. Önemli temsilcileri: **Platon, Aristoteles, Fârâbî, Hegel**. Aristoteles'te idea (form) varlığın **içindedir**; bu yüzden felsefe tarihinde **realizmin öncüsü** de sayılır, idealizmin öncüsü ise Platon'dur.
 
 | Düşünür | Görüşü |
 |---|---|

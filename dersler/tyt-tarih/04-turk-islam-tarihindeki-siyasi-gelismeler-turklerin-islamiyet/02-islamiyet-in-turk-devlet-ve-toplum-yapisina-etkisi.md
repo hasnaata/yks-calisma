@@ -66,6 +66,8 @@ Oğuz boylarından İslamiyet'i kabul edenlere.
 | Türkçe eserler ve Türk kültürü | **Hutbenin** ve **sikkenin** (paranın) halife adına olması |
 | | Hukukta **şer'i** (dinî) alanın doğması |
 
+Karahanlılarda İslamiyet'le birlikte unvanların adı değişti: Hakan yerine **Arslan Han**, Yabgu yerine **Buğra Han**, Şad yerine **İlig Han** kullanıldı. Yeni unvanlar da Türkçedir; yani ad değişmiş, Türkçe unvan geleneği sürmüştür.
+
 Sınav mantığı: Sultan unvanı ve halife onayı **değişim**, eski Türk unvanlarının ve ordu-millet anlayışının sürmesi **sürekliliktir**.
 
 ### Hükümdarlık sembolleri
@@ -125,15 +127,15 @@ Kutadgu Bilig'de dört kişi dört kavramı temsil eder:
 | Kişi | Temsil ettiği |
 |---|---|
 | Kün Togdı | Hükümdar, adalet |
-| Ay Toldı | Devlet, talih (kut) |
+| Ay Toldı | Devlet: yasama ve yürütme gücü, talih (kut) |
 | Ögdülmiş | Akıl ve bilgelik |
-| Odgurmış | Kanaat, akıbet (öbür dünya) |
+| Odgurmış | Kanaat ve aydınlık, akıbet (öbür dünya) |
 
 Kutadgu Bilig, Atabetü'l-Hakayık ve Divân-ı Hikmet **Türkçe** yazılmıştır; Divânü Lügati't-Türk ise Türkçe sözcükleri **Arapça** açıklar ama amacı Türkçenin değerini göstermektir. Bu eserler, İslamiyet'i kabul eden Türklerin **dillerini korudukları**nı gösterir; sınavda bu sonuç sık istenir.
 
 ## ÖSYM tuzakları
 
-> **Süreklilik mi, değişim mi?** "Sultan" unvanı, menşur, hutbe ve sikkenin halife adına olması İslamiyet'le gelen **değişimdir**. Arslan Han, Buğra Han gibi unvanlar ve ordu-millet anlayışı **sürekliliktir**. Soru kökündeki kelimeye dikkat et.
+> **Süreklilik mi, değişim mi?** "Sultan" unvanı, menşur, hutbe ve sikkenin halife adına olması İslamiyet'le gelen **değişimdir**. Ordu-millet anlayışı ve Türkçe unvan kullanımı **sürekliliktir**. Soru kökündeki kelimeye dikkat et: "Hakan yerine Arslan Han" bilgisi unvanın **adının değiştiğini**, yeni unvanın Türkçe olması ise geleneğin **sürdüğünü** gösterir.
 
 > **Kutadgu Bilig ile Divânü Lügati't-Türk'ü karıştırma.** Kutadgu Bilig bir **siyasetnamedir**, hükümdara sunulmuştur. Divânü Lügati't-Türk bir **sözlüktür**, Arapça açıklamalarla Araplara Türkçe öğretmek için yazılmıştır ve halifeye sunulmuştur.
 
@@ -158,7 +160,7 @@ E) Tuğra
 **Çözüm:** Halifenin hükümdarlığı onaylayan belgesi menşurdur. Tıraz adı yazılı giysi, çetr şemsiye, nevbet tören müziği, tuğra ise hükümdarın mührüdür.
 
 ### Soru 2
-Karahanlılarda İslamiyet'in kabulünden sonra da hükümdarlar Arslan Han, Buğra Han ve İlig Han gibi Türkçe unvanlar kullanmaya devam etmiştir.
+Karahanlılarda İslamiyet'in kabulünden sonra da hükümdarlar Arslan Han, Buğra Han ve İlig Han gibi Türkçe unvanlar kullanmıştır.
 
 Bu durum aşağıdakilerden hangisinin kanıtıdır?
 
@@ -169,7 +171,7 @@ D) Karahanlılarda şer'i hukukun uygulanmadığının
 E) İslamiyet öncesi Türk devlet geleneğinin sürdüğünün
 
 **Cevap:** E
-**Çözüm:** Eski Türkçe unvanların Müslüman olduktan sonra da kullanılması, Türk devlet geleneğinde sürekliliği gösterir. Sultan unvanını ilk kullanan Gazneli Mahmut'tur; unvanlar halifeye bağlılık ya da hukuk hakkında bilgi vermez.
+**Çözüm:** Müslüman olduktan sonra da Türkçe unvanların kullanılması, Türk devlet geleneğinde sürekliliği gösterir. Sultan unvanını ilk kullanan Gazneli Mahmut'tur; unvanlar halifeye bağlılık ya da hukuk hakkında bilgi vermez.
 
 ### Soru 3
 Kaşgarlı Mahmut tarafından yazılan, Araplara Türkçeyi öğretmek amacı taşıyan ve içinde bir Türk dünyası haritası bulunan eser aşağıdakilerden hangisidir?
@@ -187,7 +189,7 @@ E) el-Kanûn fi't-Tıbb
 
 - Karahanlı (840–1212): Bilge Kül Kadir Han kurdu, Satuk Buğra Han Müslüman oldu, Orta Asya'da ilk Müslüman Türk devleti; ikiye ayrıldı, 1211 Karahitay, 1212 Harzemşah.
 - Gazneli (963–1187): Alp Tigin kurdu; Mahmut: 17 Hindistan seferi, ilk "Sultan"; 1040 Dandanakan'dan sonra zayıfladı, 1187 Gurlular.
-- Süren: Türk unvanları (Arslan, Buğra, İlig Han), ordu-millet, Türkçe. Değişen: Sultan unvanı, menşur, hutbe-sikke halife adına, şer'i hukuk.
+- Süren: Türkçe unvan geleneği (Hakan → Arslan Han, Yabgu → Buğra Han, Şad → İlig Han: ad değişti, Türkçe kaldı), ordu-millet, Türkçe. Değişen: Sultan unvanı, menşur, hutbe-sikke halife adına, şer'i hukuk.
 - Semboller: tıraz (giysi), tevki/tuğra (mühür), nevbet (müzik), çetr (şemsiye).
 - Divanlar: Âli/Vezaret (vezir), İstifa (mali, müstevfi), İşraf (denetim, müşrif), Arz (askerlik, emir-i arz), Risalet/Tuğra (yazışma). Karahanlı ordusu tam Türk, Gazneli karma ve filli.
 - Eserler: Kutadgu Bilig (Yusuf Has Hacip, siyasetname), Divânü Lügati't-Türk (Kaşgarlı Mahmut, sözlük), Atabetü'l-Hakayık (Edip Ahmet, nasihatname), Divân-ı Hikmet (Ahmed Yesevi, tasavvuf).

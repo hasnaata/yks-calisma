@@ -132,7 +132,7 @@ D) Rezzak – Rahman – Muhyi
 E) Musavvir – Rahman – Kayyum
 
 **Cevap:** A
-**Çözüm:** Civcivlerin dünyaya gelmesinde can veren Muhyi, babanın şefkatinde merhameti sonsuz Rahman, balın besin olmasında rızık veren Rezzak ismi kendini gösterir. E'deki Musavvir biçim vermeyle, Kayyum kâinatı idare etmeyle ilgilidir.
+**Çözüm:** Civcivlerin dünyaya gelmesinde can veren Muhyi, babanın şefkatinde rahmeti sınırsız Rahman, balın besin olmasında rızık veren Rezzak ismi kendini gösterir. E'deki Musavvir biçim vermeyle, Kayyum kâinatı idare etmeyle ilgilidir.
 
 ### Soru 10 · ÖSYM tarzı
 İnsan, Allah'ın (cc) koruması ve gözetimi altındadır. Yaşaması için gereken her şey ona sunulmuş, faydalıyı zararlıdan ayırması için akıl verilmiş, doğru yolu bulması için kitaplar ve peygamberler gönderilmiştir.

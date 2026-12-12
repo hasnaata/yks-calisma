@@ -31,8 +31,8 @@ guncelleme: 2026-12-12
 Ali Şir Nevai'nin <b>Mecâlisü'n-Nefâis</b>'i. Bugün tezkireyi bir divan nesri türü olarak göreceksin ve Anadolu'daki ilk tezkireyi de öğreneceksin.
 </details>
 
-<details><summary>Öğretici Metinler 1'den: Seydi Ali Reis'in Mir'âtü'l-Memâlik'i hangi türün ilk örneğidir?</summary>
-Gezi yazısının (seyahatname). Bu derste aynı eseri bir kez daha, bu kez <b>sade nesir</b> örneği olarak göreceksin.
+<details><summary>Öğretici Metinler 2'den: Türk edebiyatında ilk makale hangisidir?</summary>
+Şinasi'nin <b>Tercümân-ı Ahvâl Mukaddimesi</b> (1860). Makale Tanzimat'ta gazeteyle geldi; bu derste ondan önceki divan nesrinin türlerini göreceksin.
 </details>
 
 ## Divan nesrinin genel özellikleri

@@ -1,0 +1,25 @@
+import sys; sys.path.insert(0, "tools")
+from cizim import *
+
+# Deneme 4, Soru 32: A dik, [AH] ⟂ [BC], |AB| = 6, |HC| = 9 (|BH| = 3, |AH| = 3√3).
+B = np.array([0.0, 0.0]); C = np.array([12.0, 0.0]); H = np.array([3.0, 0.0]); A = np.array([3.0, 3 * np.sqrt(3)])
+uz = lambda P, Q: float(np.linalg.norm(P - Q))
+print("AB", uz(A, B), "HC", uz(H, C), "AB.AC", np.dot(B - A, C - A))
+fig, ax = sekil(6, 3.4)
+ax.set_aspect("equal"); ax.axis("off")
+ax.plot(*zip(A, B, C, A), color=YAZI)
+ax.plot(*zip(A, H), color=KIRMIZI, lw=1.8, ls="--")
+s = 0.45
+ax.plot(*zip(H + (s, 0), H + (s, s), H + (0, s)), color=SOLUK, lw=1.3)
+u1 = (B - A) / uz(A, B); u2 = (C - A) / uz(A, C)
+ax.plot(*zip(A + 0.6 * u1, A + 0.6 * (u1 + u2), A + 0.6 * u2), color=SOLUK, lw=1.3)
+for P in (A, B, C): nokta(ax, *P)
+nokta(ax, *H, renk=KIRMIZI)
+ax.text(A[0], A[1] + 0.3, "A", ha="center", va="bottom")
+ax.text(-0.3, 0, "B", ha="right", va="center"); ax.text(12.3, 0, "C", ha="left", va="center")
+ax.text(H[0], -0.35, "H", ha="center", va="top", color=KIRMIZI)
+ax.text(1.1, 2.9, "6", ha="right", va="center")
+ax.text(7.5, -0.35, "9", ha="center", va="top")
+ax.text(3.3, 2.3, "?", ha="left", va="center", color=KIRMIZI, fontsize=15)
+ax.set_xlim(-1.0, 13.0); ax.set_ylim(-1.2, A[1] + 1.0)
+kaydet(fig, __file__)

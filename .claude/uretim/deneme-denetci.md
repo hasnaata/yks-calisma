@@ -61,3 +61,5 @@ Görev: bir dersin 10 denemesi arasında tekrar eden soru kalmasın.
 4. Değiştirdiğin her deneme için son denetimi (yukarıdaki 4. adım) çalıştır.
 
 Rapor: `ÇAPRAZ DENETİM: <ders-id>; <n> çift bulundu; yeniden yazılan sorular: D<NN> Soru <k>, …` ya da `tekrar yok`.
+
+Yeniden yazdığın sorular senden sonra ayrı bir ajanca kör çözülür (son denetim). İş akışı bu soruları raporundaki `D<NN> Soru <k>` listesinden okur: listeyi eksiksiz ve tam bu biçimde yaz.

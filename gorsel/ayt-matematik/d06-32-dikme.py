@@ -1,0 +1,21 @@
+import sys; sys.path.insert(0, "tools")
+from cizim import *
+
+# Deneme 6, Soru 32: AH ⟂ BC, |AH| = 24, sin B = 4/5, cos C = 5/13 -> BH = 18, HC = 10.
+B = np.array([0.0, 0.0]); H = np.array([18.0, 0.0]); C = np.array([28.0, 0.0]); A = np.array([18.0, 24.0])
+print("AB", np.linalg.norm(A - B), "AC", np.linalg.norm(A - C))
+fig, ax = sekil(5.4, 4.4)
+ax.set_aspect("equal"); ax.axis("off")
+ax.plot(*zip(A, B, C, A), color=YAZI)
+ax.plot(*zip(A, H), color=KIRMIZI, lw=1.8, ls="--")
+ax.plot([H[0] - 1.4, H[0] - 1.4, H[0]], [0, 1.4, 1.4], color=KIRMIZI, lw=1.2)
+for P in (A, B, C): nokta(ax, *P)
+nokta(ax, *H, renk=KIRMIZI)
+ax.text(A[0], A[1] + 1.0, "A", ha="center", va="bottom")
+ax.text(B[0] - 0.9, B[1] - 0.6, "B", ha="right", va="center")
+ax.text(C[0] + 0.9, C[1] - 0.6, "C", ha="left", va="center")
+ax.text(H[0], H[1] - 1.3, "H", ha="center", va="top", color=KIRMIZI)
+ax.text(H[0] - 1.0, 12, "24", ha="right", va="center", color=KIRMIZI)
+aci(ax, B, C, A, r=3.2, renk=MAVI); aci(ax, C, A, B, r=2.6, renk=YESIL)
+ax.set_xlim(-3, 31); ax.set_ylim(-3, 27)
+kaydet(fig, __file__)

@@ -1,0 +1,23 @@
+import sys; sys.path.insert(0, "tools")
+from cizim import *
+
+# Deneme 8, Soru 32: B dik, m(ADB) = 60, m(ACB) = 30, |DC| = 8, |AB| = 4√3 (istenen).
+h = 4 * np.sqrt(3)
+B = np.array([0.0, 0.0]); A = np.array([0.0, h]); D = np.array([4.0, 0.0]); C = np.array([12.0, 0.0])
+fig, ax = sekil(6, 3.4)
+ax.set_aspect("equal"); ax.axis("off")
+ax.plot(*zip(A, B, C, A), color=YAZI); ax.plot(*zip(A, D), color=MAVI, lw=1.8)
+s = 0.55; ax.plot([s, s, 0], [0, s, s], color=YAZI, lw=1.1)
+for P in (A, B, C): nokta(ax, *P)
+nokta(ax, *D, renk=MAVI)
+ax.text(A[0] - 0.3, A[1], "A", ha="right", va="center")
+ax.text(B[0] - 0.3, B[1] - 0.1, "B", ha="right", va="center")
+ax.text(C[0] + 0.3, C[1] - 0.1, "C", ha="left", va="center")
+ax.text(D[0], D[1] - 0.4, "D", ha="center", va="top", color=MAVI)
+aci(ax, D, A, B, r=0.8, ad="60°", renk=MAVI)
+aci(ax, C, A, B, r=1.6, ad="", renk=KIRMIZI)
+ax.text(C[0] - 2.6, 0.38, "30°", color=KIRMIZI, ha="center", va="center", fontsize=12)
+ax.text(8, -0.45, "8", ha="center", va="top")
+ax.text(-0.35, h / 2 - 0.6, "?", ha="right", va="center", color=KIRMIZI, fontsize=15)
+ax.set_xlim(-1.2, 13); ax.set_ylim(-1.2, h + 0.6)
+kaydet(fig, __file__)

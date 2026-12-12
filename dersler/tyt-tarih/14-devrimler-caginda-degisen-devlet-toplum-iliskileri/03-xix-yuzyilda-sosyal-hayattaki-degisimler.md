@@ -40,7 +40,7 @@ Teknolojiyi üreten değil, yalnızca kullanan bir devlet oldu. Demir yolu ve te
 ### Demir yolu
 
 - Avrupa'da ilk başarılı demir yolu **1830**'da **İngiltere**'de açıldı ve kısa sürede bütün Avrupa'ya yayıldı.
-- **Anadolu'daki ilk demir yolu İzmir–Aydın** hattıdır. Yapımına 1856'da başlanan hat 1866'da Aydın'a ulaştı.
+- **Anadolu'daki ilk demir yolu İzmir–Aydın** hattıdır. Yapımına 1856'da başlanan hat 1866'da Aydın'a ulaştı (MEB kaynağında açılış yılı 1867 olarak geçer).
 - Yapım maliyetinin yüksekliği, sermaye ve kaynak yetersizliği yüzünden demir yolu yapımı istenen düzeye ulaşamadı. Hatların çoğunu **yabancı şirketler** yaptı.
 - **Abdülmecid**, **Abdülaziz** ve özellikle **II. Abdülhamid** demir yoluna önem verdi.
 

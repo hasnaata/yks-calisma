@@ -108,7 +108,7 @@ Teknoloji, makinelerin icadından sanayi şehirlerinin kurulmasına, oradan diji
 ### Zararları ve sınırları
 
 - Sanayide **otomasyonun ve robot kullanımının** artmasıyla **işsizlik**
-- Enerji tüketimi arttıkça **fosil yakıt kullanımının hızlanması** (geçen dersteki küresel ısınmayla bağlantılı)
+- Enerji tüketimi arttıkça **fosil yakıt kullanımının hızlanması** (Doğa Olaylarının Geleceği dersindeki küresel ısınmayla bağlantılı)
 - Nükleer kazaların yol açtığı **radyoaktif kirlilik**
 - Teknolojik cihazların yaydığı **radyasyon**
 - **Madenlerin tükenmesi:** Teknoloji için önemli olan **platin, bakır, nikel, kalay** gibi madenler hızla tükeniyor. Bazı ülkeler bu madenleri **gök taşlarından** elde etmeyi (uzay madenciliği) araştırıyor; ama bunun **kısa vadede mümkün olmadığı** belirtiliyor.

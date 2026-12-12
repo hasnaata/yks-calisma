@@ -115,7 +115,7 @@ Bu örgütler uluslararası çevre politikalarına **üç aşamada** katılır:
 | **Ramsar Sözleşmesi** (1971) | **Sulak alanların** korunması ve sürdürülebilir kullanımı |
 | **Stockholm Konferansı** (1972) | Küresel çevre sorunlarına dikkat çeken, tehdidin **bütün insanlığa** yönelik olduğunu söyleyen **ilk dünya konferansı** |
 | **CITES** (1973) | **Yabani hayvan ve bitki türlerinin uluslararası ticaretini** düzenleyerek bu türlerin yaşamının tehlikeye girmesini önlemek |
-| **Rio Konferansı** (1992) | Ülkelerin sürdürülebilir yönetim biçimlerini benimsemesinde önemli adım. Burada üç sözleşme imzaya açıldı: **Biyolojik Çeşitlilik (CBD)**, **Çölleşme ile Mücadele (UNCCD)**, **İklim Değişikliği Çerçeve Sözleşmesi (UNFCCC)** |
+| **Rio Konferansı** (1992) | Ülkelerin sürdürülebilir yönetim biçimlerini benimsemesinde önemli adım. Rio'nun üç sözleşmesi: **Biyolojik Çeşitlilik (CBD)** ve **İklim Değişikliği Çerçeve Sözleşmesi (UNFCCC)** burada imzaya açıldı; **Çölleşme ile Mücadele (UNCCD)** burada kararlaştırıldı, 1994'te kabul edildi |
 | **Kyoto Protokolü** (1997) | **Küresel ısınma ve iklim değişikliğiyle** mücadele. 1997'de kabul edildi, **2005'te yürürlüğe** girdi; Paris Anlaşması devreye girince **2020'den sonra** işlevini yitirdi |
 | **Rotterdam Sözleşmesi** (1998) | **Tehlikeli kimyasallar** hakkında bilgi alışverişi, ticarette karar süreci oluşturma, insan sağlığına ve çevreye zararlarını önleme |
 | **Paris Anlaşması** (2015) | İklim değişikliğine karşı dayanıklılığı güçlendirmek; küresel sıcaklık artışını **Sanayi Devrimi öncesine göre 2 °C'nin altında** tutmak |
@@ -152,7 +152,7 @@ Bu tehditlerin bir kısmı **bölgesel**, bir kısmı **küresel** düzeydedir:
 
 > **Kyoto ile Paris'i karıştırma.** Kyoto 1997'de kabul edildi, 2005'te yürürlüğe girdi, 2020'den sonra işlevini yitirdi. "2 °C'nin altında" hedefi **Paris Anlaşması**nındır (2015).
 
-> **Rio'da imzaya açılan sözleşmeler** üçtür: biyolojik çeşitlilik, çölleşme, iklim değişikliği. Sulak alanlar (Ramsar, 1971) ve yaban hayatı ticareti (CITES, 1973) Rio'dan önceki anlaşmalardır.
+> **Rio'nun üç sözleşmesi:** biyolojik çeşitlilik, çölleşme, iklim değişikliği (çölleşme sözleşmesi Rio'da kararlaştırıldı, 1994'te kabul edildi). Sulak alanlar (Ramsar, 1971) ve yaban hayatı ticareti (CITES, 1973) Rio'dan önceki anlaşmalardır.
 
 > **Kirleten öder** zarar oluştuktan sonra masrafı kimin ödeyeceğiyle ilgilidir; **ileriyi görme** ve **önleme** ise zarar doğmadan önceki adımlardır. Soruda "maliyet", "ceza", "masraf" geçiyorsa ilk akla gelen kirleten öder olmalı.
 

@@ -45,6 +45,8 @@ Ailede. Bugün bu değerlerin topluma, sanata ve medeniyete nasıl yansıdığı
 
 Medeniyet ile kültür arasındaki ilişki, **beden ile ruh** arasındaki bağa benzetilir: medeniyet görünen beden, kültür ona hayat veren ruh gibidir.
 
+Dikkat: "İslam Medeniyeti ve Özellikleri" dersinde İslam medeniyeti, Müslümanların maddi ve manevi birikimlerinin tümü olarak tanımlanır. Bu derste ise medeniyet kültürle karşılaştırıldığı için maddi yönü (bedeni) temsil eder. Soruda hangi çerçevenin kullanıldığına bak.
+
 ## İslam ve sanat
 
 İslam, Kur'an-ı Kerim ve Hz. Peygamber'in rehberliğinde kendine özgü bir medeniyet kurdu. Yayıldığı her coğrafyanın kültürünü **etkiledi**, Müslümanlar da o kültürlerden **etkilendi**. Bu karşılıklı etkileşim yeni sanat ve bilim dallarının doğmasını sağladı.
@@ -149,7 +151,7 @@ D) Kültür
 E) Edebiyat
 
 **Cevap:** D
-**Çözüm:** Kültür hem maddi hem manevi yönü yansıtır ve benzetmede ruha karşılık gelir. Medeniyet yalnızca maddi yönü temsil eder ve bedene benzetilir.
+**Çözüm:** Kültür hem maddi hem manevi yönü yansıtır ve benzetmede ruha karşılık gelir. Medeniyet maddi yönü temsil eder ve bedene benzetilir.
 
 ## Özet kartı
 

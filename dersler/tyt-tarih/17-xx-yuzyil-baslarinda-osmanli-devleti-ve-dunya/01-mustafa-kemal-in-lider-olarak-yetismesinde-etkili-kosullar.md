@@ -69,7 +69,7 @@ Mustafa Kemal'in karakteri ve düşünceleri bu **sıkıntılı çevrede ve buhr
 | **Manastır** | Makedonya'nın başlıca **askerî merkezi**. Balkanlardaki siyasi hareketlilik ve **milliyetçilik isyanları** burada da hissediliyordu. | Milliyetçiliğin devleti parçalama tehlikesini yakından görme |
 | **İstanbul** | **Başkent**: sosyal, ekonomik ve siyasi bakımdan büyük önem. Çok kültürlü; Doğu ve Batı yaşam tarzı bir arada. **Basın-yayın** ve **okul çeşitliliği** bakımından zengin. | Ülkedeki bütün gelişmeleri **yakından izleme** fırsatı |
 | **Şam** | **İlk görev yeri** (1905, V. Ordu). Sosyal ve ekonomik bakımdan geri kalmış; Arap kabilelerinin bir kısmı sürekli **isyan** hâlinde. | Yönetimin aksaklıklarını görme; **1906'da Vatan ve Hürriyet** adlı gizli cemiyeti kurma |
-| **Sofya** | Balkan Savaşları'ndan sonra **ateşemiliter** (askerî ataşe) olarak atandığı şehir. | **Avrupa siyasetini, kültürünü ve diplomasisini** yakından tanıma; **Bulgaristan Türklerinin** sorunlarıyla ilgilenme |
+| **Sofya** | Balkan Savaşları'ndan sonra **ataşemiliter** (askerî ataşe) olarak atandığı şehir. | **Avrupa siyasetini, kültürünü ve diplomasisini** yakından tanıma; **Bulgaristan Türklerinin** sorunlarıyla ilgilenme |
 
 Sınavda bu tablonun üçüncü sütunu sorulur: Bir şehrin özelliği verilir, bunun Mustafa Kemal'e ne kazandırdığı istenir.
 
@@ -124,7 +124,7 @@ E) Genç Osmanlılar
 **Çözüm:** Mustafa Kemal ilk görev yeri olan Şam'da 1906'da Vatan ve Hürriyet Cemiyeti'ni kurdu. Diğer seçenekler onun kurduğu cemiyetler değildir.
 
 ### Soru 2
-Mustafa Kemal'in Sofya'da ateşemiliter olarak görev yapması ona öncelikle aşağıdakilerden hangisini kazandırmıştır?
+Mustafa Kemal'in Sofya'da ataşemiliter olarak görev yapması ona öncelikle aşağıdakilerden hangisini kazandırmıştır?
 
 A) İlk askerî görev deneyimini
 B) Arap kabilelerinin isyanlarını tanımayı
@@ -133,7 +133,7 @@ D) Kurmay subay rütbesini
 E) Avrupa siyasetini ve diplomasisini yakından tanımayı
 
 **Cevap:** E
-**Çözüm:** Sofya'daki ateşemiliterlik görevi, ona Avrupa siyasetini, kültürünü ve diplomasisini yakından tanıma fırsatı verdi. İlk görev ve Arap isyanları Şam'a, şiir ilgisi Manastır'a, kurmaylık Harp Akademisi'ne aittir.
+**Çözüm:** Sofya'daki ataşemiliterlik görevi, ona Avrupa siyasetini, kültürünü ve diplomasisini yakından tanıma fırsatı verdi. İlk görev ve Arap isyanları Şam'a, şiir ilgisi Manastır'a, kurmaylık Harp Akademisi'ne aittir.
 
 ### Soru 3
 Mustafa Kemal'in en önemli eseri olan Nutuk hangi yıllar arasındaki gelişmeleri kapsar?

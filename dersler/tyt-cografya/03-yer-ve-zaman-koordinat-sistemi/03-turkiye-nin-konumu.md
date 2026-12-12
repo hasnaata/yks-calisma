@@ -79,7 +79,7 @@ Göreceli konum, Türkiye'yi çevresindeki kıtalara, denizlere ve ülkelere gö
 | **İstanbul ve Çanakkale boğazlarına** sahip | Karadeniz ile Akdeniz arasındaki deniz yolunu denetler |
 | Asya ile Avrupa arasında köprü | **Transit ticaret** yolları ve petrol–doğal gaz **boru hatları** geçer |
 | Zengin petrol yataklarına sahip **Orta Doğu ülkelerine yakın** | Enerji ticaretinde ve ulaşımında önemli konum |
-| **Ortalama yükseltisi fazla** (yaklaşık 1130 m); batıdan doğuya yükselti artar | Doğuya gidildikçe sıcaklık azalır; Doğu Anadolu aynı enlemdeki Ege kıyılarından çok daha soğuktur |
+| **Ortalama yükseltisi fazla** (yaklaşık 1.141 m); batıdan doğuya yükselti artar | Doğuya gidildikçe sıcaklık azalır; Doğu Anadolu aynı enlemdeki Ege kıyılarından çok daha soğuktur |
 | **Jeolojik olarak genç** bir ülke | Deprem riski yüksek; sıcak su kaynakları (kaplıcalar) fazla |
 | Farklı iklim tipleri görülür | Bitki örtüsü ve tarım ürünü çeşidi fazla; deniz, kış, kaplıca gibi farklı turizm etkinlikleri yapılır |
 | Yer altı kaynakları bakımından zengin | Maden çeşidi fazla |

@@ -1,0 +1,26 @@
+import sys; sys.path.insert(0, "tools")
+from cizim import *
+
+# Deneme 4, Soru 31: |AB| = 10, |AC| = 6, |BC| = 12; [AD] açıortay, M, [BC]'nin orta noktası.
+B = np.array([0.0, 0.0]); C = np.array([12.0, 0.0])
+ax_ = (100 - 36 + 144) / 24; A = np.array([ax_, np.sqrt(100 - ax_ ** 2)])
+uz = lambda P, Q: float(np.linalg.norm(P - Q))
+D = np.array([7.5, 0.0]); M = np.array([6.0, 0.0])
+print("AB", uz(A, B), "AC", uz(A, C), "BD", uz(B, D))
+fig, ax = sekil(6, 3.4)
+ax.set_aspect("equal"); ax.axis("off")
+ax.plot(*zip(A, B, C, A), color=YAZI)
+ax.plot(*zip(A, D), color=MAVI, lw=1.8); ax.plot(*zip(A, M), color=YESIL, lw=1.8, ls="--")
+for P in (A, B, C): nokta(ax, *P)
+nokta(ax, *D, renk=MAVI); nokta(ax, *M, renk=YESIL)
+ax.text(A[0], A[1] + 0.3, "A", ha="center", va="bottom")
+ax.text(B[0] - 0.3, 0, "B", ha="right", va="center"); ax.text(C[0] + 0.3, 0, "C", ha="left", va="center")
+ax.text(D[0], -0.35, "D", ha="center", va="top", color=MAVI); ax.text(M[0], -0.35, "M", ha="center", va="top", color=YESIL)
+aci(ax, A, B, D, r=1.3, renk=MAVI); aci(ax, A, D, C, r=1.5, renk=MAVI)
+ax.text(*(A + B) / 2 + (-0.5, 0.3), "10", ha="right", va="center")
+ax.text(*(A + C) / 2 + (0.45, 0.3), "6", ha="left", va="center")
+# |BC| = 12 ölçü çizgisi
+ax.annotate("", xy=(0, -1.15), xytext=(12, -1.15), arrowprops=dict(arrowstyle="<->", color=SOLUK, lw=1.1))
+ax.text(6, -1.3, "12", ha="center", va="top")
+ax.set_xlim(-1.0, 13.0); ax.set_ylim(-2.0, A[1] + 1.0)
+kaydet(fig, __file__)

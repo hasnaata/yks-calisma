@@ -140,7 +140,7 @@ Osmanlı ağır yenildi. Savaş sürerken Edirne'nin bırakılacağı konuşulun
 
 > **Uşi'de adalar kesin olarak verilmedi.** Rodos ve On İki Ada **geçici** olarak İtalya'ya bırakıldı; Trablusgarp ise kesin olarak kaybedildi.
 
-> **II. Balkan Savaşı'nda Osmanlı taraflardan biri değildir.** Balkan devletleri Bulgaristan'la savaştı; Osmanlı bu ortamdan **yararlanarak** toprak geri aldı.
+> **II. Balkan Savaşı'nı Osmanlı başlatmadı.** Savaş, Balkan devletlerinin toprak paylaşımı yüzünden kendi aralarında çıktı; Osmanlı bu ortamdan **yararlanarak** Edirne, Kırklareli ve Dimetoka'yı geri aldı.
 
 ## Kendini dene
 

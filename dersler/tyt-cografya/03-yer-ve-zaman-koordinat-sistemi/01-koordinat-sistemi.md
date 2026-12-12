@@ -91,7 +91,7 @@ Bu liste TYT'nin en çok sorduğu listedir. Hepsinin kökü iki şeydir: ışın
 | Güneş'in ufuk düzleminden yüksekliği | |
 | Paralel dairelerinin çevresi | |
 
-Ayrıca bitki örtüsü kuşaklar oluşturur (Ekvator'da yağmur ormanları, kutba doğru tundra). Ekvator yönünden esen rüzgârlar sıcaklığı artırır, kutuplar yönünden esenler düşürür. Türkiye'de güneyden esen lodos ılık, kuzeyden esen poyraz soğuktur.
+Ayrıca bitki örtüsü kuşaklar oluşturur (Ekvator'da yağmur ormanları, kutba doğru tundra). Ekvator yönünden esen rüzgârlar sıcaklığı artırır, kutuplar yönünden esenler düşürür. Türkiye'de güneybatıdan esen lodos ılık, kuzeydoğudan esen poyraz soğuktur.
 
 > **Dikkat:** Aynı enlemdeki yerler Ekvator'a ve kutuplara eşit uzaklıktadır. Bu yüzden ışınları **aynı açıyla** alır; **gece–gündüz süreleri, çizgisel hızları, yer çekimleri, gurup ve tan süreleri aynıdır**. Yerel saatleri, yükseltileri ve iklimleri ise farklı olabilir.
 

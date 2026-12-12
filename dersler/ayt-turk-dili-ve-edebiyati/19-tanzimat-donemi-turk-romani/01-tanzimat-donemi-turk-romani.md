@@ -57,7 +57,7 @@ Ardından başka Batı romanları da çevrildi:
 - İlk örneklerde **romantizm** etkisi vardır; konular **duygulu ve hüzünlü** anlatılır.
 - Romanlarda **ilahi (hâkim) bakış açısı** kullanılır.
 - **I. Dönem** sanatçıları "**Sanat toplum içindir.**" der; **II. Dönem** sanatçıları "**Sanat sanat içindir.**" düşüncesiyle yazar.
-- I. Dönem'de romantik ve realist romanlar yazılmaya başlanır; dilleri divan edebiyatına göre **oldukça sadedir**. **II. Dönem'de dil ağırlaşır.**
+- I. Dönem'de romantik romanlar yazılır, realizm II. Dönem'de başlar; dilleri divan edebiyatına göre **oldukça sadedir**. **II. Dönem'de dil ağırlaşır.**
 
 ### Neden teknik olarak zayıf?
 
@@ -123,7 +123,7 @@ Yazar romanın sonunda öne çıkıp okura doğrudan **nasihat** ediyor; kahrama
 - Roman ve hikâyelerinde **realizm** etkisi vardır.
 - **Araba Sevdası**: ilk realist roman. **Yanlış Batılılaşma**, mirasyedi bir genç olan **Bihruz Bey** çevresinde işlenir.
 
-### Sami Paşazade Sezai (1860–1936)
+### Sami Paşazade Sezai (1859–1936)
 
 - **Sergüzeşt**'in yazarıdır. Romanda **esaret** teması işlenir: esir bir genç kız olan **Dilber**'in hüzünlü hayatı.
 - Romantizm özellikleri yoğundur ama Dilber'in hayatı **gerçekçi** biçimde anlatılır. Bu yüzden Sergüzeşt **romantizmden realizme geçişte köprüdür**.

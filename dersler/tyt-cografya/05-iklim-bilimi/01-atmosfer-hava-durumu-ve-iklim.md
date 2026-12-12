@@ -119,7 +119,7 @@ Bu iki kavram TYT'de en sık karıştırılan ikilidir.
 
 > Ozon tabakası **stratosferdedir**, kutup ışıkları **termosferdedir**, meteorlar **mezosferde** yanar. Bu üç eşleşme en çok karıştırılan üçlüdür.
 
-> Yükseldikçe sıcaklığın azalması **yalnızca troposfer** için geçerli genel kuraldır. Bütün atmosfer için doğru değildir: termosferde sıcaklık yükseldikçe artar.
+> Yükseldikçe sıcaklığın azalması bütün atmosfer için doğru değildir: stratosferin üst kısmında ve termosferde sıcaklık yükseldikçe artar.
 
 > "Bu kış İstanbul'da kar çok yağdı" bir **hava durumu** gözlemidir, çünkü tek bir kışı anlatır. "İstanbul'da kışlar ılık ve yağışlı geçer" ise **iklimdir**.
 

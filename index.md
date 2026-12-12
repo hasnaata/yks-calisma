@@ -1,7 +1,7 @@
 # İçerik Kataloğu (index.md)
 
 Bu dosyayı `tools/mufredat.py` üretir; elle düzenleme. ✅ = ders ve alıştırma hazır, ⬜ = sırada.
-**Toplam: 686/740 ders hazır.** Son güncelleme: 2026-12-12
+**Toplam: 740/740 ders hazır.** Son güncelleme: 2026-12-12
 
 ## TYT Biyoloji (50/50)
 
@@ -827,11 +827,11 @@ Bu dosyayı `tools/mufredat.py` üretir; elle düzenleme. ✅ = ders ve alışt�
   - ✅ [Dik Dairesel Konide Hacim](dersler/ayt-matematik/29-kati-cisimler/04-dik-dairesel-konide-hacim.md) · [alıştırma](dersler/ayt-matematik/29-kati-cisimler/04-dik-dairesel-konide-hacim.alistirma.md)
   - ✅ [Kürede Uzunluk, Alan ve Hacim](dersler/ayt-matematik/29-kati-cisimler/05-kurede-uzunluk-alan-ve-hacim.md) · [alıştırma](dersler/ayt-matematik/29-kati-cisimler/05-kurede-uzunluk-alan-ve-hacim.alistirma.md)
 
-## AYT Tarih (19/73)
+## AYT Tarih (73/73)
 
 - **1. Tarih ve Zaman**
-  - ⬜ İnsanlığın Hafızası Tarih — `dersler/ayt-tarih/01-tarih-ve-zaman/01-insanligin-hafizasi-tarih.md`
-  - ⬜ Zamanın Taksimi — `dersler/ayt-tarih/01-tarih-ve-zaman/02-zamanin-taksimi.md`
+  - ✅ [İnsanlığın Hafızası Tarih](dersler/ayt-tarih/01-tarih-ve-zaman/01-insanligin-hafizasi-tarih.md) · [alıştırma](dersler/ayt-tarih/01-tarih-ve-zaman/01-insanligin-hafizasi-tarih.alistirma.md)
+  - ✅ [Zamanın Taksimi](dersler/ayt-tarih/01-tarih-ve-zaman/02-zamanin-taksimi.md) · [alıştırma](dersler/ayt-tarih/01-tarih-ve-zaman/02-zamanin-taksimi.alistirma.md)
 - **2. İnsanlığın İlk Dönemleri**
   - ✅ [İnsanlığın İlk İzleri, Yazının İcadı](dersler/ayt-tarih/02-insanligin-ilk-donemleri/01-insanligin-ilk-izleri-yazinin-icadi.md) · [alıştırma](dersler/ayt-tarih/02-insanligin-ilk-donemleri/01-insanligin-ilk-izleri-yazinin-icadi.alistirma.md)
   - ✅ [İlk Çağ’da Başlıca Medeniyet Havzaları](dersler/ayt-tarih/02-insanligin-ilk-donemleri/02-ilk-cag-da-baslica-medeniyet-havzalari.md) · [alıştırma](dersler/ayt-tarih/02-insanligin-ilk-donemleri/02-ilk-cag-da-baslica-medeniyet-havzalari.alistirma.md)
@@ -844,75 +844,75 @@ Bu dosyayı `tools/mufredat.py` üretir; elle düzenleme. ✅ = ders ve alışt�
   - ✅ [Orta Çağ’da Ordu](dersler/ayt-tarih/03-orta-cag-da-dunya/03-orta-cag-da-ordu.md) · [alıştırma](dersler/ayt-tarih/03-orta-cag-da-dunya/03-orta-cag-da-ordu.alistirma.md)
   - ✅ [Kanunlar Gelişiyor](dersler/ayt-tarih/03-orta-cag-da-dunya/04-kanunlar-gelisiyor.md) · [alıştırma](dersler/ayt-tarih/03-orta-cag-da-dunya/04-kanunlar-gelisiyor.alistirma.md)
 - **4. İlk ve Orta Çağlarda Türk Dünyası**
-  - ⬜ Avrasya’da İlk Türk İzleri, Coğrafya ile Oluşan Yaşam Tarzı — `dersler/ayt-tarih/04-ilk-ve-orta-caglarda-turk-dunyasi/01-avrasya-da-ilk-turk-izleri-cografya-ile-olusan-yasam-tarzi.md`
-  - ⬜ Boylardan Devlete-I — `dersler/ayt-tarih/04-ilk-ve-orta-caglarda-turk-dunyasi/02-boylardan-devlete-i.md`
-  - ⬜ Kavimler Göçü — `dersler/ayt-tarih/04-ilk-ve-orta-caglarda-turk-dunyasi/03-kavimler-gocu.md`
-  - ⬜ Boylardan Devlete-II — `dersler/ayt-tarih/04-ilk-ve-orta-caglarda-turk-dunyasi/04-boylardan-devlete-ii.md`
+  - ✅ [Avrasya’da İlk Türk İzleri, Coğrafya ile Oluşan Yaşam Tarzı](dersler/ayt-tarih/04-ilk-ve-orta-caglarda-turk-dunyasi/01-avrasya-da-ilk-turk-izleri-cografya-ile-olusan-yasam-tarzi.md) · [alıştırma](dersler/ayt-tarih/04-ilk-ve-orta-caglarda-turk-dunyasi/01-avrasya-da-ilk-turk-izleri-cografya-ile-olusan-yasam-tarzi.alistirma.md)
+  - ✅ [Boylardan Devlete-I](dersler/ayt-tarih/04-ilk-ve-orta-caglarda-turk-dunyasi/02-boylardan-devlete-i.md) · [alıştırma](dersler/ayt-tarih/04-ilk-ve-orta-caglarda-turk-dunyasi/02-boylardan-devlete-i.alistirma.md)
+  - ✅ [Kavimler Göçü](dersler/ayt-tarih/04-ilk-ve-orta-caglarda-turk-dunyasi/03-kavimler-gocu.md) · [alıştırma](dersler/ayt-tarih/04-ilk-ve-orta-caglarda-turk-dunyasi/03-kavimler-gocu.alistirma.md)
+  - ✅ [Boylardan Devlete-II](dersler/ayt-tarih/04-ilk-ve-orta-caglarda-turk-dunyasi/04-boylardan-devlete-ii.md) · [alıştırma](dersler/ayt-tarih/04-ilk-ve-orta-caglarda-turk-dunyasi/04-boylardan-devlete-ii.alistirma.md)
 - **5. İslam Medeniyetinin Doğuşu**
-  - ⬜ İslamiyet’in Doğduğu Dönemde Dünya, İslamiyet Yayılıyor — `dersler/ayt-tarih/05-islam-medeniyetinin-dogusu/01-islamiyet-in-dogdugu-donemde-dunya-islamiyet-yayiliyor.md`
-  - ⬜ Emeviler — `dersler/ayt-tarih/05-islam-medeniyetinin-dogusu/02-emeviler.md`
-  - ⬜ Abbasi Devleti ve Türkler, Bilim Medeniyeti — `dersler/ayt-tarih/05-islam-medeniyetinin-dogusu/03-abbasi-devleti-ve-turkler-bilim-medeniyeti.md`
+  - ✅ [İslamiyet’in Doğduğu Dönemde Dünya, İslamiyet Yayılıyor](dersler/ayt-tarih/05-islam-medeniyetinin-dogusu/01-islamiyet-in-dogdugu-donemde-dunya-islamiyet-yayiliyor.md) · [alıştırma](dersler/ayt-tarih/05-islam-medeniyetinin-dogusu/01-islamiyet-in-dogdugu-donemde-dunya-islamiyet-yayiliyor.alistirma.md)
+  - ✅ [Emeviler](dersler/ayt-tarih/05-islam-medeniyetinin-dogusu/02-emeviler.md) · [alıştırma](dersler/ayt-tarih/05-islam-medeniyetinin-dogusu/02-emeviler.alistirma.md)
+  - ✅ [Abbasi Devleti ve Türkler, Bilim Medeniyeti](dersler/ayt-tarih/05-islam-medeniyetinin-dogusu/03-abbasi-devleti-ve-turkler-bilim-medeniyeti.md) · [alıştırma](dersler/ayt-tarih/05-islam-medeniyetinin-dogusu/03-abbasi-devleti-ve-turkler-bilim-medeniyeti.alistirma.md)
 - **6. Türklerin İslamiyet'i Kabulü ve İlk Türk İslam Devletleri**
-  - ⬜ Türklerin İslamiyet’i Kabulü — `dersler/ayt-tarih/06-turklerin-islamiyet-i-kabulu-ve-ilk-turk-islam-devletleri/01-turklerin-islamiyet-i-kabulu.md`
-  - ⬜ İslamiyet’in Türk Devlet ve Toplum Yapısına Etkisi — `dersler/ayt-tarih/06-turklerin-islamiyet-i-kabulu-ve-ilk-turk-islam-devletleri/02-islamiyet-in-turk-devlet-ve-toplum-yapisina-etkisi.md`
-  - ⬜ Büyük Selçuklu Devleti — `dersler/ayt-tarih/06-turklerin-islamiyet-i-kabulu-ve-ilk-turk-islam-devletleri/03-buyuk-selcuklu-devleti.md`
+  - ✅ [Türklerin İslamiyet’i Kabulü](dersler/ayt-tarih/06-turklerin-islamiyet-i-kabulu-ve-ilk-turk-islam-devletleri/01-turklerin-islamiyet-i-kabulu.md) · [alıştırma](dersler/ayt-tarih/06-turklerin-islamiyet-i-kabulu-ve-ilk-turk-islam-devletleri/01-turklerin-islamiyet-i-kabulu.alistirma.md)
+  - ✅ [İslamiyet’in Türk Devlet ve Toplum Yapısına Etkisi](dersler/ayt-tarih/06-turklerin-islamiyet-i-kabulu-ve-ilk-turk-islam-devletleri/02-islamiyet-in-turk-devlet-ve-toplum-yapisina-etkisi.md) · [alıştırma](dersler/ayt-tarih/06-turklerin-islamiyet-i-kabulu-ve-ilk-turk-islam-devletleri/02-islamiyet-in-turk-devlet-ve-toplum-yapisina-etkisi.alistirma.md)
+  - ✅ [Büyük Selçuklu Devleti](dersler/ayt-tarih/06-turklerin-islamiyet-i-kabulu-ve-ilk-turk-islam-devletleri/03-buyuk-selcuklu-devleti.md) · [alıştırma](dersler/ayt-tarih/06-turklerin-islamiyet-i-kabulu-ve-ilk-turk-islam-devletleri/03-buyuk-selcuklu-devleti.alistirma.md)
 - **7. Yerleşme ve Devletleşme Sürecinde Selçuklu Türkiyesi**
-  - ⬜ Türklerin Anadolu’ya Yerleşme Süreci — `dersler/ayt-tarih/07-yerlesme-ve-devletlesme-surecinde-selcuklu-turkiyesi/01-turklerin-anadolu-ya-yerlesme-sureci.md`
-  - ⬜ Anadolu’nun İlk Türk Siyasi Teşekkülleri — `dersler/ayt-tarih/07-yerlesme-ve-devletlesme-surecinde-selcuklu-turkiyesi/02-anadolu-nun-ilk-turk-siyasi-tesekkulleri.md`
-  - ⬜ Hilal ve Haç Mücadelesi — `dersler/ayt-tarih/07-yerlesme-ve-devletlesme-surecinde-selcuklu-turkiyesi/03-hilal-ve-hac-mucadelesi.md`
-  - ⬜ Moğol İstilası ve Anadolu — `dersler/ayt-tarih/07-yerlesme-ve-devletlesme-surecinde-selcuklu-turkiyesi/04-mogol-istilasi-ve-anadolu.md`
+  - ✅ [Türklerin Anadolu’ya Yerleşme Süreci](dersler/ayt-tarih/07-yerlesme-ve-devletlesme-surecinde-selcuklu-turkiyesi/01-turklerin-anadolu-ya-yerlesme-sureci.md) · [alıştırma](dersler/ayt-tarih/07-yerlesme-ve-devletlesme-surecinde-selcuklu-turkiyesi/01-turklerin-anadolu-ya-yerlesme-sureci.alistirma.md)
+  - ✅ [Anadolu’nun İlk Türk Siyasi Teşekkülleri](dersler/ayt-tarih/07-yerlesme-ve-devletlesme-surecinde-selcuklu-turkiyesi/02-anadolu-nun-ilk-turk-siyasi-tesekkulleri.md) · [alıştırma](dersler/ayt-tarih/07-yerlesme-ve-devletlesme-surecinde-selcuklu-turkiyesi/02-anadolu-nun-ilk-turk-siyasi-tesekkulleri.alistirma.md)
+  - ✅ [Hilal ve Haç Mücadelesi](dersler/ayt-tarih/07-yerlesme-ve-devletlesme-surecinde-selcuklu-turkiyesi/03-hilal-ve-hac-mucadelesi.md) · [alıştırma](dersler/ayt-tarih/07-yerlesme-ve-devletlesme-surecinde-selcuklu-turkiyesi/03-hilal-ve-hac-mucadelesi.alistirma.md)
+  - ✅ [Moğol İstilası ve Anadolu](dersler/ayt-tarih/07-yerlesme-ve-devletlesme-surecinde-selcuklu-turkiyesi/04-mogol-istilasi-ve-anadolu.md) · [alıştırma](dersler/ayt-tarih/07-yerlesme-ve-devletlesme-surecinde-selcuklu-turkiyesi/04-mogol-istilasi-ve-anadolu.alistirma.md)
 - **8. Beylikten Devlete Osmanlı Siyaseti (1302-1453)**
-  - ⬜ Osmanlı Beyliği'nin Kuruluşu ve İlk Fetihleri — `dersler/ayt-tarih/08-beylikten-devlete-osmanli-siyaseti-1302-1453/01-osmanli-beyligi-nin-kurulusu-ve-ilk-fetihleri.md`
-  - ⬜ Osmanlı Devleti’nin Rumeli’deki İskân ve İstimâlet Politikası — `dersler/ayt-tarih/08-beylikten-devlete-osmanli-siyaseti-1302-1453/02-osmanli-devleti-nin-rumeli-deki-iskan-ve-istimalet-politikas.md`
-  - ⬜ Anadolu’da Türk Siyasi Birliğini Sağlama Çabaları — `dersler/ayt-tarih/08-beylikten-devlete-osmanli-siyaseti-1302-1453/03-anadolu-da-turk-siyasi-birligini-saglama-cabalari.md`
+  - ✅ [Osmanlı Beyliği'nin Kuruluşu ve İlk Fetihleri](dersler/ayt-tarih/08-beylikten-devlete-osmanli-siyaseti-1302-1453/01-osmanli-beyligi-nin-kurulusu-ve-ilk-fetihleri.md) · [alıştırma](dersler/ayt-tarih/08-beylikten-devlete-osmanli-siyaseti-1302-1453/01-osmanli-beyligi-nin-kurulusu-ve-ilk-fetihleri.alistirma.md)
+  - ✅ [Osmanlı Devleti’nin Rumeli’deki İskân ve İstimâlet Politikası](dersler/ayt-tarih/08-beylikten-devlete-osmanli-siyaseti-1302-1453/02-osmanli-devleti-nin-rumeli-deki-iskan-ve-istimalet-politikas.md) · [alıştırma](dersler/ayt-tarih/08-beylikten-devlete-osmanli-siyaseti-1302-1453/02-osmanli-devleti-nin-rumeli-deki-iskan-ve-istimalet-politikas.alistirma.md)
+  - ✅ [Anadolu’da Türk Siyasi Birliğini Sağlama Çabaları](dersler/ayt-tarih/08-beylikten-devlete-osmanli-siyaseti-1302-1453/03-anadolu-da-turk-siyasi-birligini-saglama-cabalari.md) · [alıştırma](dersler/ayt-tarih/08-beylikten-devlete-osmanli-siyaseti-1302-1453/03-anadolu-da-turk-siyasi-birligini-saglama-cabalari.alistirma.md)
 - **9. Devletleşme Sürecinde Savaşçılar ve Askerler**
-  - ⬜ Devletleşme Sürecinde Savaşçılar ve Askerler — `dersler/ayt-tarih/09-devletlesme-surecinde-savascilar-ve-askerler/01-devletlesme-surecinde-savascilar-ve-askerler.md`
+  - ✅ [Devletleşme Sürecinde Savaşçılar ve Askerler](dersler/ayt-tarih/09-devletlesme-surecinde-savascilar-ve-askerler/01-devletlesme-surecinde-savascilar-ve-askerler.md) · [alıştırma](dersler/ayt-tarih/09-devletlesme-surecinde-savascilar-ve-askerler/01-devletlesme-surecinde-savascilar-ve-askerler.alistirma.md)
 - **10. Beylikten Devlete Osmanlı Medeniyeti**
-  - ⬜ Beylikten Devlete Osmanlı Medeniyeti — `dersler/ayt-tarih/10-beylikten-devlete-osmanli-medeniyeti/01-beylikten-devlete-osmanli-medeniyeti.md`
+  - ✅ [Beylikten Devlete Osmanlı Medeniyeti](dersler/ayt-tarih/10-beylikten-devlete-osmanli-medeniyeti/01-beylikten-devlete-osmanli-medeniyeti.md) · [alıştırma](dersler/ayt-tarih/10-beylikten-devlete-osmanli-medeniyeti/01-beylikten-devlete-osmanli-medeniyeti.alistirma.md)
 - **11. Dünya Gücü Osmanlı (1453-1595)**
-  - ⬜ İstanbul’un Fethi ve Fethin Sonuçları — `dersler/ayt-tarih/11-dunya-gucu-osmanli-1453-1595/01-istanbul-un-fethi-ve-fethin-sonuclari.md`
-  - ⬜ Türk İslam Dünyasında Birliği Sağlama Çabaları — `dersler/ayt-tarih/11-dunya-gucu-osmanli-1453-1595/02-turk-islam-dunyasinda-birligi-saglama-cabalari.md`
-  - ⬜ Dünyanın Muhteşem Gücü Osmanlı — `dersler/ayt-tarih/11-dunya-gucu-osmanli-1453-1595/03-dunyanin-muhtesem-gucu-osmanli.md`
-  - ⬜ Stratejik Siyaset ve Dünya Gücü Olan Osmanlı Devleti — `dersler/ayt-tarih/11-dunya-gucu-osmanli-1453-1595/04-stratejik-siyaset-ve-dunya-gucu-olan-osmanli-devleti.md`
+  - ✅ [İstanbul’un Fethi ve Fethin Sonuçları](dersler/ayt-tarih/11-dunya-gucu-osmanli-1453-1595/01-istanbul-un-fethi-ve-fethin-sonuclari.md) · [alıştırma](dersler/ayt-tarih/11-dunya-gucu-osmanli-1453-1595/01-istanbul-un-fethi-ve-fethin-sonuclari.alistirma.md)
+  - ✅ [Türk İslam Dünyasında Birliği Sağlama Çabaları](dersler/ayt-tarih/11-dunya-gucu-osmanli-1453-1595/02-turk-islam-dunyasinda-birligi-saglama-cabalari.md) · [alıştırma](dersler/ayt-tarih/11-dunya-gucu-osmanli-1453-1595/02-turk-islam-dunyasinda-birligi-saglama-cabalari.alistirma.md)
+  - ✅ [Dünyanın Muhteşem Gücü Osmanlı](dersler/ayt-tarih/11-dunya-gucu-osmanli-1453-1595/03-dunyanin-muhtesem-gucu-osmanli.md) · [alıştırma](dersler/ayt-tarih/11-dunya-gucu-osmanli-1453-1595/03-dunyanin-muhtesem-gucu-osmanli.alistirma.md)
+  - ✅ [Stratejik Siyaset ve Dünya Gücü Olan Osmanlı Devleti](dersler/ayt-tarih/11-dunya-gucu-osmanli-1453-1595/04-stratejik-siyaset-ve-dunya-gucu-olan-osmanli-devleti.md) · [alıştırma](dersler/ayt-tarih/11-dunya-gucu-osmanli-1453-1595/04-stratejik-siyaset-ve-dunya-gucu-olan-osmanli-devleti.alistirma.md)
 - **12. Sultan ve Osmanlı Merkez Teşkilatı**
-  - ⬜ Saray ve Şehir Kültürü-Gelenekler Işığında Devlet İdaresi — `dersler/ayt-tarih/12-sultan-ve-osmanli-merkez-teskilati/01-saray-ve-sehir-kulturu-gelenekler-isiginda-devlet-idaresi.md`
+  - ✅ [Saray ve Şehir Kültürü-Gelenekler Işığında Devlet İdaresi](dersler/ayt-tarih/12-sultan-ve-osmanli-merkez-teskilati/01-saray-ve-sehir-kulturu-gelenekler-isiginda-devlet-idaresi.md) · [alıştırma](dersler/ayt-tarih/12-sultan-ve-osmanli-merkez-teskilati/01-saray-ve-sehir-kulturu-gelenekler-isiginda-devlet-idaresi.alistirma.md)
 - **13. Klasik Çağda Osmanlı Toplum Düzeni**
-  - ⬜ Osmanlı Devleti’nde Millet Sistemi-Fethettiği Yerlerdeki Kültürel Değişim — `dersler/ayt-tarih/13-klasik-cagda-osmanli-toplum-duzeni/01-osmanli-devleti-nde-millet-sistemi-fethettigi-yerlerdeki-kul.md`
-  - ⬜ Osmanlı Toprak Sistemi-Lonca Teşkilatı-Vakıflar — `dersler/ayt-tarih/13-klasik-cagda-osmanli-toplum-duzeni/02-osmanli-toprak-sistemi-lonca-teskilati-vakiflar.md`
+  - ✅ [Osmanlı Devleti’nde Millet Sistemi-Fethettiği Yerlerdeki Kültürel Değişim](dersler/ayt-tarih/13-klasik-cagda-osmanli-toplum-duzeni/01-osmanli-devleti-nde-millet-sistemi-fethettigi-yerlerdeki-kul.md) · [alıştırma](dersler/ayt-tarih/13-klasik-cagda-osmanli-toplum-duzeni/01-osmanli-devleti-nde-millet-sistemi-fethettigi-yerlerdeki-kul.alistirma.md)
+  - ✅ [Osmanlı Toprak Sistemi-Lonca Teşkilatı-Vakıflar](dersler/ayt-tarih/13-klasik-cagda-osmanli-toplum-duzeni/02-osmanli-toprak-sistemi-lonca-teskilati-vakiflar.md) · [alıştırma](dersler/ayt-tarih/13-klasik-cagda-osmanli-toplum-duzeni/02-osmanli-toprak-sistemi-lonca-teskilati-vakiflar.alistirma.md)
 - **14. Değişen Dünya Dengeleri Karşısında Osmanlı Siyaseti (1595-1774)**
-  - ⬜ Uzun Savaşlardan Diplomasiye — `dersler/ayt-tarih/14-degisen-dunya-dengeleri-karsisinda-osmanli-siyaseti-1595-177/01-uzun-savaslardan-diplomasiye.md`
-  - ⬜ Okyanusların Önem Kazanması ve Sömürgecilik Faaliyetleri — `dersler/ayt-tarih/14-degisen-dunya-dengeleri-karsisinda-osmanli-siyaseti-1595-177/02-okyanuslarin-onem-kazanmasi-ve-somurgecilik-faaliyetleri.md`
-  - ⬜ Fetihlerden Savunmaya — `dersler/ayt-tarih/14-degisen-dunya-dengeleri-karsisinda-osmanli-siyaseti-1595-177/03-fetihlerden-savunmaya.md`
+  - ✅ [Uzun Savaşlardan Diplomasiye](dersler/ayt-tarih/14-degisen-dunya-dengeleri-karsisinda-osmanli-siyaseti-1595-177/01-uzun-savaslardan-diplomasiye.md) · [alıştırma](dersler/ayt-tarih/14-degisen-dunya-dengeleri-karsisinda-osmanli-siyaseti-1595-177/01-uzun-savaslardan-diplomasiye.alistirma.md)
+  - ✅ [Okyanusların Önem Kazanması ve Sömürgecilik Faaliyetleri](dersler/ayt-tarih/14-degisen-dunya-dengeleri-karsisinda-osmanli-siyaseti-1595-177/02-okyanuslarin-onem-kazanmasi-ve-somurgecilik-faaliyetleri.md) · [alıştırma](dersler/ayt-tarih/14-degisen-dunya-dengeleri-karsisinda-osmanli-siyaseti-1595-177/02-okyanuslarin-onem-kazanmasi-ve-somurgecilik-faaliyetleri.alistirma.md)
+  - ✅ [Fetihlerden Savunmaya](dersler/ayt-tarih/14-degisen-dunya-dengeleri-karsisinda-osmanli-siyaseti-1595-177/03-fetihlerden-savunmaya.md) · [alıştırma](dersler/ayt-tarih/14-degisen-dunya-dengeleri-karsisinda-osmanli-siyaseti-1595-177/03-fetihlerden-savunmaya.alistirma.md)
 - **15. Değişim Çağında Avrupa ve Osmanlı**
-  - ⬜ Avrupa’da Değişim Çağı — `dersler/ayt-tarih/15-degisim-caginda-avrupa-ve-osmanli/01-avrupa-da-degisim-cagi.md`
-  - ⬜ Osmanlı Devleti’nde Değişim — `dersler/ayt-tarih/15-degisim-caginda-avrupa-ve-osmanli/02-osmanli-devleti-nde-degisim.md`
-  - ⬜ Osmanlı Devleti’nde İsyanlar ve Düzeni Koruma Çabaları — `dersler/ayt-tarih/15-degisim-caginda-avrupa-ve-osmanli/03-osmanli-devleti-nde-isyanlar-ve-duzeni-koruma-cabalari.md`
+  - ✅ [Avrupa’da Değişim Çağı](dersler/ayt-tarih/15-degisim-caginda-avrupa-ve-osmanli/01-avrupa-da-degisim-cagi.md) · [alıştırma](dersler/ayt-tarih/15-degisim-caginda-avrupa-ve-osmanli/01-avrupa-da-degisim-cagi.alistirma.md)
+  - ✅ [Osmanlı Devleti’nde Değişim](dersler/ayt-tarih/15-degisim-caginda-avrupa-ve-osmanli/02-osmanli-devleti-nde-degisim.md) · [alıştırma](dersler/ayt-tarih/15-degisim-caginda-avrupa-ve-osmanli/02-osmanli-devleti-nde-degisim.alistirma.md)
+  - ✅ [Osmanlı Devleti’nde İsyanlar ve Düzeni Koruma Çabaları](dersler/ayt-tarih/15-degisim-caginda-avrupa-ve-osmanli/03-osmanli-devleti-nde-isyanlar-ve-duzeni-koruma-cabalari.md) · [alıştırma](dersler/ayt-tarih/15-degisim-caginda-avrupa-ve-osmanli/03-osmanli-devleti-nde-isyanlar-ve-duzeni-koruma-cabalari.alistirma.md)
 - **16. Devrimler Çağında Değişen Devlet -Toplum İlişkileri**
-  - ⬜ İhtilaller Çağı, Sömürgeciliğin Küresel Etkileri — `dersler/ayt-tarih/16-devrimler-caginda-degisen-devlet-toplum-iliskileri/01-ihtilaller-cagi-somurgeciligin-kuresel-etkileri.md`
-  - ⬜ Osmanlı Devleti’nde Modern Orduya Geçiş — `dersler/ayt-tarih/16-devrimler-caginda-degisen-devlet-toplum-iliskileri/02-osmanli-devleti-nde-modern-orduya-gecis.md`
-  - ⬜ XIX. Yüzyılda Sosyal Hayattaki Değişimler — `dersler/ayt-tarih/16-devrimler-caginda-degisen-devlet-toplum-iliskileri/03-xix-yuzyilda-sosyal-hayattaki-degisimler.md`
+  - ✅ [İhtilaller Çağı, Sömürgeciliğin Küresel Etkileri](dersler/ayt-tarih/16-devrimler-caginda-degisen-devlet-toplum-iliskileri/01-ihtilaller-cagi-somurgeciligin-kuresel-etkileri.md) · [alıştırma](dersler/ayt-tarih/16-devrimler-caginda-degisen-devlet-toplum-iliskileri/01-ihtilaller-cagi-somurgeciligin-kuresel-etkileri.alistirma.md)
+  - ✅ [Osmanlı Devleti’nde Modern Orduya Geçiş](dersler/ayt-tarih/16-devrimler-caginda-degisen-devlet-toplum-iliskileri/02-osmanli-devleti-nde-modern-orduya-gecis.md) · [alıştırma](dersler/ayt-tarih/16-devrimler-caginda-degisen-devlet-toplum-iliskileri/02-osmanli-devleti-nde-modern-orduya-gecis.alistirma.md)
+  - ✅ [XIX. Yüzyılda Sosyal Hayattaki Değişimler](dersler/ayt-tarih/16-devrimler-caginda-degisen-devlet-toplum-iliskileri/03-xix-yuzyilda-sosyal-hayattaki-degisimler.md) · [alıştırma](dersler/ayt-tarih/16-devrimler-caginda-degisen-devlet-toplum-iliskileri/03-xix-yuzyilda-sosyal-hayattaki-degisimler.alistirma.md)
 - **17. Uluslararası İlişkilerde Denge Stratejisi (1774-1914)**
-  - ⬜ Osmanlı Devleti’ne Yönelik Tehditler-I — `dersler/ayt-tarih/17-uluslararasi-iliskilerde-denge-stratejisi-1774-1914/01-osmanli-devleti-ne-yonelik-tehditler-i.md`
-  - ⬜ Osmanlı Devleti’nde Demokratikleşme Hareketleri — `dersler/ayt-tarih/17-uluslararasi-iliskilerde-denge-stratejisi-1774-1914/02-osmanli-devleti-nde-demokratiklesme-hareketleri.md`
-  - ⬜ Osmanlı Devleti’nde Darbeler — `dersler/ayt-tarih/17-uluslararasi-iliskilerde-denge-stratejisi-1774-1914/03-osmanli-devleti-nde-darbeler.md`
-  - ⬜ Osmanlı Devleti'ne Yönelik Tehditler-II — `dersler/ayt-tarih/17-uluslararasi-iliskilerde-denge-stratejisi-1774-1914/04-osmanli-devleti-ne-yonelik-tehditler-ii.md`
+  - ✅ [Osmanlı Devleti’ne Yönelik Tehditler-I](dersler/ayt-tarih/17-uluslararasi-iliskilerde-denge-stratejisi-1774-1914/01-osmanli-devleti-ne-yonelik-tehditler-i.md) · [alıştırma](dersler/ayt-tarih/17-uluslararasi-iliskilerde-denge-stratejisi-1774-1914/01-osmanli-devleti-ne-yonelik-tehditler-i.alistirma.md)
+  - ✅ [Osmanlı Devleti’nde Demokratikleşme Hareketleri](dersler/ayt-tarih/17-uluslararasi-iliskilerde-denge-stratejisi-1774-1914/02-osmanli-devleti-nde-demokratiklesme-hareketleri.md) · [alıştırma](dersler/ayt-tarih/17-uluslararasi-iliskilerde-denge-stratejisi-1774-1914/02-osmanli-devleti-nde-demokratiklesme-hareketleri.alistirma.md)
+  - ✅ [Osmanlı Devleti’nde Darbeler](dersler/ayt-tarih/17-uluslararasi-iliskilerde-denge-stratejisi-1774-1914/03-osmanli-devleti-nde-darbeler.md) · [alıştırma](dersler/ayt-tarih/17-uluslararasi-iliskilerde-denge-stratejisi-1774-1914/03-osmanli-devleti-nde-darbeler.alistirma.md)
+  - ✅ [Osmanlı Devleti'ne Yönelik Tehditler-II](dersler/ayt-tarih/17-uluslararasi-iliskilerde-denge-stratejisi-1774-1914/04-osmanli-devleti-ne-yonelik-tehditler-ii.md) · [alıştırma](dersler/ayt-tarih/17-uluslararasi-iliskilerde-denge-stratejisi-1774-1914/04-osmanli-devleti-ne-yonelik-tehditler-ii.alistirma.md)
 - **18. XIX. ve XX. Yüzyılda Değişen Sosyo-Ekonomik Hayat**
-  - ⬜ Osmanlı Devleti’nde Sanayileşme Çabaları — `dersler/ayt-tarih/18-xix-ve-xx-yuzyilda-degisen-sosyo-ekonomik-hayat/01-osmanli-devleti-nde-sanayilesme-cabalari.md`
-  - ⬜ XIX ve XX. Yüzyılda Osmanlı Nüfusu, Metropoller, Salgınlar ve Kamuoyu — `dersler/ayt-tarih/18-xix-ve-xx-yuzyilda-degisen-sosyo-ekonomik-hayat/02-xix-ve-xx-yuzyilda-osmanli-nufusu-metropoller-salginlar-ve-k.md`
+  - ✅ [Osmanlı Devleti’nde Sanayileşme Çabaları](dersler/ayt-tarih/18-xix-ve-xx-yuzyilda-degisen-sosyo-ekonomik-hayat/01-osmanli-devleti-nde-sanayilesme-cabalari.md) · [alıştırma](dersler/ayt-tarih/18-xix-ve-xx-yuzyilda-degisen-sosyo-ekonomik-hayat/01-osmanli-devleti-nde-sanayilesme-cabalari.alistirma.md)
+  - ✅ [XIX ve XX. Yüzyılda Osmanlı Nüfusu, Metropoller, Salgınlar ve Kamuoyu](dersler/ayt-tarih/18-xix-ve-xx-yuzyilda-degisen-sosyo-ekonomik-hayat/02-xix-ve-xx-yuzyilda-osmanli-nufusu-metropoller-salginlar-ve-k.md) · [alıştırma](dersler/ayt-tarih/18-xix-ve-xx-yuzyilda-degisen-sosyo-ekonomik-hayat/02-xix-ve-xx-yuzyilda-osmanli-nufusu-metropoller-salginlar-ve-k.alistirma.md)
 - **19. XX. Yüzyıl Başlarında Osmanlı Devleti ve Dünya**
-  - ⬜ Mustafa Kemal’in Lider Olarak Yetişmesinde Etkili Koşullar — `dersler/ayt-tarih/19-xx-yuzyil-baslarinda-osmanli-devleti-ve-dunya/01-mustafa-kemal-in-lider-olarak-yetismesinde-etkili-kosullar.md`
-  - ⬜ 20. Yüzyıl Başlarında Osmanlı Devleti — `dersler/ayt-tarih/19-xx-yuzyil-baslarinda-osmanli-devleti-ve-dunya/02-20-yuzyil-baslarinda-osmanli-devleti.md`
-  - ⬜ I. Dünya Savaşı Sürecinde Osmanlı Devleti — `dersler/ayt-tarih/19-xx-yuzyil-baslarinda-osmanli-devleti-ve-dunya/03-i-dunya-savasi-surecinde-osmanli-devleti.md`
-  - ⬜ I. Dünya Savaşı’nın Sonuçları — `dersler/ayt-tarih/19-xx-yuzyil-baslarinda-osmanli-devleti-ve-dunya/04-i-dunya-savasi-nin-sonuclari.md`
+  - ✅ [Mustafa Kemal’in Lider Olarak Yetişmesinde Etkili Koşullar](dersler/ayt-tarih/19-xx-yuzyil-baslarinda-osmanli-devleti-ve-dunya/01-mustafa-kemal-in-lider-olarak-yetismesinde-etkili-kosullar.md) · [alıştırma](dersler/ayt-tarih/19-xx-yuzyil-baslarinda-osmanli-devleti-ve-dunya/01-mustafa-kemal-in-lider-olarak-yetismesinde-etkili-kosullar.alistirma.md)
+  - ✅ [20. Yüzyıl Başlarında Osmanlı Devleti](dersler/ayt-tarih/19-xx-yuzyil-baslarinda-osmanli-devleti-ve-dunya/02-20-yuzyil-baslarinda-osmanli-devleti.md) · [alıştırma](dersler/ayt-tarih/19-xx-yuzyil-baslarinda-osmanli-devleti-ve-dunya/02-20-yuzyil-baslarinda-osmanli-devleti.alistirma.md)
+  - ✅ [I. Dünya Savaşı Sürecinde Osmanlı Devleti](dersler/ayt-tarih/19-xx-yuzyil-baslarinda-osmanli-devleti-ve-dunya/03-i-dunya-savasi-surecinde-osmanli-devleti.md) · [alıştırma](dersler/ayt-tarih/19-xx-yuzyil-baslarinda-osmanli-devleti-ve-dunya/03-i-dunya-savasi-surecinde-osmanli-devleti.alistirma.md)
+  - ✅ [I. Dünya Savaşı’nın Sonuçları](dersler/ayt-tarih/19-xx-yuzyil-baslarinda-osmanli-devleti-ve-dunya/04-i-dunya-savasi-nin-sonuclari.md) · [alıştırma](dersler/ayt-tarih/19-xx-yuzyil-baslarinda-osmanli-devleti-ve-dunya/04-i-dunya-savasi-nin-sonuclari.alistirma.md)
 - **20. Millî Mücadele**
-  - ⬜ Millî Mücadele’ye Hazırlık Dönemi-I — `dersler/ayt-tarih/20-milli-mucadele/01-milli-mucadele-ye-hazirlik-donemi-i.md`
-  - ⬜ Millî Mücadele’ye Hazırlık Dönemi-II — `dersler/ayt-tarih/20-milli-mucadele/02-milli-mucadele-ye-hazirlik-donemi-ii.md`
-  - ⬜ Büyük Millet Meclisinin Açılması-Sevr Antlaşması — `dersler/ayt-tarih/20-milli-mucadele/03-buyuk-millet-meclisinin-acilmasi-sevr-antlasmasi.md`
-  - ⬜ Doğu, Güney ve Batı Cepheleri — `dersler/ayt-tarih/20-milli-mucadele/04-dogu-guney-ve-bati-cepheleri.md`
-  - ⬜ Millî Mücadele’nin Sona Ermesi ve Lozan Barış Antlaşması — `dersler/ayt-tarih/20-milli-mucadele/05-milli-mucadele-nin-sona-ermesi-ve-lozan-baris-antlasmasi.md`
+  - ✅ [Millî Mücadele’ye Hazırlık Dönemi-I](dersler/ayt-tarih/20-milli-mucadele/01-milli-mucadele-ye-hazirlik-donemi-i.md) · [alıştırma](dersler/ayt-tarih/20-milli-mucadele/01-milli-mucadele-ye-hazirlik-donemi-i.alistirma.md)
+  - ✅ [Millî Mücadele’ye Hazırlık Dönemi-II](dersler/ayt-tarih/20-milli-mucadele/02-milli-mucadele-ye-hazirlik-donemi-ii.md) · [alıştırma](dersler/ayt-tarih/20-milli-mucadele/02-milli-mucadele-ye-hazirlik-donemi-ii.alistirma.md)
+  - ✅ [Büyük Millet Meclisinin Açılması-Sevr Antlaşması](dersler/ayt-tarih/20-milli-mucadele/03-buyuk-millet-meclisinin-acilmasi-sevr-antlasmasi.md) · [alıştırma](dersler/ayt-tarih/20-milli-mucadele/03-buyuk-millet-meclisinin-acilmasi-sevr-antlasmasi.alistirma.md)
+  - ✅ [Doğu, Güney ve Batı Cepheleri](dersler/ayt-tarih/20-milli-mucadele/04-dogu-guney-ve-bati-cepheleri.md) · [alıştırma](dersler/ayt-tarih/20-milli-mucadele/04-dogu-guney-ve-bati-cepheleri.alistirma.md)
+  - ✅ [Millî Mücadele’nin Sona Ermesi ve Lozan Barış Antlaşması](dersler/ayt-tarih/20-milli-mucadele/05-milli-mucadele-nin-sona-ermesi-ve-lozan-baris-antlasmasi.md) · [alıştırma](dersler/ayt-tarih/20-milli-mucadele/05-milli-mucadele-nin-sona-ermesi-ve-lozan-baris-antlasmasi.alistirma.md)
 - **21. Atatürkçülük ve Türk İnkılabı**
-  - ⬜ Atatürk İlkeleri-Siyasi ve Hukuk Alanındaki Gelişmeler — `dersler/ayt-tarih/21-ataturkculuk-ve-turk-inkilabi/01-ataturk-ilkeleri-siyasi-ve-hukuk-alanindaki-gelismeler.md`
-  - ⬜ Atatürk Dönemi'nde Yapılan İnkılaplar — `dersler/ayt-tarih/21-ataturkculuk-ve-turk-inkilabi/02-ataturk-donemi-nde-yapilan-inkilaplar.md`
+  - ✅ [Atatürk İlkeleri-Siyasi ve Hukuk Alanındaki Gelişmeler](dersler/ayt-tarih/21-ataturkculuk-ve-turk-inkilabi/01-ataturk-ilkeleri-siyasi-ve-hukuk-alanindaki-gelismeler.md) · [alıştırma](dersler/ayt-tarih/21-ataturkculuk-ve-turk-inkilabi/01-ataturk-ilkeleri-siyasi-ve-hukuk-alanindaki-gelismeler.alistirma.md)
+  - ✅ [Atatürk Dönemi'nde Yapılan İnkılaplar](dersler/ayt-tarih/21-ataturkculuk-ve-turk-inkilabi/02-ataturk-donemi-nde-yapilan-inkilaplar.md) · [alıştırma](dersler/ayt-tarih/21-ataturkculuk-ve-turk-inkilabi/02-ataturk-donemi-nde-yapilan-inkilaplar.alistirma.md)
 - **22. İki Savaş Arasındaki Dönemde Türkiye ve Dünya**
   - ✅ [Atatürk Dönemi İç Politikadaki Gelişmeler](dersler/ayt-tarih/22-iki-savas-arasindaki-donemde-turkiye-ve-dunya/01-ataturk-donemi-ic-politikadaki-gelismeler.md) · [alıştırma](dersler/ayt-tarih/22-iki-savas-arasindaki-donemde-turkiye-ve-dunya/01-ataturk-donemi-ic-politikadaki-gelismeler.alistirma.md)
   - ✅ [İki Dünya Savaşı Arasındaki Dönemde Dünya](dersler/ayt-tarih/22-iki-savas-arasindaki-donemde-turkiye-ve-dunya/02-iki-dunya-savasi-arasindaki-donemde-dunya.md) · [alıştırma](dersler/ayt-tarih/22-iki-savas-arasindaki-donemde-turkiye-ve-dunya/02-iki-dunya-savasi-arasindaki-donemde-dunya.alistirma.md)

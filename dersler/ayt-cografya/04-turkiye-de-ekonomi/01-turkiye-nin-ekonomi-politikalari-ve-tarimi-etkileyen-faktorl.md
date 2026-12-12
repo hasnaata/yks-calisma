@@ -80,6 +80,8 @@ Grafikten çıkan üç sonuç:
 2. Bugün **en büyük pay hizmetlerindir** (%67,4).
 3. Sanayinin payı **arttı** (%8 → %25,6), tarımın payı **azaldı** (%48 → %7).
 
+Bu sayılar MEB kaynağındaki grafikten alınmıştır. Sanayi ve hayvancılık derslerinde 2023 için sanayinin payı %20,3, tarımın payı %6,2 olarak geçer; kaynaklar farklı hesaplar. Sınavda sayının kendisi değil yönü sorulur: tarımın payı azalmış, sanayi ve hizmetlerin payı artmıştır.
+
 > **Pay ile miktar farklıdır.** Tarımın **payının** azalması, tarımsal **üretimin** azaldığı anlamına gelmez. Türkiye'de tarımsal üretim artmıştır; sanayi ve hizmetler çok daha hızlı büyüdüğü için tarımın pastadaki dilimi küçülmüştür.
 
 ## Tarımı etkileyen faktörler

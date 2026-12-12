@@ -32,7 +32,7 @@ Yolu `data/mufredat.json` içindeki `yol` alanı belirler: `<yol>.md` ve `<yol>.
 Yanlış bulunan soru ya da bilgi için yalnızca ilgili dosyayı düzelt (cerrahi değişiklik), `guncelleme` tarihini değiştir, `log.md`'ye yaz.
 
 ### Denetle (lint)
-`python3 tools/denetle.py`: biçim, cevap anahtarı dağılımı, eksik dosya. Ayrıca istenirse içerik denetimi: derslerde çelişki, kaynakla uyumsuzluk, eksik çapraz bağlantı.
+`python3 tools/denetle.py`: biçim, cevap anahtarı dağılımı, eksik dosya. Ayrıca istenirse içerik denetimi: derslerde çelişki, kaynakla uyumsuzluk, eksik çapraz bağlantı; alt ajanlarla iş akışı `.claude/uretim/icerik-denetimi.js` (bir dersin bütün özet kartları: `python3 .claude/uretim/deneme_plan.py kartlar <ders-id>`). Denemelerin plana uygunluğu: `python3 .claude/uretim/deneme_plan.py denetle`.
 
 ### Toplu üretim (alt ajanlarla)
 Çok sayıda ders ya da deneme yazılacaksa iş `.claude/uretim/` altındaki hatla yürür: **yazar** (`yazar.md`; ortak kaynaklı AYT Tarih derslerinde `uyarlama.md`; denemede `deneme.md`) → **denetçi** (kör çözüm + editör: `denetci.md`, `deneme-denetci.md`) → **yönetmen** (sen: katalog, denetim, yayın).
