@@ -1,0 +1,16 @@
+flowchart TD
+  S([Hangi uzaklık?])
+  S --> N["Nokta ile doğru"]
+  S --> P["Paralel iki doğru"]
+  N --> F1["Noktayı genel<br/>denkleme yaz"]
+  P --> E["a ve b<br/>katsayılarını eşitle"]
+  F1 --> F3["|ax₁ + by₁ + c|<br/>bölü √(a² + b²)"]
+  E --> F2["|c₁ − c₂|<br/>bölü √(a² + b²)"]
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef kirmizi fill:#fbe9e7,stroke:#b3261e
+  class S kok
+  class N,F1,F3 mavi
+  class P,F2 yesil
+  class E kirmizi

@@ -1,7 +1,7 @@
 # İçerik Kataloğu (index.md)
 
 Bu dosyayı `tools/mufredat.py` üretir; elle düzenleme. ✅ = ders ve alıştırma hazır, ⬜ = sırada.
-**Toplam: 342/740 ders hazır.** Son güncelleme: 2026-12-12
+**Toplam: 525/740 ders hazır.** Son güncelleme: 2026-12-12
 
 ## TYT Biyoloji (50/50)
 
@@ -73,29 +73,29 @@ Bu dosyayı `tools/mufredat.py` üretir; elle düzenleme. ✅ = ders ve alışt�
 - **17. Biyolojik Çeşitliliğin Korunması**
   - ✅ [Biyolojik Çeşitliliğin Yaşam İçin Önemi ve Korunması](dersler/tyt-biyoloji/17-biyolojik-cesitliligin-korunmasi/01-biyolojik-cesitliligin-yasam-icin-onemi-ve-korunmasi.md) · [alıştırma](dersler/tyt-biyoloji/17-biyolojik-cesitliligin-korunmasi/01-biyolojik-cesitliligin-yasam-icin-onemi-ve-korunmasi.alistirma.md)
 
-## TYT Coğrafya (2/38)
+## TYT Coğrafya (32/38)
 
 - **1. Coğrafya Bilimi, İnsan ve Doğa**
-  - ⬜ Doğa ve İnsan Etkileşimi — `dersler/tyt-cografya/01-cografya-bilimi-insan-ve-doga/01-doga-ve-insan-etkilesimi.md`
-  - ⬜ Coğrafyanın Konusu ve Bölümleri — `dersler/tyt-cografya/01-cografya-bilimi-insan-ve-doga/02-cografyanin-konusu-ve-bolumleri.md`
+  - ✅ [Doğa ve İnsan Etkileşimi](dersler/tyt-cografya/01-cografya-bilimi-insan-ve-doga/01-doga-ve-insan-etkilesimi.md) · [alıştırma](dersler/tyt-cografya/01-cografya-bilimi-insan-ve-doga/01-doga-ve-insan-etkilesimi.alistirma.md)
+  - ✅ [Coğrafyanın Konusu ve Bölümleri](dersler/tyt-cografya/01-cografya-bilimi-insan-ve-doga/02-cografyanin-konusu-ve-bolumleri.md) · [alıştırma](dersler/tyt-cografya/01-cografya-bilimi-insan-ve-doga/02-cografyanin-konusu-ve-bolumleri.alistirma.md)
 - **2. Dünya'nın Şekli ve Hareketleri**
   - ✅ [Dünya'nın Şekli ve Günlük Hareketi](dersler/tyt-cografya/02-dunya-nin-sekli-ve-hareketleri/01-dunya-nin-sekli-ve-gunluk-hareketi.md) · [alıştırma](dersler/tyt-cografya/02-dunya-nin-sekli-ve-hareketleri/01-dunya-nin-sekli-ve-gunluk-hareketi.alistirma.md)
   - ✅ [Dünya'nın Yıllık Hareketi ve Eksen Eğikliği](dersler/tyt-cografya/02-dunya-nin-sekli-ve-hareketleri/02-dunya-nin-yillik-hareketi-ve-eksen-egikligi.md) · [alıştırma](dersler/tyt-cografya/02-dunya-nin-sekli-ve-hareketleri/02-dunya-nin-yillik-hareketi-ve-eksen-egikligi.alistirma.md)
 - **3. Yer ve Zaman, Koordinat Sistemi**
-  - ⬜ Koordinat Sistemi — `dersler/tyt-cografya/03-yer-ve-zaman-koordinat-sistemi/01-koordinat-sistemi.md`
-  - ⬜ Yerel Saat ve Ulusal Saat — `dersler/tyt-cografya/03-yer-ve-zaman-koordinat-sistemi/02-yerel-saat-ve-ulusal-saat.md`
-  - ⬜ Türkiye'nin Konumu — `dersler/tyt-cografya/03-yer-ve-zaman-koordinat-sistemi/03-turkiye-nin-konumu.md`
+  - ✅ [Koordinat Sistemi](dersler/tyt-cografya/03-yer-ve-zaman-koordinat-sistemi/01-koordinat-sistemi.md) · [alıştırma](dersler/tyt-cografya/03-yer-ve-zaman-koordinat-sistemi/01-koordinat-sistemi.alistirma.md)
+  - ✅ [Yerel Saat ve Ulusal Saat](dersler/tyt-cografya/03-yer-ve-zaman-koordinat-sistemi/02-yerel-saat-ve-ulusal-saat.md) · [alıştırma](dersler/tyt-cografya/03-yer-ve-zaman-koordinat-sistemi/02-yerel-saat-ve-ulusal-saat.alistirma.md)
+  - ✅ [Türkiye'nin Konumu](dersler/tyt-cografya/03-yer-ve-zaman-koordinat-sistemi/03-turkiye-nin-konumu.md) · [alıştırma](dersler/tyt-cografya/03-yer-ve-zaman-koordinat-sistemi/03-turkiye-nin-konumu.alistirma.md)
 - **4. Harita Bilimi**
-  - ⬜ Harita Unsurları ve Harita Çeşitleri — `dersler/tyt-cografya/04-harita-bilimi/01-harita-unsurlari-ve-harita-cesitleri.md`
-  - ⬜ Haritalarda Hesaplamalar — `dersler/tyt-cografya/04-harita-bilimi/02-haritalarda-hesaplamalar.md`
-  - ⬜ Yeryüzü Şekillerinin Haritalara Aktarılması — `dersler/tyt-cografya/04-harita-bilimi/03-yeryuzu-sekillerinin-haritalara-aktarilmasi.md`
+  - ✅ [Harita Unsurları ve Harita Çeşitleri](dersler/tyt-cografya/04-harita-bilimi/01-harita-unsurlari-ve-harita-cesitleri.md) · [alıştırma](dersler/tyt-cografya/04-harita-bilimi/01-harita-unsurlari-ve-harita-cesitleri.alistirma.md)
+  - ✅ [Haritalarda Hesaplamalar](dersler/tyt-cografya/04-harita-bilimi/02-haritalarda-hesaplamalar.md) · [alıştırma](dersler/tyt-cografya/04-harita-bilimi/02-haritalarda-hesaplamalar.alistirma.md)
+  - ✅ [Yeryüzü Şekillerinin Haritalara Aktarılması](dersler/tyt-cografya/04-harita-bilimi/03-yeryuzu-sekillerinin-haritalara-aktarilmasi.md) · [alıştırma](dersler/tyt-cografya/04-harita-bilimi/03-yeryuzu-sekillerinin-haritalara-aktarilmasi.alistirma.md)
 - **5. İklim Bilimi**
-  - ⬜ Atmosfer, Hava Durumu ve İklim — `dersler/tyt-cografya/05-iklim-bilimi/01-atmosfer-hava-durumu-ve-iklim.md`
-  - ⬜ Sıcaklık — `dersler/tyt-cografya/05-iklim-bilimi/02-sicaklik.md`
-  - ⬜ Basınç ve Rüzgârlar — `dersler/tyt-cografya/05-iklim-bilimi/03-basinc-ve-ruzgarlar.md`
-  - ⬜ Nem ve Yağış — `dersler/tyt-cografya/05-iklim-bilimi/04-nem-ve-yagis.md`
-  - ⬜ İklim Tipleri — `dersler/tyt-cografya/05-iklim-bilimi/05-iklim-tipleri.md`
-  - ⬜ Türkiye İklimi — `dersler/tyt-cografya/05-iklim-bilimi/06-turkiye-iklimi.md`
+  - ✅ [Atmosfer, Hava Durumu ve İklim](dersler/tyt-cografya/05-iklim-bilimi/01-atmosfer-hava-durumu-ve-iklim.md) · [alıştırma](dersler/tyt-cografya/05-iklim-bilimi/01-atmosfer-hava-durumu-ve-iklim.alistirma.md)
+  - ✅ [Sıcaklık](dersler/tyt-cografya/05-iklim-bilimi/02-sicaklik.md) · [alıştırma](dersler/tyt-cografya/05-iklim-bilimi/02-sicaklik.alistirma.md)
+  - ✅ [Basınç ve Rüzgârlar](dersler/tyt-cografya/05-iklim-bilimi/03-basinc-ve-ruzgarlar.md) · [alıştırma](dersler/tyt-cografya/05-iklim-bilimi/03-basinc-ve-ruzgarlar.alistirma.md)
+  - ✅ [Nem ve Yağış](dersler/tyt-cografya/05-iklim-bilimi/04-nem-ve-yagis.md) · [alıştırma](dersler/tyt-cografya/05-iklim-bilimi/04-nem-ve-yagis.alistirma.md)
+  - ✅ [İklim Tipleri](dersler/tyt-cografya/05-iklim-bilimi/05-iklim-tipleri.md) · [alıştırma](dersler/tyt-cografya/05-iklim-bilimi/05-iklim-tipleri.alistirma.md)
+  - ✅ [Türkiye İklimi](dersler/tyt-cografya/05-iklim-bilimi/06-turkiye-iklimi.md) · [alıştırma](dersler/tyt-cografya/05-iklim-bilimi/06-turkiye-iklimi.alistirma.md)
 - **6. Yerleşmeler**
   - ⬜ Yerleşme ve Türkiye'de Yerleşmeler — `dersler/tyt-cografya/06-yerlesmeler/01-yerlesme-ve-turkiye-de-yerlesmeler.md`
 - **7. Bölgeler ve Ülkeler**
@@ -103,31 +103,31 @@ Bu dosyayı `tools/mufredat.py` üretir; elle düzenleme. ✅ = ders ve alışt�
 - **8. İnsan ve Çevre**
   - ⬜ Doğal Çevrenin Kullanımı — `dersler/tyt-cografya/08-insan-ve-cevre/01-dogal-cevrenin-kullanimi.md`
 - **9. Dünya'nın Yapısı ve Oluşum Süreci**
-  - ⬜ Dünya'nın Tektonik Oluşumu ve Jeolojik Zamanlar — `dersler/tyt-cografya/09-dunya-nin-yapisi-ve-olusum-sureci/01-dunya-nin-tektonik-olusumu-ve-jeolojik-zamanlar.md`
-  - ⬜ İç Kuvvetler ve Kayaçlar — `dersler/tyt-cografya/09-dunya-nin-yapisi-ve-olusum-sureci/02-ic-kuvvetler-ve-kayaclar.md`
-  - ⬜ Dış Kuvvetler (Çözülme, Kütle Hareketleri, Rüzgârlar, Buzullar) — `dersler/tyt-cografya/09-dunya-nin-yapisi-ve-olusum-sureci/03-dis-kuvvetler-cozulme-kutle-hareketleri-ruzgarlar-buzullar.md`
-  - ⬜ Dış Kuvvetler (Akarsular) — `dersler/tyt-cografya/09-dunya-nin-yapisi-ve-olusum-sureci/04-dis-kuvvetler-akarsular.md`
-  - ⬜ Dış Kuvvetler (Karstik Şekiller, Dalgalar, Akıntılar) — `dersler/tyt-cografya/09-dunya-nin-yapisi-ve-olusum-sureci/05-dis-kuvvetler-karstik-sekiller-dalgalar-akintilar.md`
-  - ⬜ Türkiye'de Ana Yer Şekilleri, İç ve Dış Kuvvetler — `dersler/tyt-cografya/09-dunya-nin-yapisi-ve-olusum-sureci/06-turkiye-de-ana-yer-sekilleri-ic-ve-dis-kuvvetler.md`
+  - ✅ [Dünya'nın Tektonik Oluşumu ve Jeolojik Zamanlar](dersler/tyt-cografya/09-dunya-nin-yapisi-ve-olusum-sureci/01-dunya-nin-tektonik-olusumu-ve-jeolojik-zamanlar.md) · [alıştırma](dersler/tyt-cografya/09-dunya-nin-yapisi-ve-olusum-sureci/01-dunya-nin-tektonik-olusumu-ve-jeolojik-zamanlar.alistirma.md)
+  - ✅ [İç Kuvvetler ve Kayaçlar](dersler/tyt-cografya/09-dunya-nin-yapisi-ve-olusum-sureci/02-ic-kuvvetler-ve-kayaclar.md) · [alıştırma](dersler/tyt-cografya/09-dunya-nin-yapisi-ve-olusum-sureci/02-ic-kuvvetler-ve-kayaclar.alistirma.md)
+  - ✅ [Dış Kuvvetler (Çözülme, Kütle Hareketleri, Rüzgârlar, Buzullar)](dersler/tyt-cografya/09-dunya-nin-yapisi-ve-olusum-sureci/03-dis-kuvvetler-cozulme-kutle-hareketleri-ruzgarlar-buzullar.md) · [alıştırma](dersler/tyt-cografya/09-dunya-nin-yapisi-ve-olusum-sureci/03-dis-kuvvetler-cozulme-kutle-hareketleri-ruzgarlar-buzullar.alistirma.md)
+  - ✅ [Dış Kuvvetler (Akarsular)](dersler/tyt-cografya/09-dunya-nin-yapisi-ve-olusum-sureci/04-dis-kuvvetler-akarsular.md) · [alıştırma](dersler/tyt-cografya/09-dunya-nin-yapisi-ve-olusum-sureci/04-dis-kuvvetler-akarsular.alistirma.md)
+  - ✅ [Dış Kuvvetler (Karstik Şekiller, Dalgalar, Akıntılar)](dersler/tyt-cografya/09-dunya-nin-yapisi-ve-olusum-sureci/05-dis-kuvvetler-karstik-sekiller-dalgalar-akintilar.md) · [alıştırma](dersler/tyt-cografya/09-dunya-nin-yapisi-ve-olusum-sureci/05-dis-kuvvetler-karstik-sekiller-dalgalar-akintilar.alistirma.md)
+  - ✅ [Türkiye'de Ana Yer Şekilleri, İç ve Dış Kuvvetler](dersler/tyt-cografya/09-dunya-nin-yapisi-ve-olusum-sureci/06-turkiye-de-ana-yer-sekilleri-ic-ve-dis-kuvvetler.md) · [alıştırma](dersler/tyt-cografya/09-dunya-nin-yapisi-ve-olusum-sureci/06-turkiye-de-ana-yer-sekilleri-ic-ve-dis-kuvvetler.alistirma.md)
 - **10. Su Kaynakları, Topraklar, Bitkiler**
-  - ⬜ Dünyada Su Kaynakları — `dersler/tyt-cografya/10-su-kaynaklari-topraklar-bitkiler/01-dunyada-su-kaynaklari.md`
-  - ⬜ Türkiye'de Su Kaynakları — `dersler/tyt-cografya/10-su-kaynaklari-topraklar-bitkiler/02-turkiye-de-su-kaynaklari.md`
-  - ⬜ Dünyada ve Türkiye'de Topraklar — `dersler/tyt-cografya/10-su-kaynaklari-topraklar-bitkiler/03-dunyada-ve-turkiye-de-topraklar.md`
-  - ⬜ Dünyada ve Türkiye'de Bitkiler — `dersler/tyt-cografya/10-su-kaynaklari-topraklar-bitkiler/04-dunyada-ve-turkiye-de-bitkiler.md`
+  - ✅ [Dünyada Su Kaynakları](dersler/tyt-cografya/10-su-kaynaklari-topraklar-bitkiler/01-dunyada-su-kaynaklari.md) · [alıştırma](dersler/tyt-cografya/10-su-kaynaklari-topraklar-bitkiler/01-dunyada-su-kaynaklari.alistirma.md)
+  - ✅ [Türkiye'de Su Kaynakları](dersler/tyt-cografya/10-su-kaynaklari-topraklar-bitkiler/02-turkiye-de-su-kaynaklari.md) · [alıştırma](dersler/tyt-cografya/10-su-kaynaklari-topraklar-bitkiler/02-turkiye-de-su-kaynaklari.alistirma.md)
+  - ✅ [Dünyada ve Türkiye'de Topraklar](dersler/tyt-cografya/10-su-kaynaklari-topraklar-bitkiler/03-dunyada-ve-turkiye-de-topraklar.md) · [alıştırma](dersler/tyt-cografya/10-su-kaynaklari-topraklar-bitkiler/03-dunyada-ve-turkiye-de-topraklar.alistirma.md)
+  - ✅ [Dünyada ve Türkiye'de Bitkiler](dersler/tyt-cografya/10-su-kaynaklari-topraklar-bitkiler/04-dunyada-ve-turkiye-de-bitkiler.md) · [alıştırma](dersler/tyt-cografya/10-su-kaynaklari-topraklar-bitkiler/04-dunyada-ve-turkiye-de-bitkiler.alistirma.md)
 - **11. Nüfus, Göç, Ekonomik Faaliyetler**
-  - ⬜ Nüfusun Özellikleri ve Gelişimi — `dersler/tyt-cografya/11-nufus-goc-ekonomik-faaliyetler/01-nufusun-ozellikleri-ve-gelisimi.md`
-  - ⬜ Nüfusun Dağılışı ve Nüfus Piramitleri — `dersler/tyt-cografya/11-nufus-goc-ekonomik-faaliyetler/02-nufusun-dagilisi-ve-nufus-piramitleri.md`
-  - ⬜ Türkiye Nüfusu — `dersler/tyt-cografya/11-nufus-goc-ekonomik-faaliyetler/03-turkiye-nufusu.md`
-  - ⬜ Göçler — `dersler/tyt-cografya/11-nufus-goc-ekonomik-faaliyetler/04-gocler.md`
-  - ⬜ Ekonomik Faaliyetler — `dersler/tyt-cografya/11-nufus-goc-ekonomik-faaliyetler/05-ekonomik-faaliyetler.md`
+  - ✅ [Nüfusun Özellikleri ve Gelişimi](dersler/tyt-cografya/11-nufus-goc-ekonomik-faaliyetler/01-nufusun-ozellikleri-ve-gelisimi.md) · [alıştırma](dersler/tyt-cografya/11-nufus-goc-ekonomik-faaliyetler/01-nufusun-ozellikleri-ve-gelisimi.alistirma.md)
+  - ✅ [Nüfusun Dağılışı ve Nüfus Piramitleri](dersler/tyt-cografya/11-nufus-goc-ekonomik-faaliyetler/02-nufusun-dagilisi-ve-nufus-piramitleri.md) · [alıştırma](dersler/tyt-cografya/11-nufus-goc-ekonomik-faaliyetler/02-nufusun-dagilisi-ve-nufus-piramitleri.alistirma.md)
+  - ✅ [Türkiye Nüfusu](dersler/tyt-cografya/11-nufus-goc-ekonomik-faaliyetler/03-turkiye-nufusu.md) · [alıştırma](dersler/tyt-cografya/11-nufus-goc-ekonomik-faaliyetler/03-turkiye-nufusu.alistirma.md)
+  - ✅ [Göçler](dersler/tyt-cografya/11-nufus-goc-ekonomik-faaliyetler/04-gocler.md) · [alıştırma](dersler/tyt-cografya/11-nufus-goc-ekonomik-faaliyetler/04-gocler.alistirma.md)
+  - ✅ [Ekonomik Faaliyetler](dersler/tyt-cografya/11-nufus-goc-ekonomik-faaliyetler/05-ekonomik-faaliyetler.md) · [alıştırma](dersler/tyt-cografya/11-nufus-goc-ekonomik-faaliyetler/05-ekonomik-faaliyetler.alistirma.md)
 - **12. Ulaşım**
   - ⬜ Uluslararası Ulaşım Hatları — `dersler/tyt-cografya/12-ulasim/01-uluslararasi-ulasim-hatlari.md`
 - **13. Afetler**
   - ⬜ Afetlerin Genel Özellikleri ve Sınıflandırılması — `dersler/tyt-cografya/13-afetler/01-afetlerin-genel-ozellikleri-ve-siniflandirilmasi.md`
   - ⬜ Deprem, Tsunami ve Volkanik Faaliyetler, Kütle Hareketleri, Erozyon — `dersler/tyt-cografya/13-afetler/02-deprem-tsunami-ve-volkanik-faaliyetler-kutle-hareketleri-ero.md`
-  - ⬜ Şiddetli Rüzgârlar, Sel ve Taşkın, Çığ, Orman Yangınları, Salgın Hastalıklar — `dersler/tyt-cografya/13-afetler/03-siddetli-ruzgarlar-sel-ve-taskin-cig-orman-yanginlari-salgin.md`
+  - ✅ [Şiddetli Rüzgârlar, Sel ve Taşkın, Çığ, Orman Yangınları, Salgın Hastalıklar](dersler/tyt-cografya/13-afetler/03-siddetli-ruzgarlar-sel-ve-taskin-cig-orman-yanginlari-salgin.md) · [alıştırma](dersler/tyt-cografya/13-afetler/03-siddetli-ruzgarlar-sel-ve-taskin-cig-orman-yanginlari-salgin.alistirma.md)
 
-## TYT Din Kültürü ve Ahlak Bilgisi (3/49)
+## TYT Din Kültürü ve Ahlak Bilgisi (12/49)
 
 - **1. Bilgi ve İnanç**
   - ✅ [İslam'da Bilgi Kaynakları](dersler/tyt-din-kulturu-ve-ahlak-bilgisi/01-bilgi-ve-inanc/01-islam-da-bilgi-kaynaklari.md) · [alıştırma](dersler/tyt-din-kulturu-ve-ahlak-bilgisi/01-bilgi-ve-inanc/01-islam-da-bilgi-kaynaklari.alistirma.md)
@@ -144,13 +144,13 @@ Bu dosyayı `tools/mufredat.py` üretir; elle düzenleme. ✅ = ders ve alışt�
   - ⬜ İslam'da İbadetin Amacı ve Önemi — `dersler/tyt-din-kulturu-ve-ahlak-bilgisi/03-islam-ve-ibadet/02-islam-da-ibadetin-amaci-ve-onemi.md`
   - ⬜ İslam'da İbadet Yükümlülüğü — `dersler/tyt-din-kulturu-ve-ahlak-bilgisi/03-islam-ve-ibadet/03-islam-da-ibadet-yukumlulugu.md`
   - ⬜ İslam'da İbadetlerin Temel İlkeleri — `dersler/tyt-din-kulturu-ve-ahlak-bilgisi/03-islam-ve-ibadet/04-islam-da-ibadetlerin-temel-ilkeleri.md`
-  - ⬜ İslam'da İbadet Ahlak İlişkisi — `dersler/tyt-din-kulturu-ve-ahlak-bilgisi/03-islam-ve-ibadet/05-islam-da-ibadet-ahlak-iliskisi.md`
-  - ⬜ Kur'an'dan Mesajlar: Bakara Suresi 177. Ayet — `dersler/tyt-din-kulturu-ve-ahlak-bilgisi/03-islam-ve-ibadet/06-kur-an-dan-mesajlar-bakara-suresi-177-ayet.md`
+  - ✅ [İslam'da İbadet Ahlak İlişkisi](dersler/tyt-din-kulturu-ve-ahlak-bilgisi/03-islam-ve-ibadet/05-islam-da-ibadet-ahlak-iliskisi.md) · [alıştırma](dersler/tyt-din-kulturu-ve-ahlak-bilgisi/03-islam-ve-ibadet/05-islam-da-ibadet-ahlak-iliskisi.alistirma.md)
+  - ✅ [Kur'an'dan Mesajlar: Bakara Suresi 177. Ayet](dersler/tyt-din-kulturu-ve-ahlak-bilgisi/03-islam-ve-ibadet/06-kur-an-dan-mesajlar-bakara-suresi-177-ayet.md) · [alıştırma](dersler/tyt-din-kulturu-ve-ahlak-bilgisi/03-islam-ve-ibadet/06-kur-an-dan-mesajlar-bakara-suresi-177-ayet.alistirma.md)
 - **4. Gençlik ve Değerler**
-  - ⬜ Değerler ve Değerlerin Kaynağı — `dersler/tyt-din-kulturu-ve-ahlak-bilgisi/04-genclik-ve-degerler/01-degerler-ve-degerlerin-kaynagi.md`
-  - ⬜ Gençlerin Kişilik Gelişiminde Değerlerin Yeri ve Önemi — `dersler/tyt-din-kulturu-ve-ahlak-bilgisi/04-genclik-ve-degerler/02-genclerin-kisilik-gelisiminde-degerlerin-yeri-ve-onemi.md`
-  - ⬜ Temel Değerler — `dersler/tyt-din-kulturu-ve-ahlak-bilgisi/04-genclik-ve-degerler/03-temel-degerler.md`
-  - ⬜ Kur'an'dan Mesajlar: İsrâ Suresi 23-29. Ayetler — `dersler/tyt-din-kulturu-ve-ahlak-bilgisi/04-genclik-ve-degerler/04-kur-an-dan-mesajlar-isra-suresi-23-29-ayetler.md`
+  - ✅ [Değerler ve Değerlerin Kaynağı](dersler/tyt-din-kulturu-ve-ahlak-bilgisi/04-genclik-ve-degerler/01-degerler-ve-degerlerin-kaynagi.md) · [alıştırma](dersler/tyt-din-kulturu-ve-ahlak-bilgisi/04-genclik-ve-degerler/01-degerler-ve-degerlerin-kaynagi.alistirma.md)
+  - ✅ [Gençlerin Kişilik Gelişiminde Değerlerin Yeri ve Önemi](dersler/tyt-din-kulturu-ve-ahlak-bilgisi/04-genclik-ve-degerler/02-genclerin-kisilik-gelisiminde-degerlerin-yeri-ve-onemi.md) · [alıştırma](dersler/tyt-din-kulturu-ve-ahlak-bilgisi/04-genclik-ve-degerler/02-genclerin-kisilik-gelisiminde-degerlerin-yeri-ve-onemi.alistirma.md)
+  - ✅ [Temel Değerler](dersler/tyt-din-kulturu-ve-ahlak-bilgisi/04-genclik-ve-degerler/03-temel-degerler.md) · [alıştırma](dersler/tyt-din-kulturu-ve-ahlak-bilgisi/04-genclik-ve-degerler/03-temel-degerler.alistirma.md)
+  - ✅ [Kur'an'dan Mesajlar: İsrâ Suresi 23-29. Ayetler](dersler/tyt-din-kulturu-ve-ahlak-bilgisi/04-genclik-ve-degerler/04-kur-an-dan-mesajlar-isra-suresi-23-29-ayetler.md) · [alıştırma](dersler/tyt-din-kulturu-ve-ahlak-bilgisi/04-genclik-ve-degerler/04-kur-an-dan-mesajlar-isra-suresi-23-29-ayetler.alistirma.md)
 - **5. Gönül Coğrafyamız**
   - ⬜ İslam Medeniyeti ve Özellikleri — `dersler/tyt-din-kulturu-ve-ahlak-bilgisi/05-gonul-cografyamiz/01-islam-medeniyeti-ve-ozellikleri.md`
   - ⬜ İslam Medeniyetinin Farklı Coğrafyalardaki İzleri — `dersler/tyt-din-kulturu-ve-ahlak-bilgisi/05-gonul-cografyamiz/02-islam-medeniyetinin-farkli-cografyalardaki-izleri.md`
@@ -159,9 +159,9 @@ Bu dosyayı `tools/mufredat.py` üretir; elle düzenleme. ✅ = ders ve alışt�
   - ⬜ Allah İnancı ve İnsan — `dersler/tyt-din-kulturu-ve-ahlak-bilgisi/06-allah-insan-iliskisi/01-allah-inanci-ve-insan.md`
   - ⬜ Allah'ın Varlığı ve Birliği — `dersler/tyt-din-kulturu-ve-ahlak-bilgisi/06-allah-insan-iliskisi/02-allah-in-varligi-ve-birligi.md`
   - ⬜ Allah'ın İsim ve Sıfatları — `dersler/tyt-din-kulturu-ve-ahlak-bilgisi/06-allah-insan-iliskisi/03-allah-in-isim-ve-sifatlari.md`
-  - ⬜ Kur'an-ı Kerim'de İnsan ve Özellikleri — `dersler/tyt-din-kulturu-ve-ahlak-bilgisi/06-allah-insan-iliskisi/04-kur-an-i-kerim-de-insan-ve-ozellikleri.md`
-  - ⬜ İnsanın Allah İle İrtibatı — `dersler/tyt-din-kulturu-ve-ahlak-bilgisi/06-allah-insan-iliskisi/05-insanin-allah-ile-irtibati.md`
-  - ⬜ Kur'an'dan Mesajlar: Rûm Suresi 18-27. Ayetler — `dersler/tyt-din-kulturu-ve-ahlak-bilgisi/06-allah-insan-iliskisi/06-kur-an-dan-mesajlar-rum-suresi-18-27-ayetler.md`
+  - ✅ [Kur'an-ı Kerim'de İnsan ve Özellikleri](dersler/tyt-din-kulturu-ve-ahlak-bilgisi/06-allah-insan-iliskisi/04-kur-an-i-kerim-de-insan-ve-ozellikleri.md) · [alıştırma](dersler/tyt-din-kulturu-ve-ahlak-bilgisi/06-allah-insan-iliskisi/04-kur-an-i-kerim-de-insan-ve-ozellikleri.alistirma.md)
+  - ✅ [İnsanın Allah İle İrtibatı](dersler/tyt-din-kulturu-ve-ahlak-bilgisi/06-allah-insan-iliskisi/05-insanin-allah-ile-irtibati.md) · [alıştırma](dersler/tyt-din-kulturu-ve-ahlak-bilgisi/06-allah-insan-iliskisi/05-insanin-allah-ile-irtibati.alistirma.md)
+  - ✅ [Kur'an'dan Mesajlar: Rûm Suresi 18-27. Ayetler](dersler/tyt-din-kulturu-ve-ahlak-bilgisi/06-allah-insan-iliskisi/06-kur-an-dan-mesajlar-rum-suresi-18-27-ayetler.md) · [alıştırma](dersler/tyt-din-kulturu-ve-ahlak-bilgisi/06-allah-insan-iliskisi/06-kur-an-dan-mesajlar-rum-suresi-18-27-ayetler.alistirma.md)
 - **7. Hz. Muhammed ve Gençlik**
   - ⬜ Kur'an-ı Kerim'de Gençler — `dersler/tyt-din-kulturu-ve-ahlak-bilgisi/07-hz-muhammed-ve-genclik/01-kur-an-i-kerim-de-gencler.md`
   - ⬜ Bir Genç Olarak Hz. Muhammed — `dersler/tyt-din-kulturu-ve-ahlak-bilgisi/07-hz-muhammed-ve-genclik/02-bir-genc-olarak-hz-muhammed.md`
@@ -189,46 +189,46 @@ Bu dosyayı `tools/mufredat.py` üretir; elle düzenleme. ✅ = ders ve alışt�
   - ⬜ İslam Düşüncesinde Fıkhi Yorumlar — `dersler/tyt-din-kulturu-ve-ahlak-bilgisi/10-islam-dusuncesinde-itikadi-siyasi-ve-fikhi-yorumlar/04-islam-dusuncesinde-fikhi-yorumlar.md`
   - ⬜ Kur'an'dan Mesajlar: Nisâ Suresi 59. Ayet — `dersler/tyt-din-kulturu-ve-ahlak-bilgisi/10-islam-dusuncesinde-itikadi-siyasi-ve-fikhi-yorumlar/05-kur-an-dan-mesajlar-nisa-suresi-59-ayet.md`
 
-## TYT Felsefe (3/50)
+## TYT Felsefe (18/50)
 
 - **1. Felsefeyi Tanıma**
   - ✅ [Felsefenin Anlamı](dersler/tyt-felsefe/01-felsefeyi-tanima/01-felsefenin-anlami.md) · [alıştırma](dersler/tyt-felsefe/01-felsefeyi-tanima/01-felsefenin-anlami.alistirma.md)
   - ✅ [Felsefi Düşüncenin Ortaya Çıkışı ve Özellikleri - Felsefe Sorusu Nedir?](dersler/tyt-felsefe/01-felsefeyi-tanima/02-felsefi-dusuncenin-ortaya-cikisi-ve-ozellikleri-felsefe-soru.md) · [alıştırma](dersler/tyt-felsefe/01-felsefeyi-tanima/02-felsefi-dusuncenin-ortaya-cikisi-ve-ozellikleri-felsefe-soru.alistirma.md)
   - ✅ [Felsefenin İnsan ve Toplum Hayatı Üzerindeki Rolü](dersler/tyt-felsefe/01-felsefeyi-tanima/03-felsefenin-insan-ve-toplum-hayati-uzerindeki-rolu.md) · [alıştırma](dersler/tyt-felsefe/01-felsefeyi-tanima/03-felsefenin-insan-ve-toplum-hayati-uzerindeki-rolu.alistirma.md)
 - **2. Felsefe ile Düşünme**
-  - ⬜ Düşünme ve Akıl Yürütmeye İlişkin Kavramlar — `dersler/tyt-felsefe/02-felsefe-ile-dusunme/01-dusunme-ve-akil-yurutmeye-iliskin-kavramlar.md`
-  - ⬜ Düşünme ve Dil İlişkisi - Felsefi Bir Görüşü veya Argümanı Sorgulama — `dersler/tyt-felsefe/02-felsefe-ile-dusunme/02-dusunme-ve-dil-iliskisi-felsefi-bir-gorusu-veya-argumani-sor.md`
+  - ✅ [Düşünme ve Akıl Yürütmeye İlişkin Kavramlar](dersler/tyt-felsefe/02-felsefe-ile-dusunme/01-dusunme-ve-akil-yurutmeye-iliskin-kavramlar.md) · [alıştırma](dersler/tyt-felsefe/02-felsefe-ile-dusunme/01-dusunme-ve-akil-yurutmeye-iliskin-kavramlar.alistirma.md)
+  - ✅ [Düşünme ve Dil İlişkisi - Felsefi Bir Görüşü veya Argümanı Sorgulama](dersler/tyt-felsefe/02-felsefe-ile-dusunme/02-dusunme-ve-dil-iliskisi-felsefi-bir-gorusu-veya-argumani-sor.md) · [alıştırma](dersler/tyt-felsefe/02-felsefe-ile-dusunme/02-dusunme-ve-dil-iliskisi-felsefi-bir-gorusu-veya-argumani-sor.alistirma.md)
 - **3. Varlık Felsefesi**
-  - ⬜ Varlık Felsefesinin Konusu ve Problemleri — `dersler/tyt-felsefe/03-varlik-felsefesi/01-varlik-felsefesinin-konusu-ve-problemleri.md`
+  - ✅ [Varlık Felsefesinin Konusu ve Problemleri](dersler/tyt-felsefe/03-varlik-felsefesi/01-varlik-felsefesinin-konusu-ve-problemleri.md) · [alıştırma](dersler/tyt-felsefe/03-varlik-felsefesi/01-varlik-felsefesinin-konusu-ve-problemleri.alistirma.md)
   - ⬜ Varlık Felsefesi Alanındaki Çağdaş Yaklaşımlar — `dersler/tyt-felsefe/03-varlik-felsefesi/02-varlik-felsefesi-alanindaki-cagdas-yaklasimlar.md`
   - ⬜ Evrende Amaçlılık ve Düzenlilik-Varlık Türlerinin Sınıflandırılması-Bir konunun Varlık Felsefesi Açısından Değerlendirilmesi — `dersler/tyt-felsefe/03-varlik-felsefesi/03-evrende-amaclilik-ve-duzenlilik-varlik-turlerinin-siniflandi.md`
 - **4. Bilgi Felsefesi**
   - ⬜ Bilgi Felsefesinin Konusu ve Bilginin İmkânı Problemi — `dersler/tyt-felsefe/04-bilgi-felsefesi/01-bilgi-felsefesinin-konusu-ve-bilginin-imkani-problemi.md`
-  - ⬜ Bilginin Kaynağı İle İlgili Görüşler — `dersler/tyt-felsefe/04-bilgi-felsefesi/02-bilginin-kaynagi-ile-ilgili-gorusler.md`
-  - ⬜ Bilginin Sınırları-Doğru Bilginin Ölçütü-Doğruluk ve Gerçeklik-Bilginin Değeri ve Güvenirliği — `dersler/tyt-felsefe/04-bilgi-felsefesi/03-bilginin-sinirlari-dogru-bilginin-olcutu-dogruluk-ve-gercekl.md`
+  - ✅ [Bilginin Kaynağı İle İlgili Görüşler](dersler/tyt-felsefe/04-bilgi-felsefesi/02-bilginin-kaynagi-ile-ilgili-gorusler.md) · [alıştırma](dersler/tyt-felsefe/04-bilgi-felsefesi/02-bilginin-kaynagi-ile-ilgili-gorusler.alistirma.md)
+  - ✅ [Bilginin Sınırları-Doğru Bilginin Ölçütü-Doğruluk ve Gerçeklik-Bilginin Değeri ve Güvenirliği](dersler/tyt-felsefe/04-bilgi-felsefesi/03-bilginin-sinirlari-dogru-bilginin-olcutu-dogruluk-ve-gercekl.md) · [alıştırma](dersler/tyt-felsefe/04-bilgi-felsefesi/03-bilginin-sinirlari-dogru-bilginin-olcutu-dogruluk-ve-gercekl.alistirma.md)
 - **5. Bilim Felsefesi**
-  - ⬜ Bilim Felsefesinin Konusu ve Problemleri — `dersler/tyt-felsefe/05-bilim-felsefesi/01-bilim-felsefesinin-konusu-ve-problemleri.md`
+  - ✅ [Bilim Felsefesinin Konusu ve Problemleri](dersler/tyt-felsefe/05-bilim-felsefesi/01-bilim-felsefesinin-konusu-ve-problemleri.md) · [alıştırma](dersler/tyt-felsefe/05-bilim-felsefesi/01-bilim-felsefesinin-konusu-ve-problemleri.alistirma.md)
   - ⬜ Bilimin Değeri-Bilim Felsefe İlişkisi-Bilim ve Hayat İlişkisi — `dersler/tyt-felsefe/05-bilim-felsefesi/02-bilimin-degeri-bilim-felsefe-iliskisi-bilim-ve-hayat-iliskis.md`
 - **6. Ahlak Felsefesi**
   - ⬜ Ahlak Felsefesinin Konusu ve Problemleri-İyi ve Kötünün Ölçütü — `dersler/tyt-felsefe/06-ahlak-felsefesi/01-ahlak-felsefesinin-konusu-ve-problemleri-iyi-ve-kotunun-olcu.md`
   - ⬜ Özgürlük ve Sorumluluk — `dersler/tyt-felsefe/06-ahlak-felsefesi/02-ozgurluk-ve-sorumluluk.md`
-  - ⬜ Evrensel Bir Ahlak Yasasını Kabul Eden Görüşler — `dersler/tyt-felsefe/06-ahlak-felsefesi/03-evrensel-bir-ahlak-yasasini-kabul-eden-gorusler.md`
-  - ⬜ Evrensel Bir Ahlak Yasasını Reddeden Görüşler ve Filozoflar — `dersler/tyt-felsefe/06-ahlak-felsefesi/04-evrensel-bir-ahlak-yasasini-reddeden-gorusler-ve-filozoflar.md`
-  - ⬜ İyilik ve Mutluluk İlişkisi-Özgürlük, Sorumluluk ve Kural İlişkisi — `dersler/tyt-felsefe/06-ahlak-felsefesi/05-iyilik-ve-mutluluk-iliskisi-ozgurluk-sorumluluk-ve-kural-ili.md`
+  - ✅ [Evrensel Bir Ahlak Yasasını Kabul Eden Görüşler](dersler/tyt-felsefe/06-ahlak-felsefesi/03-evrensel-bir-ahlak-yasasini-kabul-eden-gorusler.md) · [alıştırma](dersler/tyt-felsefe/06-ahlak-felsefesi/03-evrensel-bir-ahlak-yasasini-kabul-eden-gorusler.alistirma.md)
+  - ✅ [Evrensel Bir Ahlak Yasasını Reddeden Görüşler ve Filozoflar](dersler/tyt-felsefe/06-ahlak-felsefesi/04-evrensel-bir-ahlak-yasasini-reddeden-gorusler-ve-filozoflar.md) · [alıştırma](dersler/tyt-felsefe/06-ahlak-felsefesi/04-evrensel-bir-ahlak-yasasini-reddeden-gorusler-ve-filozoflar.alistirma.md)
+  - ✅ [İyilik ve Mutluluk İlişkisi-Özgürlük, Sorumluluk ve Kural İlişkisi](dersler/tyt-felsefe/06-ahlak-felsefesi/05-iyilik-ve-mutluluk-iliskisi-ozgurluk-sorumluluk-ve-kural-ili.md) · [alıştırma](dersler/tyt-felsefe/06-ahlak-felsefesi/05-iyilik-ve-mutluluk-iliskisi-ozgurluk-sorumluluk-ve-kural-ili.alistirma.md)
 - **7. Din Felsefesi**
-  - ⬜ Din Felsefesinin Konusu ve Soruları Tanrı’nın Varlığı İle İlgili Görüşler — `dersler/tyt-felsefe/07-din-felsefesi/01-din-felsefesinin-konusu-ve-sorulari-tanri-nin-varligi-ile-il.md`
-  - ⬜ Din Felsefesinin Soruları-Teoloji ve Din Felsefesi-Felsefe, Bilim ve Din Açısından Ben Kimim? — `dersler/tyt-felsefe/07-din-felsefesi/02-din-felsefesinin-sorulari-teoloji-ve-din-felsefesi-felsefe-b.md`
+  - ✅ [Din Felsefesinin Konusu ve Soruları Tanrı’nın Varlığı İle İlgili Görüşler](dersler/tyt-felsefe/07-din-felsefesi/01-din-felsefesinin-konusu-ve-sorulari-tanri-nin-varligi-ile-il.md) · [alıştırma](dersler/tyt-felsefe/07-din-felsefesi/01-din-felsefesinin-konusu-ve-sorulari-tanri-nin-varligi-ile-il.alistirma.md)
+  - ✅ [Din Felsefesinin Soruları-Teoloji ve Din Felsefesi-Felsefe, Bilim ve Din Açısından Ben Kimim?](dersler/tyt-felsefe/07-din-felsefesi/02-din-felsefesinin-sorulari-teoloji-ve-din-felsefesi-felsefe-b.md) · [alıştırma](dersler/tyt-felsefe/07-din-felsefesi/02-din-felsefesinin-sorulari-teoloji-ve-din-felsefesi-felsefe-b.alistirma.md)
 - **8. Siyaset Felsefesi**
-  - ⬜ Siyaset Felsefesinin Konusu ve Problemleri-Hak, Adalet, Özgürlük-İktidarın Kaynağı — `dersler/tyt-felsefe/08-siyaset-felsefesi/01-siyaset-felsefesinin-konusu-ve-problemleri-hak-adalet-ozgurl.md`
+  - ✅ [Siyaset Felsefesinin Konusu ve Problemleri-Hak, Adalet, Özgürlük-İktidarın Kaynağı](dersler/tyt-felsefe/08-siyaset-felsefesi/01-siyaset-felsefesinin-konusu-ve-problemleri-hak-adalet-ozgurl.md) · [alıştırma](dersler/tyt-felsefe/08-siyaset-felsefesi/01-siyaset-felsefesinin-konusu-ve-problemleri-hak-adalet-ozgurl.alistirma.md)
   - ⬜ İdeal Devlet Düzenine Yönelik Görüşler-Ütopya — `dersler/tyt-felsefe/08-siyaset-felsefesi/02-ideal-devlet-duzenine-yonelik-gorusler-utopya.md`
   - ⬜ Egemenlik Sorunu-Toplumsal Sorunlara Felsefi Bakış — `dersler/tyt-felsefe/08-siyaset-felsefesi/03-egemenlik-sorunu-toplumsal-sorunlara-felsefi-bakis.md`
 - **9. Sanat Felsefesi**
   - ⬜ Sanat Felsefesinin Konusu ve Problemleri-Güzellik-Sanat Nedir? — `dersler/tyt-felsefe/09-sanat-felsefesi/01-sanat-felsefesinin-konusu-ve-problemleri-guzellik-sanat-nedi.md`
-  - ⬜ Sanat Kuramları-Sanat Eserinin Özellikleri-Sanat ve Duyarlılık-Şehir, İnsan ve Sanat — `dersler/tyt-felsefe/09-sanat-felsefesi/02-sanat-kuramlari-sanat-eserinin-ozellikleri-sanat-ve-duyarlil.md`
+  - ✅ [Sanat Kuramları-Sanat Eserinin Özellikleri-Sanat ve Duyarlılık-Şehir, İnsan ve Sanat](dersler/tyt-felsefe/09-sanat-felsefesi/02-sanat-kuramlari-sanat-eserinin-ozellikleri-sanat-ve-duyarlil.md) · [alıştırma](dersler/tyt-felsefe/09-sanat-felsefesi/02-sanat-kuramlari-sanat-eserinin-ozellikleri-sanat-ve-duyarlil.alistirma.md)
 - **10. Felsefi Okuma ve Yazma**
-  - ⬜ Felsefi Okuma ve Yazma — `dersler/tyt-felsefe/10-felsefi-okuma-ve-yazma/01-felsefi-okuma-ve-yazma.md`
+  - ✅ [Felsefi Okuma ve Yazma](dersler/tyt-felsefe/10-felsefi-okuma-ve-yazma/01-felsefi-okuma-ve-yazma.md) · [alıştırma](dersler/tyt-felsefe/10-felsefi-okuma-ve-yazma/01-felsefi-okuma-ve-yazma.alistirma.md)
 - **11. MÖ 6. Yüzyıl-MS 2. Yüzyıl Felsefesi**
-  - ⬜ İlk Medeniyetlerin Felsefenin Doğuşuna Etkisi-Anadolu’da Yaşamış Filozoflar — `dersler/tyt-felsefe/11-mo-6-yuzyil-ms-2-yuzyil-felsefesi/01-ilk-medeniyetlerin-felsefenin-dogusuna-etkisi-anadolu-da-yas.md`
+  - ✅ [İlk Medeniyetlerin Felsefenin Doğuşuna Etkisi-Anadolu’da Yaşamış Filozoflar](dersler/tyt-felsefe/11-mo-6-yuzyil-ms-2-yuzyil-felsefesi/01-ilk-medeniyetlerin-felsefenin-dogusuna-etkisi-anadolu-da-yas.md) · [alıştırma](dersler/tyt-felsefe/11-mo-6-yuzyil-ms-2-yuzyil-felsefesi/01-ilk-medeniyetlerin-felsefenin-dogusuna-etkisi-anadolu-da-yas.alistirma.md)
   - ⬜ İlk Neden(Arkhe) ve Değişim Problemi — `dersler/tyt-felsefe/11-mo-6-yuzyil-ms-2-yuzyil-felsefesi/02-ilk-neden-arkhe-ve-degisim-problemi.md`
   - ⬜ Sofistler ile Sokrates'in Bilgi ve Değer Anlayışları — `dersler/tyt-felsefe/11-mo-6-yuzyil-ms-2-yuzyil-felsefesi/03-sofistler-ile-sokrates-in-bilgi-ve-deger-anlayislari.md`
   - ⬜ Platon’un Varlık, Bilgi ve Değer Anlayışı — `dersler/tyt-felsefe/11-mo-6-yuzyil-ms-2-yuzyil-felsefesi/04-platon-un-varlik-bilgi-ve-deger-anlayisi.md`
@@ -648,57 +648,57 @@ Bu dosyayı `tools/mufredat.py` üretir; elle düzenleme. ✅ = ders ve alışt�
   - ✅ [Anlama Dayalı Bozukluklar](dersler/tyt-turkce/12-anlatim-bozukluklari/01-anlama-dayali-bozukluklar.md) · [alıştırma](dersler/tyt-turkce/12-anlatim-bozukluklari/01-anlama-dayali-bozukluklar.alistirma.md)
   - ✅ [Yapıya Dayalı Bozukluklar](dersler/tyt-turkce/12-anlatim-bozukluklari/02-yapiya-dayali-bozukluklar.md) · [alıştırma](dersler/tyt-turkce/12-anlatim-bozukluklari/02-yapiya-dayali-bozukluklar.alistirma.md)
 
-## AYT Coğrafya (0/34)
+## AYT Coğrafya (34/34)
 
 - **1. Ekosistemlerin İşleyişi ve Özellikleri**
-  - ⬜ Biyoçeşitlilik ve Biyomlar — `dersler/ayt-cografya/01-ekosistemlerin-isleyisi-ve-ozellikleri/01-biyocesitlilik-ve-biyomlar.md`
-  - ⬜ Ekosistemler ve Madde Döngüleri — `dersler/ayt-cografya/01-ekosistemlerin-isleyisi-ve-ozellikleri/02-ekosistemler-ve-madde-donguleri.md`
+  - ✅ [Biyoçeşitlilik ve Biyomlar](dersler/ayt-cografya/01-ekosistemlerin-isleyisi-ve-ozellikleri/01-biyocesitlilik-ve-biyomlar.md) · [alıştırma](dersler/ayt-cografya/01-ekosistemlerin-isleyisi-ve-ozellikleri/01-biyocesitlilik-ve-biyomlar.alistirma.md)
+  - ✅ [Ekosistemler ve Madde Döngüleri](dersler/ayt-cografya/01-ekosistemlerin-isleyisi-ve-ozellikleri/02-ekosistemler-ve-madde-donguleri.md) · [alıştırma](dersler/ayt-cografya/01-ekosistemlerin-isleyisi-ve-ozellikleri/02-ekosistemler-ve-madde-donguleri.alistirma.md)
 - **2. Nüfus Politikaları ve Yerleşmeler**
-  - ⬜ Nüfus Politikaları ve Türkiye Nüfusunun Geleceği — `dersler/ayt-cografya/02-nufus-politikalari-ve-yerlesmeler/01-nufus-politikalari-ve-turkiye-nufusunun-gelecegi.md`
-  - ⬜ Yerleşme Özellikleri ve Şehirler — `dersler/ayt-cografya/02-nufus-politikalari-ve-yerlesmeler/02-yerlesme-ozellikleri-ve-sehirler.md`
+  - ✅ [Nüfus Politikaları ve Türkiye Nüfusunun Geleceği](dersler/ayt-cografya/02-nufus-politikalari-ve-yerlesmeler/01-nufus-politikalari-ve-turkiye-nufusunun-gelecegi.md) · [alıştırma](dersler/ayt-cografya/02-nufus-politikalari-ve-yerlesmeler/01-nufus-politikalari-ve-turkiye-nufusunun-gelecegi.alistirma.md)
+  - ✅ [Yerleşme Özellikleri ve Şehirler](dersler/ayt-cografya/02-nufus-politikalari-ve-yerlesmeler/02-yerlesme-ozellikleri-ve-sehirler.md) · [alıştırma](dersler/ayt-cografya/02-nufus-politikalari-ve-yerlesmeler/02-yerlesme-ozellikleri-ve-sehirler.alistirma.md)
 - **3. Ekonomik Faaliyetler ve Doğal Kaynaklar**
-  - ⬜ Üretim, Dağıtım ve Tüketim — `dersler/ayt-cografya/03-ekonomik-faaliyetler-ve-dogal-kaynaklar/01-uretim-dagitim-ve-tuketim.md`
-  - ⬜ Doğal Kaynaklar ve Ekonomi — `dersler/ayt-cografya/03-ekonomik-faaliyetler-ve-dogal-kaynaklar/02-dogal-kaynaklar-ve-ekonomi.md`
+  - ✅ [Üretim, Dağıtım ve Tüketim](dersler/ayt-cografya/03-ekonomik-faaliyetler-ve-dogal-kaynaklar/01-uretim-dagitim-ve-tuketim.md) · [alıştırma](dersler/ayt-cografya/03-ekonomik-faaliyetler-ve-dogal-kaynaklar/01-uretim-dagitim-ve-tuketim.alistirma.md)
+  - ✅ [Doğal Kaynaklar ve Ekonomi](dersler/ayt-cografya/03-ekonomik-faaliyetler-ve-dogal-kaynaklar/02-dogal-kaynaklar-ve-ekonomi.md) · [alıştırma](dersler/ayt-cografya/03-ekonomik-faaliyetler-ve-dogal-kaynaklar/02-dogal-kaynaklar-ve-ekonomi.alistirma.md)
 - **4. Türkiye'de Ekonomi**
-  - ⬜ Türkiye’nin Ekonomi Politikaları ve Tarımı Etkileyen Faktörler — `dersler/ayt-cografya/04-turkiye-de-ekonomi/01-turkiye-nin-ekonomi-politikalari-ve-tarimi-etkileyen-faktorl.md`
-  - ⬜ Türkiye’de Tarım Ürünleri — `dersler/ayt-cografya/04-turkiye-de-ekonomi/02-turkiye-de-tarim-urunleri.md`
-  - ⬜ Türkiye’de Ormancılık ve Hayvancılık — `dersler/ayt-cografya/04-turkiye-de-ekonomi/03-turkiye-de-ormancilik-ve-hayvancilik.md`
-  - ⬜ Türkiye’de Madencilik ve Enerji Kaynakları — `dersler/ayt-cografya/04-turkiye-de-ekonomi/04-turkiye-de-madencilik-ve-enerji-kaynaklari.md`
-  - ⬜ Türkiye’de Sanayi — `dersler/ayt-cografya/04-turkiye-de-ekonomi/05-turkiye-de-sanayi.md`
+  - ✅ [Türkiye’nin Ekonomi Politikaları ve Tarımı Etkileyen Faktörler](dersler/ayt-cografya/04-turkiye-de-ekonomi/01-turkiye-nin-ekonomi-politikalari-ve-tarimi-etkileyen-faktorl.md) · [alıştırma](dersler/ayt-cografya/04-turkiye-de-ekonomi/01-turkiye-nin-ekonomi-politikalari-ve-tarimi-etkileyen-faktorl.alistirma.md)
+  - ✅ [Türkiye’de Tarım Ürünleri](dersler/ayt-cografya/04-turkiye-de-ekonomi/02-turkiye-de-tarim-urunleri.md) · [alıştırma](dersler/ayt-cografya/04-turkiye-de-ekonomi/02-turkiye-de-tarim-urunleri.alistirma.md)
+  - ✅ [Türkiye’de Ormancılık ve Hayvancılık](dersler/ayt-cografya/04-turkiye-de-ekonomi/03-turkiye-de-ormancilik-ve-hayvancilik.md) · [alıştırma](dersler/ayt-cografya/04-turkiye-de-ekonomi/03-turkiye-de-ormancilik-ve-hayvancilik.alistirma.md)
+  - ✅ [Türkiye’de Madencilik ve Enerji Kaynakları](dersler/ayt-cografya/04-turkiye-de-ekonomi/04-turkiye-de-madencilik-ve-enerji-kaynaklari.md) · [alıştırma](dersler/ayt-cografya/04-turkiye-de-ekonomi/04-turkiye-de-madencilik-ve-enerji-kaynaklari.alistirma.md)
+  - ✅ [Türkiye’de Sanayi](dersler/ayt-cografya/04-turkiye-de-ekonomi/05-turkiye-de-sanayi.md) · [alıştırma](dersler/ayt-cografya/04-turkiye-de-ekonomi/05-turkiye-de-sanayi.alistirma.md)
 - **5. Kültür Bölgeleri**
-  - ⬜ İlk Kültür Merkezleri ve Kültür Bölgeleri — `dersler/ayt-cografya/05-kultur-bolgeleri/01-ilk-kultur-merkezleri-ve-kultur-bolgeleri.md`
-  - ⬜ Türk Kültürü ve Anadolu'nun Kültürel Özellikleri — `dersler/ayt-cografya/05-kultur-bolgeleri/02-turk-kulturu-ve-anadolu-nun-kulturel-ozellikleri.md`
+  - ✅ [İlk Kültür Merkezleri ve Kültür Bölgeleri](dersler/ayt-cografya/05-kultur-bolgeleri/01-ilk-kultur-merkezleri-ve-kultur-bolgeleri.md) · [alıştırma](dersler/ayt-cografya/05-kultur-bolgeleri/01-ilk-kultur-merkezleri-ve-kultur-bolgeleri.alistirma.md)
+  - ✅ [Türk Kültürü ve Anadolu'nun Kültürel Özellikleri](dersler/ayt-cografya/05-kultur-bolgeleri/02-turk-kulturu-ve-anadolu-nun-kulturel-ozellikleri.md) · [alıştırma](dersler/ayt-cografya/05-kultur-bolgeleri/02-turk-kulturu-ve-anadolu-nun-kulturel-ozellikleri.alistirma.md)
 - **6. Küreselleşen Dünya**
-  - ⬜ Küresel Ticaret — `dersler/ayt-cografya/06-kuresellesen-dunya/01-kuresel-ticaret.md`
-  - ⬜ Turizm — `dersler/ayt-cografya/06-kuresellesen-dunya/02-turizm.md`
-  - ⬜ Ülkelerin Sanayileşme Süreci ve Tarım-Ekonomi İlişkisi — `dersler/ayt-cografya/06-kuresellesen-dunya/03-ulkelerin-sanayilesme-sureci-ve-tarim-ekonomi-iliskisi.md`
-  - ⬜ Uluslararası Örgütler — `dersler/ayt-cografya/06-kuresellesen-dunya/04-uluslararasi-orgutler.md`
+  - ✅ [Küresel Ticaret](dersler/ayt-cografya/06-kuresellesen-dunya/01-kuresel-ticaret.md) · [alıştırma](dersler/ayt-cografya/06-kuresellesen-dunya/01-kuresel-ticaret.alistirma.md)
+  - ✅ [Turizm](dersler/ayt-cografya/06-kuresellesen-dunya/02-turizm.md) · [alıştırma](dersler/ayt-cografya/06-kuresellesen-dunya/02-turizm.alistirma.md)
+  - ✅ [Ülkelerin Sanayileşme Süreci ve Tarım-Ekonomi İlişkisi](dersler/ayt-cografya/06-kuresellesen-dunya/03-ulkelerin-sanayilesme-sureci-ve-tarim-ekonomi-iliskisi.md) · [alıştırma](dersler/ayt-cografya/06-kuresellesen-dunya/03-ulkelerin-sanayilesme-sureci-ve-tarim-ekonomi-iliskisi.alistirma.md)
+  - ✅ [Uluslararası Örgütler](dersler/ayt-cografya/06-kuresellesen-dunya/04-uluslararasi-orgutler.md) · [alıştırma](dersler/ayt-cografya/06-kuresellesen-dunya/04-uluslararasi-orgutler.alistirma.md)
 - **7. Çevre Sorunları**
-  - ⬜ Çevre Sorunları ve Türleri — `dersler/ayt-cografya/07-cevre-sorunlari/01-cevre-sorunlari-ve-turleri.md`
-  - ⬜ Doğal Kaynaklar, Madenler ve Enerji Kaynakları Kullanımının Çevresel Etkileri — `dersler/ayt-cografya/07-cevre-sorunlari/02-dogal-kaynaklar-madenler-ve-enerji-kaynaklari-kullaniminin-c.md`
-  - ⬜ Arazi Kullanımı, Küresel Çevre Sorunları ve Geri Dönüşüm — `dersler/ayt-cografya/07-cevre-sorunlari/03-arazi-kullanimi-kuresel-cevre-sorunlari-ve-geri-donusum.md`
+  - ✅ [Çevre Sorunları ve Türleri](dersler/ayt-cografya/07-cevre-sorunlari/01-cevre-sorunlari-ve-turleri.md) · [alıştırma](dersler/ayt-cografya/07-cevre-sorunlari/01-cevre-sorunlari-ve-turleri.alistirma.md)
+  - ✅ [Doğal Kaynaklar, Madenler ve Enerji Kaynakları Kullanımının Çevresel Etkileri](dersler/ayt-cografya/07-cevre-sorunlari/02-dogal-kaynaklar-madenler-ve-enerji-kaynaklari-kullaniminin-c.md) · [alıştırma](dersler/ayt-cografya/07-cevre-sorunlari/02-dogal-kaynaklar-madenler-ve-enerji-kaynaklari-kullaniminin-c.alistirma.md)
+  - ✅ [Arazi Kullanımı, Küresel Çevre Sorunları ve Geri Dönüşüm](dersler/ayt-cografya/07-cevre-sorunlari/03-arazi-kullanimi-kuresel-cevre-sorunlari-ve-geri-donusum.md) · [alıştırma](dersler/ayt-cografya/07-cevre-sorunlari/03-arazi-kullanimi-kuresel-cevre-sorunlari-ve-geri-donusum.alistirma.md)
 - **8. Ekstrem Doğa Olayları ve Doğa Olaylarının Geleceği**
-  - ⬜ Ekstrem Doğa Olayları — `dersler/ayt-cografya/08-ekstrem-doga-olaylari-ve-doga-olaylarinin-gelecegi/01-ekstrem-doga-olaylari.md`
-  - ⬜ Doğa Olaylarının Geleceği — `dersler/ayt-cografya/08-ekstrem-doga-olaylari-ve-doga-olaylarinin-gelecegi/02-doga-olaylarinin-gelecegi.md`
+  - ✅ [Ekstrem Doğa Olayları](dersler/ayt-cografya/08-ekstrem-doga-olaylari-ve-doga-olaylarinin-gelecegi/01-ekstrem-doga-olaylari.md) · [alıştırma](dersler/ayt-cografya/08-ekstrem-doga-olaylari-ve-doga-olaylarinin-gelecegi/01-ekstrem-doga-olaylari.alistirma.md)
+  - ✅ [Doğa Olaylarının Geleceği](dersler/ayt-cografya/08-ekstrem-doga-olaylari-ve-doga-olaylarinin-gelecegi/02-doga-olaylarinin-gelecegi.md) · [alıştırma](dersler/ayt-cografya/08-ekstrem-doga-olaylari-ve-doga-olaylarinin-gelecegi/02-doga-olaylarinin-gelecegi.alistirma.md)
 - **9. Ekonomi, Şehirleşme ve Göç**
-  - ⬜ Geçmişten Geleceğe Şehir ve Ekonomi — `dersler/ayt-cografya/09-ekonomi-sehirlesme-ve-goc/01-gecmisten-gelecege-sehir-ve-ekonomi.md`
-  - ⬜ Geleceğin Dünyası — `dersler/ayt-cografya/09-ekonomi-sehirlesme-ve-goc/02-gelecegin-dunyasi.md`
+  - ✅ [Geçmişten Geleceğe Şehir ve Ekonomi](dersler/ayt-cografya/09-ekonomi-sehirlesme-ve-goc/01-gecmisten-gelecege-sehir-ve-ekonomi.md) · [alıştırma](dersler/ayt-cografya/09-ekonomi-sehirlesme-ve-goc/01-gecmisten-gelecege-sehir-ve-ekonomi.alistirma.md)
+  - ✅ [Geleceğin Dünyası](dersler/ayt-cografya/09-ekonomi-sehirlesme-ve-goc/02-gelecegin-dunyasi.md) · [alıştırma](dersler/ayt-cografya/09-ekonomi-sehirlesme-ve-goc/02-gelecegin-dunyasi.alistirma.md)
 - **10. Türkiye'nin İşlevsel Bölgeleri ve Kalkınma Projeleri**
-  - ⬜ Türkiye'nin İşlevsel Bölgeleri — `dersler/ayt-cografya/10-turkiye-nin-islevsel-bolgeleri-ve-kalkinma-projeleri/01-turkiye-nin-islevsel-bolgeleri.md`
-  - ⬜ Türkiye'nin Bölgesel Kalkınma Projeleri — `dersler/ayt-cografya/10-turkiye-nin-islevsel-bolgeleri-ve-kalkinma-projeleri/02-turkiye-nin-bolgesel-kalkinma-projeleri.md`
+  - ✅ [Türkiye'nin İşlevsel Bölgeleri](dersler/ayt-cografya/10-turkiye-nin-islevsel-bolgeleri-ve-kalkinma-projeleri/01-turkiye-nin-islevsel-bolgeleri.md) · [alıştırma](dersler/ayt-cografya/10-turkiye-nin-islevsel-bolgeleri-ve-kalkinma-projeleri/01-turkiye-nin-islevsel-bolgeleri.alistirma.md)
+  - ✅ [Türkiye'nin Bölgesel Kalkınma Projeleri](dersler/ayt-cografya/10-turkiye-nin-islevsel-bolgeleri-ve-kalkinma-projeleri/02-turkiye-nin-bolgesel-kalkinma-projeleri.md) · [alıştırma](dersler/ayt-cografya/10-turkiye-nin-islevsel-bolgeleri-ve-kalkinma-projeleri/02-turkiye-nin-bolgesel-kalkinma-projeleri.alistirma.md)
 - **11. Ulaşım, Ticaret, Turizm**
-  - ⬜ Hizmet Sektörü ve Ulaşım — `dersler/ayt-cografya/11-ulasim-ticaret-turizm/01-hizmet-sektoru-ve-ulasim.md`
-  - ⬜ Dünyada ve Türkiye'de Ticaret — `dersler/ayt-cografya/11-ulasim-ticaret-turizm/02-dunyada-ve-turkiye-de-ticaret.md`
-  - ⬜ Türkiye Turizmi — `dersler/ayt-cografya/11-ulasim-ticaret-turizm/03-turkiye-turizmi.md`
+  - ✅ [Hizmet Sektörü ve Ulaşım](dersler/ayt-cografya/11-ulasim-ticaret-turizm/01-hizmet-sektoru-ve-ulasim.md) · [alıştırma](dersler/ayt-cografya/11-ulasim-ticaret-turizm/01-hizmet-sektoru-ve-ulasim.alistirma.md)
+  - ✅ [Dünyada ve Türkiye'de Ticaret](dersler/ayt-cografya/11-ulasim-ticaret-turizm/02-dunyada-ve-turkiye-de-ticaret.md) · [alıştırma](dersler/ayt-cografya/11-ulasim-ticaret-turizm/02-dunyada-ve-turkiye-de-ticaret.alistirma.md)
+  - ✅ [Türkiye Turizmi](dersler/ayt-cografya/11-ulasim-ticaret-turizm/03-turkiye-turizmi.md) · [alıştırma](dersler/ayt-cografya/11-ulasim-ticaret-turizm/03-turkiye-turizmi.alistirma.md)
 - **12. Jeopolitik Konum ve Ülkeler Arası Etkileşim**
-  - ⬜ Ülkelerin Konumunun Etkileri ve Türkiye'nin Jeopolitik Konumu — `dersler/ayt-cografya/12-jeopolitik-konum-ve-ulkeler-arasi-etkilesim/01-ulkelerin-konumunun-etkileri-ve-turkiye-nin-jeopolitik-konum.md`
-  - ⬜ Ülkelerin Gelişmişliği — `dersler/ayt-cografya/12-jeopolitik-konum-ve-ulkeler-arasi-etkilesim/02-u-lkelerin-gelis-mis-lig-i.md`
-  - ⬜ Enerji Nakil Hatları — `dersler/ayt-cografya/12-jeopolitik-konum-ve-ulkeler-arasi-etkilesim/03-enerji-nakil-hatlari.md`
-  - ⬜ Çatışma Bölgeleri — `dersler/ayt-cografya/12-jeopolitik-konum-ve-ulkeler-arasi-etkilesim/04-catisma-bolgeleri.md`
+  - ✅ [Ülkelerin Konumunun Etkileri ve Türkiye'nin Jeopolitik Konumu](dersler/ayt-cografya/12-jeopolitik-konum-ve-ulkeler-arasi-etkilesim/01-ulkelerin-konumunun-etkileri-ve-turkiye-nin-jeopolitik-konum.md) · [alıştırma](dersler/ayt-cografya/12-jeopolitik-konum-ve-ulkeler-arasi-etkilesim/01-ulkelerin-konumunun-etkileri-ve-turkiye-nin-jeopolitik-konum.alistirma.md)
+  - ✅ [Ülkelerin Gelişmişliği](dersler/ayt-cografya/12-jeopolitik-konum-ve-ulkeler-arasi-etkilesim/02-u-lkelerin-gelis-mis-lig-i.md) · [alıştırma](dersler/ayt-cografya/12-jeopolitik-konum-ve-ulkeler-arasi-etkilesim/02-u-lkelerin-gelis-mis-lig-i.alistirma.md)
+  - ✅ [Enerji Nakil Hatları](dersler/ayt-cografya/12-jeopolitik-konum-ve-ulkeler-arasi-etkilesim/03-enerji-nakil-hatlari.md) · [alıştırma](dersler/ayt-cografya/12-jeopolitik-konum-ve-ulkeler-arasi-etkilesim/03-enerji-nakil-hatlari.alistirma.md)
+  - ✅ [Çatışma Bölgeleri](dersler/ayt-cografya/12-jeopolitik-konum-ve-ulkeler-arasi-etkilesim/04-catisma-bolgeleri.md) · [alıştırma](dersler/ayt-cografya/12-jeopolitik-konum-ve-ulkeler-arasi-etkilesim/04-catisma-bolgeleri.alistirma.md)
 - **13. Doğal Çevrenin Sınırlılığı, Çevresel Örgüt ve Anlaşmalar**
-  - ⬜ Doğal Çevrenin Sınırlılığı, Çevresel Örgüt ve Anlaşmalar — `dersler/ayt-cografya/13-dogal-cevrenin-sinirliligi-cevresel-orgut-ve-anlasmalar/01-dogal-cevrenin-sinirliligi-cevresel-orgut-ve-anlasmalar.md`
+  - ✅ [Doğal Çevrenin Sınırlılığı, Çevresel Örgüt ve Anlaşmalar](dersler/ayt-cografya/13-dogal-cevrenin-sinirliligi-cevresel-orgut-ve-anlasmalar/01-dogal-cevrenin-sinirliligi-cevresel-orgut-ve-anlasmalar.md) · [alıştırma](dersler/ayt-cografya/13-dogal-cevrenin-sinirliligi-cevresel-orgut-ve-anlasmalar/01-dogal-cevrenin-sinirliligi-cevresel-orgut-ve-anlasmalar.alistirma.md)
 
-## AYT Matematik (26/97)
+## AYT Matematik (97/97)
 
 - **1. Fonksiyonlar ile İlgili Uygulamalar**
   - ✅ [Fonksiyonun Grafikleri ile İlgili Uygulamalar](dersler/ayt-matematik/01-fonksiyonlar-ile-ilgili-uygulamalar/01-fonksiyonun-grafikleri-ile-ilgili-uygulamalar.md) · [alıştırma](dersler/ayt-matematik/01-fonksiyonlar-ile-ilgili-uygulamalar/01-fonksiyonun-grafikleri-ile-ilgili-uygulamalar.alistirma.md)
@@ -710,8 +710,8 @@ Bu dosyayı `tools/mufredat.py` üretir; elle düzenleme. ✅ = ders ve alışt�
   - ✅ [Parabolün Tepe Noktası, Simetri Ekseni ve Görüntü Kümesi ile İlgili Uygulamalar](dersler/ayt-matematik/02-ikinci-dereceden-fonksiyon-ve-grafikleri/02-parabolun-tepe-noktasi-simetri-ekseni-ve-goruntu-kumesi-ile.md) · [alıştırma](dersler/ayt-matematik/02-ikinci-dereceden-fonksiyon-ve-grafikleri/02-parabolun-tepe-noktasi-simetri-ekseni-ve-goruntu-kumesi-ile.alistirma.md)
   - ✅ [Parabolün Grafik Çizimi](dersler/ayt-matematik/02-ikinci-dereceden-fonksiyon-ve-grafikleri/03-parabolun-grafik-cizimi.md) · [alıştırma](dersler/ayt-matematik/02-ikinci-dereceden-fonksiyon-ve-grafikleri/03-parabolun-grafik-cizimi.alistirma.md)
   - ✅ [Bazı Elemanları Verilen Parabol Denklemini Yazma](dersler/ayt-matematik/02-ikinci-dereceden-fonksiyon-ve-grafikleri/04-bazi-elemanlari-verilen-parabol-denklemini-yazma.md) · [alıştırma](dersler/ayt-matematik/02-ikinci-dereceden-fonksiyon-ve-grafikleri/04-bazi-elemanlari-verilen-parabol-denklemini-yazma.alistirma.md)
-  - ⬜ Bir Parabol ile Bir Doğrunun Birbirlerine Göre Durumları — `dersler/ayt-matematik/02-ikinci-dereceden-fonksiyon-ve-grafikleri/05-bir-parabol-ile-bir-dogrunun-birbirlerine-gore-durumlari.md`
-  - ⬜ İkinci Dereceden Fonksiyonlarla Modellenebilen Problemler — `dersler/ayt-matematik/02-ikinci-dereceden-fonksiyon-ve-grafikleri/06-ikinci-dereceden-fonksiyonlarla-modellenebilen-problemler.md`
+  - ✅ [Bir Parabol ile Bir Doğrunun Birbirlerine Göre Durumları](dersler/ayt-matematik/02-ikinci-dereceden-fonksiyon-ve-grafikleri/05-bir-parabol-ile-bir-dogrunun-birbirlerine-gore-durumlari.md) · [alıştırma](dersler/ayt-matematik/02-ikinci-dereceden-fonksiyon-ve-grafikleri/05-bir-parabol-ile-bir-dogrunun-birbirlerine-gore-durumlari.alistirma.md)
+  - ✅ [İkinci Dereceden Fonksiyonlarla Modellenebilen Problemler](dersler/ayt-matematik/02-ikinci-dereceden-fonksiyon-ve-grafikleri/06-ikinci-dereceden-fonksiyonlarla-modellenebilen-problemler.md) · [alıştırma](dersler/ayt-matematik/02-ikinci-dereceden-fonksiyon-ve-grafikleri/06-ikinci-dereceden-fonksiyonlarla-modellenebilen-problemler.alistirma.md)
 - **3. Fonksiyon Dönüşümleri**
   - ✅ [Tek ve Çift Fonksiyonların Grafiklerinin Simetri Özellikleri](dersler/ayt-matematik/03-fonksiyon-donusumleri/01-tek-ve-cift-fonksiyonlarin-grafiklerinin-simetri-ozellikleri.md) · [alıştırma](dersler/ayt-matematik/03-fonksiyon-donusumleri/01-tek-ve-cift-fonksiyonlarin-grafiklerinin-simetri-ozellikleri.alistirma.md)
 - **4. İkinci Dereceden İki Bilinmeyenli Denklem Sistemleri**
@@ -736,98 +736,98 @@ Bu dosyayı `tools/mufredat.py` üretir; elle düzenleme. ✅ = ders ve alışt�
   - ✅ [Sekant ve Kosekant Fonksiyonları](dersler/ayt-matematik/10-trigonometrik-fonksiyonlar/04-sekant-ve-kosekant-fonksiyonlari.md) · [alıştırma](dersler/ayt-matematik/10-trigonometrik-fonksiyonlar/04-sekant-ve-kosekant-fonksiyonlari.alistirma.md)
   - ✅ [Trigonometrik Fonksiyonların Açı Değerlerine Göre Sıralanması](dersler/ayt-matematik/10-trigonometrik-fonksiyonlar/05-trigonometrik-fonksiyonlarin-aci-degerlerine-gore-siralanmas.md) · [alıştırma](dersler/ayt-matematik/10-trigonometrik-fonksiyonlar/05-trigonometrik-fonksiyonlarin-aci-degerlerine-gore-siralanmas.alistirma.md)
   - ✅ [Bir Açının Trigonometrik Değerlerinin Dar Açı Cinsinden Yazılması](dersler/ayt-matematik/10-trigonometrik-fonksiyonlar/06-bir-acinin-trigonometrik-degerlerinin-dar-aci-cinsinden-yazi.md) · [alıştırma](dersler/ayt-matematik/10-trigonometrik-fonksiyonlar/06-bir-acinin-trigonometrik-degerlerinin-dar-aci-cinsinden-yazi.alistirma.md)
-  - ⬜ Kosinüs Teoremi — `dersler/ayt-matematik/10-trigonometrik-fonksiyonlar/07-kosinus-teoremi.md`
-  - ⬜ Sinüs Teoremi — `dersler/ayt-matematik/10-trigonometrik-fonksiyonlar/08-sinus-teoremi.md`
-  - ⬜ Periyot ve Periyodik Fonksiyon — `dersler/ayt-matematik/10-trigonometrik-fonksiyonlar/09-periyot-ve-periyodik-fonksiyon.md`
-  - ⬜ Trigonometrik Fonksiyonların Grafikleri — `dersler/ayt-matematik/10-trigonometrik-fonksiyonlar/10-trigonometrik-fonksiyonlarin-grafikleri.md`
-  - ⬜ Ters Trigonometrik Fonksiyonlar — `dersler/ayt-matematik/10-trigonometrik-fonksiyonlar/11-ters-trigonometrik-fonksiyonlar.md`
+  - ✅ [Kosinüs Teoremi](dersler/ayt-matematik/10-trigonometrik-fonksiyonlar/07-kosinus-teoremi.md) · [alıştırma](dersler/ayt-matematik/10-trigonometrik-fonksiyonlar/07-kosinus-teoremi.alistirma.md)
+  - ✅ [Sinüs Teoremi](dersler/ayt-matematik/10-trigonometrik-fonksiyonlar/08-sinus-teoremi.md) · [alıştırma](dersler/ayt-matematik/10-trigonometrik-fonksiyonlar/08-sinus-teoremi.alistirma.md)
+  - ✅ [Periyot ve Periyodik Fonksiyon](dersler/ayt-matematik/10-trigonometrik-fonksiyonlar/09-periyot-ve-periyodik-fonksiyon.md) · [alıştırma](dersler/ayt-matematik/10-trigonometrik-fonksiyonlar/09-periyot-ve-periyodik-fonksiyon.alistirma.md)
+  - ✅ [Trigonometrik Fonksiyonların Grafikleri](dersler/ayt-matematik/10-trigonometrik-fonksiyonlar/10-trigonometrik-fonksiyonlarin-grafikleri.md) · [alıştırma](dersler/ayt-matematik/10-trigonometrik-fonksiyonlar/10-trigonometrik-fonksiyonlarin-grafikleri.alistirma.md)
+  - ✅ [Ters Trigonometrik Fonksiyonlar](dersler/ayt-matematik/10-trigonometrik-fonksiyonlar/11-ters-trigonometrik-fonksiyonlar.md) · [alıştırma](dersler/ayt-matematik/10-trigonometrik-fonksiyonlar/11-ters-trigonometrik-fonksiyonlar.alistirma.md)
 - **11. Toplam-Fark ve İki Kat Açı Formülleri**
-  - ⬜ Sinüs ve Kosinüs Fonksiyonlarının Toplam Fark Formülleri — `dersler/ayt-matematik/11-toplam-fark-ve-iki-kat-aci-formulleri/01-sinus-ve-kosinus-fonksiyonlarinin-toplam-fark-formulleri.md`
-  - ⬜ Tanjant ve Kotanjant Fonksiyonlarının Toplam Fark Formülleri — `dersler/ayt-matematik/11-toplam-fark-ve-iki-kat-aci-formulleri/02-tanjant-ve-kotanjant-fonksiyonlarinin-toplam-fark-formulleri.md`
-  - ⬜ Sinüs ve Kosinüs Fonksiyonlarının İki Kat Açı Formülleri — `dersler/ayt-matematik/11-toplam-fark-ve-iki-kat-aci-formulleri/03-sinus-ve-kosinus-fonksiyonlarinin-iki-kat-aci-formulleri.md`
-  - ⬜ Tanjant ve Kotanjant Fonksiyonlarının İki Kat Açı Formülleri — `dersler/ayt-matematik/11-toplam-fark-ve-iki-kat-aci-formulleri/04-tanjant-ve-kotanjant-fonksiyonlarinin-iki-kat-aci-formulleri.md`
+  - ✅ [Sinüs ve Kosinüs Fonksiyonlarının Toplam Fark Formülleri](dersler/ayt-matematik/11-toplam-fark-ve-iki-kat-aci-formulleri/01-sinus-ve-kosinus-fonksiyonlarinin-toplam-fark-formulleri.md) · [alıştırma](dersler/ayt-matematik/11-toplam-fark-ve-iki-kat-aci-formulleri/01-sinus-ve-kosinus-fonksiyonlarinin-toplam-fark-formulleri.alistirma.md)
+  - ✅ [Tanjant ve Kotanjant Fonksiyonlarının Toplam Fark Formülleri](dersler/ayt-matematik/11-toplam-fark-ve-iki-kat-aci-formulleri/02-tanjant-ve-kotanjant-fonksiyonlarinin-toplam-fark-formulleri.md) · [alıştırma](dersler/ayt-matematik/11-toplam-fark-ve-iki-kat-aci-formulleri/02-tanjant-ve-kotanjant-fonksiyonlarinin-toplam-fark-formulleri.alistirma.md)
+  - ✅ [Sinüs ve Kosinüs Fonksiyonlarının İki Kat Açı Formülleri](dersler/ayt-matematik/11-toplam-fark-ve-iki-kat-aci-formulleri/03-sinus-ve-kosinus-fonksiyonlarinin-iki-kat-aci-formulleri.md) · [alıştırma](dersler/ayt-matematik/11-toplam-fark-ve-iki-kat-aci-formulleri/03-sinus-ve-kosinus-fonksiyonlarinin-iki-kat-aci-formulleri.alistirma.md)
+  - ✅ [Tanjant ve Kotanjant Fonksiyonlarının İki Kat Açı Formülleri](dersler/ayt-matematik/11-toplam-fark-ve-iki-kat-aci-formulleri/04-tanjant-ve-kotanjant-fonksiyonlarinin-iki-kat-aci-formulleri.md) · [alıştırma](dersler/ayt-matematik/11-toplam-fark-ve-iki-kat-aci-formulleri/04-tanjant-ve-kotanjant-fonksiyonlarinin-iki-kat-aci-formulleri.alistirma.md)
 - **12. Trigonometrik Denklemler**
-  - ⬜ sinx=a , cosx=a ,tanx=a ve cotx=a Denklemlerinin Çözüm Kümesi — `dersler/ayt-matematik/12-trigonometrik-denklemler/01-sinx-a-cosx-a-tanx-a-ve-cotx-a-denklemlerinin-cozum-kumesi.md`
-  - ⬜ Lineer ve Homojen Denklemlerin Çözüm Kümesi — `dersler/ayt-matematik/12-trigonometrik-denklemler/02-lineer-ve-homojen-denklemlerin-cozum-kumesi.md`
+  - ✅ [sinx=a , cosx=a ,tanx=a ve cotx=a Denklemlerinin Çözüm Kümesi](dersler/ayt-matematik/12-trigonometrik-denklemler/01-sinx-a-cosx-a-tanx-a-ve-cotx-a-denklemlerinin-cozum-kumesi.md) · [alıştırma](dersler/ayt-matematik/12-trigonometrik-denklemler/01-sinx-a-cosx-a-tanx-a-ve-cotx-a-denklemlerinin-cozum-kumesi.alistirma.md)
+  - ✅ [Lineer ve Homojen Denklemlerin Çözüm Kümesi](dersler/ayt-matematik/12-trigonometrik-denklemler/02-lineer-ve-homojen-denklemlerin-cozum-kumesi.md) · [alıştırma](dersler/ayt-matematik/12-trigonometrik-denklemler/02-lineer-ve-homojen-denklemlerin-cozum-kumesi.alistirma.md)
 - **13. Üstel Fonksiyon**
-  - ⬜ Üstel Fonksiyon ve Üstel Fonksiyonun Grafiği — `dersler/ayt-matematik/13-ustel-fonksiyon/01-ustel-fonksiyon-ve-ustel-fonksiyonun-grafigi.md`
+  - ✅ [Üstel Fonksiyon ve Üstel Fonksiyonun Grafiği](dersler/ayt-matematik/13-ustel-fonksiyon/01-ustel-fonksiyon-ve-ustel-fonksiyonun-grafigi.md) · [alıştırma](dersler/ayt-matematik/13-ustel-fonksiyon/01-ustel-fonksiyon-ve-ustel-fonksiyonun-grafigi.alistirma.md)
 - **14. Logaritma Fonksiyonu**
-  - ⬜ Logaritma Fonksiyonu ve Logaritma Fonksiyonunun Grafiği — `dersler/ayt-matematik/14-logaritma-fonksiyonu/01-logaritma-fonksiyonu-ve-logaritma-fonksiyonunun-grafigi.md`
-  - ⬜ 10 ve e tabanında Logaritma Fonksiyonu — `dersler/ayt-matematik/14-logaritma-fonksiyonu/02-10-ve-e-tabaninda-logaritma-fonksiyonu.md`
-  - ⬜ Logaritma Fonksiyonunun Özellikleri — `dersler/ayt-matematik/14-logaritma-fonksiyonu/03-logaritma-fonksiyonunun-ozellikleri.md`
+  - ✅ [Logaritma Fonksiyonu ve Logaritma Fonksiyonunun Grafiği](dersler/ayt-matematik/14-logaritma-fonksiyonu/01-logaritma-fonksiyonu-ve-logaritma-fonksiyonunun-grafigi.md) · [alıştırma](dersler/ayt-matematik/14-logaritma-fonksiyonu/01-logaritma-fonksiyonu-ve-logaritma-fonksiyonunun-grafigi.alistirma.md)
+  - ✅ [10 ve e tabanında Logaritma Fonksiyonu](dersler/ayt-matematik/14-logaritma-fonksiyonu/02-10-ve-e-tabaninda-logaritma-fonksiyonu.md) · [alıştırma](dersler/ayt-matematik/14-logaritma-fonksiyonu/02-10-ve-e-tabaninda-logaritma-fonksiyonu.alistirma.md)
+  - ✅ [Logaritma Fonksiyonunun Özellikleri](dersler/ayt-matematik/14-logaritma-fonksiyonu/03-logaritma-fonksiyonunun-ozellikleri.md) · [alıştırma](dersler/ayt-matematik/14-logaritma-fonksiyonu/03-logaritma-fonksiyonunun-ozellikleri.alistirma.md)
 - **15. Üstel, Logaritmik Denklemler ve Eşitsizlikler**
-  - ⬜ Üstel ve Logaritmik Denklemler — `dersler/ayt-matematik/15-ustel-logaritmik-denklemler-ve-esitsizlikler/01-ustel-ve-logaritmik-denklemler.md`
-  - ⬜ Üstel ve Logaritmik Eşitsizlikler — `dersler/ayt-matematik/15-ustel-logaritmik-denklemler-ve-esitsizlikler/02-ustel-ve-logaritmik-esitsizlikler.md`
-  - ⬜ Gerçek Hayat Durumları ile İlgili Üstel ve Logaritmik Fonksiyon Problemleri — `dersler/ayt-matematik/15-ustel-logaritmik-denklemler-ve-esitsizlikler/03-gercek-hayat-durumlari-ile-ilgili-ustel-ve-logaritmik-fonksi.md`
+  - ✅ [Üstel ve Logaritmik Denklemler](dersler/ayt-matematik/15-ustel-logaritmik-denklemler-ve-esitsizlikler/01-ustel-ve-logaritmik-denklemler.md) · [alıştırma](dersler/ayt-matematik/15-ustel-logaritmik-denklemler-ve-esitsizlikler/01-ustel-ve-logaritmik-denklemler.alistirma.md)
+  - ✅ [Üstel ve Logaritmik Eşitsizlikler](dersler/ayt-matematik/15-ustel-logaritmik-denklemler-ve-esitsizlikler/02-ustel-ve-logaritmik-esitsizlikler.md) · [alıştırma](dersler/ayt-matematik/15-ustel-logaritmik-denklemler-ve-esitsizlikler/02-ustel-ve-logaritmik-esitsizlikler.alistirma.md)
+  - ✅ [Gerçek Hayat Durumları ile İlgili Üstel ve Logaritmik Fonksiyon Problemleri](dersler/ayt-matematik/15-ustel-logaritmik-denklemler-ve-esitsizlikler/03-gercek-hayat-durumlari-ile-ilgili-ustel-ve-logaritmik-fonksi.md) · [alıştırma](dersler/ayt-matematik/15-ustel-logaritmik-denklemler-ve-esitsizlikler/03-gercek-hayat-durumlari-ile-ilgili-ustel-ve-logaritmik-fonksi.alistirma.md)
 - **16. Gerçek Sayı Dizileri**
-  - ⬜ Dizi Kavramı ve Dizinin Terimleri — `dersler/ayt-matematik/16-gercek-sayi-dizileri/01-dizi-kavrami-ve-dizinin-terimleri.md`
-  - ⬜ Dizi Çeşitleri ve İndirgeme Bağıntısı — `dersler/ayt-matematik/16-gercek-sayi-dizileri/02-dizi-cesitleri-ve-indirgeme-bagintisi.md`
-  - ⬜ Aritmetik Dizi ve Özellikleri — `dersler/ayt-matematik/16-gercek-sayi-dizileri/03-aritmetik-dizi-ve-ozellikleri.md`
-  - ⬜ Geometrik Dizi ve Özellikleri — `dersler/ayt-matematik/16-gercek-sayi-dizileri/04-geometrik-dizi-ve-ozellikleri.md`
-  - ⬜ Aritmetik ve Geometrik Dizilerde Sonlu Toplamlar — `dersler/ayt-matematik/16-gercek-sayi-dizileri/05-aritmetik-ve-geometrik-dizilerde-sonlu-toplamlar.md`
-  - ⬜ Gerçek Hayat Durumları ile İlgili Dizi Problemleri — `dersler/ayt-matematik/16-gercek-sayi-dizileri/06-gercek-hayat-durumlari-ile-ilgili-dizi-problemleri.md`
+  - ✅ [Dizi Kavramı ve Dizinin Terimleri](dersler/ayt-matematik/16-gercek-sayi-dizileri/01-dizi-kavrami-ve-dizinin-terimleri.md) · [alıştırma](dersler/ayt-matematik/16-gercek-sayi-dizileri/01-dizi-kavrami-ve-dizinin-terimleri.alistirma.md)
+  - ✅ [Dizi Çeşitleri ve İndirgeme Bağıntısı](dersler/ayt-matematik/16-gercek-sayi-dizileri/02-dizi-cesitleri-ve-indirgeme-bagintisi.md) · [alıştırma](dersler/ayt-matematik/16-gercek-sayi-dizileri/02-dizi-cesitleri-ve-indirgeme-bagintisi.alistirma.md)
+  - ✅ [Aritmetik Dizi ve Özellikleri](dersler/ayt-matematik/16-gercek-sayi-dizileri/03-aritmetik-dizi-ve-ozellikleri.md) · [alıştırma](dersler/ayt-matematik/16-gercek-sayi-dizileri/03-aritmetik-dizi-ve-ozellikleri.alistirma.md)
+  - ✅ [Geometrik Dizi ve Özellikleri](dersler/ayt-matematik/16-gercek-sayi-dizileri/04-geometrik-dizi-ve-ozellikleri.md) · [alıştırma](dersler/ayt-matematik/16-gercek-sayi-dizileri/04-geometrik-dizi-ve-ozellikleri.alistirma.md)
+  - ✅ [Aritmetik ve Geometrik Dizilerde Sonlu Toplamlar](dersler/ayt-matematik/16-gercek-sayi-dizileri/05-aritmetik-ve-geometrik-dizilerde-sonlu-toplamlar.md) · [alıştırma](dersler/ayt-matematik/16-gercek-sayi-dizileri/05-aritmetik-ve-geometrik-dizilerde-sonlu-toplamlar.alistirma.md)
+  - ✅ [Gerçek Hayat Durumları ile İlgili Dizi Problemleri](dersler/ayt-matematik/16-gercek-sayi-dizileri/06-gercek-hayat-durumlari-ile-ilgili-dizi-problemleri.md) · [alıştırma](dersler/ayt-matematik/16-gercek-sayi-dizileri/06-gercek-hayat-durumlari-ile-ilgili-dizi-problemleri.alistirma.md)
 - **17. Limit ve Süreklilik**
-  - ⬜ Limit Kavramı — `dersler/ayt-matematik/17-limit-ve-sureklilik/01-limit-kavrami.md`
-  - ⬜ Limit Özellikleri ve Uygulamaları — `dersler/ayt-matematik/17-limit-ve-sureklilik/02-limit-ozellikleri-ve-uygulamalari.md`
-  - ⬜ Limitte Belirsizlik Durumları ve Uygulamaları — `dersler/ayt-matematik/17-limit-ve-sureklilik/03-limitte-belirsizlik-durumlari-ve-uygulamalari.md`
-  - ⬜ Süreklilik — `dersler/ayt-matematik/17-limit-ve-sureklilik/04-sureklilik.md`
+  - ✅ [Limit Kavramı](dersler/ayt-matematik/17-limit-ve-sureklilik/01-limit-kavrami.md) · [alıştırma](dersler/ayt-matematik/17-limit-ve-sureklilik/01-limit-kavrami.alistirma.md)
+  - ✅ [Limit Özellikleri ve Uygulamaları](dersler/ayt-matematik/17-limit-ve-sureklilik/02-limit-ozellikleri-ve-uygulamalari.md) · [alıştırma](dersler/ayt-matematik/17-limit-ve-sureklilik/02-limit-ozellikleri-ve-uygulamalari.alistirma.md)
+  - ✅ [Limitte Belirsizlik Durumları ve Uygulamaları](dersler/ayt-matematik/17-limit-ve-sureklilik/03-limitte-belirsizlik-durumlari-ve-uygulamalari.md) · [alıştırma](dersler/ayt-matematik/17-limit-ve-sureklilik/03-limitte-belirsizlik-durumlari-ve-uygulamalari.alistirma.md)
+  - ✅ [Süreklilik](dersler/ayt-matematik/17-limit-ve-sureklilik/04-sureklilik.md) · [alıştırma](dersler/ayt-matematik/17-limit-ve-sureklilik/04-sureklilik.alistirma.md)
 - **18. Anlık Değişim Oranı ve Türev**
-  - ⬜ Türev Kavramı — `dersler/ayt-matematik/18-anlik-degisim-orani-ve-turev/01-turev-kavrami.md`
-  - ⬜ Türev Alma Kuralları — `dersler/ayt-matematik/18-anlik-degisim-orani-ve-turev/02-turev-alma-kurallari.md`
-  - ⬜ Türevlenebilen İki Fonksiyonun Toplamının, Farkının, Çarpımının ve Bölümünün Türevi — `dersler/ayt-matematik/18-anlik-degisim-orani-ve-turev/03-turevlenebilen-iki-fonksiyonun-toplaminin-farkinin-carpimini.md`
-  - ⬜ İki Fonksiyonun Bileşkesinin Türevi — `dersler/ayt-matematik/18-anlik-degisim-orani-ve-turev/04-iki-fonksiyonun-bileskesinin-turevi.md`
+  - ✅ [Türev Kavramı](dersler/ayt-matematik/18-anlik-degisim-orani-ve-turev/01-turev-kavrami.md) · [alıştırma](dersler/ayt-matematik/18-anlik-degisim-orani-ve-turev/01-turev-kavrami.alistirma.md)
+  - ✅ [Türev Alma Kuralları](dersler/ayt-matematik/18-anlik-degisim-orani-ve-turev/02-turev-alma-kurallari.md) · [alıştırma](dersler/ayt-matematik/18-anlik-degisim-orani-ve-turev/02-turev-alma-kurallari.alistirma.md)
+  - ✅ [Türevlenebilen İki Fonksiyonun Toplamının, Farkının, Çarpımının ve Bölümünün Türevi](dersler/ayt-matematik/18-anlik-degisim-orani-ve-turev/03-turevlenebilen-iki-fonksiyonun-toplaminin-farkinin-carpimini.md) · [alıştırma](dersler/ayt-matematik/18-anlik-degisim-orani-ve-turev/03-turevlenebilen-iki-fonksiyonun-toplaminin-farkinin-carpimini.alistirma.md)
+  - ✅ [İki Fonksiyonun Bileşkesinin Türevi](dersler/ayt-matematik/18-anlik-degisim-orani-ve-turev/04-iki-fonksiyonun-bileskesinin-turevi.md) · [alıştırma](dersler/ayt-matematik/18-anlik-degisim-orani-ve-turev/04-iki-fonksiyonun-bileskesinin-turevi.alistirma.md)
 - **19. Türevin Uygulamaları**
-  - ⬜ Bir Fonksiyonun Artan Ve Azalan olduğu Aralıklar — `dersler/ayt-matematik/19-turevin-uygulamalari/01-bir-fonksiyonun-artan-ve-azalan-oldugu-araliklar.md`
-  - ⬜ Bir Fonksiyonun Ekstremum Noktaları — `dersler/ayt-matematik/19-turevin-uygulamalari/02-bir-fonksiyonun-ekstremum-noktalari.md`
-  - ⬜ Türev Yardımıyla Bir Fonksiyonun Grafiğinin Çizimi — `dersler/ayt-matematik/19-turevin-uygulamalari/03-turev-yardimiyla-bir-fonksiyonun-grafiginin-cizimi.md`
-  - ⬜ Maksimum ve Minimum Problemleri — `dersler/ayt-matematik/19-turevin-uygulamalari/04-maksimum-ve-minimum-problemleri.md`
+  - ✅ [Bir Fonksiyonun Artan Ve Azalan olduğu Aralıklar](dersler/ayt-matematik/19-turevin-uygulamalari/01-bir-fonksiyonun-artan-ve-azalan-oldugu-araliklar.md) · [alıştırma](dersler/ayt-matematik/19-turevin-uygulamalari/01-bir-fonksiyonun-artan-ve-azalan-oldugu-araliklar.alistirma.md)
+  - ✅ [Bir Fonksiyonun Ekstremum Noktaları](dersler/ayt-matematik/19-turevin-uygulamalari/02-bir-fonksiyonun-ekstremum-noktalari.md) · [alıştırma](dersler/ayt-matematik/19-turevin-uygulamalari/02-bir-fonksiyonun-ekstremum-noktalari.alistirma.md)
+  - ✅ [Türev Yardımıyla Bir Fonksiyonun Grafiğinin Çizimi](dersler/ayt-matematik/19-turevin-uygulamalari/03-turev-yardimiyla-bir-fonksiyonun-grafiginin-cizimi.md) · [alıştırma](dersler/ayt-matematik/19-turevin-uygulamalari/03-turev-yardimiyla-bir-fonksiyonun-grafiginin-cizimi.alistirma.md)
+  - ✅ [Maksimum ve Minimum Problemleri](dersler/ayt-matematik/19-turevin-uygulamalari/04-maksimum-ve-minimum-problemleri.md) · [alıştırma](dersler/ayt-matematik/19-turevin-uygulamalari/04-maksimum-ve-minimum-problemleri.alistirma.md)
 - **20. Belirsiz İntegral**
-  - ⬜ Belirsiz İntegral ve İntegral Alma Kuralları — `dersler/ayt-matematik/20-belirsiz-integral/01-belirsiz-integral-ve-integral-alma-kurallari.md`
-  - ⬜ Değişken Değiştirme Yöntemi — `dersler/ayt-matematik/20-belirsiz-integral/02-degisken-degistirme-yontemi.md`
+  - ✅ [Belirsiz İntegral ve İntegral Alma Kuralları](dersler/ayt-matematik/20-belirsiz-integral/01-belirsiz-integral-ve-integral-alma-kurallari.md) · [alıştırma](dersler/ayt-matematik/20-belirsiz-integral/01-belirsiz-integral-ve-integral-alma-kurallari.alistirma.md)
+  - ✅ [Değişken Değiştirme Yöntemi](dersler/ayt-matematik/20-belirsiz-integral/02-degisken-degistirme-yontemi.md) · [alıştırma](dersler/ayt-matematik/20-belirsiz-integral/02-degisken-degistirme-yontemi.alistirma.md)
 - **21. Belirli İntegral ve Uygulamaları**
   - ✅ [Riemann Toplamı](dersler/ayt-matematik/21-belirli-integral-ve-uygulamalari/01-riemann-toplami.md) · [alıştırma](dersler/ayt-matematik/21-belirli-integral-ve-uygulamalari/01-riemann-toplami.alistirma.md)
   - ✅ [Belirli İntegral Kavramı](dersler/ayt-matematik/21-belirli-integral-ve-uygulamalari/02-belirli-integral-kavrami.md) · [alıştırma](dersler/ayt-matematik/21-belirli-integral-ve-uygulamalari/02-belirli-integral-kavrami.alistirma.md)
-  - ⬜ Belirli İntegralin Özellikleri — `dersler/ayt-matematik/21-belirli-integral-ve-uygulamalari/03-belirli-integralin-ozellikleri.md`
-  - ⬜ Belirli İntegral ile Alan Hesabı — `dersler/ayt-matematik/21-belirli-integral-ve-uygulamalari/04-belirli-integral-ile-alan-hesabi.md`
-  - ⬜ İki Fonksiyonun Grafiği Arasında Kalan Sınırlı Bölgenin Alanı — `dersler/ayt-matematik/21-belirli-integral-ve-uygulamalari/05-iki-fonksiyonun-grafigi-arasinda-kalan-sinirli-bolgenin-alan.md`
+  - ✅ [Belirli İntegralin Özellikleri](dersler/ayt-matematik/21-belirli-integral-ve-uygulamalari/03-belirli-integralin-ozellikleri.md) · [alıştırma](dersler/ayt-matematik/21-belirli-integral-ve-uygulamalari/03-belirli-integralin-ozellikleri.alistirma.md)
+  - ✅ [Belirli İntegral ile Alan Hesabı](dersler/ayt-matematik/21-belirli-integral-ve-uygulamalari/04-belirli-integral-ile-alan-hesabi.md) · [alıştırma](dersler/ayt-matematik/21-belirli-integral-ve-uygulamalari/04-belirli-integral-ile-alan-hesabi.alistirma.md)
+  - ✅ [İki Fonksiyonun Grafiği Arasında Kalan Sınırlı Bölgenin Alanı](dersler/ayt-matematik/21-belirli-integral-ve-uygulamalari/05-iki-fonksiyonun-grafigi-arasinda-kalan-sinirli-bolgenin-alan.md) · [alıştırma](dersler/ayt-matematik/21-belirli-integral-ve-uygulamalari/05-iki-fonksiyonun-grafigi-arasinda-kalan-sinirli-bolgenin-alan.alistirma.md)
 - **22. Doğrunun Analitik İncelenmesi**
-  - ⬜ Analitik Düzlem — `dersler/ayt-matematik/22-dogrunun-analitik-incelenmesi/01-analitik-duzlem.md`
-  - ⬜ Analitik Düzlemde İki Nokta Arasındaki Uzaklık — `dersler/ayt-matematik/22-dogrunun-analitik-incelenmesi/02-analitik-duzlemde-iki-nokta-arasindaki-uzaklik.md`
-  - ⬜ Bir Doğru Parçasının Orta Noktası ve Üçgenin Ağırlık Merkezinin Koordinatları — `dersler/ayt-matematik/22-dogrunun-analitik-incelenmesi/03-bir-dogru-parcasinin-orta-noktasi-ve-ucgenin-agirlik-merkezi.md`
-  - ⬜ Doğrunun Eğimi — `dersler/ayt-matematik/22-dogrunun-analitik-incelenmesi/04-dogrunun-egimi.md`
-  - ⬜ Doğru Denklemleri — `dersler/ayt-matematik/22-dogrunun-analitik-incelenmesi/05-dogru-denklemleri.md`
-  - ⬜ Doğrunun Grafiği, Doğruların Birbirlerine Göre Durumları — `dersler/ayt-matematik/22-dogrunun-analitik-incelenmesi/06-dogrunun-grafigi-dogrularin-birbirlerine-gore-durumlari.md`
-  - ⬜ Bir Noktanın Bir Doğruya Uzaklığı, Paralel İki Doğru Arasındaki Uzaklık — `dersler/ayt-matematik/22-dogrunun-analitik-incelenmesi/07-bir-noktanin-bir-dogruya-uzakligi-paralel-iki-dogru-arasinda.md`
-  - ⬜ Bir Doğru Parçasını Belirli Bir Oranda İçten ve Dıştan Noktanın Koordinatları — `dersler/ayt-matematik/22-dogrunun-analitik-incelenmesi/08-bir-dog-ru-parc-asini-belirli-bir-oranda-i-c-ten-ve-distan-n.md`
+  - ✅ [Analitik Düzlem](dersler/ayt-matematik/22-dogrunun-analitik-incelenmesi/01-analitik-duzlem.md) · [alıştırma](dersler/ayt-matematik/22-dogrunun-analitik-incelenmesi/01-analitik-duzlem.alistirma.md)
+  - ✅ [Analitik Düzlemde İki Nokta Arasındaki Uzaklık](dersler/ayt-matematik/22-dogrunun-analitik-incelenmesi/02-analitik-duzlemde-iki-nokta-arasindaki-uzaklik.md) · [alıştırma](dersler/ayt-matematik/22-dogrunun-analitik-incelenmesi/02-analitik-duzlemde-iki-nokta-arasindaki-uzaklik.alistirma.md)
+  - ✅ [Bir Doğru Parçasının Orta Noktası ve Üçgenin Ağırlık Merkezinin Koordinatları](dersler/ayt-matematik/22-dogrunun-analitik-incelenmesi/03-bir-dogru-parcasinin-orta-noktasi-ve-ucgenin-agirlik-merkezi.md) · [alıştırma](dersler/ayt-matematik/22-dogrunun-analitik-incelenmesi/03-bir-dogru-parcasinin-orta-noktasi-ve-ucgenin-agirlik-merkezi.alistirma.md)
+  - ✅ [Doğrunun Eğimi](dersler/ayt-matematik/22-dogrunun-analitik-incelenmesi/04-dogrunun-egimi.md) · [alıştırma](dersler/ayt-matematik/22-dogrunun-analitik-incelenmesi/04-dogrunun-egimi.alistirma.md)
+  - ✅ [Doğru Denklemleri](dersler/ayt-matematik/22-dogrunun-analitik-incelenmesi/05-dogru-denklemleri.md) · [alıştırma](dersler/ayt-matematik/22-dogrunun-analitik-incelenmesi/05-dogru-denklemleri.alistirma.md)
+  - ✅ [Doğrunun Grafiği, Doğruların Birbirlerine Göre Durumları](dersler/ayt-matematik/22-dogrunun-analitik-incelenmesi/06-dogrunun-grafigi-dogrularin-birbirlerine-gore-durumlari.md) · [alıştırma](dersler/ayt-matematik/22-dogrunun-analitik-incelenmesi/06-dogrunun-grafigi-dogrularin-birbirlerine-gore-durumlari.alistirma.md)
+  - ✅ [Bir Noktanın Bir Doğruya Uzaklığı, Paralel İki Doğru Arasındaki Uzaklık](dersler/ayt-matematik/22-dogrunun-analitik-incelenmesi/07-bir-noktanin-bir-dogruya-uzakligi-paralel-iki-dogru-arasinda.md) · [alıştırma](dersler/ayt-matematik/22-dogrunun-analitik-incelenmesi/07-bir-noktanin-bir-dogruya-uzakligi-paralel-iki-dogru-arasinda.alistirma.md)
+  - ✅ [Bir Doğru Parçasını Belirli Bir Oranda İçten ve Dıştan Noktanın Koordinatları](dersler/ayt-matematik/22-dogrunun-analitik-incelenmesi/08-bir-dog-ru-parc-asini-belirli-bir-oranda-i-c-ten-ve-distan-n.md) · [alıştırma](dersler/ayt-matematik/22-dogrunun-analitik-incelenmesi/08-bir-dog-ru-parc-asini-belirli-bir-oranda-i-c-ten-ve-distan-n.alistirma.md)
 - **23. Çemberin Analitik İncelenmesi**
-  - ⬜ Çemberin Standart Denklemi — `dersler/ayt-matematik/23-cemberin-analitik-incelenmesi/01-cemberin-standart-denklemi.md`
-  - ⬜ Özel Çember Denklemleri — `dersler/ayt-matematik/23-cemberin-analitik-incelenmesi/02-ozel-cember-denklemleri.md`
-  - ⬜ Çemberin Genel Denklemi — `dersler/ayt-matematik/23-cemberin-analitik-incelenmesi/03-cemberin-genel-denklemi.md`
-  - ⬜ Bir Doğru ile Bir Çemberin Birbirine Göre Durumları — `dersler/ayt-matematik/23-cemberin-analitik-incelenmesi/04-bir-dogru-ile-bir-cemberin-birbirine-gore-durumlari.md`
+  - ✅ [Çemberin Standart Denklemi](dersler/ayt-matematik/23-cemberin-analitik-incelenmesi/01-cemberin-standart-denklemi.md) · [alıştırma](dersler/ayt-matematik/23-cemberin-analitik-incelenmesi/01-cemberin-standart-denklemi.alistirma.md)
+  - ✅ [Özel Çember Denklemleri](dersler/ayt-matematik/23-cemberin-analitik-incelenmesi/02-ozel-cember-denklemleri.md) · [alıştırma](dersler/ayt-matematik/23-cemberin-analitik-incelenmesi/02-ozel-cember-denklemleri.alistirma.md)
+  - ✅ [Çemberin Genel Denklemi](dersler/ayt-matematik/23-cemberin-analitik-incelenmesi/03-cemberin-genel-denklemi.md) · [alıştırma](dersler/ayt-matematik/23-cemberin-analitik-incelenmesi/03-cemberin-genel-denklemi.alistirma.md)
+  - ✅ [Bir Doğru ile Bir Çemberin Birbirine Göre Durumları](dersler/ayt-matematik/23-cemberin-analitik-incelenmesi/04-bir-dogru-ile-bir-cemberin-birbirine-gore-durumlari.md) · [alıştırma](dersler/ayt-matematik/23-cemberin-analitik-incelenmesi/04-bir-dogru-ile-bir-cemberin-birbirine-gore-durumlari.alistirma.md)
 - **24. Analitik Düzlemde Temel Dönüşümler**
-  - ⬜ Öteleme Dönüşümü — `dersler/ayt-matematik/24-analitik-duzlemde-temel-donusumler/01-oteleme-donusumu.md`
-  - ⬜ Dönme Dönüşümü — `dersler/ayt-matematik/24-analitik-duzlemde-temel-donusumler/02-donme-donusumu.md`
-  - ⬜ Simetri Dönüşümü — `dersler/ayt-matematik/24-analitik-duzlemde-temel-donusumler/03-simetri-donusumu.md`
-  - ⬜ Temel Dönüşümlerin Bileşkeleri — `dersler/ayt-matematik/24-analitik-duzlemde-temel-donusumler/04-temel-donusumlerin-bileskeleri.md`
+  - ✅ [Öteleme Dönüşümü](dersler/ayt-matematik/24-analitik-duzlemde-temel-donusumler/01-oteleme-donusumu.md) · [alıştırma](dersler/ayt-matematik/24-analitik-duzlemde-temel-donusumler/01-oteleme-donusumu.alistirma.md)
+  - ✅ [Dönme Dönüşümü](dersler/ayt-matematik/24-analitik-duzlemde-temel-donusumler/02-donme-donusumu.md) · [alıştırma](dersler/ayt-matematik/24-analitik-duzlemde-temel-donusumler/02-donme-donusumu.alistirma.md)
+  - ✅ [Simetri Dönüşümü](dersler/ayt-matematik/24-analitik-duzlemde-temel-donusumler/03-simetri-donusumu.md) · [alıştırma](dersler/ayt-matematik/24-analitik-duzlemde-temel-donusumler/03-simetri-donusumu.alistirma.md)
+  - ✅ [Temel Dönüşümlerin Bileşkeleri](dersler/ayt-matematik/24-analitik-duzlemde-temel-donusumler/04-temel-donusumlerin-bileskeleri.md) · [alıştırma](dersler/ayt-matematik/24-analitik-duzlemde-temel-donusumler/04-temel-donusumlerin-bileskeleri.alistirma.md)
 - **25. Çemberin Temel Elemanları**
-  - ⬜ Çemberde Teğet, Kiriş, Çap, Yay ve Kesen — `dersler/ayt-matematik/25-cemberin-temel-elemanlari/01-cemberde-teget-kiris-cap-yay-ve-kesen.md`
-  - ⬜ Çemberde Kirişin Özellikleri — `dersler/ayt-matematik/25-cemberin-temel-elemanlari/02-cemberde-kirisin-ozellikleri.md`
+  - ✅ [Çemberde Teğet, Kiriş, Çap, Yay ve Kesen](dersler/ayt-matematik/25-cemberin-temel-elemanlari/01-cemberde-teget-kiris-cap-yay-ve-kesen.md) · [alıştırma](dersler/ayt-matematik/25-cemberin-temel-elemanlari/01-cemberde-teget-kiris-cap-yay-ve-kesen.alistirma.md)
+  - ✅ [Çemberde Kirişin Özellikleri](dersler/ayt-matematik/25-cemberin-temel-elemanlari/02-cemberde-kirisin-ozellikleri.md) · [alıştırma](dersler/ayt-matematik/25-cemberin-temel-elemanlari/02-cemberde-kirisin-ozellikleri.alistirma.md)
 - **26. Çemberde Açılar**
-  - ⬜ Çemberde Merkez Açı ve Çevre Açı — `dersler/ayt-matematik/26-cemberde-acilar/01-cemberde-merkez-aci-ve-cevre-aci.md`
-  - ⬜ Çemberde Teğet-Kiriş Açı ve İç-Dış Açı — `dersler/ayt-matematik/26-cemberde-acilar/02-cemberde-teget-kiris-aci-ve-ic-dis-aci.md`
+  - ✅ [Çemberde Merkez Açı ve Çevre Açı](dersler/ayt-matematik/26-cemberde-acilar/01-cemberde-merkez-aci-ve-cevre-aci.md) · [alıştırma](dersler/ayt-matematik/26-cemberde-acilar/01-cemberde-merkez-aci-ve-cevre-aci.alistirma.md)
+  - ✅ [Çemberde Teğet-Kiriş Açı ve İç-Dış Açı](dersler/ayt-matematik/26-cemberde-acilar/02-cemberde-teget-kiris-aci-ve-ic-dis-aci.md) · [alıştırma](dersler/ayt-matematik/26-cemberde-acilar/02-cemberde-teget-kiris-aci-ve-ic-dis-aci.alistirma.md)
 - **27. Çemberde Teğet**
-  - ⬜ Çevrel Çember, Çemberde Sinüs Teoremi, Çemberde Teğet Özellikleri, Üçgenin İç Teğet ve Dış Teğet Çemberleri — `dersler/ayt-matematik/27-cemberde-teget/01-cevrel-cember-cemberde-sinus-teoremi-cemberde-teget-ozellikl.md`
+  - ✅ [Çevrel Çember, Çemberde Sinüs Teoremi, Çemberde Teğet Özellikleri, Üçgenin İç Teğet ve Dış Teğet Çemberleri](dersler/ayt-matematik/27-cemberde-teget/01-cevrel-cember-cemberde-sinus-teoremi-cemberde-teget-ozellikl.md) · [alıştırma](dersler/ayt-matematik/27-cemberde-teget/01-cevrel-cember-cemberde-sinus-teoremi-cemberde-teget-ozellikl.alistirma.md)
 - **28. Dairenin Çevresi ve Alanı**
-  - ⬜ Dairenin Çevresi ile Daire Diliminin Çevresi — `dersler/ayt-matematik/28-dairenin-cevresi-ve-alani/01-dairenin-cevresi-ile-daire-diliminin-cevresi.md`
-  - ⬜ Dairenin Alanı ve Daire Diliminin Alanı — `dersler/ayt-matematik/28-dairenin-cevresi-ve-alani/02-dairenin-alani-ve-daire-diliminin-alani.md`
+  - ✅ [Dairenin Çevresi ile Daire Diliminin Çevresi](dersler/ayt-matematik/28-dairenin-cevresi-ve-alani/01-dairenin-cevresi-ile-daire-diliminin-cevresi.md) · [alıştırma](dersler/ayt-matematik/28-dairenin-cevresi-ve-alani/01-dairenin-cevresi-ile-daire-diliminin-cevresi.alistirma.md)
+  - ✅ [Dairenin Alanı ve Daire Diliminin Alanı](dersler/ayt-matematik/28-dairenin-cevresi-ve-alani/02-dairenin-alani-ve-daire-diliminin-alani.md) · [alıştırma](dersler/ayt-matematik/28-dairenin-cevresi-ve-alani/02-dairenin-alani-ve-daire-diliminin-alani.alistirma.md)
 - **29. Katı Cisimler**
-  - ⬜ Dik Dairesel Silindirde Uzunluk ve Alan — `dersler/ayt-matematik/29-kati-cisimler/01-dik-dairesel-silindirde-uzunluk-ve-alan.md`
-  - ⬜ Dik Dairesel Silindirde Hacim — `dersler/ayt-matematik/29-kati-cisimler/02-dik-dairesel-silindirde-hacim.md`
-  - ⬜ Dik Dairesel Konide Uzunluk ve Alan — `dersler/ayt-matematik/29-kati-cisimler/03-dik-dairesel-konide-uzunluk-ve-alan.md`
-  - ⬜ Dik Dairesel Konide Hacim — `dersler/ayt-matematik/29-kati-cisimler/04-dik-dairesel-konide-hacim.md`
-  - ⬜ Kürede Uzunluk, Alan ve Hacim — `dersler/ayt-matematik/29-kati-cisimler/05-kurede-uzunluk-alan-ve-hacim.md`
+  - ✅ [Dik Dairesel Silindirde Uzunluk ve Alan](dersler/ayt-matematik/29-kati-cisimler/01-dik-dairesel-silindirde-uzunluk-ve-alan.md) · [alıştırma](dersler/ayt-matematik/29-kati-cisimler/01-dik-dairesel-silindirde-uzunluk-ve-alan.alistirma.md)
+  - ✅ [Dik Dairesel Silindirde Hacim](dersler/ayt-matematik/29-kati-cisimler/02-dik-dairesel-silindirde-hacim.md) · [alıştırma](dersler/ayt-matematik/29-kati-cisimler/02-dik-dairesel-silindirde-hacim.alistirma.md)
+  - ✅ [Dik Dairesel Konide Uzunluk ve Alan](dersler/ayt-matematik/29-kati-cisimler/03-dik-dairesel-konide-uzunluk-ve-alan.md) · [alıştırma](dersler/ayt-matematik/29-kati-cisimler/03-dik-dairesel-konide-uzunluk-ve-alan.alistirma.md)
+  - ✅ [Dik Dairesel Konide Hacim](dersler/ayt-matematik/29-kati-cisimler/04-dik-dairesel-konide-hacim.md) · [alıştırma](dersler/ayt-matematik/29-kati-cisimler/04-dik-dairesel-konide-hacim.alistirma.md)
+  - ✅ [Kürede Uzunluk, Alan ve Hacim](dersler/ayt-matematik/29-kati-cisimler/05-kurede-uzunluk-alan-ve-hacim.md) · [alıştırma](dersler/ayt-matematik/29-kati-cisimler/05-kurede-uzunluk-alan-ve-hacim.alistirma.md)
 
-## AYT Tarih (10/73)
+## AYT Tarih (16/73)
 
 - **1. Tarih ve Zaman**
   - ⬜ İnsanlığın Hafızası Tarih — `dersler/ayt-tarih/01-tarih-ve-zaman/01-insanligin-hafizasi-tarih.md`
@@ -918,18 +918,18 @@ Bu dosyayı `tools/mufredat.py` üretir; elle düzenleme. ✅ = ders ve alışt�
   - ✅ [İki Dünya Savaşı Arasındaki Dönemde Dünya](dersler/ayt-tarih/22-iki-savas-arasindaki-donemde-turkiye-ve-dunya/02-iki-dunya-savasi-arasindaki-donemde-dunya.md) · [alıştırma](dersler/ayt-tarih/22-iki-savas-arasindaki-donemde-turkiye-ve-dunya/02-iki-dunya-savasi-arasindaki-donemde-dunya.alistirma.md)
   - ✅ [Atatürk Dönemi Türk Dış Politikası](dersler/ayt-tarih/22-iki-savas-arasindaki-donemde-turkiye-ve-dunya/03-ataturk-donemi-turk-dis-politikasi.md) · [alıştırma](dersler/ayt-tarih/22-iki-savas-arasindaki-donemde-turkiye-ve-dunya/03-ataturk-donemi-turk-dis-politikasi.alistirma.md)
 - **23. II. Dünya Savaşı Sürecinde Türkiye ve Dünya**
-  - ⬜ II. Dünya Savaşı Sürecinde Türkiye ve Savaşı’nın Sonuçları — `dersler/ayt-tarih/23-ii-dunya-savasi-surecinde-turkiye-ve-dunya/01-ii-dunya-savasi-surecinde-turkiye-ve-savasi-nin-sonuclari.md`
+  - ✅ [II. Dünya Savaşı Sürecinde Türkiye ve Savaşı’nın Sonuçları](dersler/ayt-tarih/23-ii-dunya-savasi-surecinde-turkiye-ve-dunya/01-ii-dunya-savasi-surecinde-turkiye-ve-savasi-nin-sonuclari.md) · [alıştırma](dersler/ayt-tarih/23-ii-dunya-savasi-surecinde-turkiye-ve-dunya/01-ii-dunya-savasi-surecinde-turkiye-ve-savasi-nin-sonuclari.alistirma.md)
 - **24. II. Dünya Savaşı Sonrasında Türkiye ve Dünya**
-  - ⬜ II. Dünya Savaşı Sonrası Gelişmeler — `dersler/ayt-tarih/24-ii-dunya-savasi-sonrasinda-turkiye-ve-dunya/01-ii-dunya-savasi-sonrasi-gelismeler.md`
+  - ✅ [II. Dünya Savaşı Sonrası Gelişmeler](dersler/ayt-tarih/24-ii-dunya-savasi-sonrasinda-turkiye-ve-dunya/01-ii-dunya-savasi-sonrasi-gelismeler.md) · [alıştırma](dersler/ayt-tarih/24-ii-dunya-savasi-sonrasinda-turkiye-ve-dunya/01-ii-dunya-savasi-sonrasi-gelismeler.alistirma.md)
 - **25. Toplumsal Devrim Çağında Dünya ve Türkiye**
-  - ⬜ 1960 Sonrası Dünyada Yaşanan Siyasi Gelişmeler — `dersler/ayt-tarih/25-toplumsal-devrim-caginda-dunya-ve-turkiye/01-1960-sonrasi-dunyada-yasanan-siyasi-gelismeler.md`
-  - ⬜ 1960 Sonrasında Türk Dış Politikası — `dersler/ayt-tarih/25-toplumsal-devrim-caginda-dunya-ve-turkiye/02-1960-sonrasinda-turk-dis-politikasi.md`
-  - ⬜ Türkiye’deki Siyasi, Ekonomik, Sosyokültürel Hayat — `dersler/ayt-tarih/25-toplumsal-devrim-caginda-dunya-ve-turkiye/03-turkiye-deki-siyasi-ekonomik-sosyokulturel-hayat.md`
+  - ✅ [1960 Sonrası Dünyada Yaşanan Siyasi Gelişmeler](dersler/ayt-tarih/25-toplumsal-devrim-caginda-dunya-ve-turkiye/01-1960-sonrasi-dunyada-yasanan-siyasi-gelismeler.md) · [alıştırma](dersler/ayt-tarih/25-toplumsal-devrim-caginda-dunya-ve-turkiye/01-1960-sonrasi-dunyada-yasanan-siyasi-gelismeler.alistirma.md)
+  - ✅ [1960 Sonrasında Türk Dış Politikası](dersler/ayt-tarih/25-toplumsal-devrim-caginda-dunya-ve-turkiye/02-1960-sonrasinda-turk-dis-politikasi.md) · [alıştırma](dersler/ayt-tarih/25-toplumsal-devrim-caginda-dunya-ve-turkiye/02-1960-sonrasinda-turk-dis-politikasi.alistirma.md)
+  - ✅ [Türkiye’deki Siyasi, Ekonomik, Sosyokültürel Hayat](dersler/ayt-tarih/25-toplumsal-devrim-caginda-dunya-ve-turkiye/03-turkiye-deki-siyasi-ekonomik-sosyokulturel-hayat.md) · [alıştırma](dersler/ayt-tarih/25-toplumsal-devrim-caginda-dunya-ve-turkiye/03-turkiye-deki-siyasi-ekonomik-sosyokulturel-hayat.alistirma.md)
 - **26. XXI. Yüzyılın Eşiğinde Türkiye ve Dünya**
-  - ⬜ 1990 Sonrasında Türkiye — `dersler/ayt-tarih/26-xxi-yuzyilin-esiginde-turkiye-ve-dunya/01-1990-sonrasinda-turkiye.md`
+  - ✅ [1990 Sonrasında Türkiye](dersler/ayt-tarih/26-xxi-yuzyilin-esiginde-turkiye-ve-dunya/01-1990-sonrasinda-turkiye.md) · [alıştırma](dersler/ayt-tarih/26-xxi-yuzyilin-esiginde-turkiye-ve-dunya/01-1990-sonrasinda-turkiye.alistirma.md)
   - ✅ [1990 Sonrasında Meydana Gelen Siyasi Gelişmelerin Türkiye’ye Etkileri](dersler/ayt-tarih/26-xxi-yuzyilin-esiginde-turkiye-ve-dunya/02-1990-sonrasinda-meydana-gelen-siyasi-gelismelerin-turkiye-ye.md) · [alıştırma](dersler/ayt-tarih/26-xxi-yuzyilin-esiginde-turkiye-ve-dunya/02-1990-sonrasinda-meydana-gelen-siyasi-gelismelerin-turkiye-ye.alistirma.md)
 
-## AYT Türk Dili ve Edebiyatı (0/49)
+## AYT Türk Dili ve Edebiyatı (18/49)
 
 - **1. Edebiyata Giriş**
   - ⬜ Edebiyata Giriş — `dersler/ayt-turk-dili-ve-edebiyati/01-edebiyata-giris/01-edebiyata-giris.md`
@@ -937,15 +937,15 @@ Bu dosyayı `tools/mufredat.py` üretir; elle düzenleme. ✅ = ders ve alışt�
   - ⬜ Şiir Bilgisi-1 — `dersler/ayt-turk-dili-ve-edebiyati/02-siir-bilgisi/01-siir-bilgisi-1.md`
   - ⬜ Şiir Bilgisi-2 — `dersler/ayt-turk-dili-ve-edebiyati/02-siir-bilgisi/02-siir-bilgisi-2.md`
 - **3. Edebî Sanatlar**
-  - ⬜ Edebî Sanatlar — `dersler/ayt-turk-dili-ve-edebiyati/03-edebi-sanatlar/01-edebi-sanatlar.md`
+  - ✅ [Edebî Sanatlar](dersler/ayt-turk-dili-ve-edebiyati/03-edebi-sanatlar/01-edebi-sanatlar.md) · [alıştırma](dersler/ayt-turk-dili-ve-edebiyati/03-edebi-sanatlar/01-edebi-sanatlar.alistirma.md)
 - **4. İslamiyet Öncesi Türk Şiiri**
-  - ⬜ İslamiyet Öncesi Türk Şiiri — `dersler/ayt-turk-dili-ve-edebiyati/04-islamiyet-oncesi-turk-siiri/01-islamiyet-oncesi-turk-siiri.md`
+  - ✅ [İslamiyet Öncesi Türk Şiiri](dersler/ayt-turk-dili-ve-edebiyati/04-islamiyet-oncesi-turk-siiri/01-islamiyet-oncesi-turk-siiri.md) · [alıştırma](dersler/ayt-turk-dili-ve-edebiyati/04-islamiyet-oncesi-turk-siiri/01-islamiyet-oncesi-turk-siiri.alistirma.md)
 - **5. Geçiş Dönemi Türk Şiiri**
-  - ⬜ Geçiş Dönemi Türk Şiiri — `dersler/ayt-turk-dili-ve-edebiyati/05-gecis-donemi-turk-siiri/01-gecis-donemi-turk-siiri.md`
+  - ✅ [Geçiş Dönemi Türk Şiiri](dersler/ayt-turk-dili-ve-edebiyati/05-gecis-donemi-turk-siiri/01-gecis-donemi-turk-siiri.md) · [alıştırma](dersler/ayt-turk-dili-ve-edebiyati/05-gecis-donemi-turk-siiri/01-gecis-donemi-turk-siiri.alistirma.md)
 - **6. Halk Şiiri**
-  - ⬜ Halk Şiiri 1 — `dersler/ayt-turk-dili-ve-edebiyati/06-halk-siiri/01-halk-siiri-1.md`
-  - ⬜ Halk Şiiri 2 — `dersler/ayt-turk-dili-ve-edebiyati/06-halk-siiri/02-halk-siiri-2.md`
-  - ⬜ Halk Şiiri 3 — `dersler/ayt-turk-dili-ve-edebiyati/06-halk-siiri/03-halk-siiri-3.md`
+  - ✅ [Halk Şiiri 1](dersler/ayt-turk-dili-ve-edebiyati/06-halk-siiri/01-halk-siiri-1.md) · [alıştırma](dersler/ayt-turk-dili-ve-edebiyati/06-halk-siiri/01-halk-siiri-1.alistirma.md)
+  - ✅ [Halk Şiiri 2](dersler/ayt-turk-dili-ve-edebiyati/06-halk-siiri/02-halk-siiri-2.md) · [alıştırma](dersler/ayt-turk-dili-ve-edebiyati/06-halk-siiri/02-halk-siiri-2.alistirma.md)
+  - ✅ [Halk Şiiri 3](dersler/ayt-turk-dili-ve-edebiyati/06-halk-siiri/03-halk-siiri-3.md) · [alıştırma](dersler/ayt-turk-dili-ve-edebiyati/06-halk-siiri/03-halk-siiri-3.alistirma.md)
 - **7. Divan Şiiri**
   - ⬜ Divan Şiiri 1 — `dersler/ayt-turk-dili-ve-edebiyati/07-divan-siiri/01-divan-siiri-1.md`
   - ⬜ Divan Şiiri 2 — `dersler/ayt-turk-dili-ve-edebiyati/07-divan-siiri/02-divan-siiri-2.md`
@@ -957,27 +957,27 @@ Bu dosyayı `tools/mufredat.py` üretir; elle düzenleme. ✅ = ders ve alışt�
 - **10. Fecriati Dönemi Türk Şiiri**
   - ⬜ Fecriati Dönemi Türk Şiiri Genel Özellikleri ve Sanatçıları — `dersler/ayt-turk-dili-ve-edebiyati/10-fecriati-donemi-turk-siiri/01-fecriati-donemi-turk-siiri-genel-ozellikleri-ve-sanatcilari.md`
 - **11. Millî Edebiyat Dönemi Türk Şiiri**
-  - ⬜ Millî Edebiyat Dönemi Türk Şiiri — `dersler/ayt-turk-dili-ve-edebiyati/11-milli-edebiyat-donemi-turk-siiri/01-milli-edebiyat-donemi-turk-siiri.md`
+  - ✅ [Millî Edebiyat Dönemi Türk Şiiri](dersler/ayt-turk-dili-ve-edebiyati/11-milli-edebiyat-donemi-turk-siiri/01-milli-edebiyat-donemi-turk-siiri.md) · [alıştırma](dersler/ayt-turk-dili-ve-edebiyati/11-milli-edebiyat-donemi-turk-siiri/01-milli-edebiyat-donemi-turk-siiri.alistirma.md)
 - **12. Cumhuriyet Dönemi Türk Şiiri**
-  - ⬜ Cumhuriyet Dönemi Türk Şiiri 1 — `dersler/ayt-turk-dili-ve-edebiyati/12-cumhuriyet-donemi-turk-siiri/01-cumhuriyet-donemi-turk-siiri-1.md`
-  - ⬜ Cumhuriyet Dönemi Türk Şiiri 2 — `dersler/ayt-turk-dili-ve-edebiyati/12-cumhuriyet-donemi-turk-siiri/02-cumhuriyet-donemi-turk-siiri-2.md`
-  - ⬜ Cumhuriyet Dönemi Türk Şiiri 3 — `dersler/ayt-turk-dili-ve-edebiyati/12-cumhuriyet-donemi-turk-siiri/03-cumhuriyet-donemi-turk-siiri-3.md`
-  - ⬜ Cumhuriyet Dönemi Türk Şiiri 4 — `dersler/ayt-turk-dili-ve-edebiyati/12-cumhuriyet-donemi-turk-siiri/04-cumhuriyet-donemi-turk-siiri-4.md`
-  - ⬜ Cumhuriyet Dönemi Türk Şiiri 5 — `dersler/ayt-turk-dili-ve-edebiyati/12-cumhuriyet-donemi-turk-siiri/05-cumhuriyet-donemi-turk-siiri-5.md`
-  - ⬜ Cumhuriyet Dönemi Türk Şiiri 6 — `dersler/ayt-turk-dili-ve-edebiyati/12-cumhuriyet-donemi-turk-siiri/06-cumhuriyet-donemi-turk-siiri-6.md`
-  - ⬜ Cumhuriyet Dönemi Türk Şiiri 7 — `dersler/ayt-turk-dili-ve-edebiyati/12-cumhuriyet-donemi-turk-siiri/07-cumhuriyet-donemi-turk-siiri-7.md`
-  - ⬜ Cumhuriyet Dönemi Türk Şiiri 8 — `dersler/ayt-turk-dili-ve-edebiyati/12-cumhuriyet-donemi-turk-siiri/08-cumhuriyet-donemi-turk-siiri-8.md`
+  - ✅ [Cumhuriyet Dönemi Türk Şiiri 1](dersler/ayt-turk-dili-ve-edebiyati/12-cumhuriyet-donemi-turk-siiri/01-cumhuriyet-donemi-turk-siiri-1.md) · [alıştırma](dersler/ayt-turk-dili-ve-edebiyati/12-cumhuriyet-donemi-turk-siiri/01-cumhuriyet-donemi-turk-siiri-1.alistirma.md)
+  - ✅ [Cumhuriyet Dönemi Türk Şiiri 2](dersler/ayt-turk-dili-ve-edebiyati/12-cumhuriyet-donemi-turk-siiri/02-cumhuriyet-donemi-turk-siiri-2.md) · [alıştırma](dersler/ayt-turk-dili-ve-edebiyati/12-cumhuriyet-donemi-turk-siiri/02-cumhuriyet-donemi-turk-siiri-2.alistirma.md)
+  - ✅ [Cumhuriyet Dönemi Türk Şiiri 3](dersler/ayt-turk-dili-ve-edebiyati/12-cumhuriyet-donemi-turk-siiri/03-cumhuriyet-donemi-turk-siiri-3.md) · [alıştırma](dersler/ayt-turk-dili-ve-edebiyati/12-cumhuriyet-donemi-turk-siiri/03-cumhuriyet-donemi-turk-siiri-3.alistirma.md)
+  - ✅ [Cumhuriyet Dönemi Türk Şiiri 4](dersler/ayt-turk-dili-ve-edebiyati/12-cumhuriyet-donemi-turk-siiri/04-cumhuriyet-donemi-turk-siiri-4.md) · [alıştırma](dersler/ayt-turk-dili-ve-edebiyati/12-cumhuriyet-donemi-turk-siiri/04-cumhuriyet-donemi-turk-siiri-4.alistirma.md)
+  - ✅ [Cumhuriyet Dönemi Türk Şiiri 5](dersler/ayt-turk-dili-ve-edebiyati/12-cumhuriyet-donemi-turk-siiri/05-cumhuriyet-donemi-turk-siiri-5.md) · [alıştırma](dersler/ayt-turk-dili-ve-edebiyati/12-cumhuriyet-donemi-turk-siiri/05-cumhuriyet-donemi-turk-siiri-5.alistirma.md)
+  - ✅ [Cumhuriyet Dönemi Türk Şiiri 6](dersler/ayt-turk-dili-ve-edebiyati/12-cumhuriyet-donemi-turk-siiri/06-cumhuriyet-donemi-turk-siiri-6.md) · [alıştırma](dersler/ayt-turk-dili-ve-edebiyati/12-cumhuriyet-donemi-turk-siiri/06-cumhuriyet-donemi-turk-siiri-6.alistirma.md)
+  - ✅ [Cumhuriyet Dönemi Türk Şiiri 7](dersler/ayt-turk-dili-ve-edebiyati/12-cumhuriyet-donemi-turk-siiri/07-cumhuriyet-donemi-turk-siiri-7.md) · [alıştırma](dersler/ayt-turk-dili-ve-edebiyati/12-cumhuriyet-donemi-turk-siiri/07-cumhuriyet-donemi-turk-siiri-7.alistirma.md)
+  - ✅ [Cumhuriyet Dönemi Türk Şiiri 8](dersler/ayt-turk-dili-ve-edebiyati/12-cumhuriyet-donemi-turk-siiri/08-cumhuriyet-donemi-turk-siiri-8.md) · [alıştırma](dersler/ayt-turk-dili-ve-edebiyati/12-cumhuriyet-donemi-turk-siiri/08-cumhuriyet-donemi-turk-siiri-8.alistirma.md)
   - ⬜ Cumhuriyet Dönemi Türk Şiiri 9 — `dersler/ayt-turk-dili-ve-edebiyati/12-cumhuriyet-donemi-turk-siiri/09-cumhuriyet-donemi-turk-siiri-9.md`
 - **13. Hikâye Türleri ve Hikâyenin Yapı Unsurları**
   - ⬜ Hikâye Türleri ve Hikâyenin Yapı Unsurları — `dersler/ayt-turk-dili-ve-edebiyati/13-hikaye-turleri-ve-hikayenin-yapi-unsurlari/01-hikaye-turleri-ve-hikayenin-yapi-unsurlari.md`
 - **14. Tanzimat Dönemi'ne Kadar Halk Hikâyesi ve Mesneviler**
   - ⬜ Tanzimat Dönemi'ne Kadar Halk Hikâyesi ve Mesneviler — `dersler/ayt-turk-dili-ve-edebiyati/14-tanzimat-donemi-ne-kadar-halk-hikayesi-ve-mesneviler/01-tanzimat-donemi-ne-kadar-halk-hikayesi-ve-mesneviler.md`
 - **15. Tanzimat ve Servetifünun Dönemi Türk Hikâyesi**
-  - ⬜ Tanzimat ve Servetifünun Dönemi Türk Hikâyesi — `dersler/ayt-turk-dili-ve-edebiyati/15-tanzimat-ve-servetifunun-donemi-turk-hikayesi/01-tanzimat-ve-servetifunun-donemi-turk-hikayesi.md`
+  - ✅ [Tanzimat ve Servetifünun Dönemi Türk Hikâyesi](dersler/ayt-turk-dili-ve-edebiyati/15-tanzimat-ve-servetifunun-donemi-turk-hikayesi/01-tanzimat-ve-servetifunun-donemi-turk-hikayesi.md) · [alıştırma](dersler/ayt-turk-dili-ve-edebiyati/15-tanzimat-ve-servetifunun-donemi-turk-hikayesi/01-tanzimat-ve-servetifunun-donemi-turk-hikayesi.alistirma.md)
 - **16. Millî Edebiyat Dönemi Türk Hikâyesi**
-  - ⬜ Millî Edebiyat Dönemi Türk Hikâyesi — `dersler/ayt-turk-dili-ve-edebiyati/16-milli-edebiyat-donemi-turk-hikayesi/01-milli-edebiyat-donemi-turk-hikayesi.md`
+  - ✅ [Millî Edebiyat Dönemi Türk Hikâyesi](dersler/ayt-turk-dili-ve-edebiyati/16-milli-edebiyat-donemi-turk-hikayesi/01-milli-edebiyat-donemi-turk-hikayesi.md) · [alıştırma](dersler/ayt-turk-dili-ve-edebiyati/16-milli-edebiyat-donemi-turk-hikayesi/01-milli-edebiyat-donemi-turk-hikayesi.alistirma.md)
 - **17. Cumhuriyet Dönemi Türk Hikâyesi**
-  - ⬜ Cumhuriyet Dönemi Türk Hikâyesi-1 — `dersler/ayt-turk-dili-ve-edebiyati/17-cumhuriyet-donemi-turk-hikayesi/01-cumhuriyet-donemi-turk-hikayesi-1.md`
+  - ✅ [Cumhuriyet Dönemi Türk Hikâyesi-1](dersler/ayt-turk-dili-ve-edebiyati/17-cumhuriyet-donemi-turk-hikayesi/01-cumhuriyet-donemi-turk-hikayesi-1.md) · [alıştırma](dersler/ayt-turk-dili-ve-edebiyati/17-cumhuriyet-donemi-turk-hikayesi/01-cumhuriyet-donemi-turk-hikayesi-1.alistirma.md)
   - ⬜ Cumhuriyet Dönemi Türk Hikâyesi-2 — `dersler/ayt-turk-dili-ve-edebiyati/17-cumhuriyet-donemi-turk-hikayesi/02-cumhuriyet-donemi-turk-hikayesi-2.md`
 - **18. Roman Türü ve Yapı Unsurları**
   - ⬜ Roman Türü ve Yapı Unsurları — `dersler/ayt-turk-dili-ve-edebiyati/18-roman-turu-ve-yapi-unsurlari/01-roman-turu-ve-yapi-unsurlari.md`

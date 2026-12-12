@@ -1,0 +1,19 @@
+flowchart TD
+  S([x = a yerine yaz])
+  S --> N[Sonuç bir sayı<br/>limit bu sayı]
+  S --> B[Sonuç 0/0<br/>belirsizlik var]
+  B --> P[Polinom: çarpanlara ayır]
+  B --> K[Köklü: eşlenikle çarp]
+  P --> D["(x − a) sadeleştir"]
+  K --> D
+  D --> T[Yeniden x = a yaz]
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  classDef kirmizi fill:#fbe9e7,stroke:#b3261e
+  class S kok
+  class N,T yesil
+  class B kirmizi
+  class P,K mavi
+  class D sari

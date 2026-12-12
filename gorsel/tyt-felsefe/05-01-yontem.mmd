@@ -1,0 +1,21 @@
+flowchart TD
+  P([Problem])
+  B[Betimleme<br/>gözlem, deney, ölçme]
+  G[Olgular sınıflandırılır<br/>genelleme yapılır]
+  H[Açıklama<br/>hipotez kurulur]
+  S[Hipotez sınanır]
+  Y([Bilimsel yasa])
+  P --> B
+  B --> G
+  G --> H
+  H --> S
+  S -->|doğrulanırsa| Y
+  S -->|doğrulanmazsa| H
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  class P,Y kok
+  class B,G mavi
+  class H yesil
+  class S sari

@@ -1,0 +1,17 @@
+flowchart TD
+  S([a₁x + b₁y + c₁ = 0<br/>a₂x + b₂y + c₂ = 0])
+  S --> Q{"a₁/a₂ = b₁/b₂ ?"}
+  Q -->|Hayır| K[Kesişen<br/>tek ortak nokta]
+  Q -->|Evet| R{"c₁/c₂ de<br/>aynı oranda mı?"}
+  R -->|Evet| C[Çakışık<br/>aynı doğru]
+  R -->|Hayır| P[Paralel<br/>ortak nokta yok]
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  classDef kirmizi fill:#fbe9e7,stroke:#b3261e
+  class S kok
+  class Q,R mavi
+  class K yesil
+  class C sari
+  class P kirmizi

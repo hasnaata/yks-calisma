@@ -1,0 +1,20 @@
+flowchart TD
+  G([Gelişmişlik düzeyi])
+  D[Doğal faktörler<br/>kolaylaştırır]
+  B[Beşerî faktörler<br/>belirleyicidir]
+  D1[Konum, iklim]
+  D2[Yer şekilleri<br/>doğal kaynaklar]
+  B1[Nüfus, eğitim<br/>iş gücü]
+  B2[Sermaye, teknoloji<br/>altyapı]
+  G --> D
+  G --> B
+  D --> D1
+  D --> D2
+  B --> B1
+  B --> B2
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  class G kok
+  class D,D1,D2 sari
+  class B,B1,B2 yesil

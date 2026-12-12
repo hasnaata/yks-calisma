@@ -30,7 +30,7 @@ Bu dosya, deneme sınavı yazan alt ajanın iş tanımıdır. Biçim kuralları 
 ## Sorular
 
 - **Özgün ve yeni.** ÖSYM çıkmış sorularını kopyalama. Dersteki ve alıştırmadaki hiçbir soruyu tekrar etme: aynı kök, aynı parça, aynı öncül kümesi, aynı sayılar ya da aynı şekil kullanılmaz. Aynı bilgi başka bir durumla, başka bir açıdan sorulur.
-- **Dersle çözülür.** Her soru öncelikli dersteki (gerekiyorsa konunun diğer derslerindeki) bilgiyle çözülür; derste olmayan bilgi istemez.
+- **Dersle çözülür.** Her soru öncelikli dersteki (gerekiyorsa konunun diğer derslerindeki) bilgiyle çözülür; derste olmayan bilgi istemez. Cevabı ders kitaplarının farklı tanımladığı bir ayrıntıya göre değişen soru yazma (örn. kapalı aralığın uç noktası yerel ekstremum sayılır mı?): dersteki tanımı kullan ve soruyu iki tanımla da aynı cevabı verecek biçimde kur.
 - **Gerçek sınav tarzı** (`yazar.md` "Derse göre soru tarzı"): TYT soruları kısa bir parça, belge, harita, grafik ya da durum verir ve yorum ister; AYT soruları bilgi ve bağlantı da ister. Bir denemede aynı kalıp üst üste gelmez: öncüllü (I, II, III) sorular toplamın üçte birini geçmez.
 - **Zorluk** plandaki dağılımdadır. Kolay: tek adım, doğrudan kavram. Orta: iki adım ya da parçayı kavramla eşleştirme. Seçici: birden çok bilgiyi birleştirir, güçlü çeldiricisi vardır; yine de süresi içinde çözülür (hileli ya da belirsiz olmaz).
 - **Cevap harfleri:** 5–6 soruluk denemede bir harf en çok 2 kez, 10 soruda en çok 3 kez; 24 soruda her harf 4–6 kez, 40 soruda 6–10 kez doğru cevap olur. Aynı harf art arda ikiden fazla gelmez. Harf dizilişi kalıp oluşturmaz (ABCDE sırası, simetri yok).
@@ -39,7 +39,7 @@ Bu dosya, deneme sınavı yazan alt ajanın iş tanımıdır. Biçim kuralları 
 
 Derse göre:
 
-- **Matematik:** sayısal her sonucu yazmadan önce `.venv/bin/python` (gerekiyorsa `sympy`) ile doğrula. Seçenekler küçükten büyüğe sıralanır; çeldiriciler tipik hatalardan gelir (işaret hatası, eksik adım, yanlış formül). Geometri soruları ve grafik okuma soruları şekillidir: `gorsel/<ders-id>/dNN-<soru no>-<ad>.py` (stil `tools/cizim.py`, doğru ölçekli), soruya kendi paragrafında eklenir. Etiketi `(TYT)` ile biten sorular TYT müfredatındaki ortak konulardandır; AYT düzeyinde, ama o dersin bilgisiyle çözülecek biçimde yaz.
+- **Matematik:** sayısal her sonucu yazmadan önce `.venv/bin/python` (gerekiyorsa `sympy`) ile doğrula. Tek bir sayı olan seçenekler küçükten büyüğe sıralanır (nokta, aralık, ifade ya da küme olan seçeneklerde sıra aranmaz); çeldiriciler tipik hatalardan gelir (işaret hatası, eksik adım, yanlış formül). Geometri soruları ve grafik okuma soruları şekillidir: `gorsel/<ders-id>/dNN-<soru no>-<ad>.py` (stil `tools/cizim.py`, doğru ölçekli), soruya kendi paragrafında eklenir. Etiketi `(TYT)` ile biten sorular TYT müfredatındaki ortak konulardandır; AYT düzeyinde, ama o dersin bilgisiyle çözülecek biçimde yaz.
 - **Coğrafya:** her denemede en az bir soru harita, grafik ya da tabloya dayanır; harita `tools/harita.py`, grafik matplotlib ile üretilir ve soruya eklenir.
 - **Tarih, Felsefe, Din Kültürü:** sorular metinle kurulur; şekil gerekmez. `yazar.md` "Derse özel dikkat" kuralları aynen geçerlidir (uydurma alıntı, uydurma meal yok; saygı ifadeleri; tarafsız dil).
 - **Edebiyat:** şiir bilgisi ve edebî sanat sorularında kısa bir şiir parçası ver: eski şiir (şairi 1956'dan önce ölmüş) ya da kendi yazdığın dizeler. Telifi süren şairlerden en çok 2–4 dize alıntıla ve şairi belirt. Eser–yazar, dönem–sanatçı eşleşmelerinde yalnızca derste geçen ya da kesin bildiğin bilgiyi kullan.

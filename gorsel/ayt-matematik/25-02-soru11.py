@@ -1,0 +1,20 @@
+import sys; sys.path.insert(0, "tools")
+from cizim import *
+
+# r = 13. AB (10) merkezin 12 birim üstünde, CD (24) merkezin 5 birim altında; aradaki uzaklık 17.
+O = np.array([0.0, 0.0]); A = np.array([-5.0, 12.0]); B = np.array([5.0, 12.0]); C = np.array([-12.0, -5.0]); D = np.array([12.0, -5.0])
+print(np.linalg.norm(A), np.linalg.norm(C))
+fig, ax = sekil(4.8, 4.8)
+ax.set_aspect("equal"); ax.axis("off")
+ax.add_patch(patches.Circle(O, 13, fill=False, color=YAZI, lw=2))
+ax.plot(*zip(A, B), color=MAVI); ax.plot(*zip(C, D), color=MAVI)
+nokta(ax, *O, "O", dx=0.5, dy=0.3)
+nokta(ax, *A, "A", dx=-1.6, dy=0.5); nokta(ax, *B, "B", dx=0.5, dy=0.5); nokta(ax, *C, "C", dx=-1.9, dy=-1.2); nokta(ax, *D, "D", dx=0.6, dy=-1.2)
+ax.text(0, 11.4, "10", fontsize=14, ha="center", va="top", color=MAVI)
+ax.text(0, -5.6, "24", fontsize=14, ha="center", va="top", color=MAVI)
+ax.plot([-3.2, -3.2], [-5, 12], ":", color=SOLUK, lw=1.2)
+ax.annotate("", xy=(-3.2, 12), xytext=(-3.2, -5), arrowprops=dict(arrowstyle="<->", color=KIRMIZI, lw=1.4))
+ax.text(-3.8, 3.5, "17", fontsize=14, ha="right", va="center", color=KIRMIZI)
+ax.text(8.0, 3.0, "[AB] // [CD]", fontsize=12, ha="center", color=SOLUK)
+ax.set_xlim(-14.5, 14.5); ax.set_ylim(-14.5, 14.5)
+kaydet(fig, __file__)

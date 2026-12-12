@@ -1,0 +1,14 @@
+flowchart TD
+  G(["Geleneksel kaynaklar<br/>Kur'an, hadis, kıssa"])
+  B([Modern şiir<br/>imge, serbest ölçü])
+  G --> S[Sentez:<br/>dinî-metafizik şiir]
+  B --> S
+  S --> T1[Temalar: ölüm,<br/>günah, rahmet]
+  S --> T2[Anlatım: kapalı,<br/>içe dönük]
+  S --> T3[Okuma: çok<br/>anlamlı imge]
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  class G,B mavi
+  class S kok
+  class T1,T2,T3 yesil

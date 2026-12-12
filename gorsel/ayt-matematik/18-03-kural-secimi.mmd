@@ -1,0 +1,18 @@
+flowchart TD
+  S([İfade nasıl kurulmuş?])
+  S --> T[Toplam<br/>ya da fark]
+  S --> K[Sabit çarpı<br/>fonksiyon]
+  S --> C[İki fonksiyonun<br/>çarpımı]
+  S --> B[İki fonksiyonun<br/>bölümü]
+  T --> T1["f′ ± g′"]
+  K --> K1["c · f′"]
+  C --> C1["f′·g + f·g′"]
+  B --> B1["(f′·g − f·g′) / g²"]
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  classDef kirmizi fill:#fbe9e7,stroke:#b3261e
+  class S kok
+  class T,T1,K,K1 yesil
+  class C,C1 sari
+  class B,B1 kirmizi

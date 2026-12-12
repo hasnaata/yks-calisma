@@ -1,0 +1,19 @@
+flowchart TD
+  O([Özgürlük<br/>iradeyle seçmek])
+  S[Sorumluluk<br/>sonuçları üstlenmek]
+  K[Kural<br/>davranışa yön verir]
+  D[Toplumsal düzen]
+  X[Kaos]
+  O --> S
+  S --> K
+  K -->|uyulursa| D
+  K -->|uyulmazsa| X
+  D -->|herkesin özgürlüğü korunur| O
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef kirmizi fill:#fbe9e7,stroke:#b3261e
+  class O kok
+  class S,K mavi
+  class D yesil
+  class X kirmizi

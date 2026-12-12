@@ -1,0 +1,15 @@
+flowchart LR
+  H([Haritalar])
+  H --> O[Ölçeğine göre]
+  H --> A[Amacına göre]
+  O --> B[Büyük ölçekli<br/>1/200.000'den büyük]
+  O --> M[Orta ölçekli<br/>1/200.000–1/500.000]
+  O --> K[Küçük ölçekli<br/>1/500.000'den küçük]
+  A --> G[Genel<br/>fiziki, idari]
+  A --> T[Tematik<br/>nüfus, toprak, jeoloji]
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  class H kok
+  class O,B,M,K sari
+  class A,G,T yesil

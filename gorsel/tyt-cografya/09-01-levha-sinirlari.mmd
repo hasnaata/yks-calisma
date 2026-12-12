@@ -1,0 +1,18 @@
+flowchart LR
+  L([Levha sınırı])
+  L --> Y[Yaklaşma]
+  L --> U[Uzaklaşma]
+  L --> H[Yanal hareket]
+  Y --> Y1[Kıta–kıta<br/>kıvrım dağları]
+  Y --> Y2[Okyanus–kıta<br/>dalma-batma, hendek]
+  Y --> Y3[Okyanus–okyanus<br/>hendek, volkanik ada]
+  U --> U1[Kıta–kıta<br/>rift vadisi]
+  U --> U2[Okyanus–okyanus<br/>okyanus ortası sırt]
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef kirmizi fill:#fbe9e7,stroke:#b3261e
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  class L kok
+  class Y,Y1,Y2,Y3 kirmizi
+  class U,U1,U2 yesil
+  class H sari

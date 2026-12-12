@@ -1,0 +1,16 @@
+flowchart TD
+  E([Ekonomik faaliyet])
+  U[Üretim<br/>kullanılabilir hâle getirme]
+  D[Dağıtım<br/>tüketiciye ulaştırma]
+  T[Tüketim<br/>kullanma]
+  Y[Yetiştirme<br/>birincil üretim]
+  I[İmalat<br/>ikincil üretim]
+  E --> U --> D --> T
+  U -.->|türü| Y
+  U -.->|türü| I
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  class E kok
+  class U,D,T mavi
+  class Y,I yesil

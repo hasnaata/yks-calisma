@@ -1,0 +1,14 @@
+flowchart TD
+  S([Ne isteniyor?])
+  S --> C[Bütün çevre]
+  S --> Y[Yalnızca yay]
+  S --> D[Dilimin çevresi]
+  C --> C1["2πr"]
+  Y --> Y1["2πr · α/360°"]
+  D --> D1["2r + yay"]
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  class S kok
+  class C,Y,D mavi
+  class C1,Y1,D1 yesil

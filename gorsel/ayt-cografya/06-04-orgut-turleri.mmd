@@ -1,0 +1,24 @@
+flowchart TD
+  O([Uluslararası örgütler])
+  K[Küresel örgütler]
+  B[Bölgesel örgütler]
+  S[Barış<br/>BM]
+  A[Askerî<br/>NATO]
+  E[Ekonomik<br/>OECD, OPEC<br/>G-20, D-8]
+  D[Dayanışma<br/>İİT]
+  R[AB<br/>KEİ<br/>BDT]
+  O --> K
+  O --> B
+  K --> S
+  K --> A
+  K --> E
+  K --> D
+  B --> R
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  class O kok
+  class K,B mavi
+  class S,A,E,D yesil
+  class R sari

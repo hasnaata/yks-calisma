@@ -1,0 +1,19 @@
+flowchart TD
+  S([Sanayi Devrimi])
+  M[Buharlı makineler]
+  U[Ulaşım gelişir]
+  A[Üretim artar]
+  H[Ham madde<br/>fabrikaya kolay gelir]
+  P[Ürün pazara<br/>kolay gider]
+  T[Tüketim artar]
+  S --> M --> A
+  S --> U
+  U --> H --> A
+  U --> P --> T
+  A --> T
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  class S kok
+  class M,U,H,P mavi
+  class A,T yesil

@@ -1,0 +1,13 @@
+flowchart TD
+  A([İlk n terim<br/>toplamı isteniyor])
+  A --> B{Dizi türü?}
+  B -- Aritmetik --> C[Sₙ = n · ilk ve son<br/>terimin ortalaması]
+  B -- Geometrik --> D{r = 1 mi?}
+  D -- Evet --> E[Sₙ = n · a₁]
+  D -- Hayır --> F["Sₙ = a₁ · (1 − rⁿ)<br/>÷ (1 − r)"]
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  class A kok
+  class C yesil
+  class E,F sari

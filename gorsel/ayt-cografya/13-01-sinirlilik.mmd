@@ -1,0 +1,20 @@
+flowchart TD
+  N[Nüfus artışı<br/>Kentleşme]
+  S[Sanayileşme<br/>Teknoloji]
+  T([Çevre tahribatı])
+  H[Telafisi zor<br/>doğal hasar]
+  F[Doğanın sınırı<br/>fark edildi]
+  K([Sürdürülebilir kalkınma])
+  N --> T
+  S --> T
+  T --> H
+  H --> F
+  F --> K
+  classDef kirmizi fill:#fbe9e7,stroke:#b3261e
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  class N,S sari
+  class T,H kirmizi
+  class F yesil
+  class K kok

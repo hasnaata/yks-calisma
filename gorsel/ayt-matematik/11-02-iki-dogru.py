@@ -1,0 +1,21 @@
+# Ders 11.2: d1: y = 3x ve d2: y = x/2 doğruları; eğim açıları α1, α2 ve aralarındaki açı θ = α1 − α2 = 45°.
+import sys; sys.path.insert(0, "tools")
+from cizim import *
+
+fig, ax = sekil(5.4, 4.2)
+eksenler(ax, x=(-0.6, 4.6), y=(-0.6, 4.6), izgara=True)
+ax.set_aspect("equal")
+ax.set_xticks(range(1, 5)); ax.set_yticks(range(1, 5))
+x = np.linspace(-0.2, 1.5, 50); ax.plot(x, 3 * x, color=MAVI)
+x = np.linspace(-0.6, 4.5, 50); ax.plot(x, x / 2, color=YESIL)
+ax.text(1.75, 4.25, "d₁: y = 3x", color=MAVI, fontsize=13, ha="left", va="center")
+ax.text(3.0, 1.95, "d₂: y = x/2", color=YESIL, fontsize=13, ha="center", va="center")
+a1, a2 = np.degrees(np.arctan(3)), np.degrees(np.arctan(0.5))
+ax.add_patch(patches.Arc((0, 0), 1.2, 1.2, theta1=0, theta2=a2, color=YESIL, lw=1.6))
+ax.text(0.95, 0.2, "α₂", color=YESIL, fontsize=12, ha="center", va="center")
+ax.add_patch(patches.Arc((0, 0), 2.6, 2.6, theta1=a2, theta2=a1, color=KIRMIZI, lw=1.8))
+ax.text(1.05, 0.95, "θ", color=KIRMIZI, fontsize=14, ha="center", va="center", fontweight="bold")
+ax.add_patch(patches.Arc((0, 0), 3.6, 3.6, theta1=0, theta2=a1, color=MAVI, lw=1.4, ls="--"))
+ax.text(1.95, 0.55, "α₁", color=MAVI, fontsize=12, ha="center", va="center")
+print("a1", a1, "a2", a2, "theta", a1 - a2)
+kaydet(fig, __file__)

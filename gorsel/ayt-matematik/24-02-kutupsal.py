@@ -1,0 +1,20 @@
+import sys; sys.path.insert(0, "tools")
+from cizim import *
+
+# P(2√3, 2): |OP| = r = 4, θ = 30°. x = r·cos θ = 2√3 ≈ 3,46; y = r·sin θ = 2.
+r, t = 4, np.radians(30)
+px, py = r * np.cos(t), r * np.sin(t)
+fig, ax = sekil(5.4, 3.6)
+eksenler(ax, x=(-0.8, 5.2), y=(-0.9, 3.4), izgara=False)
+ax.set_aspect("equal"); ax.set_xticks([]); ax.set_yticks([])
+kutu = dict(facecolor="white", edgecolor="none", pad=1.2, alpha=0.9)
+ax.plot([0, px], [0, py], color=MAVI)
+ax.plot([px, px], [0, py], "--", color=SARI, lw=1.6); ax.plot([0, px], [py, py], ":", color=SOLUK, lw=1.2)
+nokta(ax, px, py, renk=MAVI); nokta(ax, 0, 0)
+ax.text(px + 0.12, py + 0.15, "P(x, y)", color=MAVI, fontsize=13)
+ax.text(-0.15, -0.35, "O", fontsize=13, ha="right")
+ax.text(px / 2 - 0.35, py / 2 + 0.2, "r", color=MAVI, fontsize=14, ha="center", fontweight="bold")
+aci(ax, (0, 0), (1, 0), (px, py), r=1.1, ad="θ", renk=KIRMIZI)
+ax.text(px / 2, -0.45, "x = r·cos θ", color=SARI, fontsize=12, ha="center", bbox=kutu)
+ax.text(px + 0.15, py / 2, "y = r·sin θ", color=SARI, fontsize=12, ha="left", va="center", bbox=kutu)
+kaydet(fig, __file__)

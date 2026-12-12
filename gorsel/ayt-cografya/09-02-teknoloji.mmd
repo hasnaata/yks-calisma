@@ -1,0 +1,24 @@
+flowchart LR
+  T([Teknolojik<br/>gelişmeler])
+  Y[Yararları]
+  Z[Zararları]
+  Y1[Topraksız tarım<br/>seracılık]
+  Y2[Sağlıkta teşhis<br/>yapay zekâ]
+  Y3[Uydu haberleşmesi<br/>Endüstri 4.0]
+  Z1[Otomasyon kaynaklı<br/>işsizlik]
+  Z2[Fosil yakıt<br/>tüketimi artar]
+  Z3[Nükleer kirlilik<br/>radyasyon]
+  T --> Y
+  T --> Z
+  Y --> Y1
+  Y --> Y2
+  Y --> Y3
+  Z --> Z1
+  Z --> Z2
+  Z --> Z3
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef kirmizi fill:#fbe9e7,stroke:#b3261e
+  class T kok
+  class Y,Y1,Y2,Y3 yesil
+  class Z,Z1,Z2,Z3 kirmizi

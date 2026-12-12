@@ -1,0 +1,21 @@
+import sys; sys.path.insert(0, "tools")
+from cizim import *
+
+# f(x) = x² − 4x + 5, A(3, 2), f'(3) = 2, teğet y = 2x − 4.
+fig, ax = sekil(5.4, 4.2)
+eksenler(ax, x=(-0.8, 5.4), y=(-1.2, 6.4))
+ax.set_xticks([1, 2, 3, 4, 5]); ax.set_xticklabels(["1", "2", "3", "4", "5"])
+ax.set_yticks([1, 2, 3, 4, 5, 6]); ax.set_yticklabels(["1", "2", "3", "4", "5", ""])
+xs = np.linspace(-0.3, 4.9, 300)
+ax.plot(xs, xs**2 - 4*xs + 5, color=MAVI)
+tx = np.linspace(1.6, 5.0, 10)
+ax.plot(tx, 2*tx - 4, color=KIRMIZI)
+ax.plot([3, 4], [2, 2], "--", color=SARI, lw=1.6); ax.plot([4, 4], [2, 4], "--", color=SARI, lw=1.6)
+kutu = dict(facecolor="white", edgecolor="none", pad=1.2, alpha=0.9)
+ax.text(3.5, 1.5, "1", color=SARI, fontsize=12, ha="center")
+ax.text(4.15, 2.9, "2", color=SARI, fontsize=12)
+nokta(ax, 3, 2, renk=YAZI)
+ax.text(2.35, 2.35, "A(3, 2)", fontsize=12, ha="right", bbox=kutu)
+ax.text(5.35, 0.5, "teğet\ny = 2x − 4", color=KIRMIZI, fontsize=12, ha="right", bbox=kutu)
+ax.text(0.15, 5.5, "f", color=MAVI, fontsize=14)
+kaydet(fig, __file__)

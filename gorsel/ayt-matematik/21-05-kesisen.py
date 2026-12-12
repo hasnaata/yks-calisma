@@ -1,0 +1,21 @@
+import sys; sys.path.insert(0, "tools")
+from cizim import *
+
+# f(x) = x³ ile g(x) = x, −1 ≤ x ≤ 1; iki parça, her biri 1/4
+fig, ax = sekil(5.6, 4.2)
+eksenler(ax, x=(-1.6, 1.7), y=(-1.6, 1.7))
+ax.set_aspect("equal")
+ax.set_xticks([-1, 1]); ax.set_yticks([-1, 1])
+ax.set_xticklabels(["−1", "1"]); ax.set_yticklabels(["−1", "1"])
+xs = np.linspace(-1.17, 1.17, 300)
+ax.plot(xs, xs**3, color=MAVI)
+xl = np.linspace(-1.45, 1.45, 10); ax.plot(xl, xl, color=YESIL)
+x1 = np.linspace(-1, 0, 100); x2 = np.linspace(0, 1, 100)
+ax.fill_between(x1, x1, x1**3, color=MAVI_ACIK, alpha=0.95)
+ax.fill_between(x2, x2**3, x2, color=YESIL_ACIK, alpha=0.95)
+ax.annotate("A₁", xy=(-0.5, -0.3), xytext=(-1.05, 0.45), color=MAVI, fontsize=15, ha="center", fontweight="bold", arrowprops=dict(arrowstyle="->", color=MAVI, lw=1.2))
+ax.annotate("A₂", xy=(0.55, 0.36), xytext=(0.15, 1.05), color=YESIL, fontsize=15, ha="center", fontweight="bold", arrowprops=dict(arrowstyle="->", color=YESIL, lw=1.2))
+kutu = dict(facecolor="white", edgecolor="none", pad=1.0, alpha=0.85)
+ax.text(1.2, -0.55, "f(x) = x³", color=MAVI, fontsize=12, ha="left", bbox=kutu)
+ax.text(1.0, 1.45, "g(x) = x", color=YESIL, fontsize=12, ha="right", bbox=kutu)
+kaydet(fig, __file__)

@@ -1,0 +1,15 @@
+flowchart TD
+  S(["İki grafik arasındaki alan"])
+  S --> K["f(x) = g(x) çöz:<br/>kesişim noktaları"]
+  K --> B[Sınırlar arasını<br/>parçalara böl]
+  B --> U[Her parçada<br/>üstteki hangisi?]
+  U --> I[Üstteki eksi alttaki<br/>integrali al]
+  I --> T[Parçaları<br/>topla]
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  class S kok
+  class K,B mavi
+  class U sari
+  class I,T yesil

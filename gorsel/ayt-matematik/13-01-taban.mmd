@@ -1,0 +1,17 @@
+flowchart TD
+  S(["f(x) = aˣ, taban a"])
+  S --> N{a > 0 mı?}
+  N -->|hayır| X1[Üstel fonksiyon değil]
+  N -->|evet| B{a = 1 mi?}
+  B -->|evet| X2["Sabit fonksiyon: y = 1"]
+  B -->|hayır| K{a > 1 mi?}
+  K -->|evet| A[Artan]
+  K -->|hayır| Z[Azalan]
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef kirmizi fill:#fbe9e7,stroke:#b3261e
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  class S kok
+  class N,B,K sari
+  class A,Z yesil
+  class X1,X2 kirmizi

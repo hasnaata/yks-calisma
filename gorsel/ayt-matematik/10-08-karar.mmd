@@ -1,0 +1,16 @@
+flowchart TD
+  S([Üçgende ne verilmiş?])
+  S --> K{Bir kenar ve<br/>karşı açısı var mı?}
+  K -->|Evet| SIN[Sinüs teoremi]
+  K -->|Hayır| ARA[İki kenar ve<br/>aradaki açı]
+  K -->|Hayır| UC[Üç kenar]
+  ARA --> COS[Kosinüs teoremi]
+  UC --> COS
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  class S kok
+  class K sari
+  class SIN yesil
+  class ARA,UC,COS mavi

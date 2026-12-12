@@ -1,0 +1,18 @@
+flowchart TD
+  S(["1. f(a) tanımlı mı?"])
+  S -->|Hayır| T[Sürekliliğe bakılmaz]
+  S -->|Evet| L["2. Sağdan ve soldan<br/>limit eşit mi?"]
+  L -->|Hayır| D1[Sürekli değil]
+  L -->|Evet| E["3. Limit = f(a) mı?"]
+  E -->|Hayır| D2[Sürekli değil]
+  E -->|Evet| OK[x = a'da sürekli]
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  classDef kirmizi fill:#fbe9e7,stroke:#b3261e
+  class S kok
+  class L,E mavi
+  class T sari
+  class D1,D2 kirmizi
+  class OK yesil

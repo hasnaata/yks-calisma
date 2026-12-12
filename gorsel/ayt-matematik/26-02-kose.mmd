@@ -1,0 +1,17 @@
+flowchart TD
+  K([Açının köşesi nerede?])
+  K --> M[Merkezde<br/>açı = yay]
+  K --> C[Çember üzerinde<br/>açı = yay / 2]
+  K --> I[Çemberin içinde<br/>açı = toplam / 2]
+  K --> D[Çemberin dışında<br/>açı = fark / 2]
+  C --> C1[Çevre açı ya da<br/>teğet-kiriş açı]
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  classDef kirmizi fill:#fbe9e7,stroke:#b3261e
+  class K kok
+  class M mavi
+  class C,C1 yesil
+  class I sari
+  class D kirmizi

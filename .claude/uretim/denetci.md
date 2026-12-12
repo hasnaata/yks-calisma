@@ -43,7 +43,7 @@ Her dersi kaynağıyla yan yana oku. Denetim listesi:
 - Emoji, öğrenci adı, kişisel bilgi yok.
 
 **Sorular** (derste 3, alıştırmada 10 ya da 12)
-- Tek ve tartışmasız doğru cevap; çeldiriciler inandırıcı ama açıkça yanlış; seçenekler benzer uzunlukta; doğru cevap biçimden anlaşılmıyor.
+- Tek ve tartışmasız doğru cevap (cevap, ders kitaplarının farklı tanımladığı bir ayrıntıya göre değişmiyor; örn. kapalı aralığın uç noktası yerel ekstremum sayılır mı?); çeldiriciler inandırıcı ama açıkça yanlış; seçenekler benzer uzunlukta; doğru cevap biçimden anlaşılmıyor.
 - Soru dersteki bilgiyle çözülebiliyor; "ÖSYM tarzı" sorular o dersin sınav tarzında (yazar.md'deki tablo).
 - Olumsuz ifadeler kalın; yargılar alt alta; çözüm doğru cevabı ve güçlü çeldiricileri açıklıyor.
 - Cevap harfleri dağılmış (10 soruda her harf 1–3 kez). Bir cevabı değiştirirsen dağılımı yeniden kontrol et.

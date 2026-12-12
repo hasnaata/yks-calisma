@@ -1,0 +1,17 @@
+flowchart TD
+  S(["|AC| / |BC| = k"])
+  S --> Q1{C, A ile B<br/>arasında mı?}
+  Q1 -->|Evet| D1["İçten bölme<br/>payda 1 + k"]
+  Q1 -->|Hayır| Q2{k > 1 mi?}
+  Q2 -->|Evet| D2["C, B'nin ötesinde"]
+  Q2 -->|Hayır| D3["C, A'nın ötesinde"]
+  D2 --> D4["Dıştan bölme<br/>payda 1 − k"]
+  D3 --> D4
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  class S kok
+  class Q1,Q2 mavi
+  class D1 yesil
+  class D2,D3,D4 sari

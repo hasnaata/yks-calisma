@@ -1,0 +1,28 @@
+import sys; sys.path.insert(0, "tools")
+from cizim import *
+
+# İçten bölme: A(1, 1), B(10, 7), |AC| / |CB| = 2 ise C(7, 5).
+# [AD] // [CE]: D(7, 1), E(10, 5). ADC ve CEB üçgenleri benzer.
+fig, ax = sekil(5.8, 4.4)
+eksenler(ax, x=(-0.6, 11.4), y=(-0.6, 8.2))
+ax.set_aspect("equal")
+ax.set_xticks([1, 7, 10]); ax.set_xticklabels(["1", "7", "10"])
+ax.set_yticks([1, 5, 7]); ax.set_yticklabels(["1", "5", "7"])
+kutu = dict(facecolor="white", edgecolor="none", pad=1.2, alpha=0.9)
+ax.fill([1, 7, 7], [1, 1, 5], color=YESIL_ACIK)
+ax.fill([7, 10, 10], [5, 5, 7], color=SARI_ACIK)
+ax.plot([1, 7, 7], [1, 1, 5], "--", color=YESIL, lw=1.6)
+ax.plot([7, 10, 10], [5, 5, 7], "--", color=SARI, lw=1.6)
+ax.plot([1, 10], [1, 7], color=MAVI)
+nokta(ax, 1, 1, renk=MAVI); nokta(ax, 10, 7, renk=MAVI); nokta(ax, 7, 5, renk=KIRMIZI)
+nokta(ax, 7, 1, renk=YESIL); nokta(ax, 10, 5, renk=SARI)
+ax.text(0.9, 1.35, "A(1, 1)", color=MAVI, fontsize=12, ha="right", bbox=kutu)
+ax.text(9.8, 7.35, "B(10, 7)", color=MAVI, fontsize=12, ha="right", bbox=kutu)
+ax.text(6.8, 5.35, "C(7, 5)", color=KIRMIZI, fontsize=12, ha="right", bbox=kutu)
+ax.text(7.2, 0.55, "D", color=YESIL, fontsize=12, ha="left", bbox=kutu)
+ax.text(10.2, 4.6, "E", color=SARI, fontsize=12, ha="left", bbox=kutu)
+ax.text(4.0, 0.55, "6", color=YESIL, fontsize=12, ha="center", va="center", bbox=kutu)
+ax.text(7.35, 3.0, "4", color=YESIL, fontsize=12, ha="left", va="center", bbox=kutu)
+ax.text(8.5, 4.55, "3", color=SARI, fontsize=12, ha="center", va="center", bbox=kutu)
+ax.text(10.35, 6.0, "2", color=SARI, fontsize=12, ha="left", va="center", bbox=kutu)
+kaydet(fig, __file__)

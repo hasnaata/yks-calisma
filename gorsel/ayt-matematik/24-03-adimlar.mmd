@@ -1,0 +1,13 @@
+flowchart TD
+  S([A noktası, d doğrusu])
+  S --> E1[1. d'nin eğimi m]
+  E1 --> E2[2. Dik eğim: −1/m]
+  E2 --> E3[3. A'dan dik doğru]
+  E3 --> E4[4. Kesişim: K noktası]
+  E4 --> E5([5. A' = 2K − A])
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  class S kok
+  class E1,E2,E3,E4 sari
+  class E5 yesil

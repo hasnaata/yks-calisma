@@ -1,0 +1,15 @@
+flowchart TD
+    A["İki yerin boylamı"] --> B{"Aynı yarım küre mi?"}
+    B -->|Evet| C["Boylamları çıkar"]
+    B -->|Hayır| D["Boylamları topla"]
+    C --> E["Farkı 4 ile çarp<br/>dakika farkı"]
+    D --> E
+    E --> F{"İstenen yer<br/>doğuda mı?"}
+    F -->|Evet| G["Farkı ekle"]
+    F -->|Hayır| H["Farkı çıkar"]
+    classDef ana fill:#e8f0fc,stroke:#1f5fbf,color:#1d1f24
+    classDef ekle fill:#e3f4e9,stroke:#1c7c45,color:#1d1f24
+    classDef cikar fill:#fbe9e7,stroke:#b3261e,color:#1d1f24
+    class A,E ana
+    class G ekle
+    class H cikar

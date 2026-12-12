@@ -1,0 +1,16 @@
+flowchart TD
+  V([cos 2α isteniyor])
+  S{Ne verildi?}
+  A[Yalnız sin α<br/>1 − 2sin²α]
+  B[Yalnız cos α<br/>2cos²α − 1]
+  C[İkisi de<br/>cos²α − sin²α]
+  V --> S
+  S --> A
+  S --> B
+  S --> C
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  class V kok
+  class S sari
+  class A,B,C yesil

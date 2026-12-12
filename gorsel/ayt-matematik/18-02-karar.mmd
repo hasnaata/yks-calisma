@@ -1,0 +1,15 @@
+flowchart TD
+  S([x = a noktası])
+  S --> Q1{f, a'da sürekli mi?}
+  Q1 -->|hayır| N1[Türev yok]
+  Q1 -->|evet| Q2{Soldan türev =<br/>sağdan türev mi?}
+  Q2 -->|evet| Y["Türev var<br/>f′(a) = ortak değer"]
+  Q2 -->|hayır| N2[Türev yok<br/>kırılma noktası]
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef kirmizi fill:#fbe9e7,stroke:#b3261e
+  classDef soru fill:#fdf3d8,stroke:#8a5a00
+  class S kok
+  class Y yesil
+  class N1,N2 kirmizi
+  class Q1,Q2 soru

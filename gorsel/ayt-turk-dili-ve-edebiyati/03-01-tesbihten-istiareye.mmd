@@ -1,0 +1,16 @@
+flowchart TD
+  S([Hangi asıl ögeler var?])
+  S --> I[İkisi de var]
+  S --> B1[Yalnız benzetilen]
+  S --> B2[Yalnız benzeyen]
+  I --> T[Teşbih<br/>edatsızsa teşbihibeliğ]
+  B1 --> AI[Açık istiare<br/>aslanlar döndü]
+  B2 --> KI[Kapalı istiare<br/>özlem kemirdi]
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef kirmizi fill:#fbe9e7,stroke:#b3261e
+  class S kok
+  class I,T mavi
+  class B1,AI yesil
+  class B2,KI kirmizi

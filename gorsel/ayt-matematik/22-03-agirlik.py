@@ -1,0 +1,27 @@
+import sys; sys.path.insert(0, "tools")
+from cizim import *
+
+# A(1, 5), B(−2, −1), C(7, 2); kenar orta noktaları D(2,5; 0,5) [BC], E(4; 3,5) [AC], F(−0,5; 2) [AB]; G(2, 2).
+fig, ax = sekil(5.4, 4.6)
+eksenler(ax, x=(-3.2, 8.4), y=(-2.2, 6.2))
+ax.set_aspect("equal")
+ax.set_xticks(range(-3, 9)); ax.set_xticklabels([""] * 5 + ["2"] + [""] * 6)
+ax.set_yticks(range(-2, 7)); ax.set_yticklabels([""] * 4 + ["2"] + [""] * 4)
+kutu = dict(facecolor="white", edgecolor="none", pad=1.2, alpha=0.9)
+A, B, C = (1, 5), (-2, -1), (7, 2)
+D, E, F = (2.5, 0.5), (4, 3.5), (-0.5, 2)
+ax.fill([A[0], B[0], C[0]], [A[1], B[1], C[1]], color=MAVI_ACIK)
+ax.plot([A[0], B[0], C[0], A[0]], [A[1], B[1], C[1], A[1]], color=MAVI)
+for (P, Q) in ((A, D), (B, E), (C, F)):
+    ax.plot([P[0], Q[0]], [P[1], Q[1]], "--", color=YESIL, lw=1.5)
+for P in (D, E, F): nokta(ax, *P, renk=YESIL)
+for P in (A, B, C): nokta(ax, *P, renk=MAVI)
+nokta(ax, 2, 2, renk=KIRMIZI)
+ax.text(1.1, 5.35, "A(1, 5)", color=MAVI, fontsize=12, ha="center", bbox=kutu)
+ax.text(-2.1, -1.35, "B(−2, −1)", color=MAVI, fontsize=12, ha="left", va="top", bbox=kutu)
+ax.text(7.1, 2.35, "C(7, 2)", color=MAVI, fontsize=12, ha="center", va="bottom", bbox=kutu)
+ax.text(2.25, 2.25, "G(2, 2)", color=KIRMIZI, fontsize=12, ha="left", bbox=kutu)
+ax.text(2.7, 0.05, "D", color=YESIL, fontsize=12, ha="left", va="top")
+ax.text(4.2, 3.7, "E", color=YESIL, fontsize=12, ha="left")
+ax.text(-0.75, 2.2, "F", color=YESIL, fontsize=12, ha="right")
+kaydet(fig, __file__)

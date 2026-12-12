@@ -1,0 +1,13 @@
+flowchart TD
+  S([Âşık şiiri: hece sayısı?]) --> O[11'li]
+  S --> S8[8'li]
+  O --> K1[3-5 dörtlük:<br>koşma]
+  O --> D[Dörtlük sınırsız, olay:<br>destan]
+  S8 --> SE[Seslenme yok:<br>semai]
+  S8 --> V[Bre, hey, behey:<br>varsağı]
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  class S kok
+  class O,S8 mavi
+  class K1,D,SE,V yesil

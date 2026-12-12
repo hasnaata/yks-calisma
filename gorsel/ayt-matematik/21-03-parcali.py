@@ -1,0 +1,20 @@
+import sys; sys.path.insert(0, "tools")
+from cizim import *
+
+# f(x) = x² (x < 2), 6 − x (x ≥ 2); [0, 2] alanı 8/3, [2, 4] alanı 6.
+fig, ax = sekil(5, 3.8)
+eksenler(ax, x=(-0.4, 4.8), y=(0, 5.2))
+ax.set_xticks([1, 2, 3, 4]); ax.set_xticklabels(["1", "2", "3", "4"])
+ax.set_yticks([1, 2, 3, 4]); ax.set_yticklabels(["1", "2", "3", "4"])
+t = np.linspace(0, 2, 200)
+ax.fill_between(t, t * t, color=MAVI_ACIK)
+ax.fill_between([2, 4], [4, 2], color=YESIL_ACIK)
+ax.plot(t, t * t, color=MAVI)
+ax.plot([2, 4.5], [4, 1.5], color=YESIL)
+ax.plot([2, 2], [0, 4], color=SARI, lw=1.8, ls="--")
+ax.plot([4, 4], [0, 2], color=YESIL, lw=1.4)
+ax.text(1.45, 0.45, "8/3", fontsize=15, color=MAVI, ha="center")
+ax.text(3.0, 1.2, "6", fontsize=16, color=YESIL, ha="center")
+ax.text(0.15, 2.6, "y = x²", fontsize=12, color=MAVI)
+ax.text(3.25, 3.3, "y = 6 − x", fontsize=12, color=YESIL)
+kaydet(fig, __file__)

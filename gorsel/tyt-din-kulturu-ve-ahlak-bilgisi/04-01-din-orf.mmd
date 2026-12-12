@@ -1,0 +1,13 @@
+flowchart TD
+  D([Din]) -->|destekler| O[Örf ve âdetler]
+  O --> S{Dinin esaslarına<br/>aykırı mı?}
+  S -->|Hayır| K[Benimsenir<br/>bayram, taziye]
+  S -->|Evet| R[Reddedilir<br/>kan davası]
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef kirmizi fill:#fbe9e7,stroke:#b3261e
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  class D kok
+  class O,S mavi
+  class K yesil
+  class R kirmizi

@@ -1,0 +1,18 @@
+flowchart TD
+  G([Güneş<br/>kısa dalga ışın])
+  Y[Yeryüzü soğurur<br/>ısınır]
+  U[Uzun dalga<br/>ısı salınır]
+  S[Sera gazları<br/>ısıyı soğurur]
+  F[Fosil yakıt<br/>arazi kullanımı]
+  K[Küresel ısınma]
+  I[İklim değişikliği]
+  G --> Y --> U --> S --> K --> I
+  F -->|sera gazını artırır| S
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef kirmizi fill:#fbe9e7,stroke:#b3261e
+  class G kok
+  class Y,U,S yesil
+  class F sari
+  class K,I kirmizi

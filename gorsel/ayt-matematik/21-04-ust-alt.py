@@ -1,0 +1,30 @@
+import sys; sys.path.insert(0, "tools")
+from cizim import *
+
+# Solda y = x² + 1, [0, 3], x ekseninin üstünde, alan 12. Sağda y = x² − 4, [0, 2], x ekseninin altında, integral −16/3, alan 16/3.
+fig, axs = plt.subplots(1, 2, figsize=(6.4, 3.6))
+ax = axs[0]
+eksenler(ax, x=(-0.5, 3.8), y=(-1, 11))
+ax.set_xticks([1, 2, 3]); ax.set_xticklabels(["1", "2", "3"])
+ax.set_yticks([2, 4, 6, 8, 10]); ax.set_yticklabels(["2", "4", "6", "8", "10"])
+t = np.linspace(0, 3, 200)
+ax.fill_between(t, t * t + 1, color=YESIL_ACIK)
+t2 = np.linspace(-0.4, 3.1, 200)
+ax.plot(t2, t2 * t2 + 1, color=YESIL)
+ax.plot([3, 3], [0, 10], color=YESIL, lw=1.4)
+ax.text(1.9, 2.0, "12", fontsize=16, color=YESIL, ha="center")
+ax.text(0.15, 8.6, "y = x² + 1", fontsize=12, color=YESIL)
+ax.set_title("Üstte: integral = alan", fontsize=12, pad=18)
+ax = axs[1]
+eksenler(ax, x=(-0.5, 3.0), y=(-4.8, 2.2))
+ax.set_xticks([1, 2]); ax.set_xticklabels(["1", "2"])
+ax.set_yticks([-4, -2, 2]); ax.set_yticklabels(["−4", "−2", "2"])
+t = np.linspace(0, 2, 200)
+ax.fill_between(t, t * t - 4, 0, color=KIRMIZI_ACIK)
+t2 = np.linspace(-0.3, 2.45, 200)
+ax.plot(t2, t2 * t2 - 4, color=KIRMIZI)
+ax.text(0.85, -1.9, "16/3", fontsize=15, color=KIRMIZI, ha="center")
+ax.text(1.0, 1.0, "y = x² − 4", fontsize=12, color=KIRMIZI)
+ax.set_title("Altta: alan = −integral", fontsize=12, pad=18)
+fig.tight_layout(w_pad=2)
+kaydet(fig, __file__)

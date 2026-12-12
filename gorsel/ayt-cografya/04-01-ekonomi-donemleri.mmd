@@ -1,0 +1,16 @@
+flowchart TD
+  A[1923–1929<br/>Liberal dönem]
+  B[1930–1950<br/>Devletçi dönem]
+  C[1950–1960<br/>İkinci liberal dönem]
+  D[1960–1980<br/>Planlı karma ekonomi]
+  E[1980 sonrası<br/>Dışa açık serbest ekonomi]
+  A -->|1929 bunalımı| B
+  B --> C
+  C -->|DPT 1960| D
+  D -->|ihracata dayalı büyüme| E
+  classDef lib fill:#e3f4e9,stroke:#1c7c45
+  classDef dev fill:#fdf3d8,stroke:#8a5a00
+  classDef plan fill:#e8f0fc,stroke:#1f5fbf
+  class A,C,E lib
+  class B dev
+  class D plan

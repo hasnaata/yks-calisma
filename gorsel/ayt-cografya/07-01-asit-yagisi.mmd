@@ -1,0 +1,23 @@
+flowchart TD
+  F[Fosil yakıt kullanımı<br/>sanayi, taşıt, ısınma]
+  V[Volkanik faaliyetler]
+  G([Kükürt ve azot oksitleri<br/>atmosfere yayılır])
+  S[Su buharıyla birleşir<br/>asit oluşur]
+  Y[Asit yağışı]
+  B[Bitki örtüsü<br/>zarar görür]
+  T[Su ve toprağın<br/>yapısı değişir]
+  E[Tarihî yapılar<br/>aşınır]
+  F --> G
+  V --> G
+  G --> S --> Y
+  Y --> B
+  Y --> T
+  Y --> E
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  classDef kirmizi fill:#fbe9e7,stroke:#b3261e
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  class G kok
+  class F,V sari
+  class S,Y mavi
+  class B,T,E kirmizi

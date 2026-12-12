@@ -1,0 +1,13 @@
+flowchart TD
+  N([Nüfus artış hızı])
+  N --> Y[Yükselten etkenler]
+  N --> D[Düşüren etkenler]
+  Y --> Y1[Doğum teşviki<br/>sağlığın iyileşmesi<br/>dışarıdan Türk göçü]
+  D --> D1[Savaş yılları<br/>uzun askerlik]
+  D --> D2[Evlenme yaşı yükselir<br/>kadın çalışma hayatında]
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef kirmizi fill:#fbe9e7,stroke:#b3261e
+  class N kok
+  class Y,Y1 yesil
+  class D,D1,D2 kirmizi

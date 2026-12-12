@@ -1,0 +1,18 @@
+flowchart TD
+  S(["a sin x + b cos x = c"])
+  S --> C{c = 0 mı?}
+  C -->|evet| H[Homojen denklem]
+  H --> T["tan x = −b/a"]
+  C -->|hayır| K{"c² ≤ a² + b² mi?"}
+  K -->|hayır| B["Ç = ∅"]
+  K -->|evet| L["sin(x + α) = k"]
+  L --> O[Önceki dersin<br/>kalıbıyla çöz]
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  classDef kirmizi fill:#fbe9e7,stroke:#b3261e
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  class S kok
+  class C,K sari
+  class H,T,L,O yesil
+  class B kirmizi

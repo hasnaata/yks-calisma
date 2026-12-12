@@ -1,0 +1,16 @@
+flowchart TD
+  S(["Alan: f, a'dan b'ye"])
+  S --> K["f(x) = 0<br/>köklerini bul"]
+  K --> Q{Kök a ile b<br/>arasında mı?}
+  Q -- Hayır --> T["İntegralin<br/>mutlak değeri"]
+  Q -- Evet --> B["Aralığı köklerden böl"]
+  B --> P["Parçaların<br/>mutlak değerleri"]
+  P --> R["Hepsini topla"]
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  class S kok
+  class K,B,P mavi
+  class Q sari
+  class T,R yesil

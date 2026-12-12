@@ -1,0 +1,15 @@
+flowchart TD
+  T([Ticaret])
+  T --> I[İç ticaret<br/>ülke içinde]
+  T --> D[Dış ticaret<br/>ülkeler arası]
+  I --> I1[Toptan<br/>çok miktar]
+  I --> I2[Perakende<br/>az miktar]
+  I --> I3[E-ticaret<br/>genel ağ]
+  D --> D1[İhracat<br/>dış satım]
+  D --> D2[İthalat<br/>dış alım]
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  class T kok
+  class I,D yesil
+  class I1,I2,I3,D1,D2 sari

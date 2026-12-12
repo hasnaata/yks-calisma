@@ -1,0 +1,18 @@
+flowchart TD
+  A[1. Logaritmayı<br/>yalnız bırak]
+  B["2. Üstel biçime çevir<br/>g(x)ᵇ = f(x)"]
+  C[3. Denklemi çöz]
+  D{"4. f(x) > 0,<br/>taban > 0 ve ≠ 1?"}
+  E([Çözüm kümesine al])
+  F([Kökü at])
+  A --> B --> C --> D
+  D -- Evet --> E
+  D -- Hayır --> F
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef kirmizi fill:#fbe9e7,stroke:#b3261e
+  class A,B,C mavi
+  class D sari
+  class E yesil
+  class F kirmizi

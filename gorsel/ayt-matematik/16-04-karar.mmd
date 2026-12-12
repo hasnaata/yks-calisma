@@ -1,0 +1,12 @@
+flowchart TD
+    A["Dizinin ilk birkaç terimi"] --> B{"Ardışık farklar<br/>sabit mi?"}
+    B -- Evet --> C["Aritmetik dizi<br/>ortak fark d"]
+    B -- Hayır --> D{"Ardışık oranlar<br/>sabit mi?"}
+    D -- Evet --> E["Geometrik dizi<br/>ortak çarpan r"]
+    D -- Hayır --> F["İkisi de değil"]
+    classDef ar fill:#e3f4e9,stroke:#1c7c45,color:#1c7c45
+    classDef ge fill:#e8f0fc,stroke:#1f5fbf,color:#1f5fbf
+    classDef yok fill:#fbe9e7,stroke:#b3261e,color:#b3261e
+    class C ar
+    class E ge
+    class F yok

@@ -1,0 +1,20 @@
+flowchart TD
+  A([Bir eylem kuralı düşün])
+  B{Herkes böyle yapsa<br/>olur mu?}
+  C[Ahlak yasası olamaz]
+  D{Ödev duygusuyla mı<br/>yapılıyor?}
+  E[Ahlaki değeri yok]
+  F[Ahlaken iyi eylem]
+  A --> B
+  B -->|hayır| C
+  B -->|evet| D
+  D -->|çıkar, korku| E
+  D -->|evet| F
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef kirmizi fill:#fbe9e7,stroke:#b3261e
+  class A kok
+  class B,D mavi
+  class C,E kirmizi
+  class F yesil

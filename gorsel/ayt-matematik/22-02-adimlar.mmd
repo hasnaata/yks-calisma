@@ -1,0 +1,15 @@
+flowchart TD
+  S([A ve B noktaları])
+  S --> Q1{Apsisler eşit mi?}
+  Q1 -->|Evet| D1["Dikey doğru<br/>|y₂ − y₁|"]
+  Q1 -->|Hayır| Q2{Ordinatlar eşit mi?}
+  Q2 -->|Evet| D2["Yatay doğru<br/>|x₂ − x₁|"]
+  Q2 -->|Hayır| D3["Dik üçgen kur<br/>Pisagor formülü"]
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  class S kok
+  class Q1,Q2 mavi
+  class D1,D2 yesil
+  class D3 sari

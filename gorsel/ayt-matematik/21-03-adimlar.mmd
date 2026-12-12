@@ -1,0 +1,16 @@
+flowchart TD
+  S(["∫ f(x)dx, a'dan b'ye"])
+  S --> Q1{Sınırlar<br/>eşit mi?}
+  Q1 -- Evet --> Z["Sonuç 0"]
+  Q1 -- Hayır --> Q2{Kural aralıkta<br/>değişiyor mu?}
+  Q2 -- Evet --> B["Kırılma noktası c'den<br/>iki integrale böl"]
+  Q2 -- Hayır --> H["F(b) − F(a)<br/>hesapla"]
+  B --> P["Her parçada F(b) − F(a),<br/>sonra topla"]
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  class S kok
+  class H,P mavi
+  class Q1,Q2,B sari
+  class Z yesil

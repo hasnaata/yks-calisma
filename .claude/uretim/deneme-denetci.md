@@ -25,11 +25,11 @@ Cevabının anahtardan farklı olduğu ve `?` koyduğun her soru için öncelikl
 Planı yazdır (`python3 .claude/uretim/deneme_plan.py <ders-id> <NN>`) ve dosyayı planla yan yana oku:
 
 - **Plan:** soru sayısı, sırası ve başlıklar (`### Soru N · <etiket>`) planla birebir aynı mı? Ön madde plandaki gibi mi? Gövdede sorulardan başka bir şey var mı?
-- **Doğruluk:** her sorunun tek ve tartışmasız cevabı var mı? Bilgi dersle ve güvenilir bilgiyle uyumlu mu (tarih, ad, eser–yazar, filozof–görüş, ayet–kavram eşleşmesi)? Matematikte her sonucu yeniden hesapla; şekil verilen ölçülerle uyumlu mu?
+- **Doğruluk:** her sorunun tek ve tartışmasız cevabı var mı? Cevap, ders kitaplarının farklı tanımladığı bir ayrıntıya göre değişiyorsa (örn. kapalı aralığın uç noktası yerel ekstremum sayılır mı?) soruyu iki tanımla da aynı cevabı verecek biçimde yeniden kur. Bilgi dersle ve güvenilir bilgiyle uyumlu mu (tarih, ad, eser–yazar, filozof–görüş, ayet–kavram eşleşmesi)? Matematikte her sonucu yeniden hesapla; şekil verilen ölçülerle uyumlu mu?
 - **Dersle çözülür mü:** soru, plandaki konunun derslerindeki bilgiyle çözülüyor mu?
 - **Tekrar yok:** her soru için `python3 .claude/uretim/deneme_plan.py ozet <öncelikli dersin yolu>` çıktısındaki köklere bak. Deneme sorusu dersteki bir sorunun aynısı ya da sayıları değiştirilmiş hâli ise yeniden yaz.
 - **Sınav tarzı ve zorluk:** sorular o dersin gerçek sınav tarzında mı; zorluk plandaki dağılıma yakın mı (çoğu orta, birkaç kolay, birkaç seçici)? Bir soru başka bir sorunun cevabını veriyor mu?
-- **Biçim:** seçenekler benzer uzunlukta, doğru cevap biçimden anlaşılmıyor; olumsuz ifadeler kalın; yargılar alt alta; matematikte seçenekler küçükten büyüğe; çözüm doğru cevabı ve güçlü çeldiricileri açıklıyor.
+- **Biçim:** seçenekler benzer uzunlukta, doğru cevap biçimden anlaşılmıyor; olumsuz ifadeler kalın; yargılar alt alta; matematikte tek sayı olan seçenekler küçükten büyüğe; çözüm doğru cevabı ve güçlü çeldiricileri açıklıyor.
 - **Cevap harfleri:** `deneme.md`'deki sınırlar içinde mi? Bir cevabı değiştirirsen dağılımı yeniden kontrol et.
 - **Şekiller:** her birini **gör**. Yazılar telefonda okunuyor mu, taşma ya da üst üste binme var mı, şekil soruyla çelişiyor ya da cevabı ele veriyor mu? Sorunluysa kaynağını (`.py`, `.mmd`) düzeltip yeniden üret. Kullanılmayan `dNN-*` dosyası kaldıysa sil.
 - **Dil:** TDK yazımı, MEB terimleri; emoji, öğrenci adı, kişisel bilgi yok.

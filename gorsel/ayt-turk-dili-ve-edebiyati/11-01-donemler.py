@@ -1,0 +1,22 @@
+import sys; sys.path.insert(0, "tools")
+from cizim import *
+
+# Yeni Türk edebiyatı dönemleri, 1890-1930 arası (ölçekli zaman şeridi)
+fig, ax = sekil(6.4, 3.2)
+ax.set_xlim(1887, 1931); ax.set_ylim(-2.6, 2.4); ax.axis("off")
+ax.annotate("", xy=(1888, 1.1), xytext=(1896, 1.1), arrowprops=dict(arrowstyle="->", color=SOLUK, lw=3))
+ax.text(1892, 0.8, "Tanzimat", ha="center", va="top", fontsize=11, color=SOLUK)
+ax.add_patch(patches.Rectangle((1896, 0.95), 5, 0.3, color=SARI, lw=0))
+ax.text(1898.5, 1.4, "Servetifünun", ha="center", va="bottom", fontsize=11, color=SARI)
+ax.add_patch(patches.Rectangle((1909, 0.95), 3, 0.3, color=KIRMIZI, lw=0))
+ax.text(1910.5, 1.4, "Fecriati\n1909–1912", ha="center", va="bottom", fontsize=11, color=KIRMIZI)
+ax.add_patch(patches.Rectangle((1911, -0.15), 12, 0.3, color=YESIL, lw=0))
+ax.text(1917, 0.3, "Millî Edebiyat", ha="center", va="bottom", fontsize=11, color=YESIL, fontweight="bold")
+ax.annotate("", xy=(1930.5, 0), xytext=(1923, 0), arrowprops=dict(arrowstyle="->", color=MAVI, lw=3))
+ax.text(1927, 0.3, "Cumhuriyet", ha="center", va="bottom", fontsize=11, color=MAVI)
+for yil in (1896, 1901, 1911, 1923):
+    ax.plot([yil, yil], [1.1 if yil < 1911 else 0, -1.0], color=CIZGI, lw=1, zorder=0)
+    ax.text(yil, -1.25, str(yil), ha="center", va="top", fontsize=10.5, fontweight="bold")
+ax.text(1911, -1.95, "Yeni Lisan", ha="center", va="top", fontsize=9.5, color=SOLUK)
+ax.text(1923, -1.95, "Cumhuriyet'in ilanı", ha="center", va="top", fontsize=9.5, color=SOLUK)
+kaydet(fig, __file__)

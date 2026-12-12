@@ -1,0 +1,18 @@
+flowchart TD
+  K([Petrol ve doğal gaz])
+  B[Karadan:<br/>boru hattı]
+  T[Denizden:<br/>tanker]
+  P[Petrol: doğrudan yüklenir]
+  S[Doğal gaz:<br/>önce sıvılaştırılır]
+  G[Varışta yeniden<br/>gaz hâline]
+  K --> B
+  K --> T
+  T --> P
+  T --> S
+  S --> G
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  class K kok
+  class B yesil
+  class T,P,S,G sari

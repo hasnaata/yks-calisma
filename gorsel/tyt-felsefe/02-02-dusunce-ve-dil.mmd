@@ -1,0 +1,15 @@
+flowchart TD
+  D([Düşünce])
+  K[Kavram<br/>soyut ve genel tasarım]
+  L[Dil<br/>kavramın ifadesi]
+  I[İletişim<br/>görüş ve argüman]
+  D --> K
+  K --> L
+  L --> I
+  L -.->|düşünceyi biçimlendirir| D
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  class D kok
+  class K,L mavi
+  class I yesil

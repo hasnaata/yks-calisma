@@ -1,0 +1,16 @@
+flowchart TD
+  U([Uzaktan algılama<br/>verisi])
+  U --> N[Noktasal]
+  U --> C[Çizgisel]
+  U --> A[Alansal]
+  N --> N1[Ev, durak,<br/>volkanik dağ]
+  C --> C1[Akarsu, yol,<br/>fay hattı]
+  A --> A1[Orman, göl,<br/>millî park]
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef kirmizi fill:#fbe9e7,stroke:#b3261e
+  class U kok
+  class N,N1 kirmizi
+  class C,C1 sari
+  class A,A1 yesil

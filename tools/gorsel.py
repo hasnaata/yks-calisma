@@ -147,11 +147,13 @@ def bak(dosya):
     h.write_text(f'<body style="margin:0;background:#fff"><img src="file://{d}" style="width:340px;display:block">', encoding="utf8")
     subprocess.run([tarayici(), "--headless=new", "--no-sandbox", "--disable-gpu", "--hide-scrollbars", "--force-device-scale-factor=2",
                     "--window-size=340,4000", f"--user-data-dir={t}/p", f"--screenshot={png}", f"file://{h}"], capture_output=True, timeout=90)
-    try:
-        from PIL import Image, ImageChops
-        g = Image.open(png).convert("RGB"); kutu = ImageChops.difference(g, Image.new("RGB", g.size, (255, 255, 255))).getbbox()
-        if kutu: g.crop((0, 0, g.width, min(g.height, kutu[3] + 10))).save(png)
-    except Exception: pass
+    # Alttaki boşluğu kes. Pillow yalnızca .venv içinde kurulu olabilir; hangi python ile çağrılırsa çağrılsın kırpılır.
+    kirp = ("import sys; from PIL import Image, ImageChops; p = sys.argv[1]; g = Image.open(p).convert('RGB'); "
+            "k = ImageChops.difference(g, Image.new('RGB', g.size, (255, 255, 255))).getbbox(); "
+            "k and g.crop((0, 0, g.width, min(g.height, k[3] + 10))).save(p)")
+    adaylar = [sys.executable, str(pathlib.Path(__file__).resolve().parent.parent / ".venv" / "bin" / "python")]
+    if not any(pathlib.Path(a).exists() and subprocess.run([a, "-c", kirp, str(png)], capture_output=True).returncode == 0 for a in adaylar):
+        print("Uyarı: önizleme kırpılamadı (Pillow yok); görsel sayfanın en üstünde, altı boş.", file=sys.stderr)
     print(png)
 
 if __name__ == "__main__":

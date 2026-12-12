@@ -1,0 +1,19 @@
+flowchart TD
+  I[Yerden ısınma<br/>yükselim]
+  Y[Dağ yamacı<br/>orografik]
+  C[Sıcak-soğuk karşılaşması<br/>cephe]
+  H([Nemli hava yükselir])
+  S[Yükselen hava soğur]
+  D[Bağıl nem %100<br/>doyma]
+  B[Yoğuşma<br/>bulut]
+  R[Yağış]
+  I --> H
+  Y --> H
+  C --> H
+  H --> S --> D --> B --> R
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  class H kok
+  class I,Y,C sari
+  class S,D,B,R yesil

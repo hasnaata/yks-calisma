@@ -1,0 +1,14 @@
+flowchart TD
+  G([Göç])
+  G --> S[Süreye göre]
+  G --> N[Sınıra göre]
+  G --> I[İsteğe göre]
+  S --> S1["Daimî<br/>Geçici (mevsimlik)"]
+  N --> N1[İç göç<br/>Dış göç]
+  I --> I1[Gönüllü<br/>Zorunlu]
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  class G kok
+  class S,N,I mavi
+  class S1,N1,I1 sari

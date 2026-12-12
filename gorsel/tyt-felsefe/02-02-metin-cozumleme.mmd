@@ -1,0 +1,18 @@
+flowchart TD
+  A1[1. Temel görüş ne?]
+  A2[2. Destekleyen önermeler?]
+  A3[3. Hangi kavramlar?]
+  A4[4. Çıkarımlar<br/>mantığa uygun mu?]
+  A5[5. Temellendirme<br/>tutarlı mı?]
+  S([Görüşü değerlendir])
+  A1 --> A2
+  A2 --> A3
+  A3 --> A4
+  A4 --> A5
+  A5 --> S
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  class A1,A2,A3 mavi
+  class A4,A5 sari
+  class S kok

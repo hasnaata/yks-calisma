@@ -1,0 +1,14 @@
+flowchart TD
+  G([Oluşumuna göre göller])
+  G --> Y[Yerli kaya gölleri<br/>çukurda biriken su]
+  G --> S[Set gölleri<br/>önü kapanan vadi]
+  Y --> T[Tektonik<br/>Volkanik]
+  Y --> K[Karstik<br/>Buzul]
+  S --> D[Lav, moren<br/>alüvyon, heyelan]
+  S --> I[Kıyı set<br/>Yapay baraj]
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  class G kok
+  class Y,T,K yesil
+  class S,D,I sari

@@ -1,0 +1,20 @@
+import sys; sys.path.insert(0, "tools")
+from cizim import *
+
+# 2^x = 5 denkleminin kökü: y = 2^x ile y = 5 doğrusunun kesişiminin apsisi, x = log2 5 ≈ 2,32.
+fig, ax = sekil(5.6, 4.2)
+eksenler(ax, x=(-2.4, 4.6), y=(-0.8, 9.2), izgara=True)
+ax.set_xticks([-2, -1, 1, 2, 3]); ax.set_xticklabels(["−2", "−1", "1", "2", "3"])
+ax.set_yticks([1, 2, 4, 8]); ax.set_yticklabels(["1", "2", "4", "8"])
+xs = np.linspace(-2.3, 3.15, 300)
+ax.plot(xs, 2 ** xs, color=MAVI)
+ax.plot([-2.3, 3.5], [5, 5], color=KIRMIZI)
+k = np.log2(5)
+ax.plot([k, k], [0, 5], ":", color=SOLUK, lw=1.4)
+nokta(ax, k, 5, renk=YAZI)
+nokta(ax, k, 0, renk=YESIL)
+kutu = dict(facecolor="white", edgecolor="none", pad=1.2, alpha=0.9)
+ax.text(k + 0.1, 1.2, r"$x=\log_2 5\approx 2{,}32$", color=YESIL, fontsize=12, ha="left", bbox=kutu)
+ax.text(2.75, 8.4, r"$y=2^x$", color=MAVI, fontsize=13, ha="right", bbox=kutu)
+ax.text(-2.2, 5.3, r"$y=5$", color=KIRMIZI, fontsize=13, bbox=kutu)
+kaydet(fig, __file__)

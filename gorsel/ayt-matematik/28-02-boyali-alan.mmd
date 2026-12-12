@@ -1,0 +1,15 @@
+flowchart TD
+  S([Boyalı alan nedir?])
+  S --> P[Bilinen parçalara böl]
+  P --> T[Parçalar yan yana]
+  P --> C[Bir parça ötekinin içinde]
+  T --> T1[Alanları topla]
+  C --> C1[Büyükten küçüğü çıkar]
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef kirmizi fill:#fbe9e7,stroke:#b3261e
+  class S kok
+  class P mavi
+  class T,T1 yesil
+  class C,C1 kirmizi

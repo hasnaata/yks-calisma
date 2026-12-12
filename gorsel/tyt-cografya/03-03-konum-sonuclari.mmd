@@ -1,0 +1,13 @@
+flowchart TD
+    A["Türkiye'nin konumu"] --> B["Mutlak konum"]
+    A --> C["Göreceli konum"]
+    B --> D["Enlem sonuçları<br/>iklim, ışın açısı"]
+    B --> E["Boylam sonuçları<br/>saat farkı"]
+    C --> F["Kıtalar ve<br/>boğazlar"]
+    C --> G["Yükselti ve<br/>kaynaklar"]
+    classDef ana fill:#e8f0fc,stroke:#1f5fbf,color:#1d1f24
+    classDef mut fill:#e3f4e9,stroke:#1c7c45,color:#1d1f24
+    classDef gor fill:#fdf3d8,stroke:#8a5a00,color:#1d1f24
+    class A ana
+    class B,D,E mut
+    class C,F,G gor

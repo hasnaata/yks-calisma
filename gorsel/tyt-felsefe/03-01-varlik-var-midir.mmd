@@ -1,0 +1,24 @@
+flowchart TD
+  S([Varlık var mıdır?])
+  N[Hayır<br/>nihilizm]
+  R[Evet<br/>realizm]
+  Q{Varlık bir mi, çok mu?}
+  M[Tek unsur<br/>monizm]
+  D[İki unsur<br/>düalizm]
+  P[İkiden fazla<br/>plüralizm]
+  S --> N
+  S --> R
+  R --> Q
+  Q --> M
+  Q --> D
+  Q --> P
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef kirmizi fill:#fbe9e7,stroke:#b3261e
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  class S kok
+  class N kirmizi
+  class R yesil
+  class Q sari
+  class M,D,P mavi

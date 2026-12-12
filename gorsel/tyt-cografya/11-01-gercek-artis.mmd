@@ -1,0 +1,16 @@
+flowchart TD
+  D[Doğumlar<br/>+]
+  G[Gelen göç<br/>+]
+  N([Bir yerin<br/>nüfusu])
+  O[Ölümler<br/>−]
+  C[Giden göç<br/>−]
+  D --> N
+  G --> N
+  N --> O
+  N --> C
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef arti fill:#e3f4e9,stroke:#1c7c45
+  classDef eksi fill:#fbe9e7,stroke:#b3261e
+  class N kok
+  class D,G arti
+  class O,C eksi

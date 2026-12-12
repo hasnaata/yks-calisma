@@ -1,0 +1,16 @@
+import sys; sys.path.insert(0, "tools")
+from cizim import *
+
+# f(x) = √3 sin x − cos x, 0 ≤ x ≤ 2π; işaretli noktalar (0, −1) ve (π/2, √3)
+fig, ax = sekil(6.2, 3.6)
+eksenler(ax, x=(-0.4, 7.0), y=(-2.5, 2.6), izgara=False)
+xs = np.linspace(0, 2 * np.pi, 400)
+ax.plot(xs, np.sqrt(3) * np.sin(xs) - np.cos(xs), color=MAVI)
+r3 = np.sqrt(3)
+ax.plot([np.pi / 2, np.pi / 2], [0, r3], ":", color=SOLUK, lw=1.3)
+ax.plot([0, np.pi / 2], [r3, r3], ":", color=SOLUK, lw=1.3)
+nokta(ax, 0, -1, renk=KIRMIZI); nokta(ax, np.pi / 2, r3, renk=KIRMIZI)
+ax.set_xticks([np.pi / 2, np.pi, 3 * np.pi / 2, 2 * np.pi]); ax.set_xticklabels(["π/2", "π", "3π/2", "2π"])
+ax.set_yticks([-1, r3]); ax.set_yticklabels(["−1", "√3"])
+ax.text(4.6, 2.05, "y = f(x)", color=MAVI, fontsize=13)
+kaydet(fig, __file__)

@@ -1,0 +1,20 @@
+flowchart TD
+  C([Çevre sorunları])
+  I[İklim<br/>değişikliği]
+  O[Orman<br/>tahribatı]
+  K[Çevre<br/>kirliliği]
+  A[Asit<br/>yağışları]
+  Z[Ozon<br/>seyrelmesi]
+  T[Su, hava, toprak<br/>ışık, ses<br/>radyoaktif, besin]
+  C --> I
+  C --> O
+  C --> K
+  C --> A
+  C --> Z
+  K --> T
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  class C kok
+  class I,O,K,A,Z yesil
+  class T sari

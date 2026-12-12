@@ -1,0 +1,13 @@
+flowchart TD
+  X(["x"])
+  U["u = g(x)"]
+  Y(["y = f(u) = f(g(x))"])
+  X -- "du/dx = g′(x)" --> U
+  U -- "dy/du = f′(u)" --> Y
+  X -. "dy/dx = f′(g(x)) · g′(x)" .-> Y
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  class X kok
+  class U sari
+  class Y yesil

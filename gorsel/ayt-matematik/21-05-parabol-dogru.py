@@ -1,0 +1,20 @@
+import sys; sys.path.insert(0, "tools")
+from cizim import *
+
+# f(x) = −x² + 4x ile g(x) = x; kesişim x = 0 ve x = 3, alan 9/2
+fig, ax = sekil(5.6, 4.2)
+eksenler(ax, x=(-1.0, 4.8), y=(-1.6, 5.0))
+ax.set_xticks([1, 2, 3, 4]); ax.set_yticks([1, 2, 3, 4])
+ax.set_xticklabels(["1", "2", "3", "4"]); ax.set_yticklabels(["1", "2", "3", "4"])
+xs = np.linspace(-0.35, 4.3, 300)
+ax.plot(xs, -xs**2 + 4*xs, color=MAVI)
+xl = np.linspace(-0.9, 4.5, 10); ax.plot(xl, xl, color=YESIL)
+xa = np.linspace(0, 3, 200)
+ax.fill_between(xa, xa, -xa**2 + 4*xa, color=MAVI_ACIK, alpha=0.95)
+nokta(ax, 0, 0, "O", dx=-0.35, dy=-0.45)
+nokta(ax, 3, 3, "(3, 3)", dx=0.15, dy=0.05)
+kutu = dict(facecolor="white", edgecolor="none", pad=1.0, alpha=0.85)
+ax.text(1.55, 2.1, "A", color=MAVI, fontsize=16, ha="center", fontweight="bold")
+ax.text(2.0, 4.3, "f(x) = −x² + 4x", color=MAVI, fontsize=12, ha="center", bbox=kutu)
+ax.text(4.75, 2.3, "g(x) = x", color=YESIL, fontsize=12, ha="right", bbox=kutu)
+kaydet(fig, __file__)

@@ -1,0 +1,18 @@
+flowchart TD
+  M([Magma])
+  K[Magmatik kayaç]
+  T[Tortul kayaç]
+  B[Başkalaşım kayacı]
+  M -->|soğuma| K
+  K -->|aşınma, birikme| T
+  T -->|sıcaklık, basınç| B
+  K -->|sıcaklık, basınç| B
+  B -->|erime| M
+  classDef kok fill:#b3261e,stroke:#b3261e,color:#ffffff
+  classDef kirmizi fill:#fbe9e7,stroke:#b3261e
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  class M kok
+  class K kirmizi
+  class T sari
+  class B mavi

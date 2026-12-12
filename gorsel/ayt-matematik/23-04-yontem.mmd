@@ -1,0 +1,14 @@
+flowchart TD
+  S([Soru ne istiyor?])
+  S --> P[Kesim ya da<br/>teğet noktası]
+  S --> Q[Durum, parametre,<br/>kiriş uzunluğu]
+  P --> P1[y'yi çember<br/>denklemine yaz]
+  P1 --> P2[Δ'ya bak,<br/>kökler apsistir]
+  Q --> Q1[Merkez M,<br/>yarıçap r]
+  Q1 --> Q2[M'nin uzaklığını<br/>r ile kıyasla]
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  class S kok
+  class P,P1,P2 mavi
+  class Q,Q1,Q2 yesil

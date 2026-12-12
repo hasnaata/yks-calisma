@@ -1,0 +1,14 @@
+flowchart TD
+  Y([Afet yönetimi])
+  Y --> R[Risk yönetimi<br/>afetten önce]
+  Y --> K[Kriz yönetimi<br/>afet anı ve sonrası]
+  R --> R1[Zarar azaltma]
+  R --> R2[Hazırlık]
+  K --> K1[Müdahale]
+  K --> K2[İyileştirme]
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef kirmizi fill:#fbe9e7,stroke:#b3261e
+  class Y kok
+  class R,R1,R2 yesil
+  class K,K1,K2 kirmizi

@@ -1,0 +1,21 @@
+import sys; sys.path.insert(0, "tools")
+from cizim import *
+
+# f(x) = x + 1, g(x) = 3 − x; 0..1 arası alan 1, 1..4 arası alan 9 (formüller soruda verilmez)
+fig, ax = sekil(5.6, 4.6)
+eksenler(ax, x=(-0.8, 5.0), y=(-1.8, 5.9))
+ax.set_xticks([1]); ax.set_yticks([]); ax.set_xticklabels(["1"])
+xs = np.linspace(-0.6, 4.4, 10)
+ax.plot(xs, xs + 1, color=MAVI); ax.plot(xs, 3 - xs, color=KIRMIZI)
+x1 = np.linspace(0, 1, 50); x2 = np.linspace(1, 4, 100)
+ax.fill_between(x1, x1 + 1, 3 - x1, color=SARI_ACIK, alpha=0.95)
+ax.fill_between(x2, 3 - x2, x2 + 1, color=MAVI_ACIK, alpha=0.95)
+ax.plot([4, 4], [-1, 5], color=SOLUK, lw=1.2, ls="--")
+kutu = dict(facecolor="white", edgecolor="none", pad=1.0, alpha=0.85)
+ax.annotate("1 br²", xy=(0.3, 2.0), xytext=(-0.75, 4.6), color=SARI, fontsize=13, fontweight="bold",
+            arrowprops=dict(arrowstyle="->", color=SARI, lw=1.2))
+ax.text(3.0, 2.0, "9 br²", color=MAVI, fontsize=13, ha="center", fontweight="bold")
+ax.text(4.45, 5.4, "y = f(x)", color=MAVI, fontsize=12, ha="right", bbox=kutu)
+ax.text(4.45, -1.65, "y = g(x)", color=KIRMIZI, fontsize=12, ha="right", bbox=kutu)
+ax.text(4.1, 0.35, "x = 4", color=SOLUK, fontsize=11, ha="left")
+kaydet(fig, __file__)

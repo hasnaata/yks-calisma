@@ -1,0 +1,18 @@
+flowchart TD
+  O([Bir önerme])
+  S{Doğrulanabilir mi?}
+  E[Anlamlı önerme]
+  H[Metafiziksel önerme]
+  N[Analitik felsefeye göre anlamsız]
+  O --> S
+  S -->|evet| E
+  S -->|hayır| H
+  H --> N
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef kirmizi fill:#fbe9e7,stroke:#b3261e
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  class O kok
+  class S sari
+  class E yesil
+  class H,N kirmizi

@@ -1,0 +1,23 @@
+import sys; sys.path.insert(0, "tools")
+from cizim import *
+
+# x ekseni [AB]'yi P'de keser: A(1, 4), B(7, −2), P(5, 0). |AP| / |PB| = 4 / 2.
+fig, ax = sekil(5.2, 4.4)
+eksenler(ax, x=(-0.8, 8.6), y=(-3.0, 5.2))
+ax.set_aspect("equal")
+ax.set_xticks([1, 5, 7]); ax.set_xticklabels(["1", "5", ""])
+ax.set_yticks([-2, 4]); ax.set_yticklabels(["−2", "4"])
+kutu = dict(facecolor="white", edgecolor="none", pad=1.2, alpha=0.9)
+ax.fill([1, 1, 5], [4, 0, 0], color=YESIL_ACIK)
+ax.fill([7, 7, 5], [-2, 0, 0], color=SARI_ACIK)
+ax.plot([1, 1], [0, 4], "--", color=YESIL, lw=1.6)
+ax.plot([7, 7], [0, -2], "--", color=SARI, lw=1.6)
+ax.plot([1, 7], [4, -2], color=MAVI)
+nokta(ax, 1, 4, renk=MAVI); nokta(ax, 7, -2, renk=MAVI); nokta(ax, 5, 0, renk=KIRMIZI)
+ax.text(1.25, 4.25, "A(1, 4)", color=MAVI, fontsize=12, ha="left", bbox=kutu)
+ax.text(7.2, -2.3, "B(7, −2)", color=MAVI, fontsize=12, ha="left", va="top", bbox=kutu)
+ax.text(5.0, 0.45, "P", color=KIRMIZI, fontsize=13, ha="center", bbox=kutu)
+ax.text(0.75, 2.0, "4", color=YESIL, fontsize=12, ha="right", va="center", bbox=kutu)
+ax.text(7.3, -1.0, "2", color=SARI, fontsize=12, ha="left", va="center", bbox=kutu)
+ax.text(7.2, 0.3, "7", color=SOLUK, fontsize=13, ha="left", bbox=kutu)
+kaydet(fig, __file__)

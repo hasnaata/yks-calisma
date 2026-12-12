@@ -1,0 +1,16 @@
+flowchart TD
+  S([x → a için limit])
+  S --> K{a kritik nokta mı?}
+  K -->|Hayır| D["Limit = f(a)"]
+  K -->|Evet| Y[Soldan ve sağdan<br/>limitleri bul]
+  Y --> E{İkisi eşit mi?}
+  E -->|Evet| V[Limit var,<br/>ortak değer]
+  E -->|Hayır| N[Limit yok]
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  classDef kirmizi fill:#fbe9e7,stroke:#b3261e
+  class S kok
+  class K,Y,E mavi
+  class D,V yesil
+  class N kirmizi

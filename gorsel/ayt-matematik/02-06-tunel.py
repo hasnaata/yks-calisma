@@ -1,0 +1,21 @@
+import sys; sys.path.insert(0, "tools")
+from cizim import *
+
+# Tünel girişi: genişlik 8 m, yükseklik 6 m. f(x) = −(3/8)x² + 6. Genişliği 4 m olan araç: f(2) = 4,5.
+fig, ax = sekil(5.4, 4.0)
+ax.set_aspect("equal"); ax.axis("off")
+xs = np.linspace(-4, 4, 200); ax.plot(xs, -3 / 8 * xs**2 + 6, color=MAVI)
+ax.fill_between(xs, 0, -3 / 8 * xs**2 + 6, color=MAVI_ACIK, zorder=0)
+ax.plot([-5, 5], [0, 0], color=SOLUK, lw=1.6)
+ax.add_patch(patches.Rectangle((-2, 0), 4, 4.5, facecolor=SARI_ACIK, edgecolor=SARI, lw=1.8, zorder=2))
+ax.plot([0, 0], [0, 6], "--", color=SOLUK, lw=1.2, zorder=3)
+kutu = dict(facecolor="white", edgecolor="none", pad=1.2, alpha=0.9)
+ax.annotate("", xy=(-4, -0.55), xytext=(4, -0.55), arrowprops=dict(arrowstyle="<->", color=YAZI, lw=1.2))
+ax.text(0, -0.75, "8 m", ha="center", va="top", fontsize=12)
+ax.annotate("", xy=(-2, -1.7), xytext=(2, -1.7), arrowprops=dict(arrowstyle="<->", color=SARI, lw=1.2))
+ax.text(0, -1.9, "4 m", ha="center", va="top", fontsize=12, color=SARI)
+ax.text(0.15, 6.15, "6 m", fontsize=12, va="bottom")
+ax.text(2.2, 4.6, "h = ?", fontsize=12, color=SARI, bbox=kutu)
+ax.text(0, 2.0, "araç", ha="center", fontsize=12, color=SARI, zorder=4, bbox=kutu)
+ax.set_xlim(-5, 5); ax.set_ylim(-2.8, 7.0)
+kaydet(fig, __file__)

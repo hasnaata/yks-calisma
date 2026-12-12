@@ -1,0 +1,17 @@
+flowchart TD
+  S([Fonksiyon hangisi?])
+  S --> A["sin ya da cos<br/>T = 2π / ∣a∣"]
+  S --> B["tan ya da cot<br/>T = π / ∣a∣"]
+  A --> C{Üs çift mi?}
+  C -->|evet| D[Periyodu yarıya böl]
+  C -->|hayır| E[Periyot aynı kalır]
+  B --> F[Üs periyodu<br/>değiştirmez]
+  S --> G[Toplam ise<br/>periyotların EKOK'u]
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  class S kok
+  class A,C,D,E mavi
+  class B,F yesil
+  class G sari

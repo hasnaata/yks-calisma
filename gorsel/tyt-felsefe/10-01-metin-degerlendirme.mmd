@@ -1,0 +1,18 @@
+flowchart TD
+  M([Felsefi metin])
+  A[Analiz<br/>önermeler tutarlı mı?]
+  S[Sentez<br/>genel çıkarım]
+  Y[Yorum<br/>yeni açılım var mı?]
+  D[Değerlendirme<br/>katılıyor muyum?]
+  M -->|varlık, bilgi, değer?| A
+  A --> S
+  S --> Y
+  Y --> D
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  class M kok
+  class A,S mavi
+  class Y yesil
+  class D sari

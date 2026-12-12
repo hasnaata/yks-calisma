@@ -1,0 +1,20 @@
+import sys; sys.path.insert(0, "tools")
+from cizim import *
+from harita import *
+
+fig, ax = sekil(5.2, 5.4)
+harita(ax, 4.5, 16.5, 46.8, 55.4, sinirlar=True, akarsular=True)
+alan(ax, [(6.6, 51.2), (7.9, 51.2), (7.9, 51.7), (6.6, 51.7)], renk=KIRMIZI, alfa=0.35)
+yazi(ax, 5.2, 50.85, "Ruhr\nBölgesi", renk=KIRMIZI, boyut=11)
+yer(ax, 13.40, 52.52, "Berlin")
+yer(ax, 9.99, 53.55, "Hamburg")
+yer(ax, 11.58, 48.14, "Münih", dy=-14)
+yer(ax, 9.18, 48.78, "Stuttgart", dx=-30, dy=-16)
+yer(ax, 10.79, 52.42, "Wolfsburg", dy=-14)
+yer(ax, 8.68, 50.11, "Frankfurt", dx=6, dy=-12)
+yer(ax, 7.01, 51.46, "Essen", dx=-8, dy=8)
+yazi(ax, 7.0, 54.6, "Kuzey\nDenizi", egik=True)
+yazi(ax, 13.5, 54.95, "Baltık Denizi", egik=True)
+yazi(ax, 6.9, 49.6, "Ren", renk=MAVI, boyut=10)
+yazi(ax, 13.4, 48.85, "Tuna", renk=MAVI, boyut=10)
+kaydet(fig, __file__)

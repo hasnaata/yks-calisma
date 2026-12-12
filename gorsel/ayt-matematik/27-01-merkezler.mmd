@@ -1,0 +1,16 @@
+flowchart TD
+  U([Üçgen ve çember])
+  U --> C[Çevrel çember]
+  U --> I[İç teğet çember]
+  U --> D[Dış teğet çember]
+  C --> C2[Kenar orta dikmeler<br/>kesişir]
+  I --> I2[İç açıortaylar<br/>kesişir]
+  D --> D2[1 iç, 2 dış<br/>açıortay kesişir]
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  class U kok
+  class C,C2 mavi
+  class I,I2 yesil
+  class D,D2 sari

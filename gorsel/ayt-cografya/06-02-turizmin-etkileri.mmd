@@ -1,0 +1,16 @@
+flowchart TD
+  T([Turizmin etkileri])
+  T --> E[Ekonomik]
+  T --> P[Politik]
+  T --> K[Ekolojik]
+  T --> S[Sosyal ve kültürel]
+  E --> E1[İstihdam,<br/>döviz geliri]
+  P --> P1[Dostluk,<br/>vize kolaylığı]
+  K --> K1[Aşırı yük,<br/>koruma alanları]
+  S --> S1[Kültür etkileşimi,<br/>dil öğrenme]
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  class T kok
+  class E,P,K,S yesil
+  class E1,P1,K1,S1 sari

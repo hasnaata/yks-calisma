@@ -1,0 +1,15 @@
+flowchart TD
+  E([Enerji kaynakları])
+  E --> Y[Yenilenemeyen<br/>tükenebilen]
+  E --> B[Yenilenebilir<br/>tükenmeyen]
+  Y --> F[Kömür,<br/>petrol,<br/>doğal gaz]
+  Y --> N[Nükleer]
+  B --> B1[Güneş,<br/>rüzgâr,<br/>hidrolik]
+  B --> B2[Jeotermal,<br/>biyokütle,<br/>hidrojen]
+  B --> B3[Dalga,<br/>gelgit,<br/>akıntı]
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef kirmizi fill:#fbe9e7,stroke:#b3261e
+  class E kok
+  class B,B1,B2,B3 yesil
+  class Y,F,N kirmizi

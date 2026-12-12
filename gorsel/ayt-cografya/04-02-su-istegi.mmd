@@ -1,0 +1,16 @@
+flowchart TD
+  K([Ürünlerin su isteği])
+  K --> A[Bol su ister]
+  K --> B[Önce su<br/>sonra kuraklık]
+  K --> C[Kurağa dayanıklı]
+  A --> A1[Çeltik, çay<br/>soya, yer fıstığı]
+  B --> B1[Pamuk, ayçiçeği<br/>buğday]
+  C --> C1[Nohut<br/>mercimek]
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  classDef kirmizi fill:#fbe9e7,stroke:#b3261e
+  class K kok
+  class A,A1 mavi
+  class B,B1 sari
+  class C,C1 kirmizi

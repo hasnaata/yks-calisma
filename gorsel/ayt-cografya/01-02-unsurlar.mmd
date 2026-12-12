@@ -1,0 +1,15 @@
+flowchart TD
+  E([Ekosistem])
+  E --> C[Canlı unsurlar]
+  E --> N[Cansız unsurlar]
+  C --> C1[Üreticiler, tüketiciler<br/>ayrıştırıcılar]
+  N --> F[Fiziksel<br/>ışık, sıcaklık, yağış]
+  N --> K[Kimyasal]
+  K --> O[Organik<br/>karbonhidrat, yağ, protein]
+  K --> I[İnorganik<br/>su, O₂, CO₂]
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  class E kok
+  class C,C1 yesil
+  class N,F,K,O,I sari

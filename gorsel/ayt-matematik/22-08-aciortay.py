@@ -1,0 +1,22 @@
+import sys; sys.path.insert(0, "tools")
+from cizim import *
+
+# İç açıortay: A(1, 1), B(4, 5), C(7, −7). |AB| = 5, |AC| = 10, D(5, 1) ve |BD| / |DC| = 1/2.
+fig, ax = sekil(4.6, 5.2)
+ax.axis("off"); ax.set_aspect("equal")
+ax.set_xlim(-0.6, 8.8); ax.set_ylim(-8.2, 6.4)
+kutu = dict(facecolor="white", edgecolor="none", pad=1.2, alpha=0.9)
+ax.fill([1, 4, 7], [1, 5, -7], color=MAVI_ACIK)
+ax.plot([1, 4, 7, 1], [1, 5, -7, 1], color=MAVI)
+ax.plot([1, 5], [1, 1], "--", color=KIRMIZI, lw=1.8)
+aci(ax, (1, 1), (4, 5), (5, 1), r=1.0, renk=KIRMIZI)
+aci(ax, (1, 1), (5, 1), (7, -7), r=1.25, renk=KIRMIZI)
+for p in ((1, 1), (4, 5), (7, -7)): nokta(ax, *p, renk=MAVI)
+nokta(ax, 5, 1, renk=KIRMIZI)
+ax.text(0.7, 1.0, "A(1, 1)", color=MAVI, fontsize=12, ha="right", va="center", bbox=kutu)
+ax.text(4.2, 5.3, "B(4, 5)", color=MAVI, fontsize=12, ha="left", bbox=kutu)
+ax.text(7.2, -7.2, "C(7, −7)", color=MAVI, fontsize=12, ha="left", va="top", bbox=kutu)
+ax.text(5.3, 1.25, "D", color=KIRMIZI, fontsize=13, ha="left", bbox=kutu)
+ax.text(2.1, 3.4, "5", color=MAVI, fontsize=12, ha="right", va="center", bbox=kutu)
+ax.text(3.6, -3.4, "10", color=MAVI, fontsize=12, ha="right", va="center", bbox=kutu)
+kaydet(fig, __file__)

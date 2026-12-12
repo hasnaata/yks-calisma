@@ -1,0 +1,16 @@
+flowchart TD
+  H([Ham madde<br/>tarım, maden, orman])
+  U[Üretim<br/>ham madde işlenir]
+  P[Pazar<br/>ürün satılır]
+  T[Teknoloji, ulaşım,<br/>iletişim]
+  H --> U
+  U --> P
+  P -->|talep ve gelir| H
+  T -.-> U
+  T -.-> P
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  class H kok
+  class U,P yesil
+  class T sari

@@ -1,0 +1,19 @@
+flowchart TD
+  T([tan toplam formülü])
+  C([cot toplam formülü])
+  B[β yerine α yaz]
+  TT["tan 2α = 2tanα / (1 − tan²α)"]
+  CC["cot 2α = (cot²α − 1) / 2cotα"]
+  K[Kontrol:<br/>tan 2α · cot 2α = 1]
+  T --> B
+  C --> B
+  B --> TT
+  B --> CC
+  TT --> K
+  CC --> K
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  class T,C kok
+  class TT,CC yesil
+  class K sari

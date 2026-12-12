@@ -1,0 +1,14 @@
+flowchart TD
+  C([Coğrafi işaret])
+  C --> M[Menşe adı]
+  C --> H[Mahreç işareti]
+  M --> M1[Bütün aşamalar<br/>o bölgede]
+  H --> H1[En az bir aşama<br/>o bölgede]
+  M1 --> M2[Rize çayı,<br/>Kayseri pastırması]
+  H1 --> H2[Adana kebabı,<br/>Uşak halısı]
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  class C kok
+  class M,H yesil
+  class M1,H1,M2,H2 sari

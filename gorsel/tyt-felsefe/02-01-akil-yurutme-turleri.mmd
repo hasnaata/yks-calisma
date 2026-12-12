@@ -1,0 +1,21 @@
+flowchart TD
+  AY([Akıl yürütme])
+  TD[Tümdengelim<br/>tümelden tikele]
+  TV[Tümevarım<br/>tikelden tümele]
+  AN[Analoji<br/>tikelden tikele]
+  Z[Sonuç zorunlu]
+  OL[Sonuç olası]
+  AY --> TD
+  AY --> TV
+  AY --> AN
+  TD --> Z
+  TV --> OL
+  AN --> OL
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  class AY kok
+  class TD,TV,AN mavi
+  class Z yesil
+  class OL sari

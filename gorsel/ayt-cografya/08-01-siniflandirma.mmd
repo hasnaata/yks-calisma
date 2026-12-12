@@ -1,0 +1,15 @@
+flowchart TD
+  E([Ekstrem doğa olayları])
+  E --> J[Jeoloji ve<br/>jeomorfoloji kökenli]
+  E --> M[Meteoroloji ve<br/>hidrometeoroloji<br/>kökenli]
+  J --> J1[Deprem,<br/>volkanizma]
+  J --> J2[Tsunami,<br/>kütle<br/>hareketleri]
+  M --> M1[Aşırı yağış,<br/>sel,<br/>taşkın]
+  M --> M2[Şiddetli<br/>rüzgâr,<br/>kuraklık]
+  M --> M3[Sıcak ve<br/>soğuk hava<br/>dalgaları]
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  class E kok
+  class J,J1,J2 sari
+  class M,M1,M2,M3 mavi

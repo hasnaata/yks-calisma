@@ -1,0 +1,20 @@
+import sys; sys.path.insert(0, "tools")
+from cizim import *
+
+# f(x) = x³ + 2 (x < 1), f(x) = 3√x (x ≥ 1). f(1) = 3. Soldan teğet d: y = 3x (eğim 3), sağdan teğet k: y = 1,5x + 1,5.
+fig, ax = sekil(5.4, 4.2)
+eksenler(ax, x=(-1.0, 4.4), y=(-0.6, 6.8))
+ax.set_aspect("equal")
+ax.set_xticks(range(-1, 5)); ax.set_xticklabels(["", "", "1", "", "", ""])
+ax.set_yticks(range(0, 7)); ax.set_yticklabels(["", "", "", "3", "", "", ""])
+x1 = np.linspace(-0.75, 1, 80); ax.plot(x1, x1**3 + 2, color=MAVI, lw=2.4)
+x2 = np.linspace(1, 3.6, 80); ax.plot(x2, 3 * np.sqrt(x2), color=MAVI, lw=2.4)
+xs = np.array([0.4, 2.0]); ax.plot(xs, 3 * xs, "--", color=KIRMIZI, lw=1.6)
+xs = np.array([-0.5, 2.6]); ax.plot(xs, 1.5 * xs + 1.5, "--", color=YESIL, lw=1.6)
+ax.plot([1, 1], [0, 3], ":", color=SOLUK, lw=1.2); ax.plot([0, 1], [3, 3], ":", color=SOLUK, lw=1.2)
+nokta(ax, 1, 3, renk=MAVI)
+kutu = dict(facecolor="white", edgecolor="none", pad=1.2, alpha=0.9)
+ax.text(2.1, 6.1, "d  (eğim 3)", color=KIRMIZI, fontsize=12, bbox=kutu)
+ax.text(-0.95, 0.15, "k  (eğim 1,5)", color=YESIL, fontsize=12, bbox=kutu)
+ax.text(2.6, 4.1, "y = f(x)", color=MAVI, fontsize=12, bbox=kutu)
+kaydet(fig, __file__)

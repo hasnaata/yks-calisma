@@ -1,0 +1,18 @@
+flowchart TD
+  S([İçeride ne var?])
+  S --> C[Çarpım<br/>→ toplam]
+  S --> B[Bölüm<br/>→ fark]
+  S --> U[İçerideki üs<br/>→ katsayı]
+  S --> T[Tabandaki üs<br/>→ bölen]
+  C --> D[Aynı tabanda<br/>hesapla]
+  B --> D
+  U --> D
+  T --> D
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  class S kok
+  class C,B mavi
+  class U,T yesil
+  class D sari

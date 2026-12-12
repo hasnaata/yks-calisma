@@ -1,0 +1,21 @@
+import sys; sys.path.insert(0, "tools")
+from cizim import *
+
+# y = log_2 x (soluk) ve y = log_2(x − 2): asimptot x = 2, (1, 0) -> (3, 0), (2, 1) -> (4, 1).
+fig, ax = sekil(5.6, 3.8)
+eksenler(ax, x=(-0.8, 8.6), y=(-3.2, 3.4))
+ax.set_xticks(range(1, 9)); ax.set_yticks(range(-3, 4)); ax.set_yticklabels([])
+ax.set_xticklabels(["1", "2", "3", "4", "", "", "", ""])
+xs = np.linspace(2 ** -3.2, 8.5, 400)
+ax.plot(xs, np.log2(xs), color=SOLUK, lw=1.6)
+ax.plot(xs + 2, np.log2(xs), color=MAVI)
+ax.axvline(2, color=KIRMIZI, ls="--", lw=1.3)
+nokta(ax, 1, 0, renk=SOLUK); nokta(ax, 2, 1, renk=SOLUK)
+nokta(ax, 3, 0, renk=MAVI); nokta(ax, 4, 1, renk=MAVI)
+ax.annotate("", xy=(3.85, 1), xytext=(2.15, 1), arrowprops=dict(arrowstyle="->", color=SARI, lw=1.4))
+kutu = dict(facecolor="white", edgecolor="none", pad=1.2, alpha=0.9)
+ax.text(2.3, 2.75, "y = log₂x", color=SOLUK, fontsize=12, bbox=kutu)
+ax.text(6.0, 1.0, "y = log₂(x − 2)", color=MAVI, fontsize=12, bbox=kutu)
+ax.text(2.15, -2.9, "x = 2", color=KIRMIZI, fontsize=12, bbox=kutu)
+ax.text(-0.55, 0.85, "1", fontsize=12)
+kaydet(fig, __file__)

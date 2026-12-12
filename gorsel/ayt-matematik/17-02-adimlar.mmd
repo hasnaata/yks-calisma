@@ -1,0 +1,17 @@
+flowchart TD
+  S([Parçalı f, x → t])
+  S --> K{t kuralın değiştiği<br/>nokta mı?}
+  K -->|Hayır| P[t'nin bulunduğu<br/>parçayı seç]
+  P --> P2[O kuralda limiti al]
+  K -->|Evet| L[Soldan: sol kural<br/>Sağdan: sağ kural]
+  L --> E{İki limit eşit mi?}
+  E -->|Evet| V[Limit var]
+  E -->|Hayır| N[Limit yok]
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  classDef kirmizi fill:#fbe9e7,stroke:#b3261e
+  class S kok
+  class K,L,E,P mavi
+  class P2,V yesil
+  class N kirmizi

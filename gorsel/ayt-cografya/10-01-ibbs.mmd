@@ -1,0 +1,18 @@
+flowchart TD
+  D1[Düzey 1: 12 bölge<br/>TR5 Batı Anadolu]
+  A2[Düzey 2: TR51<br/>Ankara]
+  K2[Düzey 2: TR52<br/>Konya, Karaman]
+  A3[Düzey 3<br/>Ankara]
+  K3[Düzey 3<br/>Konya]
+  R3[Düzey 3<br/>Karaman]
+  D1 --> A2
+  D1 --> K2
+  A2 --> A3
+  K2 --> K3
+  K2 --> R3
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  class D1 kok
+  class A2,K2 sari
+  class A3,K3,R3 yesil

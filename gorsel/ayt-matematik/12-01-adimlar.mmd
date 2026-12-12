@@ -1,0 +1,17 @@
+flowchart TD
+  V([Denklemi sin x = a<br/>biçimine getir])
+  S{a, −1 ile 1<br/>arasında mı?}
+  B[Çözüm kümesi boş]
+  T[0 ile 2π arasında<br/>bir kök θ bul]
+  K[Kök ailelerini yaz<br/>k tam sayı]
+  X[x'i yalnız bırak]
+  A[İstenen aralık için<br/>k değerlerini dene]
+  V --> S
+  S -- hayır --> B
+  S -- evet --> T --> K --> X --> A
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef kirmizi fill:#fbe9e7,stroke:#b3261e
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  class V kok
+  class B kirmizi
+  class A yesil

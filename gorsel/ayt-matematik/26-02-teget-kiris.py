@@ -1,0 +1,30 @@
+import sys; sys.path.insert(0, "tools")
+from cizim import *
+
+# O merkezli çember, T noktasında teğet d. TB yayı 100°, teğet-kiriş açı ATB = 50°,
+# aynı yayı gören çevre açı TCB = 50°.
+fig, ax = sekil(5.2, 4.6)
+ax.axis("off"); ax.set_aspect("equal")
+r = 2
+P = lambda a: np.array([r * np.cos(np.radians(a)), r * np.sin(np.radians(a))])
+t = np.linspace(0, 2 * np.pi, 400)
+ax.plot(r * np.cos(t), r * np.sin(t), color=SOLUK, lw=1.6)
+# TB yayı (270° -> 370°)
+y = np.radians(np.linspace(270, 370, 100))
+ax.plot(r * np.cos(y), r * np.sin(y), color=KIRMIZI, lw=4, alpha=0.85)
+T, B, C = P(270), P(10), P(150)
+ax.plot([-3.4, 3.4], [-r, -r], color=YAZI, lw=1.8)
+ax.text(3.45, -r, "d", va="center", fontsize=13)
+nokta(ax, 3.0, -r, "A", dx=-0.05, dy=-0.45)
+ax.plot(*zip(T, B), color=MAVI); ax.plot(*zip(C, T), color=YESIL); ax.plot(*zip(C, B), color=YESIL)
+nokta(ax, 0, 0, "O", dx=-0.3, dy=0.12)
+ax.plot([0, 0], [0, -r], color=SOLUK, lw=1.2, ls="--")
+ax.plot([0, 0.22, 0.22], [-r + 0.22, -r + 0.22, -r], color=SOLUK, lw=1.1)
+nokta(ax, *T, "T", dx=-0.12, dy=-0.5)
+nokta(ax, *B, "B", dx=0.15, dy=0.05)
+nokta(ax, *C, "C", dx=-0.4, dy=0.05)
+aci(ax, T, (3, -r), B, r=0.6, ad="50°", renk=MAVI)
+aci(ax, C, T, B, r=0.6, ad="50°", renk=YESIL)
+ax.text(2.25, -1.35, "100°", color=KIRMIZI, fontsize=13)
+ax.set_xlim(-3.3, 3.8); ax.set_ylim(-2.7, 2.3)
+kaydet(fig, __file__)

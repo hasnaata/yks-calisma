@@ -1,0 +1,20 @@
+import sys; sys.path.insert(0, "tools")
+from cizim import *
+
+# A(1, 1) noktası önce 4 birim sağa (B(5, 1)), sonra 3 birim yukarı ötelenir: A'(5, 4).
+fig, ax = sekil(5.6, 4.2)
+eksenler(ax, x=(-0.8, 7.2), y=(-0.8, 5.4))
+ax.set_aspect("equal")
+ax.set_xticks(range(0, 8)); ax.set_xticklabels(["", "1", "", "", "", "5", "", ""])
+ax.set_yticks(range(0, 6)); ax.set_yticklabels(["", "1", "", "", "4", ""])
+kutu = dict(facecolor="white", edgecolor="none", pad=1.2, alpha=0.9)
+ok = dict(arrowstyle="-|>", lw=2, mutation_scale=16)
+ax.annotate("", xy=(4.85, 1), xytext=(1.15, 1), arrowprops=dict(color=MAVI, **ok))
+ax.annotate("", xy=(5, 3.85), xytext=(5, 1.15), arrowprops=dict(color=YESIL, **ok))
+ax.annotate("", xy=(4.9, 3.9), xytext=(1.1, 1.1), arrowprops=dict(color=SARI, ls="--", **ok))
+nokta(ax, 1, 1, renk=YAZI); nokta(ax, 5, 4, renk=KIRMIZI); nokta(ax, 5, 1, renk=SOLUK)
+ax.text(0.9, 1.3, "A(1, 1)", fontsize=12, ha="right", bbox=kutu)
+ax.text(5.2, 4.2, "A′(5, 4)", fontsize=12, color=KIRMIZI, bbox=kutu)
+ax.text(3.0, 0.55, "4 birim sağa", color=MAVI, fontsize=12, ha="center", bbox=kutu)
+ax.text(5.25, 2.5, "3 birim\nyukarı", color=YESIL, fontsize=12, va="center", bbox=kutu)
+kaydet(fig, __file__)

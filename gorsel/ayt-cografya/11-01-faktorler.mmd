@@ -1,0 +1,20 @@
+flowchart TD
+  U([Ulaşımı etkileyen<br/>faktörler])
+  D[Doğal faktörler]
+  B[Beşerî faktörler]
+  D1[Coğrafi konum<br/>yeryüzü şekilleri]
+  D2[İklim]
+  B1[Nüfus, sermaye<br/>iş gücü]
+  B2[Ekonomi ve<br/>teknoloji]
+  U --> D
+  U --> B
+  D --> D1
+  D --> D2
+  B --> B1
+  B --> B2
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  class U kok
+  class D,D1,D2 yesil
+  class B,B1,B2 sari

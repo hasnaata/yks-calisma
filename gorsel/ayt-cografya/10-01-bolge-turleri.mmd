@@ -1,0 +1,20 @@
+flowchart TD
+  B([Bölge])
+  S[Şekilsel bölge<br/>tek unsur türdeş]
+  I[İşlevsel bölge<br/>amaç ve merkez]
+  Y[Yönetsel<br/>il, ilçe, köy]
+  H[Hizmet<br/>DSİ, Meteoroloji]
+  T[İstatistiki<br/>TÜİK düzeyleri]
+  P[Planlama<br/>GAP, DAP, KOP]
+  B --> S
+  B --> I
+  I --> Y
+  I --> H
+  I --> T
+  I --> P
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  class B kok
+  class S sari
+  class I,Y,H,T,P yesil

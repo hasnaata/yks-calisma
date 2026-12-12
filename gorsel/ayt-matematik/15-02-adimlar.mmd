@@ -1,0 +1,18 @@
+flowchart TD
+  A([Eşitsizliği gör])
+  A --> B[Tanım şartlarını yaz]
+  B --> C[İki yanı aynı tabana getir]
+  C --> D{Taban 1'den büyük mü?}
+  D -->|evet| E[Yön aynı kalır]
+  D -->|hayır, 0 ile 1 arası| F[Yön değişir]
+  E --> G[Şartlarla kesiştir]
+  F --> G
+  G --> H([Çözüm kümesi])
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef kirmizi fill:#fbe9e7,stroke:#b3261e
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  class A,H kok
+  class E yesil
+  class F kirmizi
+  class B,G sari

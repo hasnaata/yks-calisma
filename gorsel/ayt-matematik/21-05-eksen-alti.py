@@ -1,0 +1,20 @@
+import sys; sys.path.insert(0, "tools")
+from cizim import *
+
+# f(x) = x − 1 ile g(x) = x² − 3x − 1; kesişim x = 0 ve x = 4, alan 32/3
+fig, ax = sekil(5.6, 4.6)
+eksenler(ax, x=(-1.3, 5.2), y=(-3.9, 4.4))
+ax.set_xticks([1, 2, 3, 4]); ax.set_yticks([-3, -2, 1, 2, 3])
+ax.set_xticklabels(["1", "2", "3", "4"]); ax.set_yticklabels(["−3", "−2", "1", "2", "3"])
+xs = np.linspace(-0.75, 4.65, 300)
+ax.plot(xs, xs**2 - 3*xs - 1, color=KIRMIZI)
+xl = np.linspace(-1.2, 5.0, 10); ax.plot(xl, xl - 1, color=MAVI)
+xa = np.linspace(0, 4, 200)
+ax.fill_between(xa, xa**2 - 3*xa - 1, xa - 1, color=MAVI_ACIK, alpha=0.95, zorder=0)
+nokta(ax, 0, -1, "(0, −1)", dx=-1.35, dy=-0.1)
+nokta(ax, 4, 3, "(4, 3)", dx=0.18, dy=-0.15)
+kutu = dict(facecolor="white", edgecolor="none", pad=1.0, alpha=0.85)
+ax.text(2.0, -1.35, "A", color=MAVI, fontsize=16, ha="center", fontweight="bold")
+ax.text(5.15, 1.6, "f(x) = x − 1", color=MAVI, fontsize=12, ha="right", bbox=kutu)
+ax.text(2.15, -3.55, "g(x) = x² − 3x − 1", color=KIRMIZI, fontsize=12, ha="center", bbox=kutu)
+kaydet(fig, __file__)

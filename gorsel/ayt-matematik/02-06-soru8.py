@@ -1,0 +1,20 @@
+import sys; sys.path.insert(0, "tools")
+from cizim import *
+
+# Kemer: açıklık 20 m, yükseklik 10 m, f(x) = 10 − x²/10. Ortadan 6 m uzakta yükseklik f(6) = 6,4 (sorulan).
+fig, ax = sekil(5.6, 3.8)
+ax.set_aspect("equal"); ax.axis("off")
+xs = np.linspace(-10, 10, 200); ax.plot(xs, 10 - xs**2 / 10, color=MAVI)
+ax.plot([-12, 12], [0, 0], color=SOLUK, lw=1.6)
+ax.plot([0, 0], [0, 10], "--", color=SOLUK, lw=1.2)
+ax.plot([6, 6], [0, 6.4], color=KIRMIZI, lw=1.8)
+nokta(ax, 6, 6.4, renk=KIRMIZI)
+kutu = dict(facecolor="white", edgecolor="none", pad=1.2, alpha=0.9)
+ax.annotate("", xy=(-10, -1.0), xytext=(10, -1.0), arrowprops=dict(arrowstyle="<->", color=YAZI, lw=1.2))
+ax.text(0, -1.4, "20 m", ha="center", va="top", fontsize=12)
+ax.annotate("", xy=(0, 2.0), xytext=(6, 2.0), arrowprops=dict(arrowstyle="<->", color=KIRMIZI, lw=1.2))
+ax.text(3, 2.3, "6 m", ha="center", fontsize=12, color=KIRMIZI, bbox=kutu)
+ax.text(-0.3, 5, "10 m", ha="right", fontsize=12, bbox=kutu)
+ax.text(6.4, 3.2, "?", fontsize=14, color=KIRMIZI, fontweight="bold")
+ax.set_xlim(-12, 12); ax.set_ylim(-3.2, 11)
+kaydet(fig, __file__)

@@ -1,0 +1,20 @@
+flowchart TD
+  H([Hayvancılık faaliyetleri])
+  H --> K[Küçükbaş]
+  H --> B[Büyükbaş]
+  H --> T[Kümes]
+  H --> D[Diğer]
+  K --> K1[Koyun, kıl keçisi<br/>tiftik keçisi]
+  B --> B1[Sığır, manda<br/>at]
+  T --> T1[Tavuk, hindi<br/>kaz]
+  D --> D1[İpek böceği, arı<br/>su ürünleri]
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  classDef kirmizi fill:#fbe9e7,stroke:#b3261e
+  class H kok
+  class K,K1 sari
+  class B,B1 yesil
+  class T,T1 kirmizi
+  class D,D1 mavi

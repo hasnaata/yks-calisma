@@ -1,0 +1,19 @@
+flowchart TD
+  S([Ne verilmiş?])
+  S --> A1["Merkez M ve<br/>bir nokta A"]
+  S --> A2["Çapın uçları<br/>A ve B"]
+  S --> A3["Çemberin üç noktası"]
+  A1 --> B1["r = |MA|"]
+  A2 --> B2["M = orta nokta<br/>r = |AB| / 2"]
+  A3 --> B3["M, üç noktaya<br/>eşit uzakta"]
+  B1 --> D["(x − a)² + (y − b)² = r²"]
+  B2 --> D
+  B3 --> D
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  class S kok
+  class A1,A2,A3 mavi
+  class B1,B2,B3 sari
+  class D yesil

@@ -1,0 +1,20 @@
+import sys; sys.path.insert(0, "tools")
+from cizim import *
+
+# f(2) = 3, f'(2) = 2. Teğet d: (0, −1) ve (2, 3) noktalarından geçer: y = 2x − 1.
+fig, ax = sekil(5.4, 4.2)
+eksenler(ax, x=(-1.2, 5.0), y=(-2.0, 5.6))
+ax.set_xticks([1, 2, 3, 4]); ax.set_xticklabels(["", "2", "", ""])
+ax.set_yticks([-1, 1, 2, 3, 4, 5]); ax.set_yticklabels(["", "", "", "3", "", ""])
+xs = np.linspace(-0.4, 4.7, 300)
+ax.plot(xs, -0.5*(xs - 2)**2 + 2*(xs - 2) + 3, color=MAVI)
+tx = np.linspace(-0.9, 3.2, 10)
+ax.plot(tx, 2*tx - 1, color=KIRMIZI)
+ax.plot([2, 2], [0, 3], ":", color=SOLUK, lw=1.2); ax.plot([0, 2], [3, 3], ":", color=SOLUK, lw=1.2)
+nokta(ax, 2, 3, renk=YAZI); nokta(ax, 0, -1, renk=KIRMIZI)
+kutu = dict(facecolor="white", edgecolor="none", pad=1.2, alpha=0.9)
+ax.text(1.75, 3.3, "A", fontsize=13, ha="right", bbox=kutu)
+ax.text(0.15, -1.45, "−1", color=KIRMIZI, fontsize=12, bbox=kutu)
+ax.text(3.25, 5.0, "d", color=KIRMIZI, fontsize=14)
+ax.text(4.5, 4.2, "f", color=MAVI, fontsize=14)
+kaydet(fig, __file__)

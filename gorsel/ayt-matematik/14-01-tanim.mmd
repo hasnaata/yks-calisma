@@ -1,0 +1,18 @@
+flowchart TD
+  S(["Taban: g(x)<br/>İfade: h(x)"])
+  S --> H["h(x) > 0<br/>çöz"]
+  S --> G["g(x) > 0<br/>çöz"]
+  S --> B["g(x) ≠ 1<br/>değeri at"]
+  H --> K[Üçünün kesişimi<br/>tanım kümesi]
+  G --> K
+  B --> K
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  classDef kirmizi fill:#fbe9e7,stroke:#b3261e
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  class S kok
+  class H mavi
+  class G yesil
+  class B kirmizi
+  class K sari

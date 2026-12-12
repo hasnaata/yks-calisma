@@ -1,0 +1,18 @@
+flowchart TD
+  A([Değişkeni seç: x])
+  B[Büyüklüğü x ile<br/>fonksiyon yaz]
+  C["Tepe: r = −b / 2a<br/>k = f(r)"]
+  D{r izin verilen<br/>aralıkta mı?}
+  E[Cevap: k<br/>en büyük ya da en küçük]
+  F[Aralık uçlarını<br/>da dene]
+  A --> B --> C --> D
+  D -- evet --> E
+  D -- hayır --> F
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  class A kok
+  class B,C mavi
+  class D sari
+  class E,F yesil

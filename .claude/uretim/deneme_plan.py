@@ -60,6 +60,9 @@ def kokler(metin):
 
 if sys.argv[1] == "ozet":
     yol = sys.argv[2].removesuffix(".md")
+    if not (K / (yol + ".md")).exists():
+        pdf = next((a["pdf"] for d in M.values() for k in d["konular"] for a in k["altkonular"] if a["yol"] == yol), "?")
+        sys.exit(f"DERS DOSYASI YOK: {yol}.md (henüz yazılmamış). Soruyu kaynaktan yaz: raw/mebi/metin/{pdf}.txt; raporda EKSİK DERS diye belirt.")
     m = govde(yol + ".md")
     print(re.search(r"^# .*", m, flags=re.M).group(0))
     for b in (r"\*\*Bu dersin sonunda:?\*\*[^\n]*", r"^## Özet kartı\n.*?(?=^## )"):

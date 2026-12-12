@@ -1,0 +1,14 @@
+flowchart TD
+  K[Kavram<br/>zihindeki tasarım]
+  T[Terim<br/>kavramın dildeki adı]
+  O[Önerme<br/>doğru ya da yanlış yargı]
+  A[Argüman<br/>öncüller ve sonuç]
+  K --> T
+  T --> O
+  O --> A
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  class K kok
+  class T,O mavi
+  class A yesil

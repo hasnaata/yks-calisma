@@ -1,0 +1,22 @@
+flowchart TD
+  K([Akıl yürütme])
+  T[Tümdengelim<br/>genelden özele]
+  V[Tümevarım<br/>özelden genele]
+  N[Analoji<br/>özelden özele]
+  T1[Kuraldan örneğe]
+  V1[Örneklerden kurala]
+  N1[Benzerlikten sonuca]
+  K --> T
+  K --> V
+  K --> N
+  T --> T1
+  V --> V1
+  N --> N1
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  class K kok
+  class T,T1 mavi
+  class V,V1 yesil
+  class N,N1 sari

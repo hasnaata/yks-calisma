@@ -1,0 +1,16 @@
+flowchart TD
+  H([Hava olayları])
+  H --> D[Hava durumu<br/>dar alan, kısa süre]
+  H --> I[İklim<br/>geniş alan, uzun süre]
+  D --> M[Meteoroloji<br/>inceler]
+  I --> K[Klimatoloji<br/>inceler]
+  I --> E1[Doğal ortama etki<br/>toprak, bitki, akarsu]
+  I --> E2[Beşerî ortama etki<br/>nüfus, tarım, turizm]
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  class H kok
+  class D,M mavi
+  class I,K yesil
+  class E1,E2 sari

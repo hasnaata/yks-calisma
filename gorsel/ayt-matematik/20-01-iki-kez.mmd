@@ -1,0 +1,13 @@
+flowchart TD
+  A["f''(x) verildi"]
+  B["integral al<br/>f'(x) = … + c₁"]
+  C["f'(a) koşuluyla<br/>c₁ bul"]
+  D["yine integral al<br/>f(x) = … + c₂"]
+  E["f(b) koşuluyla<br/>c₂ bul"]
+  A --> B --> C --> D --> E
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  class A kok
+  class B,D yesil
+  class C,E sari

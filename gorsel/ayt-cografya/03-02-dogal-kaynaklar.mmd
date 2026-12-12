@@ -1,0 +1,20 @@
+flowchart TD
+  D([Doğal kaynaklar])
+  Y[Yenilenebilir<br/>tükenmeyen]
+  N[Yenilenemeyen<br/>tükenebilen]
+  E[Güneş, rüzgâr<br/>su, dalga]
+  C[Orman, toprak<br/>hayvan, jeotermal]
+  F[Petrol, kömür<br/>doğal gaz]
+  M[Madenler]
+  D --> Y
+  D --> N
+  Y --> E
+  Y --> C
+  N --> F
+  N --> M
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef kirmizi fill:#fbe9e7,stroke:#b3261e
+  class D kok
+  class Y,E,C yesil
+  class N,F,M kirmizi

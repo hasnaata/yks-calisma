@@ -23,6 +23,8 @@ for d in json.loads((K / "data/mufredat.json").read_text(encoding="utf8")):
                     if not re.search(rf"^{anahtar}:\s*\S", on, flags=re.M): hata.append(f"{ders.name}: ön maddede {anahtar} yok")
                 for bolum in BOLUMLER:
                     if bolum not in m: hata.append(f"{ders.name}: '{bolum}' yok")
+                giris = re.search(r'<div class="giris"[^>]*>(.*?)</div>', m, flags=re.S)
+                if giris and "$" in giris.group(1): hata.append(f"{ders.name}: Arapça giriş kutusunda formül ($) var; sözle anlat")
                 enaz_gorsel = 2 if "matematik" in d["id"] else 3
                 if len(GORSEL.findall(m)) < enaz_gorsel: hata.append(f"{ders.name}: {len(GORSEL.findall(m))} görsel var, en az {enaz_gorsel} olmalı")
             for dosya in (ders, alis):

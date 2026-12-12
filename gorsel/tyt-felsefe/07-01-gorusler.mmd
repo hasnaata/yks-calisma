@@ -1,0 +1,25 @@
+flowchart TD
+  K([Tanrı var mı?])
+  V[Var]
+  Y[Yok<br/>Ateizm]
+  B[Bilinemez<br/>Agnostisizm]
+  T[Yaratır ve yönetir<br/>Teizm]
+  D[Yaratır, karışmaz<br/>Deizm]
+  P[Evrenle özdeş<br/>Panteizm]
+  PN[İçkin ve aşkın<br/>Panenteizm]
+  K --> V
+  K --> Y
+  K --> B
+  V --> T
+  V --> D
+  V --> P
+  V --> PN
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  classDef kirmizi fill:#fbe9e7,stroke:#b3261e
+  class K kok
+  class V,T,D,P,PN yesil
+  class Y kirmizi
+  class B sari

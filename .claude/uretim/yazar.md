@@ -37,7 +37,7 @@ Görev iletisinde art arda gelen birkaç ders bulunur. Her ders için: `yol`, `p
 
 ## Soru kalitesi (en önemli bölüm)
 
-- Her sorunun **tek ve tartışmasız** doğru cevabı olur. Bir uzman, çeldiricilerden birini de savunabiliyorsa soru bozuktur: çeldiriciyi değiştir.
+- Her sorunun **tek ve tartışmasız** doğru cevabı olur. Bir uzman, çeldiricilerden birini de savunabiliyorsa soru bozuktur: çeldiriciyi değiştir. Cevabı, ders kitaplarının farklı tanımladığı bir ayrıntıya göre değişen soru da bozuktur (örn. kapalı aralığın uç noktası yerel ekstremum sayılır mı?): dersteki tanımı kullan ve soruyu iki tanımla da aynı cevabı verecek biçimde kur.
 - Sorular dersteki bilgiyle çözülebilir. "ÖSYM tarzı" sorular ezber değil, verilen metni, haritayı, grafiği ya da durumu yorumlamayı ister.
 - Çeldiriciler aynı türden ve inandırıcı olur, öğrencinin gerçekten yaptığı hatalardan seçilir. "Hepsi", "Hiçbiri" seçeneği yazma.
 - Seçenekler benzer uzunlukta olur; doğru cevap en uzun ya da en ayrıntılı seçenek olmasın.
@@ -126,6 +126,7 @@ Her dersi bitirince:
 2. `node .claude/uretim/isleme.cjs <yol>` çıktısı `0 sorun` olmalı (yol uzantısız; ders ve alıştırma birlikte denetlenir). Site dosyayı böyle işler: KaTeX hatası, işlenmemiş `$` ya da `**`, bozuk tablo, figüre dönüşmeyen görsel burada çıkar.
 3. `python3 tools/kor.py <yol> --anahtar` ile cevap harflerinin dağılımına bak.
 4. Dersi baştan sona bir kez öğrenci gözüyle oku: her soru dersteki bilgiyle çözülüyor mu, tek cevap mı var?
+5. Denetçilerin en sık düzelttiği üç hataya ayrıca bak. Arapça kutu: Latin harfli her terimin yanında Arapça karşılığı var mı; formül, simge ya da değişken harfi (sözle yazılır) ve derste geçmeyen bir iddia yok mu? Sorular: "Kendini dene" ya da alıştırma sorusu dersteki çözümlü örneğin, tablonun ya da grafiğin cevabını yeniden mi soruyor? Çözümler: her çeldirici için yazdığın hata yolu gerçekten o sayıyı veriyor mu (hesapla)?
 
 ## Rapor
 
