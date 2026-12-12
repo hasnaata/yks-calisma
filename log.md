@@ -69,3 +69,5 @@ Her derse 3–5 görsel eklendi: toplam 237 (Pele şemaları, Wikimedia Commons'
 ## [2026-12-12] düzelt | TYT Coğrafya 2.2: çözümlü örnekte 90° − 16°33' sonucu 73°27' olarak düzeltildi (73°33' yazılmıştı; deneme denetçisi buldu).
 
 ## [2026-12-12] deneme | AYT Coğrafya: 10 deneme x 6 soru; TYT Coğrafya, TYT Felsefe, TYT Din Kültürü: 10'ar deneme x 5 soru (Opus yazım + kör çözüm: 210 soruda anahtar uyuşmazlığı yok). Denetçiler dersteki bir soruyu tekrar eden 17 soruyu yeniden yazdı; çapraz denetim, aynı dersin denemeleri arasında aynı kurguyu kullanan 11 soru çifti buldu ve her çiftten birini yeniden yazdı; TYT Din Kültürü 9. deneme Soru 2'nin kurgusu 3. denemeden ayrıştırıldı.
+
+## [2026-12-12] deneme | TYT Tarih: 10 deneme x 5 soru (Opus yazım + kör çözüm: 50 soruda anahtar uyuşmazlığı yok; çapraz denetim aynı kurguyu kullanan 4 çift buldu, her çiftten biri yeniden yazıldı). `deneme_plan.py denetle`: yazılmış denemelerin ön maddesi ve soru başlıkları planla karşılaştırılıyor; yayın betiği de bu denetimi çalıştırıyor (bir denemede plandan farklı yazılmış başlığı biçim denetimi yakalamamıştı).

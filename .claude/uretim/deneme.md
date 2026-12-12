@@ -25,7 +25,7 @@ Bu dosya, deneme sınavı yazan alt ajanın iş tanımıdır. Biçim kuralları 
 ## Dosya biçimi
 
 - Ön madde plandaki gibi (`guncelleme` görev iletisindeki tarih). Gövde yalnızca sorulardan oluşur: giriş cümlesi, `#` ya da `##` başlığı yok.
-- Soru başlığı plandaki ile **birebir** aynı: `### Soru N · <etiket>`. Sıra da plandaki sıradır.
+- Soru başlığı plandaki ile **birebir** aynı: `### Soru N · <etiket>`. Sıra da plandaki sıradır. Bitirince `python3 .claude/uretim/deneme_plan.py denetle <ders-id>` çalıştır: kendi dosyanla ilgili satır çıkmamalı.
 - Soru gövdesi, seçenekler (A–E, her biri kendi satırında), `**Cevap:**` ve `**Çözüm:**` alıştırma biçimindedir.
 
 ## Sorular

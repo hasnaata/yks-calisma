@@ -4,6 +4,7 @@
   deneme_plan.py <ders-id> <NN>     NN numaralı denemenin görev bloğu: dosya, ön madde, her sorunun konu etiketi ve dersleri
   deneme_plan.py ozet <yol>         bir dersin özeti: kazanım, özet kartı ve dersteki soruların kökleri (tekrar etmemek için)
   deneme_plan.py kokler <ders-id>   yazılmış denemelerin soru kökleri, konu etiketine göre gruplu (denemeler arası tekrar denetimi)
+  deneme_plan.py denetle [ders-id]  yazılmış denemeleri planla karşılaştırır: ön madde (test, soru, sure) ve soru başlıkları birebir aynı olmalı
 
 Plan: her soru bir "yuva"dır. Yuva, sırayla dönen konu seçeneklerinden oluşur; N. deneme (N-1). seçeneği alır.
 Böylece soru sayısı ve konu dağılımı gerçek sınavdaki gibi kalır, 10 deneme birlikte bütün konuları kapsar.
@@ -77,6 +78,18 @@ elif sys.argv[1] == "kokler":
             no, _, etiket = b.partition(" · ")
             grup[etiket].append(f"  D{f.stem} {no}: {k[:330]}")
     for etiket, satirlar in grup.items(): print(f"\n## {etiket} ({len(satirlar)} soru)\n" + "\n".join(satirlar))
+elif sys.argv[1] == "denetle":
+    sorun = []
+    for ders in sys.argv[2:] or list(PLAN):
+        for f in sorted((K / "denemeler" / ders).glob("*.md")):
+            p, s, m, ad = PLAN[ders], deneme(ders, int(f.stem)), f.read_text(encoding="utf8"), f.relative_to(K)
+            on = dict(re.findall(r"^(\w+): *(.*?) *$", m.split("---\n", 2)[1], flags=re.M))
+            for alan, beklenen in (("baslik", f"Deneme {int(f.stem)}"), ("ders", ders), ("test", p["test"]), ("soru", str(len(s))), ("sure", str(p["sure"]))):
+                if on.get(alan, "").strip('"') != beklenen: sorun.append(f"{ad}: ön maddede {alan} \"{on.get(alan)}\", planda \"{beklenen}\"")
+            var, olmali = re.findall(r"^### (.*?) *$", m, flags=re.M), [f"Soru {i} · {e[0]}" for i, e in enumerate(s, 1)]
+            if len(var) != len(olmali): sorun.append(f"{ad}: {len(var)} soru başlığı var, planda {len(olmali)}")
+            sorun += [f"{ad}: başlık \"### {v}\", planda \"### {o}\"" for v, o in zip(var, olmali) if v != o]
+    print("\n".join(sorun) or "Deneme planı: sorun yok"); sys.exit(1 if sorun else 0)
 elif len(sys.argv) == 2:
     ders = sys.argv[1]; sayim = collections.Counter()
     for n in range(1, 11):

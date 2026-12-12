@@ -5901,7 +5901,78 @@
     "slug": "19-ataturkculuk-ve-turk-inkilabi"
    }
   ],
-  "denemeler": []
+  "denemeler": [
+   {
+    "no": 1,
+    "yol": "denemeler/tyt-tarih/01",
+    "baslik": "Deneme 1",
+    "soru": 5,
+    "sure": 6
+   },
+   {
+    "no": 2,
+    "yol": "denemeler/tyt-tarih/02",
+    "baslik": "Deneme 2",
+    "soru": 5,
+    "sure": 6
+   },
+   {
+    "no": 3,
+    "yol": "denemeler/tyt-tarih/03",
+    "baslik": "Deneme 3",
+    "soru": 5,
+    "sure": 6
+   },
+   {
+    "no": 4,
+    "yol": "denemeler/tyt-tarih/04",
+    "baslik": "Deneme 4",
+    "soru": 5,
+    "sure": 6
+   },
+   {
+    "no": 5,
+    "yol": "denemeler/tyt-tarih/05",
+    "baslik": "Deneme 5",
+    "soru": 5,
+    "sure": 6
+   },
+   {
+    "no": 6,
+    "yol": "denemeler/tyt-tarih/06",
+    "baslik": "Deneme 6",
+    "soru": 5,
+    "sure": 6
+   },
+   {
+    "no": 7,
+    "yol": "denemeler/tyt-tarih/07",
+    "baslik": "Deneme 7",
+    "soru": 5,
+    "sure": 6
+   },
+   {
+    "no": 8,
+    "yol": "denemeler/tyt-tarih/08",
+    "baslik": "Deneme 8",
+    "soru": 5,
+    "sure": 6
+   },
+   {
+    "no": 9,
+    "yol": "denemeler/tyt-tarih/09",
+    "baslik": "Deneme 9",
+    "soru": 5,
+    "sure": 6
+   },
+   {
+    "no": 10,
+    "yol": "denemeler/tyt-tarih/10",
+    "baslik": "Deneme 10",
+    "soru": 5,
+    "sure": 6
+   }
+  ]
  },
  {
   "id": "tyt-turkce",

@@ -25,7 +25,7 @@ Cevabının anahtardan farklı olduğu ve `?` koyduğun her soru için öncelikl
 
 Planı yazdır (`python3 .claude/uretim/deneme_plan.py <ders-id> <NN>`) ve dosyayı planla yan yana oku:
 
-- **Plan:** soru sayısı, sırası ve başlıklar (`### Soru N · <etiket>`) planla birebir aynı mı? Ön madde plandaki gibi mi? Gövdede sorulardan başka bir şey var mı?
+- **Plan:** soru sayısı, sırası ve başlıklar (`### Soru N · <etiket>`) planla birebir aynı mı? Ön madde plandaki gibi mi? (`python3 .claude/uretim/deneme_plan.py denetle <ders-id>` bu dosya için satır yazmamalı.) Gövdede sorulardan başka bir şey var mı?
 - **Doğruluk:** her sorunun tek ve tartışmasız cevabı var mı? Cevap, ders kitaplarının farklı tanımladığı bir ayrıntıya göre değişiyorsa (örn. kapalı aralığın uç noktası yerel ekstremum sayılır mı?) soruyu iki tanımla da aynı cevabı verecek biçimde yeniden kur. Bilgi dersle ve güvenilir bilgiyle uyumlu mu (tarih, ad, eser–yazar, filozof–görüş, ayet–kavram eşleşmesi)? Matematikte her sonucu yeniden hesapla; şekil verilen ölçülerle uyumlu mu?
 - **Dersle çözülür mü:** soru, plandaki konunun derslerindeki bilgiyle çözülüyor mu?
 - **Tekrar yok:** her soru için `python3 .claude/uretim/deneme_plan.py ozet <öncelikli dersin yolu>` çıktısındaki köklere bak. Deneme sorusu dersteki bir sorunun aynısı ya da sayıları değiştirilmiş hâli ise yeniden yaz.

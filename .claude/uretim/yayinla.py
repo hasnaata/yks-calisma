@@ -52,6 +52,8 @@ with tempfile.TemporaryDirectory() as t:
     i = subprocess.run(["node", str(T / ".claude/uretim/isleme.cjs")], text=True, capture_output=True,
                        env={**os.environ, "NODE_PATH": str(K / ".venv/node/node_modules")})
     if i.returncode: sorun += (i.stdout + i.stderr).splitlines()
+    p = subprocess.run([sys.executable, str(T / ".claude/uretim/deneme_plan.py"), "denetle"], text=True, capture_output=True)   # deneme başlıkları ve ön madde planla aynı mı
+    if p.returncode: sorun += (p.stdout + p.stderr).splitlines()
     print(d[0]); print((i.stdout.splitlines() or ["işleme denetimi çalışmadı"])[-1])
 if sorun:
     print("\n".join(sorun)); sys.exit("Yayın durduruldu: yukarıdaki sorunları düzelt (sahne olduğu gibi bırakıldı).")
