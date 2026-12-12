@@ -3,7 +3,7 @@ baslik: Enerji Korunumu
 ders: tyt-fizik
 sure: 20 dk
 kaynak: MEBİ Konu Özeti 98edfad872
-guncelleme: 2026-12-01
+guncelleme: 2026-12-12
 ---
 # Enerji Korunumu
 
@@ -137,7 +137,7 @@ Yere bırakılan bir top her sıçrayışta bir öncekinden daha alçağa çıka
 
 Neden? Top her yere çarptığında enerjisinin bir kısmı ısıya ve sese dönüşür (top ve zemin biraz ısınır, ses duyulur). Havada giderken de hava sürtünmesi top ile hava moleküllerini ısıtır. Tepe noktasında hız sıfır olduğu için mekanik enerji orada tamamen potansiyeldir. Yükseklik azaldıysa mekanik enerji de o kadar azalmıştır. Top durduğunda enerjinin tamamı ısıya, sese dönüşmüştür, **kaybolmamıştır**.
 
-Aynı düşünce günlük hayatta her yerdedir: bilardo masasında yuvarlanan top sürtünmeyle yavaşlayıp durur; atmosfere giren göktaşı (meteor) hava sürtünmesiyle ısınıp yanar; fren yapan otomobilin balataları ısınır. Sürtünme hareket yönüne zıt olduğu için yaptığı iş **negatiftir** ve kinetik enerjiyi azaltır.
+Aynı düşünce günlük hayatta her yerdedir: bilardo masasında yuvarlanan top sürtünmeyle yavaşlayıp durur; atmosfere giren gök taşı (meteor) hava sürtünmesiyle ısınıp yanar; fren yapan otomobilin balataları ısınır. Sürtünme hareket yönüne zıt olduğu için yaptığı iş **negatiftir** ve kinetik enerjiyi azaltır.
 
 ## Günlük hayatta enerji dönüşümleri
 

@@ -3,7 +3,7 @@ baslik: Çevre Kimyası
 ders: tyt-kimya
 sure: 20 dk
 kaynak: MEBİ Konu Özeti e5a20a8cb1
-guncelleme: 2026-12-01
+guncelleme: 2026-12-12
 ---
 # Çevre Kimyası
 
@@ -133,7 +133,7 @@ Sanayileşme, nüfus artışı ve aşırı tüketim su ve toprak kirliliğini ar
 
 ## Atmosfer neden önemli ve ne yapabiliriz?
 
-Atmosfer; canlılara solunum için **oksijen**, bitkilere fotosentez için **karbon dioksit** sağlar. **Ses** atmosfer olmadan iletilemez. Güneş'in zararlı ışınlarından korur, yüzey ısısının uzaya kaçmasını önler ve göktaşı gibi cisimlere karşı kalkan olur.
+Atmosfer; canlılara solunum için **oksijen**, bitkilere fotosentez için **karbon dioksit** sağlar. **Ses** atmosfer olmadan iletilemez. Güneş'in zararlı ışınlarından korur, yüzey ısısının uzaya kaçmasını önler ve gök taşı gibi cisimlere karşı kalkan olur.
 
 Çözüm önerileri:
 

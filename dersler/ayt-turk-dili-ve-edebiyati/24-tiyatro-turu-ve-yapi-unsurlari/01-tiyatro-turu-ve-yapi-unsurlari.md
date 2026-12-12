@@ -43,7 +43,7 @@ Kısa bir örnek metne bak:
 
 > **BİRİNCİ PERDE**
 >
-> (Bir köy kahvesi. Ortada bir soba, duvarda eski bir saat. Akşam üstü.)
+> (Bir köy kahvesi. Ortada bir soba, duvarda eski bir saat. Akşamüstü.)
 >
 > **MUHTAR** — (Pencereden dışarı bakarak) Yağmur dinmeyecek bu gece.
 >
