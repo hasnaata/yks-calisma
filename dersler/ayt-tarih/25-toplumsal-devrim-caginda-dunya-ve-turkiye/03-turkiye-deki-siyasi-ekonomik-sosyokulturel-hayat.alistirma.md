@@ -54,7 +54,7 @@ Aşağıdaki gelişmeler tarih sırasına konulduğunda hangisi **dördüncü** 
 I. 1982 Anayasası'nın kabul edilmesi
 II. TRT'nin ilk televizyon yayınını yapması
 III. 12 Mart Muhtırası'nın verilmesi
-IV. Kurucu Meclis'in hazırladığı anayasanın kabulü
+IV. 27 Mayıs darbesinden sonra Kurucu Meclis'in hazırladığı anayasanın kabulü
 V. 24 Ocak Kararları'nın alınması
 
 A) I

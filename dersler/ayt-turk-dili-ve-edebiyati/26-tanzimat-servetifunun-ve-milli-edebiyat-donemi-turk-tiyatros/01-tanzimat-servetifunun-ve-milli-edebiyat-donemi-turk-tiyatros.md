@@ -159,7 +159,7 @@ A) Eşber
 B) Nesteren
 C) Sardanapal
 D) Afife Anjelik
-E) Baykuş
+E) Finten
 
 **Cevap:** B
 **Çözüm:** Hâmit'in Nesteren'i heceyle yazılan ilk tiyatromuzdur. Yine Hâmit'in Eşber'i aruzla yazılmış ilk manzum tiyatrodur; bu ikisi sık karıştırılır.

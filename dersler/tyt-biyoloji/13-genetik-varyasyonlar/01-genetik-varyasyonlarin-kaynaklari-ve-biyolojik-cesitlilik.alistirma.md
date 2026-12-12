@@ -2,7 +2,7 @@
 baslik: Genetik Varyasyonların Kaynakları ve Biyolojik Çeşitlilik · Alıştırma
 ders: tyt-biyoloji
 soru: 10
-guncelleme: 2026-11-16
+guncelleme: 2026-12-12
 ---
 # Alıştırma: Genetik Varyasyonların Kaynakları ve Biyolojik Çeşitlilik
 
@@ -65,13 +65,13 @@ Vücut hücrelerinde $2n = 8$ kromozom bulunan bir canlıda, mayoz sırasında k
 
 Bu canlı, yalnızca homolog kromozomların bağımsız dağılımıyla kromozom içeriği bakımından en fazla kaç çeşit gamet oluşturabilir?
 
-A) 8
-B) 16
-C) 4
+A) 4
+B) 8
+C) 16
 D) 32
 E) 64
 
-**Cevap:** B
+**Cevap:** C
 **Çözüm:** $2n = 8$ ise $n = 4$ çift homolog kromozom vardır. Her çift gametlere iki farklı biçimde dağılabildiğinden çeşit sayısı $2^n = 2^4 = 16$'dır. 8 kromozom sayısıdır; $2^8$ almak da yanlıştır, çünkü üs kromozom **çifti** sayısıdır.
 
 ### Soru 6 · Orta

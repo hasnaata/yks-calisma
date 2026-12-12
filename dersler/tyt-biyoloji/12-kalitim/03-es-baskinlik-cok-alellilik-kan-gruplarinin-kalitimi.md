@@ -3,7 +3,7 @@ baslik: Eş Baskınlık, Çok Alellilik, Kan Gruplarının Kalıtımı
 ders: tyt-biyoloji
 sure: 25 dk
 kaynak: MEBİ Konu Özeti 2c32ff5fe5
-guncelleme: 2026-11-17
+guncelleme: 2026-12-12
 ---
 # Eş Baskınlık, Çok Alellilik, Kan Gruplarının Kalıtımı
 
@@ -163,12 +163,12 @@ Baba heterozigotsa (Rr), her gebelikte bebeğin Rh+ olma olasılığı $\frac{1}
 AB kan gruplu bir anne ile AB kan gruplu bir babanın çocuklarının AB kan gruplu olma olasılığı kaçtır?
 
 A) $\frac{1}{4}$
-B) $\frac{3}{4}$
-C) $1$
-D) $\frac{1}{2}$
-E) $\frac{1}{3}$
+B) $\frac{1}{3}$
+C) $\frac{1}{2}$
+D) $\frac{3}{4}$
+E) $1$
 
-**Cevap:** D
+**Cevap:** C
 **Çözüm:** AB × AB → 1 AA : 2 AB : 1 BB. AB olasılığı $\frac{2}{4} = \frac{1}{2}$'dir. A ve B olasılıkları $\frac{1}{4}$'er, O olasılığı sıfırdır.
 
 ### Soru 2

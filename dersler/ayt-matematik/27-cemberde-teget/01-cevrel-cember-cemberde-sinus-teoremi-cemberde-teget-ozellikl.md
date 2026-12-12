@@ -157,7 +157,7 @@ D) $10\sqrt{3}$
 E) $20$
 
 **Cevap:** C
-**Çözüm:** $\sin 150^\circ = \sin 30^\circ = \frac{1}{2}$. $2R = \frac{10}{1/2} = 20$, $R = 10$. $20$ çaptır; $10\sqrt{3}$, $\sin 150^\circ$ yerine $\cos 30^\circ$ almaktan gelir.
+**Çözüm:** $\sin 150^\circ = \sin 30^\circ = \frac{1}{2}$. $2R = \frac{10}{1/2} = 20$, $R = 10$. $20$ çaptır; $5$, $10$'u $\sin 150^\circ$ ile bölmek yerine çarpmaktan gelir.
 
 ### Soru 2
 Bir üçgenin çevresi $24$ cm, alanı $36$ cm²'dir. Bu üçgenin iç teğet çemberinin yarıçapı kaç cm'dir?

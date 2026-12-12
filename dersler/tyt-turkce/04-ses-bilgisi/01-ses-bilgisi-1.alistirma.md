@@ -2,7 +2,7 @@
 baslik: Ses Bilgisi 1 · Alıştırma
 ders: tyt-turkce
 soru: 10
-guncelleme: 2026-12-01
+guncelleme: 2026-12-12
 ---
 # Alıştırma: Ses Bilgisi 1
 
@@ -98,7 +98,7 @@ D) IV
 E) V
 
 **Cevap:** D
-**Çözüm:** "otururken" sözcüğünde kalın o-u-u ünlülerinden sonra ince "e" gelmiştir; uyumu bozan, hiç değişmeyen -ken ekidir. I (a-a-a-ı), II (o-a-ı) ve III (o-u-a) baştan sona kalın; V (ü-e-i) baştan sona incedir. Bu dört sözcük büyük ünlü uyumuna uyar.
+**Çözüm:** "otururken" sözcüğünde kalın o-u-u ünlülerinden sonra ince "e" gelmiştir; uyumu bozan, hiç değişmeyen -ken ekidir. I (a-a-a-ı), II (o-a-a-ı) ve III (o-u-a) baştan sona kalın; V (ü-e-i) baştan sona incedir. Bu dört sözcük büyük ünlü uyumuna uyar.
 
 ### Soru 8 · ÖSYM tarzı
 (I) Okuldan çıkar çıkmaz otobüs durağına yürüdük. (II) Durakta kimse yoktu, yağmur da hızlanıyordu. (III) Sonunda eski bir otobüs göründü. (IV) Şoför kapıyı açınca hepimiz içeri koştuk. (V) Islanmıştık ama yine de gülüyorduk.

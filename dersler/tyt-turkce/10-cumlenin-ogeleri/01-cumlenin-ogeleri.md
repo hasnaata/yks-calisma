@@ -3,7 +3,7 @@ baslik: Cümlenin Ögeleri
 ders: tyt-turkce
 sure: 25 dk
 kaynak: "MEBİ Konu Özeti 7f23c0a98b"
-guncelleme: 2026-11-30
+guncelleme: 2026-12-12
 ---
 # Cümlenin Ögeleri
 
@@ -227,12 +227,12 @@ Bu cümlede **kalın** yazılan söz öge olarak aşağıdakilerden hangisidir?
 
 A) Özne
 B) Belirtili nesne
-C) Dolaylı tümleç
+C) Yüklem
 D) Belirtisiz nesne
 E) Zarf tümleci
 
 **Cevap:** E
-**Çözüm:** Yüklem "dikildi" edilgendir. "Kim tarafından dikildi?" sorusunun cevabı olan "öğrencilerce" örtülü öznedir ve öge incelemesinde zarf tümleci sayılır. Özne seçeneği yanlıştır; cümlenin öznesi "okul bahçesindeki ağaçlar" (sözde özne) grubudur. Söz -e, -de, -den eki almadığı için dolaylı tümleç de değildir.
+**Çözüm:** Yüklem "dikildi" edilgendir. "Kim tarafından dikildi?" sorusunun cevabı olan "öğrencilerce" örtülü öznedir ve öge incelemesinde zarf tümleci sayılır. Özne seçeneği yanlıştır; cümlenin öznesi "okul bahçesindeki ağaçlar" (sözde özne) grubudur. Yüklem "dikildi"dir; "öğrencilerce" -ı/-i eki almadığı ve "ne?" sorusuna cevap vermediği için nesne de değildir.
 
 ## Özet kartı
 

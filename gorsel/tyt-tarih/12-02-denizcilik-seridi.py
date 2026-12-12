@@ -11,7 +11,7 @@ olaylar = [(1601, "İngiliz ve\nHollanda\nşirketleri", 1, MAVI, "1600–1602"),
            (1664, "Fransız\nşirketi", 1, MAVI, "1664"),
            (1654, "Venedik\nÇanakkale'yi\nabluka eder", -1, KIRMIZI, "1654"),
            (1770, "Çeşme\nBaskını", -1, KIRMIZI, "1770"),
-           (1773, "Tersane\nHendesehanesi", 1, YESIL, "1773")]
+           (1775, "Tersane\nHendesehanesi", 1, YESIL, "1775")]
 for yil, ad, yon, renk, etiket in olaylar:
     ax.plot([yil, yil], [0, 0.9 * yon], color=renk, lw=1.2)
     ax.plot(yil, 0, "o", color=renk, markersize=7, markeredgecolor="white")

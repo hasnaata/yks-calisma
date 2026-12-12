@@ -2,7 +2,7 @@
 baslik: Tek-Çift Fonksiyonlar · Alıştırma
 ders: tyt-matematik
 soru: 12
-guncelleme: 2026-11-18
+guncelleme: 2026-12-12
 ---
 # Alıştırma: Tek-Çift Fonksiyonlar
 
@@ -195,7 +195,7 @@ E) $8$
 **Çözüm:** Kural yalnızca $x \ge 0$ için verildi; $-1$ ve $-5$'i doğrudan yerine koyamazsın. Tek fonksiyon kuralını kullan: $f(1) = 1 - 4 = -3$, $f(-1) = 3$. $f(5) = 25 - 20 = 5$, $f(-5) = -5$. Toplam $3 + (-5) = -2$. Fonksiyonu çift sanan $-3 + 5 = 2$ bulur.
 
 ### Soru 12 · ÖSYM tarzı
-Bir tek fonksiyonun grafiği $A(2,\ a + 3)$ ve $B(-2,\ 2a - 9)$ noktalarından geçmektedir.
+$f$ tek fonksiyonunun grafiği $A(2,\ a + 3)$ ve $B(-2,\ 2a - 9)$ noktalarından geçmektedir.
 
 Buna göre $f(-2)$ kaçtır?
 

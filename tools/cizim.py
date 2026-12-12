@@ -28,7 +28,7 @@ plt.rcParams.update({
     "font.family": "DejaVu Sans", "font.size": 13, "text.color": YAZI, "axes.labelcolor": YAZI,
     "axes.edgecolor": SOLUK, "xtick.color": SOLUK, "ytick.color": SOLUK, "axes.linewidth": 1,
     "lines.linewidth": 2.2, "svg.fonttype": "path", "figure.facecolor": "none", "axes.facecolor": "none",
-    "mathtext.fontset": "dejavusans",
+    "mathtext.fontset": "dejavusans", "svg.hashsalt": "yks",
 })
 
 def sekil(en=6, boy=4):
@@ -71,7 +71,7 @@ def aci(ax, kose, p1, p2, r=0.5, ad="", renk=MAVI):
         ax.text(kose[0] + 1.7 * r * np.cos(orta), kose[1] + 1.7 * r * np.sin(orta), ad, ha="center", va="center", color=renk, fontsize=12)
 
 def kaydet(fig, kaynak):
-    """Şekli kaynak dosyayla aynı adda .svg olarak kaydeder."""
+    """Şekli kaynak dosyayla aynı adda .svg olarak kaydeder. Çıktı tekrarlanabilirdir: aynı kaynak aynı dosyayı üretir (tarih yazılmaz, kimlikler sabittir)."""
     hedef = pathlib.Path(kaynak).with_suffix(".svg")
-    fig.savefig(hedef, format="svg", bbox_inches="tight", pad_inches=0.08, transparent=True)
+    fig.savefig(hedef, format="svg", bbox_inches="tight", pad_inches=0.08, transparent=True, metadata={"Date": None})
     plt.close(fig); print(hedef)

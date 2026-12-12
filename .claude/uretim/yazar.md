@@ -131,7 +131,7 @@ Her dersi bitirince:
 
 ## Rapor
 
-Son iletin kısa olsun (en çok 15 satır), yönetmen onu okuyacak:
+Son iletin kısa olsun (en çok 15 satır), yönetmen onu okuyacak. Göndermeden önce aynı raporu görev iletisinde adı verilen dosyaya da kaydet: rapor cevapları ele verebileceği için denetçinin görev iletisine konmaz; denetçi onu kör çözümünü bitirdikten sonra o dosyadan okur.
 
 ```
 YAZILDI: <n> ders

@@ -3,7 +3,7 @@ baslik: Ekolojik Kavramlar, Ekosistemin Canlı ve Cansız Bileşenleri
 ders: tyt-biyoloji
 sure: 20 dk
 kaynak: MEBİ Konu Özeti 40e433c64c
-guncelleme: 2026-11-17
+guncelleme: 2026-12-12
 ---
 # Ekolojik Kavramlar, Ekosistemin Canlı ve Cansız Bileşenleri
 
@@ -134,7 +134,7 @@ D) Bir akvaryumdaki bütün canlılar
 E) Bir göldeki su bitkileri
 
 **Cevap:** C
-**Çözüm:** Popülasyon aynı türün belirli bir alandaki bireyleridir. Kızılçam tek türdür. Kuşlar, otçullar ve su bitkileri birden çok tür içerir; akvaryumdaki bütün canlılar komünitedir.
+**Çözüm:** Popülasyon aynı türün belirli bir alandaki bireyleridir. Karaçam tek türdür. Kuşlar, otçullar ve su bitkileri birden çok tür içerir; akvaryumdaki bütün canlılar komünitedir.
 
 ### Soru 2
 Aşağıdakilerden hangisi ekosistemin biyotik bileşenlerinden biridir?

@@ -85,7 +85,7 @@ Milliyetçilik, tek bir milletten oluşan devletleri güçlendirirken **birçok 
 |---|---|---|
 | Başlangıç | **1804**, Kara Yorgi önderliğinde | **1821**, Mora İsyanı |
 | Gelişme | **1812 Bükreş Antlaşması** ile Sırplara ayrıcalıklar verildi. | Rusya isyanda başrol oynadı. **1827 Navarin**'de Osmanlı donanması yakıldı. |
-| Sonuç | **1817**'de Osmanlı'ya bağlı, özerk Sırbistan Prensliği kuruldu; tam bağımsızlık **1878 Berlin Antlaşması** ile geldi. | **1829 Edirne Antlaşması** ile Osmanlı, Yunanistan'ın bağımsızlığını kabul etti. |
+| Sonuç | **1817**'de Osmanlı'ya bağlı Sırbistan Prensliği kuruldu; özerkliği 1829 Edirne Antlaşması ile tanındı, tam bağımsızlık **1878 Berlin Antlaşması** ile geldi. | **1829 Edirne Antlaşması** ile Osmanlı, Yunanistan'ın bağımsızlığını kabul etti. |
 | Akılda kalacak "ilk" | Milliyetçilik etkisiyle **ilk ayaklanan** Osmanlı toplumu | Milliyetçilik etkisiyle **ilk bağımsızlık kazanan** Osmanlı toplumu |
 
 Navarin'de Osmanlı-Mısır donanmasını yakan güç tek başına Rusya değil, **İngiltere, Fransa ve Rusya'nın birleşik donanmasıdır**. Bu, Avrupalı büyük devletlerin Yunan isyanına doğrudan müdahale ettiğini gösterir.
@@ -100,7 +100,7 @@ AYT için iki bağlantıyı da bil:
 | 1789 | Fransız İhtilali |
 | 1804 | Sırp isyanı (Kara Yorgi); Napolyon imparator ilan edildi |
 | 1812 | Bükreş Antlaşması: Sırplara ayrıcalık |
-| 1817 | Özerk Sırbistan Prensliği |
+| 1817 | Osmanlı'ya bağlı Sırbistan Prensliği |
 | 1821 | Mora'da Yunan isyanı |
 | 1827 | Navarin'de Osmanlı-Mısır donanması yakıldı |
 | 1829 | Edirne Antlaşması: Yunanistan bağımsız |
@@ -164,7 +164,7 @@ Yukarıdaki gelişmelerin kronolojik sıralaması aşağıdakilerden hangisidir?
 
 A) II - III - IV - I
 B) IV - II - III - I
-C) II - IV - I - III
+C) IV - II - I - III
 D) II - IV - III - I
 E) IV - III - II - I
 
@@ -176,12 +176,12 @@ Aşağıdaki eşleştirmelerden hangisi **yanlıştır**?
 
 A) Kara Yorgi – Sırp isyanının önderi
 B) Mora – Yunan isyanının başladığı yer
-C) Berlin Antlaşması – Özerk Sırbistan Prensliği'nin kurulması
+C) Berlin Antlaşması – Sırbistan Prensliği'nin kurulması
 D) Napolyon – 1804'te imparator ilan edilme
 E) Panslavizm – Rusya'nın Balkan politikası
 
 **Cevap:** C
-**Çözüm:** Özerk Sırbistan Prensliği 1817'de kuruldu; 1878 Berlin Antlaşması ise Sırbistan'a tam bağımsızlık getirdi. Özerklik ile bağımsızlığı karıştıran seçenek yanlıştır; diğer eşleştirmelerin hepsi doğrudur.
+**Çözüm:** Sırbistan Prensliği 1817'de kuruldu, özerkliği 1829 Edirne Antlaşması ile tanındı; 1878 Berlin Antlaşması ise Sırbistan'a tam bağımsızlık getirdi. Özerklik ile bağımsızlığı karıştıran seçenek yanlıştır; diğer eşleştirmelerin hepsi doğrudur.
 
 ### Soru 3
 XIX. yüzyılda Avrupa fabrikalarında üretilen ucuz kumaşlar Osmanlı pazarlarına düşük gümrükle girmiş, el tezgâhlarında dokuma yapan pek çok Osmanlı ustası işini kaybetmiştir.

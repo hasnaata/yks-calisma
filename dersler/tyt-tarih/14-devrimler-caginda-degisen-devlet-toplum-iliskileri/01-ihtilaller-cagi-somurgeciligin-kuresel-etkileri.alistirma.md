@@ -119,7 +119,7 @@ E) Prusya'nın Fransa'daki mutlak monarşiyi desteklemekten vazgeçmesi
 **Çözüm:** Eşitlik, özgürlük ve ulusal egemenlik gibi fikirler kral ve soylulara dayanan monarşileri tehdit ettiği için Avusturya ve Prusya ihtilale karşı çıkmıştır. Panslavizm Rusya'nın politikasıdır; Sanayi Devrimi ise İngiltere'de başlamıştır.
 
 ### Soru 9 · ÖSYM tarzı
-Sırplar 1804'te ayaklanmış, 1812 Bükreş Antlaşması ile ayrıcalıklar elde etmiş ve 1817'de Osmanlı'ya bağlı, özerk Sırbistan Prensliği'ni kurmuştur. Yunanlılar ise 1821'de Mora'da ayaklanmış, 1827'de Navarin'de Osmanlı donanmasının yakılmasının ardından 1829 Edirne Antlaşması ile bağımsızlıklarını Osmanlı'ya kabul ettirmiştir.
+Sırplar 1804'te ayaklanmış, 1812 Bükreş Antlaşması ile ayrıcalıklar elde etmiş ve 1817'de Osmanlı'ya bağlı Sırbistan Prensliği'ni kurmuştur. Yunanlılar ise 1821'de Mora'da ayaklanmış, 1827'de Navarin'de Osmanlı donanmasının yakılmasının ardından 1829 Edirne Antlaşması ile bağımsızlıklarını Osmanlı'ya kabul ettirmiştir.
 
 Bu bilgilere göre aşağıdakilerden hangisine ulaşılabilir?
 

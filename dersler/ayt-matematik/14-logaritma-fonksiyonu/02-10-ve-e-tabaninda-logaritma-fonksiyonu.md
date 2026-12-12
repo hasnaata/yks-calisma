@@ -59,7 +59,7 @@ $100 < 350 < 1000$, yani $10^2 < 350 < 10^3$. Onluk logaritma artan bir fonksiyo
 
 ![Yatay bir sayı doğrusu. Üstte mavi sayılar 1, 10, 100, 1000, 10 000; altta yeşil log değerleri 0, 1, 2, 3, 4. Kırmızı nokta: üstte 350, altta 2,54; 100 ile 1000 arasında.](gorsel/ayt-matematik/14-02-olcek.svg "Her adımda sayı 10 katına çıkar, logaritması yalnızca 1 artar. 350, 100 ile 1000 arasında olduğu için logaritması 2 ile 3 arasındadır.")
 
-**Kural.** $10^k \le x < 10^{k+1}$ ise $k \le \log x < k + 1$. Buradan basamak sayısı da okunur: $k \le \log N < k + 1$ olan $N$ pozitif tam sayısı **$k + 1$ basamaklıdır**. Örneğin $\log N = 2{,}54$ ise $N$, $100$ ile $1000$ arasında, yani 3 basamaklıdır.
+**Kural.** $10^k \le x < 10^{k+1}$ ise $k \le \log x < k + 1$. Buradan basamak sayısı da okunur: $k \le \log N < k + 1$ olan $N$ pozitif tam sayısı **$k + 1$ basamaklıdır**. Örneğin $\log N \approx 2{,}54$ ise $N$, $100$ ile $1000$ arasında, yani 3 basamaklıdır.
 
 ### Günlük hayatta onluk logaritma: pH
 
@@ -132,7 +132,7 @@ Başlangıçtaki para ($A_0$) sonucu etkilemez; iki taraftan sadeleşir.
 
 > **pH'deki eksiyi unutmak:** $[\mathrm{H}^+] = 10^{-3}$ ise $\log[\mathrm{H}^+] = -3$ ama $\mathrm{pH} = 3$'tür. pH küçüldükçe çözelti daha asidik olur.
 
-> **Basamak sayısını bir eksik saymak:** $\log N = 3{,}4$ ise $N$, $1000$ ile $10\,000$ arasındadır ve **4** basamaklıdır, 3 değil.
+> **Basamak sayısını bir eksik saymak:** $\log N \approx 3{,}4$ ise $N$, $1000$ ile $10\,000$ arasındadır ve **4** basamaklıdır, 3 değil.
 
 > **$e$'yi kesir sanmak:** $e \approx 2{,}718$ yalnızca yaklaşık değerdir; $e$ irrasyoneldir, hiçbir kesire eşit değildir.
 
@@ -165,7 +165,7 @@ E) $(27, 28)$
 **Çözüm:** $x = e^3 \approx 2{,}718^3 \approx 7{,}39 \cdot 2{,}718 \approx 20{,}09$. $3e \approx 8{,}15$ çarpma ile üssü karıştırmaktır; $27 = 3^3$ tabanı $3$ sanmaktır; $(7, 8)$ ise $e^2$'nin aralığıdır.
 
 ### Soru 3
-$\log N = 4{,}2$ olan $N$ pozitif tam sayısı kaç basamaklıdır?
+$\log N \approx 4{,}2$ olan $N$ pozitif tam sayısı kaç basamaklıdır?
 
 A) 3
 B) 4
@@ -174,7 +174,7 @@ D) 6
 E) 7
 
 **Cevap:** C
-**Çözüm:** $4 \le 4{,}2 < 5$ olduğundan $10^4 \le N < 10^5$: $N$, $10\,000$ ile $100\,000$ arasında, 5 basamaklıdır. 4 diyen, logaritmanın tam kısmını basamak sayısı sanır.
+**Çözüm:** $\log N$, $4$ ile $5$ arasında ($4 < 4{,}2 < 5$) olduğundan $10^4 \le N < 10^5$: $N$, $10\,000$ ile $100\,000$ arasında, 5 basamaklıdır. 4 diyen, logaritmanın tam kısmını basamak sayısı sanır.
 
 ## Özet kartı
 

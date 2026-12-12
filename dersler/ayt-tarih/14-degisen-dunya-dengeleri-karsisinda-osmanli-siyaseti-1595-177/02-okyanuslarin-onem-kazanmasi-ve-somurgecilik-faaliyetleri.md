@@ -23,7 +23,7 @@ guncelleme: 2026-12-12
 
 **Bu dersin sonunda:** Coğrafi Keşiflerden 1770 Çeşme Baskını'na uzanan süreçte denizlerdeki güç dengesinin Batı'ya kayışını kronolojik sırayla anlatabilecek, kadırga–kalyon geçişini ve Kâtip Çelebi, Cezayirli Gazi Hasan Paşa, Baron de Tott gibi kişileri ilgili gelişmelerle eşleştirebileceksin.
 
-> **AYT'de yeri:** Doğu Hindistan şirketlerinin kuruluş sırası, sömürgeciliğin tanımı ve sonuçları, kadırga ile kalyonun karşılaştırılması, kişi–olay eşleştirmesi (Kâtip Çelebi, Cezayirli Gazi Hasan Paşa, Baron de Tott) ve 1654–1773 arasındaki deniz olaylarını sıraya koyma soruları gelir. Konu TYT'de de vardır ve anlatım ortaktır; TYT'de çalıştıysan anlatımı hızlı geç, sorulara yoğunlaş.
+> **AYT'de yeri:** Doğu Hindistan şirketlerinin kuruluş sırası, sömürgeciliğin tanımı ve sonuçları, kadırga ile kalyonun karşılaştırılması, kişi–olay eşleştirmesi (Kâtip Çelebi, Cezayirli Gazi Hasan Paşa, Baron de Tott) ve 1654–1775 arasındaki deniz olaylarını sıraya koyma soruları gelir. Konu TYT'de de vardır ve anlatım ortaktır; TYT'de çalıştıysan anlatımı hızlı geç, sorulara yoğunlaş.
 
 ## Önce hatırla
 
@@ -98,7 +98,7 @@ Kâtip Çelebi 17. yüzyılın en çok yönlü Osmanlı bilginidir. AYT'de eserl
 
 ## Osmanlı'nın denizlerdeki egemenliği zayıflıyor
 
-![Zaman şeridi: üstte 1600–1602 İngiliz ve Hollanda şirketleri, 1664 Fransız şirketi, 1773 Tersane Hendesehanesi; altta 1654 Venedik'in Çanakkale ablukası, 1770 Çeşme Baskını.](gorsel/tyt-tarih/12-02-denizcilik-seridi.svg "Mavi: Avrupa'nın okyanus şirketleri. Kırmızı: Osmanlı'nın denizdeki yenilgileri. Yeşil: Osmanlı'nın cevabı. Yıllar gerçek aralıklarla yerleştirildi.")
+![Zaman şeridi: üstte 1600–1602 İngiliz ve Hollanda şirketleri, 1664 Fransız şirketi, 1775 Tersane Hendesehanesi; altta 1654 Venedik'in Çanakkale ablukası, 1770 Çeşme Baskını.](gorsel/tyt-tarih/12-02-denizcilik-seridi.svg "Mavi: Avrupa'nın okyanus şirketleri. Kırmızı: Osmanlı'nın denizdeki yenilgileri. Yeşil: Osmanlı'nın cevabı. Yıllar gerçek aralıklarla yerleştirildi.")
 
 | Olay | Ne oldu? | Gösterdiği |
 |---|---|---|
@@ -107,7 +107,7 @@ Kâtip Çelebi 17. yüzyılın en çok yönlü Osmanlı bilginidir. AYT'de eserl
 | **Tersane Hendesehanesi** | Cezayirli Gazi Hasan Paşa'nın girişimiyle kuruldu; bugünkü **Deniz Harp Okulu**'nun temelidir. | Yenilgiye cevap: **eğitimli denizci** yetiştirmek. |
 | **Baron de Tott** | III. Mustafa, donanmayı iyileştirmesi için bu **Fransız mühendisi** görevlendirdi. | Batı'dan uzman getirme. |
 
-Tersane Hendesehanesinin kuruluşu Deniz Harp Okulu'nun kabulüne göre **1773**'tür; bazı kaynaklarda 1775 olarak geçer. Sınavda kesin yıl yerine **sıra** sorulur: Çeşme Baskını'ndan (1770) **sonra** kurulmuştur.
+Tersane Hendesehanesi **1775**'te kuruldu (Deniz Harp Okulu kuruluş yılını 1773 kabul eder). Kurum, ilerideki derslerde **Mühendishane-i Bahr-i Hümâyun** adıyla karşına çıkacak. Sınavda kesin yıl yerine **sıra** sorulur: Çeşme Baskını'ndan (1770) **sonra** kurulmuştur.
 
 Bağlantıyı kur: Kâtip Çelebi'nin uyarısı (tecrübeli denizci) → 1654'te tecrübesizlik yüzünden yenilgi → 1770'te donanmanın yok olması → Hendesehane ile **denizcilik eğitimi**. Yaklaşık 120 yıl sonra Osmanlı, Kâtip Çelebi'nin önerdiği yola kurumsal olarak girmiş oldu.
 

@@ -28,7 +28,7 @@ guncelleme: 2026-12-12
 ## Önce hatırla
 
 <details><summary>Geçen dersten: Tekke, zaviye ve türbeler hangi yıl kapatıldı ve bu kanun hangi ilkeyle ilgilidir?</summary>
-30 Kasım 1925'te kapatıldı. Şeyhlik, dervişlik gibi unvanlar da yasaklandı; amaç toplumun laikleşmesiydi. Bu derste aynı yıl, inkılaplara karşı çıkanların bir siyasi partide toplanmasını göreceksin.
+30 Kasım 1925'te kapatıldı. Şeyhlik, dervişlik gibi unvanlar da yasaklandı; amaç toplumun laikleşmesiydi. Bu derste aynı yıllarda inkılaplara karşı çıkanların bir siyasi partide toplanmasını ve 1925'teki Şeyh Sait İsyanı'nı göreceksin.
 </details>
 
 <details><summary>Geçen dersten: Türk kadını belediye seçimlerine katılma hakkını hangi yıl kazandı?</summary>

@@ -83,7 +83,7 @@ E) 1878 Ayastefanos Antlaşması – Osmanlı toprak bütünlüğünün büyük 
 Şark Meselesi ile ilgili,
 
 I. İlk aşaması 1071 Malazgirt Savaşı ile başlamıştır.
-II. Bu tabiri ilk kez Metternich kullanmıştır.
+II. Bu tabir ilk kez 1878 Berlin Kongresi'nde kullanılmıştır.
 III. İkinci aşamasında milliyetçilik akımından yararlanılmıştır.
 
 yargılarından hangileri doğrudur?
@@ -95,7 +95,7 @@ D) I ve III
 E) II ve III
 
 **Cevap:** D
-**Çözüm:** Mesele 1071 Malazgirt ile başlar; ikinci aşamada Avrupalı devletler milliyetçilikle Balkan milletlerini kışkırtmıştır. Tabiri 1815 Viyana Kongresi'nde ilk kez Rus Çarı Aleksandr kullanmıştır; Metternich kongrenin başkanıdır, bu yüzden II yanlıştır.
+**Çözüm:** Mesele 1071 Malazgirt ile başlar; ikinci aşamada Avrupalı devletler milliyetçilikle Balkan milletlerini kışkırtmıştır. Tabir ilk kez 1815 Viyana Kongresi'nde kullanılmıştır, yani Berlin Kongresi'nden çok önce; bu yüzden II yanlıştır.
 
 ## ÖSYM tarzı
 

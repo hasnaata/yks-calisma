@@ -23,7 +23,7 @@ E) Profil
 **Çözüm:** Yaş gruplarını cinsiyete göre sol ve sağ çubuklarla gösteren grafik nüfus piramididir. Nüfus yoğunluğu haritası nüfusun alana dağılışını, sektör grafiği iş kollarını gösterir.
 
 ### Soru 2 · Kolay
-Dünya nüfusunda yaşanan ikinci büyük sıçramanın nedeni aşağıdakilerden hangisidir?
+Dünya nüfusunda Neolitik Dönem'de yaşanan sıçramanın nedeni aşağıdakilerden hangisidir?
 
 A) Alet yapmanın keşfedilmesi
 B) Tarıma ve yerleşik hayata geçilmesi
@@ -32,7 +32,7 @@ D) Coğrafi keşiflerin başlaması
 E) Modern tıbbın gelişmesi
 
 **Cevap:** B
-**Çözüm:** İkinci sıçrama Neolitik Dönem'de tarım ve yerleşik hayatla gerçekleşmiştir. Alet yapmak birinci (Paleolitik), Sanayi Devrimi üçüncü sıçramanın nedenidir.
+**Çözüm:** Neolitik Dönem'deki (ikinci) sıçrama tarım ve yerleşik hayatla gerçekleşmiştir. Alet yapmak birinci (Paleolitik), Sanayi Devrimi üçüncü sıçramanın nedenidir.
 
 ### Soru 3 · Kolay
 Aşağıdaki alanlardan hangisi **seyrek** nüfuslu alanlardandır?

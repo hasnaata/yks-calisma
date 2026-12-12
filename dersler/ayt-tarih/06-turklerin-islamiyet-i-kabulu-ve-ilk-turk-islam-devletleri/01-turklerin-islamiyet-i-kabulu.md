@@ -13,7 +13,7 @@ guncelleme: 2026-12-12
 
 - هتعرف الشبه بين ديانة الأتراك القديمة (Kök Tengri inancı) والإسلام، وده كان من أهم الأسباب.
 - هتتعلم ليه معركة طلاس (Talas Savaşı) كانت نقطة تحوّل، وليه سياسة الأمويين (Emeviler) مع الموالي (mevali) أخّرت إسلام الأتراك.
-- هتحفظ أهم التواريخ بالترتيب: قيام الدول وسقوطها والمعارك، من Talas سنة ٧٥١ لحد سقوط الخوارزميين (Harzemşahlar) سنة ١٢٣٠، وكمان كل "أول" مهم.
+- هتحفظ أهم التواريخ بالترتيب: قيام الدول وسقوطها والمعارك، من Talas سنة ٧٥١ لحد سقوط الخوارزميين (Harzemşahlar) سنة ١٢٣١، وكمان كل "أول" مهم.
 
 **ليه مهم؟** في AYT بييجي سؤال ترتيب أحداث حسب الزمن (kronoloji)، أو سؤال عن أول سلطان (Sultan) وأول دولة، أو نص عن عقيدة الأتراك القديمة والمطلوب تستنتج منه.
 
@@ -21,7 +21,7 @@ guncelleme: 2026-12-12
 
 </div>
 
-**Bu dersin sonunda:** Türklerin İslamiyet'i kabul etmesini kolaylaştıran ve geciktiren etkenleri ayırabilecek, 751–1230 arasındaki kuruluş, savaş ve yıkılış tarihlerini kronolojik sıraya koyabilecek ve Türk-İslam tarihinin "ilk"lerini doğru devlete bağlayabileceksin.
+**Bu dersin sonunda:** Türklerin İslamiyet'i kabul etmesini kolaylaştıran ve geciktiren etkenleri ayırabilecek, 751–1231 arasındaki kuruluş, savaş ve yıkılış tarihlerini kronolojik sıraya koyabilecek ve Türk-İslam tarihinin "ilk"lerini doğru devlete bağlayabileceksin.
 
 > **AYT'de yeri:** Olayların kronolojik sıralaması (Talas, Karahanlı ve Gaznelilerin kuruluşu, Dandanakan, Pasinler, Malazgirt, yıkılış yılları), "ilk" bilgileri (Orta Asya'da ilk Müslüman Türk devleti, ilk "Sultan" unvanı, Bizans'la ilk savaş) ve kabul sürecini kolaylaştıran–geciktiren etkenler sorulur. Bu konu TYT'de de vardır ve anlatım ortaktır; TYT'de çalıştıysan anlatımı hızlı geç, kronoloji tablosuna ve sorulara yoğunlaş.
 
@@ -107,9 +107,9 @@ AYT, kuruluşların yanında yıkılış yıllarını da sıralatır. Dört devl
 | Karahanlılar | 840 | 1212 |
 | Gazneliler | 963 | 1187 |
 | Büyük Selçuklu | 1040 | 1157 |
-| Harzemşahlar | 1097 | 1230 |
+| Harzemşahlar | 1097 | 1231 |
 
-Yıkılış sırası kuruluş sırasından farklıdır: **Büyük Selçuklu (1157) → Gazneliler (1187) → Karahanlılar (1212) → Harzemşahlar (1230)**. En erken kurulan Karahanlılar, kendilerinden iki yüz yıl sonra kurulan Büyük Selçuklu'dan yarım yüzyıl sonra yıkıldı.
+Yıkılış sırası kuruluş sırasından farklıdır: **Büyük Selçuklu (1157) → Gazneliler (1187) → Karahanlılar (1212) → Harzemşahlar (1231)**. En erken kurulan Karahanlılar, kendilerinden iki yüz yıl sonra kurulan Büyük Selçuklu'dan yarım yüzyıl sonra yıkıldı. Harzemşahlar 1230'da Yassıçemen'de yenildi, devlet 1231'de sona erdi; bazı kaynaklarda yıkılış yılı 1230 olarak geçer.
 
 Kolay hatırlama: savaşların sırası **D-P-M** (Dandanakan 1040, Pasinler 1048, Malazgirt 1071). Önce Gaznelilerle, sonra Bizans'la iki kez.
 
@@ -165,7 +165,7 @@ D) Harzemşahlar
 E) Tolunoğulları
 
 **Cevap:** B
-**Çözüm:** Hıttin Savaşı 1187'dedir; Gazneliler de 1187'de yıkılmıştır. Büyük Selçuklu ondan önce (1157), Karahanlılar (1212) ve Harzemşahlar (1230) ondan sonra yıkılmıştır; Tolunoğulları ise Mısır'da kurulmuş ve 905'te sona ermiştir.
+**Çözüm:** Hıttin Savaşı 1187'dedir; Gazneliler de 1187'de yıkılmıştır. Büyük Selçuklu ondan önce (1157), Karahanlılar (1212) ve Harzemşahlar (1231) ondan sonra yıkılmıştır; Tolunoğulları ise Mısır'da kurulmuş ve 905'te sona ermiştir.
 
 ### Soru 2
 Aşağıdaki gelişmelerden hangisi, Malazgirt Muharebesi ile Harzemşahlar Devleti'nin kuruluşu arasındaki dönemde yaşanmıştır?
@@ -199,7 +199,7 @@ E) Bilim alanında Hârizmî ve Farabi gibi âlimler yetiştirmelerini
 - Kolaylaştıran: tek Tanrı, öbür dünya (uçmağ, tamu), kader, kıyamet, ahlak benzerlikleri; cihan hâkimiyeti ve alplık ile cihat; Talas (751, dönüm noktası); Abbasi hoşgörüsü ve ümmetçilik. Geciktiren: Emevi mevali anlayışı.
 - Karahanlılar: Satuk Buğra Han, Orta Asya'da ilk Müslüman Türk devleti. Gazneli Mahmut: ilk "Sultan". Türkmen: Müslüman Oğuz.
 - Kuruluş ve savaşlar: 751 Talas, 840 Karahanlı, 963 Gazneli, 1040 Dandanakan, 1048 Pasinler, 1071 Malazgirt, 1077 Türkiye Selçuklu, 1097 Harzemşahlar.
-- Yıkılışlar: Büyük Selçuklu 1157, Gazneli 1187, Karahanlı 1212, Harzemşahlar 1230.
+- Yıkılışlar: Büyük Selçuklu 1157, Gazneli 1187, Karahanlı 1212, Harzemşahlar 1231.
 - Yayma: Karahanlı Orta Asya, Gazneli Hindistan, Selçuklu Anadolu, Osmanlı Balkanlar. Koruma: Haçlı ve Moğol'a karşı.
 
 ## Sonraki adım

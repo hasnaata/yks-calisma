@@ -122,7 +122,7 @@ D) Bizans'ın Anadolu'da güçlü bir ordusunun olması
 E) Beyliklerin Osmanlı aleyhine iş birliği yapabilmesi
 
 **Cevap:** E
-**Çözüm:** Parçada beyliklerin her taht değişikliğinde Osmanlı'ya karşı birleştiği açıkça söylenir. Veba salgını ve mezhep çatışmaları Balkanlarla ilgili bilgilerdir; donanma ve Bizans ordusu parçada geçmez.
+**Çözüm:** Parçada beyliklerin her taht değişikliğinde Osmanlı'ya karşı birleştiği açıkça söylenir. Veba salgını ve mezhep çatışmaları, önceki derste Balkanların fetih öncesindeki durumu için öğrendiğin bilgilerdir, Anadolu için değil; parçada da geçmez. Donanma ve Bizans ordusu da parçada yoktur.
 
 ### Soru 9 · ÖSYM tarzı
 Şeyh Bedreddin İsyanı, Fetret Devri'nin hemen ardından, siyasi, sosyal ve ekonomik sıkıntıların yoğunlaştığı bir dönemde ortaya çıkmıştır.

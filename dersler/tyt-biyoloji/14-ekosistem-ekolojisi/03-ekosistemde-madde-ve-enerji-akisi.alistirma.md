@@ -2,7 +2,7 @@
 baslik: Ekosistemde Madde ve Enerji Akışı · Alıştırma
 ders: tyt-biyoloji
 soru: 10
-guncelleme: 2026-11-16
+guncelleme: 2026-12-12
 ---
 # Alıştırma: Ekosistemde Madde ve Enerji Akışı
 
@@ -55,8 +55,8 @@ Bir ekosistemde üreticilerin sahip olduğu enerji 20 000 kJ'dür.
 
 A) 20
 B) 200
-C) 2 000
-D) 1 800
+C) 1 800
+D) 2 000
 E) 18 000
 
 **Cevap:** B

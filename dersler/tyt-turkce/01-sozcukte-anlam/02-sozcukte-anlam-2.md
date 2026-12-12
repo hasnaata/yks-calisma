@@ -3,7 +3,7 @@ baslik: Sözcükte Anlam 2
 ders: tyt-turkce
 sure: 20 dk
 kaynak: MEBİ Konu Özeti 620af01446
-guncelleme: 2026-11-30
+guncelleme: 2026-12-12
 ---
 # Sözcükte Anlam 2
 
@@ -223,14 +223,14 @@ E) Dikenli **gül** dalı elini çizdi.
 ### Soru 3
 Aşağıdakilerin hangisinde **kalın** yazılan sözcük nitel anlamlıdır?
 
-A) **Uzun** bir yolculuktan döndü.
-B) **Ağır** sandığı birlikte taşıdık.
+A) **Birkaç** gün sonra yolculuktan döndü.
+B) **Yarım** kilo peyniri birlikte bitirdik.
 C) **Üç** kardeş aynı okula gidiyor.
-D) **Geniş** odayı ikiye ayırdılar.
+D) **Birçok** odayı ikiye ayırdılar.
 E) **Kırık** sandalyeyi tamire götürdü.
 
 **Cevap:** E
-**Çözüm:** "Kırık" sandalyenin durumunu anlatır; ölçülmez, sayılmaz: nitel. "Uzun" (kilometre), "ağır" (kilo), "üç" (sayı) ve "geniş" (metrekare) ölçülebilir ya da sayılabilir; bunlar nicel anlamlıdır.
+**Çözüm:** "Kırık" sandalyenin durumunu anlatır; ölçülmez, sayılmaz: nitel. "Birkaç" (gün sayısı), "yarım" (miktar), "üç" (sayı) ve "birçok" (oda sayısı) sayılabilen ya da ölçülebilen yönü bildirir; bunlar nicel anlamlıdır.
 
 ## Özet kartı
 

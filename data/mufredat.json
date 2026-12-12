@@ -9177,7 +9177,78 @@
     "slug": "26-xxi-yuzyilin-esiginde-turkiye-ve-dunya"
    }
   ],
-  "denemeler": []
+  "denemeler": [
+   {
+    "no": 1,
+    "yol": "denemeler/ayt-tarih/01",
+    "baslik": "Deneme 1",
+    "soru": 10,
+    "sure": 15
+   },
+   {
+    "no": 2,
+    "yol": "denemeler/ayt-tarih/02",
+    "baslik": "Deneme 2",
+    "soru": 10,
+    "sure": 15
+   },
+   {
+    "no": 3,
+    "yol": "denemeler/ayt-tarih/03",
+    "baslik": "Deneme 3",
+    "soru": 10,
+    "sure": 15
+   },
+   {
+    "no": 4,
+    "yol": "denemeler/ayt-tarih/04",
+    "baslik": "Deneme 4",
+    "soru": 10,
+    "sure": 15
+   },
+   {
+    "no": 5,
+    "yol": "denemeler/ayt-tarih/05",
+    "baslik": "Deneme 5",
+    "soru": 10,
+    "sure": 15
+   },
+   {
+    "no": 6,
+    "yol": "denemeler/ayt-tarih/06",
+    "baslik": "Deneme 6",
+    "soru": 10,
+    "sure": 15
+   },
+   {
+    "no": 7,
+    "yol": "denemeler/ayt-tarih/07",
+    "baslik": "Deneme 7",
+    "soru": 10,
+    "sure": 15
+   },
+   {
+    "no": 8,
+    "yol": "denemeler/ayt-tarih/08",
+    "baslik": "Deneme 8",
+    "soru": 10,
+    "sure": 15
+   },
+   {
+    "no": 9,
+    "yol": "denemeler/ayt-tarih/09",
+    "baslik": "Deneme 9",
+    "soru": 10,
+    "sure": 15
+   },
+   {
+    "no": 10,
+    "yol": "denemeler/ayt-tarih/10",
+    "baslik": "Deneme 10",
+    "soru": 10,
+    "sure": 15
+   }
+  ]
  },
  {
   "id": "ayt-turk-dili-ve-edebiyati",
@@ -9899,6 +9970,77 @@
     "slug": "32-edebi-akimlar"
    }
   ],
-  "denemeler": []
+  "denemeler": [
+   {
+    "no": 1,
+    "yol": "denemeler/ayt-turk-dili-ve-edebiyati/01",
+    "baslik": "Deneme 1",
+    "soru": 24,
+    "sure": 40
+   },
+   {
+    "no": 2,
+    "yol": "denemeler/ayt-turk-dili-ve-edebiyati/02",
+    "baslik": "Deneme 2",
+    "soru": 24,
+    "sure": 40
+   },
+   {
+    "no": 3,
+    "yol": "denemeler/ayt-turk-dili-ve-edebiyati/03",
+    "baslik": "Deneme 3",
+    "soru": 24,
+    "sure": 40
+   },
+   {
+    "no": 4,
+    "yol": "denemeler/ayt-turk-dili-ve-edebiyati/04",
+    "baslik": "Deneme 4",
+    "soru": 24,
+    "sure": 40
+   },
+   {
+    "no": 5,
+    "yol": "denemeler/ayt-turk-dili-ve-edebiyati/05",
+    "baslik": "Deneme 5",
+    "soru": 24,
+    "sure": 40
+   },
+   {
+    "no": 6,
+    "yol": "denemeler/ayt-turk-dili-ve-edebiyati/06",
+    "baslik": "Deneme 6",
+    "soru": 24,
+    "sure": 40
+   },
+   {
+    "no": 7,
+    "yol": "denemeler/ayt-turk-dili-ve-edebiyati/07",
+    "baslik": "Deneme 7",
+    "soru": 24,
+    "sure": 40
+   },
+   {
+    "no": 8,
+    "yol": "denemeler/ayt-turk-dili-ve-edebiyati/08",
+    "baslik": "Deneme 8",
+    "soru": 24,
+    "sure": 40
+   },
+   {
+    "no": 9,
+    "yol": "denemeler/ayt-turk-dili-ve-edebiyati/09",
+    "baslik": "Deneme 9",
+    "soru": 24,
+    "sure": 40
+   },
+   {
+    "no": 10,
+    "yol": "denemeler/ayt-turk-dili-ve-edebiyati/10",
+    "baslik": "Deneme 10",
+    "soru": 24,
+    "sure": 40
+   }
+  ]
  }
 ]

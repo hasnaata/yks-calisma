@@ -177,10 +177,10 @@ A) Bazı liderlerinin düzenli orduya katılmak istememesi
 B) Gönüllülük esasına göre kurulmuş olması
 C) Düşmanın ilerleyişini engelleyememesi
 D) Bazı davranışlarının halkın tepkisini çekmesi
-E) Düzenli bir askerî yapıya sahip olmaması
+E) Düşmanı ancak düzenli bir ordunun durdurabilecek olması
 
 **Cevap:** B
-**Çözüm:** Gönüllülük Kuvay-ı Millîye'nin bir özelliğidir, kaldırılma nedeni değildir. Düzensizlik, düşmanı durduramama, halkın tepkisi ve liderlerin düzenli orduya katılmak istememesi kaldırılmasına yol açtı.
+**Çözüm:** Gönüllülük Kuvay-ı Millîye'nin bir özelliğidir, kaldırılma nedeni değildir. Düşmanı durduramama (bunu ancak düzenli ordu yapabilirdi), halkın tepkisi ve liderlerin düzenli orduya katılmak istememesi kaldırılmasına yol açtı.
 
 ### Soru 3
 Amiral Bristol Raporu'nda Yunanların bölgeden çekilmesi ve yerlerine İtilaf Devletleri'nin güvenlik birliklerinin yerleşmesi önerilmiştir.
@@ -201,7 +201,7 @@ E) İzmir'in İtalya'ya verilmesini istemiştir.
 - İzmir: gizli antlaşmalarda İtalya'ya, Paris'te Yunanistan'a. 15 Mayıs 1919'da Megali İdea için Yunan işgali; ilk direniş Hasan Tahsin.
 - İzmir'in işgali mitinglere ve Kuvay-ı Millîye'nin hızla örgütlenmesine yol açtı.
 - Amiral Bristol Raporu: Türkler çoğunlukta, suçlu Yunanlar; Millî Mücadele'nin haklılığını gösteren **ilk uluslararası belge**.
-- Cemiyet türünü **amaç** belirler: manda ve saltanat (düşman), ayrı devlet (azınlık), bölgenin Türklüğü (millî).
+- Cemiyet türünü **amaç** belirler: manda ve saltanat (düşman), azınlığın ayrı devleti (azınlık), bölgenin Türklüğü (millî). Kürt Teâli de ayrı devlet ister ama azınlık cemiyeti değil, millî varlığa düşman cemiyettir.
 - Millî cemiyetler bölgeseldir; Karakol silah kaçırdı, Anadolu Kadınları yardım topladı, Millî Kongre basınla propaganda yaptı.
 - Kuvay-ı Millîye: düzensiz, gönüllü, milliyetçi; düşmanı yavaşlattı ama durduramadı, yerini düzenli ordu aldı.
 

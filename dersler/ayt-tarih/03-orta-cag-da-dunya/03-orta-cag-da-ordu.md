@@ -55,7 +55,7 @@ Feodalizm. Bu derste göreceğin şövalye ordusu bu düzenin ürünüdür: şö
 - **Onlu sisteme** göre düzenlenmiştir.
 - **Hafif süvari** birliklerinden oluşur; özellikle **atlı okçular** çok etkilidir.
 - **Hareket kabiliyeti** yüksektir, disiplin ve cesaret yüksektir.
-- **Ordu-millet** anlayışı vardır: savaşabilecek her erkek askerdir, ayrı bir asker sınıfı yoktur.
+- **Ordu-millet** anlayışı vardır: eli silah tutan herkes askerdir, ayrı bir asker sınıfı yoktur.
 - **Ücretli askerlik görülmez.**
 
 ![Onlu sistemde en büyük birlik 10.000 kişilik tümendir; tümen binliklere, binlik yüzlüklere, yüzlük onluklara ayrılır.](gorsel/ayt-tarih/03-03-onlu-sistem.svg "Her birlik bir alttakinin on katıdır. Komutan zinciri kısa ve açık olduğu için emir hızla iletilir.")

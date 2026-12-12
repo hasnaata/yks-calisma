@@ -4,13 +4,20 @@
   deneme_plan.py <ders-id> <NN>     NN numaralı denemenin görev bloğu: dosya, ön madde, her sorunun konu etiketi ve dersleri
   deneme_plan.py ozet <yol>         bir dersin özeti: kazanım, özet kartı ve dersteki soruların kökleri (tekrar etmemek için)
   deneme_plan.py kokler <ders-id>   yazılmış denemelerin soru kökleri, konu etiketine göre gruplu (denemeler arası tekrar denetimi)
-  deneme_plan.py denetle [ders-id]  yazılmış denemeleri planla karşılaştırır: ön madde (test, soru, sure) ve soru başlıkları birebir aynı olmalı
+  deneme_plan.py denetle [ders-id]  yazılmış denemeleri planla karşılaştırır: ön madde (test, soru, sure) ve soru başlıkları birebir aynı olmalı;
+                                    ayrıca aynı soruyu arar: bir deneme sorusu aynı ya da başka bir denemedeki, dersteki ya da alıştırmadaki soruyla neredeyse aynı metinse yazar
+                                    (bir parçaya bağlı ikili sorular, "26. ve 27. soruları aşağıdaki parçaya göre…", birbirinin tekrarı sayılmaz)
   deneme_plan.py kartlar <ders-id>  dersin yazılmış bütün alt konularının özet kartları (dersler arası çelişki denetimi için)
+  deneme_plan.py iz <ders-id> [NN]  soruların izi: her sorunun öğrencinin gördüğü kısmının (kök, seçenekler, şekil) ve cevap harfinin özeti; çıktı bir dosyaya yazılır
+  deneme_plan.py iz <yol>           bir dersin sorularının izi: dersteki "Kendini dene" soruları (K1, K2, K3) ve alıştırma soruları (Soru 1, …)
+  deneme_plan.py degisen <iz dosyası>  o izden beri kökü, seçeneği, şekli ya da cevabı değişen sorular: bunlar yeniden kör çözülür
+                                    ("DEĞİŞEN SORULAR: D03 Soru 7, …"; ders izinde "DEĞİŞEN SORULAR (<yol>): K2, Soru 7")
 
 Plan: her soru bir "yuva"dır. Yuva, sırayla dönen konu seçeneklerinden oluşur; N. deneme (N-1). seçeneği alır.
 Böylece soru sayısı ve konu dağılımı gerçek sınavdaki gibi kalır, 10 deneme birlikte bütün konuları kapsar.
-Seçenek: konu no (aynı dersin konusu) ya da (ders-id, konu no) (AYT Matematik, TYT müfredatındaki ortak konuları da sorar)."""
-import json, re, sys, pathlib, collections
+Seçenek: konu no (aynı dersin konusu) ya da (ders-id, konu no) (AYT Matematik, TYT müfredatındaki ortak konuları da sorar).
+Planı burada olmayan derslerin (TYT Türkçe, Matematik, Fizik, Kimya, Biyoloji) denemeleri bu araçtan önce yazıldı: görev bloğu yerine mevcut başlıklar yazdırılır."""
+import json, re, sys, hashlib, pathlib, collections
 K = pathlib.Path(__file__).resolve().parent.parent.parent
 M = {x["id"]: x for x in json.loads((K / "data/mufredat.json").read_text(encoding="utf8"))}
 T = "tyt-matematik"
@@ -59,6 +66,42 @@ def govde(yol):
 def kokler(metin):
     """[(başlık, kök)]: her sorunun başlığı ve seçeneklere kadar olan kökü tek satırda."""
     return [(b.strip(), " ".join(k.split())) for b, k in re.findall(r"^### (Soru[^\n]*)\n(.*?)(?=^A\) )", metin, flags=re.S | re.M)]
+AYNI = 0.6   # kök + seçenek metninin üçlü sözcük dizilerindeki örtüşme (Jaccard); aynı kalıbın başka sayılarla sorulması 0,5'i geçmez
+def diziler(yol):
+    """[(soru adı, kök ve seçeneklerin üçlü sözcük dizileri, ikili soru başlığı)]: görsel satırları ve çözüm sayılmaz.
+    İkili soru başlığı: "26. ve 27. soruları aşağıdaki parçaya göre" (yoksa None); aynı başlığı taşıyan iki soru bir parçayı paylaşır."""
+    son = []
+    for b in re.split(r"^### ", govde(yol), flags=re.M)[1:]:
+        ad, _, metin = b.split("**Cevap:**")[0].partition("\n")
+        w = re.findall(r"[0-9a-zçğıöşüâîû]+", re.sub(r"!\[[^\]]*\]\([^)]*\)", " ", metin).replace("İ", "i").replace("I", "ı").lower())
+        ikili = re.search(r"\d+\. ve \d+\. soruları aşağıdaki parçaya göre", metin)
+        son.append((ad.split(" · ")[0], {" ".join(w[i:i + 3]) for i in range(len(w) - 2)}, ikili.group(0) if ikili else None))
+    return son
+def ayni_sorular(ders):
+    """Dersin denemelerindeki her soruyu aynı denemenin ve öteki denemelerin sorularıyla, bir de dersin (planın başvurduğu derslerin)
+    ders + alıştırma sorularıyla karşılaştırır. Bir parçaya bağlı ikili sorular birbirinin tekrarı sayılmaz."""
+    den = [(str(f.relative_to(K)), ad, d, c) for f in sorted((K / "denemeler" / ders).glob("*.md")) for ad, d, c in diziler(f.relative_to(K))]
+    kaynak = {ders} | {y[0] for yuva in PLAN.get(ders, {}).get("yuva", []) for y in yuva if isinstance(y, tuple)}
+    havuz = [(str(f.relative_to(K)), ad, d, None) for k in sorted(kaynak) for f in sorted((K / "dersler" / k).rglob("*.md")) for ad, d, _ in diziler(f.relative_to(K))]
+    for i, (f, ad, d, c) in enumerate(den):
+        for f2, ad2, d2, c2 in den[:i] + havuz:
+            if not (f == f2 and c and c == c2) and d and d2 and len(d & d2) / len(d | d2) >= AYNI:
+                yield f"{f} {ad}: {f2} içindeki {ad2} ile neredeyse aynı (örtüşme %{round(100 * len(d & d2) / len(d | d2))}); biri yeniden yazılmalı"
+def soru_izi(b):
+    sekil = "".join(hashlib.sha1((K / g).read_bytes()).hexdigest() if (K / g).exists() else "yok" for g in re.findall(r"\]\((gorsel/[^) \"]+)", b))
+    return hashlib.sha1((" ".join(b.split("**Çözüm:**")[0].split()) + sekil).encode("utf8")).hexdigest()[:12]
+def izler(ders, nolar=()):
+    """{"D03 Soru 7": iz}. İz, kör çözenin gördüğü her şeyi (başlık, kök, seçenekler, şekil dosyasının içeriği) ve cevap harfini kapsar; çözüm metnini kapsamaz."""
+    son = {}
+    for f in sorted((K / "denemeler" / ders).glob("*.md")):
+        if nolar and int(f.stem) not in nolar: continue
+        for i, b in enumerate(re.split(r"^### ", govde(f.relative_to(K)), flags=re.M)[1:], 1): son[f"D{f.stem} Soru {i}"] = soru_izi(b)
+    return son
+def ders_izleri(yol):
+    """{"K1": iz, …, "Soru 7": iz}: dersteki "Kendini dene" soruları (tools/kor.py'deki adlarıyla K1, K2, K3) ve alıştırma soruları; iz, deneme izleriyle aynı kapsamdadır."""
+    m = re.search(r"^## Kendini dene[^\n]*\n(.*?)(?=^## |\Z)", govde(yol + ".md"), flags=re.S | re.M)
+    return {f"{on}{i}": soru_izi(b) for on, metin in (("K", m.group(1) if m else ""), ("Soru ", govde(yol + ".alistirma.md")))
+            for i, b in enumerate(re.split(r"^### ", metin, flags=re.M)[1:], 1)}
 
 if sys.argv[1] == "ozet":
     yol = sys.argv[2].removesuffix(".md")
@@ -85,10 +128,25 @@ elif sys.argv[1] == "kartlar":
             if not (K / (a["yol"] + ".md")).exists(): continue
             x = re.search(r"^## Özet kartı\n(.*?)(?=^## |\Z)", govde(a["yol"] + ".md"), flags=re.S | re.M)
             print(f"\n### {k['no']}.{a['no']} {a['ad']}  [{a['yol']}]\n" + (x.group(1).strip() if x else "(özet kartı yok)"))
+elif sys.argv[1] == "iz":
+    hedef = sys.argv[2].removesuffix(".md")
+    print(hedef)
+    for ad, iz in (ders_izleri(hedef) if hedef.startswith("dersler/") else izler(hedef, [int(x) for x in sys.argv[3:]])).items(): print(ad, iz)
+elif sys.argv[1] == "degisen":
+    ders, *satirlar = pathlib.Path(sys.argv[2]).read_text(encoding="utf8").split("\n")
+    eski = dict(x.rsplit(" ", 1) for x in satirlar if x.strip())
+    if ders.startswith("dersler/"):   # ders izi: K soruları önce, sonra alıştırma soruları numara sırasıyla
+        yeni = ders_izleri(ders)
+        sirali = sorted(set(eski) | set(yeni), key=lambda a: (a[0] != "K", int(re.sub(r"\D", "", a))))
+        print(f"DEĞİŞEN SORULAR ({ders}): " + (", ".join(a for a in sirali if eski.get(a) != yeni.get(a)) or "yok"))
+    else:
+        yeni = izler(ders, {int(a[1:3]) for a in eski})
+        print("DEĞİŞEN SORULAR: " + (", ".join(a for a in sorted(set(eski) | set(yeni)) if eski.get(a) != yeni.get(a)) or "yok"))
 elif sys.argv[1] == "denetle":
     sorun = []
-    for ders in sys.argv[2:] or list(PLAN):
-        for f in sorted((K / "denemeler" / ders).glob("*.md")):
+    for ders in sys.argv[2:] or sorted(x.name for x in (K / "denemeler").iterdir() if x.is_dir()):
+        sorun += ayni_sorular(ders)
+        for f in sorted((K / "denemeler" / ders).glob("*.md")) if ders in PLAN else []:
             p, s, m, ad = PLAN[ders], deneme(ders, int(f.stem)), f.read_text(encoding="utf8"), f.relative_to(K)
             on = dict(re.findall(r"^(\w+): *(.*?) *$", m.split("---\n", 2)[1], flags=re.M))
             for alan, beklenen in (("baslik", f"Deneme {int(f.stem)}"), ("ders", ders), ("test", p["test"]), ("soru", str(len(s))), ("sure", str(p["sure"]))):
@@ -97,6 +155,12 @@ elif sys.argv[1] == "denetle":
             if len(var) != len(olmali): sorun.append(f"{ad}: {len(var)} soru başlığı var, planda {len(olmali)}")
             sorun += [f"{ad}: başlık \"### {v}\", planda \"### {o}\"" for v, o in zip(var, olmali) if v != o]
     print("\n".join(sorun) or "Deneme planı: sorun yok"); sys.exit(1 if sorun else 0)
+elif sys.argv[1] not in PLAN:
+    ders, n = sys.argv[1], int(sys.argv[2]) if len(sys.argv) > 2 else None
+    print(f"{ders}: bu dersin deneme planı bu dosyada tanımlı değil (denemeleri plan aracından önce yazıldı).")
+    print(f"Soru başlıkları (### Soru N · <konu>) dosyadaki gibi kalır. Sorunun dersleri, başlıktaki konunun dersleridir: index.md ya da dersler/{ders}/ içinde ara.")
+    for f in sorted((K / "denemeler" / ders).glob("*.md")):
+        if n in (None, int(f.stem)): print(f"\n{f.relative_to(K)}\n" + "\n".join(re.findall(r"^### .*", f.read_text(encoding="utf8"), flags=re.M)))
 elif len(sys.argv) == 2:
     ders = sys.argv[1]; sayim = collections.Counter()
     for n in range(1, 11):

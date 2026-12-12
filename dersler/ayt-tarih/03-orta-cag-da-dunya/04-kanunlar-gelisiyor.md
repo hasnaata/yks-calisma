@@ -28,7 +28,7 @@ guncelleme: 2026-12-12
 ## Önce hatırla
 
 <details><summary>Geçen dersten: Türk-Moğol ordusunda ücretli askerlik neden görülmez?</summary>
-Ordu-millet anlayışı vardır: savaşabilecek her erkek askerdir. Halk zaten ordu olduğu için para ile asker tutmaya gerek yoktur. Bu derste aynı Türk-Moğol dünyasının kanununu, Cengiz Han Yasası'nı göreceksin.
+Ordu-millet anlayışı vardır: eli silah tutan herkes askerdir. Halk zaten ordu olduğu için para ile asker tutmaya gerek yoktur. Bu derste aynı Türk-Moğol dünyasının kanununu, Cengiz Han Yasası'nı göreceksin.
 </details>
 
 <details><summary>Geçen dersten: Bizans ordusunda hangi asker grubu 11. yüzyılın ikinci yarısından sonra asli unsur hâline geldi?</summary>

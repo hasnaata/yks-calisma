@@ -3,7 +3,7 @@ baslik: Elektrik Akımı ve Direnç
 ders: tyt-fizik
 sure: 25 dk
 kaynak: "MEBİ Konu Özeti 9eec58f6dc"
-guncelleme: 2026-12-01
+guncelleme: 2026-12-12
 ---
 # Elektrik Akımı ve Direnç
 
@@ -249,7 +249,7 @@ Bir pile bağlı metal telden oluşan bir devre için,
 
 I. Teldeki akım, elektronların hareket yönündedir.
 II. Dış devrede akım, pilin + kutbundan − kutbuna doğrudur.
-III. Akım, yüksek potansiyelli noktadan düşük potansiyelli noktaya doğrudur.
+III. Telde akım, yüksek potansiyelli noktadan düşük potansiyelli noktaya doğrudur.
 
 yargılarından hangileri doğrudur?
 
@@ -260,7 +260,7 @@ D) II ve III
 E) I, II ve III
 
 **Cevap:** D
-**Çözüm:** Metal telde elektronlar akıma ters yönde gider; I yanlıştır. Dış devrede akım + kutuptan − kutba gider (II doğru); + kutbun potansiyeli yüksek olduğu için bu, yüksek potansiyelden düşüğe demektir (III doğru). I'i içeren seçenekler elektron yönü ile akım yönünü karıştırır.
+**Çözüm:** Metal telde elektronlar akıma ters yönde gider; I yanlıştır. Dış devrede akım + kutuptan − kutba gider (II doğru); + kutbun potansiyeli yüksek olduğu için telde akım yüksek potansiyelden düşüğe gider (III doğru; pilin içinde ise akım − kutuptan + kutba gider). I'i içeren seçenekler elektron yönü ile akım yönünü karıştırır.
 
 ## Özet kartı
 

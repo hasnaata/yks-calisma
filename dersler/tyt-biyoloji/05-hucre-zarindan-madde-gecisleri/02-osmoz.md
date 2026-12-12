@@ -3,7 +3,7 @@ baslik: Osmoz
 ders: tyt-biyoloji
 sure: 20 dk
 kaynak: MEBİ Konu Özeti 58cafc184e
-guncelleme: 2026-11-17
+guncelleme: 2026-12-12
 ---
 # Osmoz
 
@@ -134,13 +134,13 @@ E) Diyaliz
 ### Soru 2
 Osmotik basıncı 10 birim, turgor basıncı 4 birim olan bir bitki hücresinin emme kuvveti kaç birimdir?
 
-A) 6
-B) 4
+A) 4
+B) 6
 C) 10
 D) 14
 E) 40
 
-**Cevap:** A
+**Cevap:** B
 **Çözüm:** Emme kuvveti = osmotik basınç − turgor basıncı $= 10 - 4 = 6$ birim.
 
 ### Soru 3

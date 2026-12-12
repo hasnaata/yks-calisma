@@ -184,12 +184,12 @@ Aşağıdaki şairlerden hangisi toplumcu şiirin 1940'tan sonraki kuşağında 
 
 A) Nâzım Hikmet Ran
 B) Ercüment Behzat Lav
-C) Hasan İzzettin Dinamo
+C) Ahmet Kutsi Tecer
 D) Rıfat Ilgaz
 E) Faruk Nafiz Çamlıbel
 
 **Cevap:** D
-**Çözüm:** 1940 sonrası kuşak Attilâ İlhan, Rıfat Ilgaz ve Ceyhun Atuf Kansu'dur. Nâzım, Lav ve Dinamo 1940'a kadarki kuşaktandır; Faruk Nafiz ise memleket şiirinin şairidir.
+**Çözüm:** 1940 sonrası kuşak Attilâ İlhan, Rıfat Ilgaz ve Ceyhun Atuf Kansu'dur. Nâzım ve Lav 1940'a kadarki kuşaktandır; Ahmet Kutsi Tecer ile Faruk Nafiz ise memleket şiirinin şairleridir.
 
 ## Özet kartı
 

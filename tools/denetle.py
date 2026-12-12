@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Ders ve alıştırma dosyalarının biçimini denetler. Hata varsa 1 ile çıkar."""
 import json, re, sys, pathlib, collections
+from fractions import Fraction
 K = pathlib.Path(__file__).resolve().parent.parent
 hata, sayac = [], collections.Counter()
 def sorular(metin):
@@ -8,6 +9,17 @@ def sorular(metin):
 BOLUMLER = ('<div class="giris" dir="rtl" lang="ar">', "**Bu dersin sonunda:**", "## Önce hatırla", "## ÖSYM tuzakları",
             "## Kendini dene", "## Özet kartı", "## Sonraki adım")
 GORSEL = re.compile(r"!\[[^\]]*\]\(([^ )]+)")
+def sayi(s):
+    """Seçenek tek bir sayıysa değeri (kesir, ondalık virgül, binlik nokta ya da boşluk), değilse None."""
+    s = s.strip().strip("$").strip().replace("−", "-").replace("{,}", ",").replace("\\,", "").replace(" ", "")
+    s = re.sub(r"^(-?)\\[dt]?frac\{(\d+)\}\{(\d+)\}$", r"\1\2/\3", s)
+    if re.fullmatch(r"-?\d{1,3}(\.\d{3})+", s): s = s.replace(".", "")
+    if re.fullmatch(r"-?\d+(,\d+)?", s): return Fraction(s.replace(",", "."))
+    if re.fullmatch(r"-?\d+/0*[1-9]\d*", s): return Fraction(s)
+def sira_denetle(ad, i, b):
+    """Beş seçeneğin hepsi tek bir sayıysa küçükten büyüğe dizilmiş olmalı (ÖSYM düzeni)."""
+    v = [sayi(t) for t in re.findall(r"^[A-E]\) (.*?) *$", b, flags=re.M)]
+    if len(v) == 5 and None not in v and v != sorted(v): hata.append(f"{ad} soru {i}: sayı seçenekleri küçükten büyüğe sıralı değil")
 def gorselleri_denetle(ad, metin):
     for g in GORSEL.findall(metin):
         if not (K / g).exists(): hata.append(f"{ad}: görsel dosyası yok ({g})")
@@ -43,6 +55,7 @@ for d in json.loads((K / "data/mufredat.json").read_text(encoding="utf8")):
                     if not c: hata.append(f"{dosya.name} soru {i}: **Cevap:** yok")
                     elif dosya is alis: sayac[c.group(1)] += 1
                     if "**Çözüm:**" not in b: hata.append(f"{dosya.name} soru {i}: **Çözüm:** yok")
+                    sira_denetle(dosya.name, i, b)
                 if m.count("$") % 2: hata.append(f"{dosya.name}: eşleşmeyen $ işareti")
 # Denemeler: soru sayısı ön maddeyle uyumlu, her soruda A–E, cevap, çözüm ve konu etiketi; harfler dengeli
 for dosya in sorted((K / "denemeler").glob("*/*.md")):
@@ -60,6 +73,7 @@ for dosya in sorted((K / "denemeler").glob("*/*.md")):
         if not c: hata.append(f"{ad} soru {i}: **Cevap:** yok")
         else: harf[c.group(1)] += 1
         if "**Çözüm:**" not in b: hata.append(f"{ad} soru {i}: **Çözüm:** yok")
+        sira_denetle(ad, i, b)
     if m.count("$") % 2: hata.append(f"{ad}: eşleşmeyen $ işareti")
     gorselleri_denetle(ad, m)
     if len(s) >= 20 and harf and max(harf.values()) > 0.3 * len(s) + 1: hata.append(f"{ad}: cevap harfleri dengesiz {dict(harf)}")

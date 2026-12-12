@@ -3,7 +3,7 @@ baslik: Kalıtımla İlgili Kavramlar, Olasılık İlkeleri ve Gamet Çeşitleri
 ders: tyt-biyoloji
 sure: 25 dk
 kaynak: MEBİ Konu Özeti a8cdc267b5
-guncelleme: 2026-11-17
+guncelleme: 2026-12-12
 ---
 # Kalıtımla İlgili Kavramlar, Olasılık İlkeleri ve Gamet Çeşitlerinin Bulunması
 
@@ -188,11 +188,11 @@ Genleri bağımsız olan AaBb genotipli bir bireyin ab genotipli gamet oluşturm
 
 A) $\frac{1}{16}$
 B) $\frac{1}{8}$
-C) $\frac{1}{2}$
-D) $\frac{3}{4}$
-E) $\frac{1}{4}$
+C) $\frac{1}{4}$
+D) $\frac{1}{2}$
+E) $\frac{3}{4}$
 
-**Cevap:** E
+**Cevap:** C
 **Çözüm:** a alelinin gamete gitme olasılığı $\frac{1}{2}$, b alelinin gitme olasılığı $\frac{1}{2}$'dir. İkisinin birlikte gitmesi: $\frac{1}{2} \cdot \frac{1}{2} = \frac{1}{4}$.
 
 ## Özet kartı

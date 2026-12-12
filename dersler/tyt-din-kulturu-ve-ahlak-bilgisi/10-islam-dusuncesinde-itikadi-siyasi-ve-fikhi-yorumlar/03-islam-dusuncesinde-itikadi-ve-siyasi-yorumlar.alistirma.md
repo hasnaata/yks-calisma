@@ -15,12 +15,12 @@ Fikirleri Ehlisünnet düşüncesinin gelişiminde etkili olan isim aşağıdaki
 
 A) Cafer Sadık
 B) Muhammed Mehdi
-C) Ahmed bin Hanbel
+C) Vasıl bin Ata
 D) Hasan Basri
-E) Malik bin Enes
+E) Zeyd bin Ali
 
 **Cevap:** D
-**Çözüm:** Ehlisünnet düşüncesinin gelişiminde Hasan Basri'nin fikirleri etkili olmuştur. Muhammed Mehdi İmamiye'nin on ikinci imamıdır; Cafer Sadık, Ahmed bin Hanbel ve Malik bin Enes fıkıh imamlarıdır.
+**Çözüm:** Ehlisünnet düşüncesinin gelişiminde Hasan Basri'nin fikirleri etkili olmuştur. Muhammed Mehdi İmamiye'nin on ikinci imamı, Cafer Sadık İmamiye'nin altıncı imamıdır; Vasıl bin Ata Mutezile'nin kurucusu, Zeyd bin Ali ise Zeydiye'nin adını aldığı imamdır.
 
 ### Soru 2 · Kolay
 Ebu Mansur Matüridi, inanç ve amel konularında aşağıdakilerden hangisinin görüşlerinden etkilenmiştir?

@@ -21,7 +21,7 @@ guncelleme: 2026-12-12
 
 </div>
 
-**Bu dersin sonunda:** Türklerin İslamiyet'i kabul etmesini kolaylaştıran ve geciktiren etkenleri ayırabilecek, 751–1230 arasındaki dönüm noktalarını sıraya koyabileceksin.
+**Bu dersin sonunda:** Türklerin İslamiyet'i kabul etmesini kolaylaştıran ve geciktiren etkenleri ayırabilecek, 751–1231 arasındaki dönüm noktalarını sıraya koyabileceksin.
 
 > **TYT'de yeri:** Eski Türk inancıyla İslamiyet'in benzerliğini anlatan kısa bir parça verilip "hangisine ulaşılabilir?" diye sorulur. Talas Savaşı'nın önemi, "Türkmen" kavramı ve olayların kronolojik sırası da sık gelir.
 
@@ -96,7 +96,7 @@ Türkler İslamiyet'le **VIII. yüzyıl başlarında** tanıştı, **X. yüzyıl
 | 1077 | Türkiye Selçuklu Devleti kuruldu | |
 | 1097 | Harzemşahlar kuruldu | |
 
-Yıkılışlar: **Büyük Selçuklu 1157**, **Gazneliler 1187**, **Karahanlılar 1212**, **Harzemşahlar 1230**.
+Yıkılışlar: **Büyük Selçuklu 1157**, **Gazneliler 1187**, **Karahanlılar 1212**, **Harzemşahlar 1231**. Harzemşahlar 1230'da Yassıçemen'de yenildi, devlet 1231'de sona erdi; bazı kaynaklarda yıkılış yılı 1230 olarak geçer.
 
 Kolay hatırlama: savaşların sırası **D-P-M** (Dandanakan 1040, Pasinler 1048, Malazgirt 1071). Önce Gaznelilerle, sonra Bizans'la iki kez.
 

@@ -80,7 +80,7 @@ Avrupalılar okyanus hâkimiyeti için yelkenli savaş gemileriyle donanma kurdu
 
 ## Osmanlı'nın denizlerdeki egemenliği zayıflıyor
 
-![Zaman şeridi: üstte 1600–1602 İngiliz ve Hollanda şirketleri, 1664 Fransız şirketi, 1773 Tersane Hendesehanesi; altta 1654 Venedik'in Çanakkale ablukası, 1770 Çeşme Baskını.](gorsel/tyt-tarih/12-02-denizcilik-seridi.svg "Mavi: Avrupa'nın okyanus şirketleri. Kırmızı: Osmanlı'nın denizdeki yenilgileri. Yeşil: Osmanlı'nın cevabı. Yıllar gerçek aralıklarla yerleştirildi.")
+![Zaman şeridi: üstte 1600–1602 İngiliz ve Hollanda şirketleri, 1664 Fransız şirketi, 1775 Tersane Hendesehanesi; altta 1654 Venedik'in Çanakkale ablukası, 1770 Çeşme Baskını.](gorsel/tyt-tarih/12-02-denizcilik-seridi.svg "Mavi: Avrupa'nın okyanus şirketleri. Kırmızı: Osmanlı'nın denizdeki yenilgileri. Yeşil: Osmanlı'nın cevabı. Yıllar gerçek aralıklarla yerleştirildi.")
 
 | Olay | Ne oldu? | Gösterdiği |
 |---|---|---|
@@ -89,7 +89,7 @@ Avrupalılar okyanus hâkimiyeti için yelkenli savaş gemileriyle donanma kurdu
 | **Tersane Hendesehanesi** | Cezayirli Gazi Hasan Paşa'nın girişimiyle kuruldu; bugünkü **Deniz Harp Okulu**'nun temelidir. | Yenilgiye cevap: **eğitimli denizci** yetiştirmek. |
 | **Baron de Tott** | III. Mustafa, donanmayı iyileştirmesi için bu **Fransız mühendisi** görevlendirdi. | Batı'dan uzman getirme. |
 
-Tersane Hendesehanesinin kuruluşu Deniz Harp Okulu'nun kabulüne göre **1773**'tür; bazı kaynaklarda 1775 olarak geçer. Sınavda yıl değil, kurumun **neden** açıldığı sorulur.
+Tersane Hendesehanesi **1775**'te kuruldu (Deniz Harp Okulu kuruluş yılını 1773 kabul eder). Kurum, ilerideki derslerde **Mühendishane-i Bahr-i Hümâyun** adıyla karşına çıkacak. Sınavda yıl değil, kurumun **neden** açıldığı sorulur.
 
 Bağlantıyı kur: Kâtip Çelebi'nin uyarısı (tecrübeli denizci) → 1654'te tecrübesizlik yüzünden yenilgi → 1770'te donanmanın yok olması → Hendesehane ile **denizcilik eğitimi**. Bir sonraki derste Çeşme Baskını'nın büyük savaştaki yerini göreceksin.
 
@@ -132,7 +132,7 @@ E) Manevra kabiliyeti
 **Çözüm:** Kürekle hareket eden kadırga, kalyona göre daha kolay manevra yapar. Daha çok top ve asker taşımak, okyanusa dayanıklılık ve rüzgârla hareket kalyonun özellikleridir.
 
 ### Soru 3
-1773'te kurulan Tersane Hendesehanesi ile III. Mustafa'nın bir Fransız mühendisi donanma için görevlendirmesi birlikte düşünüldüğünde Osmanlı Devleti'nin hangi amaçla hareket ettiği söylenebilir?
+1775'te kurulan Tersane Hendesehanesi ile III. Mustafa'nın bir Fransız mühendisi donanma için görevlendirmesi birlikte düşünüldüğünde Osmanlı Devleti'nin hangi amaçla hareket ettiği söylenebilir?
 
 A) Denizcilikte Batı'daki gelişmeleri izleyerek eğitimli insan gücü oluşturmak
 B) Kadırgayı yeniden donanmanın temeli yapmak

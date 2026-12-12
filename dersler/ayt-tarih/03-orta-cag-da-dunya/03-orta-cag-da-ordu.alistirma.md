@@ -86,7 +86,7 @@ D) Ordu-millet anlayışının benimsenmesiyle
 E) Piyadelerin süvarilerden daha etkili olmasıyla
 
 **Cevap:** D
-**Çözüm:** Ordu-millet anlayışında savaşabilecek her erkek askerdir; halk zaten ordu olduğu için para ile asker tutmaya gerek kalmaz. Kısa sefer ve sınırlı lojistik Avrupa ordusunun, ağır zırh yerleşik orduların özelliğidir.
+**Çözüm:** Ordu-millet anlayışında eli silah tutan herkes askerdir; halk zaten ordu olduğu için para ile asker tutmaya gerek kalmaz. Kısa sefer ve sınırlı lojistik Avrupa ordusunun, ağır zırh yerleşik orduların özelliğidir.
 
 ## ÖSYM tarzı
 

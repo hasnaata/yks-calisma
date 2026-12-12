@@ -28,7 +28,7 @@ guncelleme: 2026-12-12
 ## Önce hatırla
 
 <details><summary>Geçen dersten: Ridaniye Savaşı'nın (1517) Osmanlı Devleti için en önemli iki sonucu nedir?</summary>
-Memlûk Devleti yıkıldı; Suriye, Mısır ve Hicaz Osmanlı'ya katıldı. Halifelik Osmanlılara geçti ve Osmanlı İslam dünyasının lideri oldu. Doğu Akdeniz'den geçen Baharat Yolu da Osmanlı denetimine girdi.
+Memlûk Devleti yıkıldı; Mısır ve Hicaz Osmanlı'ya katıldı (Suriye, Mercidabık'la alınmıştı). Halifelik Osmanlılara geçti ve Osmanlı İslam dünyasının lideri oldu. Doğu Akdeniz'den geçen Baharat Yolu da Osmanlı denetimine girdi.
 </details>
 
 <details><summary>Geçen dersten: Çaldıran Savaşı (1514) kimlerle yapıldı ve Anadolu için ne sonuç verdi?</summary>

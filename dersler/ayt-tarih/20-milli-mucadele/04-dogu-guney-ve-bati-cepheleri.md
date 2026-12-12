@@ -88,7 +88,7 @@ Gümrü'nün imzalandığı günlerde Ermenistan Sovyet yönetimine girdi. Bu y�
 | Olumlu yönü | Olumsuz yönü |
 |---|---|
 | Düzenli ordu kurulana kadar Yunan ilerleyişini yavaşlattı | Bazı birlikler halktan zorla para ve erzak topladı |
-| İşgalin iç bölgelere yayılmasını engelledi | Vermeyenleri cezalandırdı, halkla çatıştı |
+| İşgalin iç bölgelere yayılmasını geciktirdi | Vermeyenleri cezalandırdı, halkla çatıştı |
 
 Bu sorunlar ve büyük bir orduya karşı kesin sonuçlu savaş gereği, **düzenli orduya** geçişi zorunlu kıldı. Batı Anadolu'daki milis kuvvetleri birleştirildi, başına **Ali Fuat Paşa** getirildi. Düzenli orduya katılmak istemeyen **Çerkez Ethem** ise ayaklandı.
 

@@ -105,7 +105,7 @@ D) 1875'teki karar ile borçların tamamı silinmiştir.
 E) Alacaklılar yalnızca yatırım amaçlı kredi vermiştir.
 
 **Cevap:** A
-**Çözüm:** Paranın nereye harcanacağına borç verenin karar vermesi, Osmanlı'nın kendi maliyesini yönetme gücünün zayıfladığını gösterir. Paralar yatırıma gitmediği için B ve E, ödemelerin azaltıldığı ilan edildiği için C yanlıştır; parça borçların silindiğini değil, ödemelerin azaltıldığını söyler.
+**Çözüm:** Paranın nereye harcanacağına borç verenin karar vermesi, Osmanlı'nın kendi maliyesini yönetme gücünün zayıfladığını gösterir. Paralar yatırıma gitmediği için B ve E, ödemelerin azaltıldığı ilan edildiği için C yanlıştır; paragraf borçların silindiğini değil, ödemelerin azaltıldığını söylediği için D de yanlıştır.
 
 ### Soru 8 · ÖSYM tarzı
 Mısır Valisi Mehmet Ali Paşa'nın isyanı karşısında Rusya'dan yardım alan Osmanlı Devleti, 1833'te Hünkâr İskelesi Antlaşması'nı imzalamıştır. Bu yakınlaşmadan rahatsız olan Osmanlı yönetimi, 1838'de İngiltere ile bir ticaret antlaşması yaparak İngiliz tüccarına geniş haklar tanımış ve Mehmet Ali Paşa'ya karşı İngiltere'nin desteğini kazanmayı ummuştur.

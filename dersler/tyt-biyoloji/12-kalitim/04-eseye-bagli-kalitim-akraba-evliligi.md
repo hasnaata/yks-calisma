@@ -3,7 +3,7 @@ baslik: Eşeye Bağlı Kalıtım, Akraba Evliliği
 ders: tyt-biyoloji
 sure: 25 dk
 kaynak: MEBİ Konu Özeti ec1023e80d
-guncelleme: 2026-11-17
+guncelleme: 2026-12-12
 ---
 # Eşeye Bağlı Kalıtım, Akraba Evliliği
 
@@ -199,11 +199,11 @@ Kısmi renk körlüğü bakımından taşıyıcı bir anne ile sağlıklı bir b
 
 A) $0$
 B) $\frac{1}{8}$
-C) $\frac{1}{2}$
-D) $\frac{3}{4}$
-E) $\frac{1}{4}$
+C) $\frac{1}{4}$
+D) $\frac{1}{2}$
+E) $\frac{3}{4}$
 
-**Cevap:** E
+**Cevap:** C
 **Çözüm:** $X^RX^r \times X^RY$ → $X^RX^R$, $X^RX^r$, $X^RY$, $X^rY$; her biri $\frac{1}{4}$. Renk körü erkek yalnızca $X^rY$ kutusudur: $\frac{1}{4}$. Soru "erkek çocuklarının renk körü olma olasılığı" olsaydı cevap $\frac{1}{2}$ olurdu.
 
 ## Özet kartı

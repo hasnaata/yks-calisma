@@ -2,7 +2,7 @@
 baslik: Karışım Problemleri · Alıştırma
 ders: tyt-matematik
 soru: 12
-guncelleme: 2026-11-17
+guncelleme: 2026-12-12
 ---
 # Alıştırma: Karışım Problemleri
 
@@ -152,7 +152,7 @@ D) 180
 E) 200
 
 **Cevap:** A
-**Çözüm:** Aktarılan $x$ g, %20'liktir; içinde $0{,}2x$ g tuz vardır. İkinci kapta tuz $100 + 0{,}2x$, karışım $200 + x$: $\frac{100 + 0{,}2x}{200 + x} = 0{,}4$. $100 + 0{,}2x = 80 + 0{,}4x$, $x = 100$ g. Kısa yol: 40, 50'ye $10$, 20'ye $20$ uzakta; miktarlar $2 : 1$, yani ikinci kaptaki 200 g'a karşılık 100 g. 200, oranı ters kuranın bulduğu değerdir.
+**Çözüm:** Aktarılan $x$ g, %20'liktir; içinde $0{,}2x$ g tuz vardır. İkinci kapta tuz $100 + 0{,}2x$, karışım $200 + x$: $\frac{100 + 0{,}2x}{200 + x} = 0{,}4$. $100 + 0{,}2x = 80 + 0{,}4x$, $x = 100$ g. Kısa yol: 40, 50'ye $10$, 20'ye $20$ uzakta; miktarlar $2 : 1$, yani ikinci kaptaki 200 g'a karşılık 100 g. 200, aktarılan miktarı ikinci kaptakine eşit sanmaktır; o zaman karışım $\frac{140}{400}$, yani %35'lik olurdu.
 
 ### Soru 11 · ÖSYM tarzı
 Bir altının ayarı, 24 birim altın karışımında bulunan saf altın birimi sayısıdır. Örneğin 18 ayar bir altının $\frac{18}{24}$'ü saf altındır.

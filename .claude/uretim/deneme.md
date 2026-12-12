@@ -30,7 +30,7 @@ Bu dosya, deneme sınavı yazan alt ajanın iş tanımıdır. Biçim kuralları 
 
 ## Sorular
 
-- **Özgün ve yeni.** ÖSYM çıkmış sorularını kopyalama. Dersteki ve alıştırmadaki hiçbir soruyu tekrar etme: aynı kök, aynı parça, aynı öncül kümesi, aynı sayılar ya da aynı şekil kullanılmaz. Aynı bilgi başka bir durumla, başka bir açıdan sorulur.
+- **Özgün ve yeni.** ÖSYM çıkmış sorularını kopyalama. Dersteki ve alıştırmadaki hiçbir soruyu tekrar etme: aynı kök, aynı parça, aynı öncül kümesi, aynı seçenek kümesi, aynı sayılar ya da aynı şekil kullanılmaz; aynı durumun yalnızca sayıları değiştirilmez, aynı kurgu tersinden de sorulmaz. Aynı denemenin içinde de bir parça, bir konu ayrıntısı ya da bir kurgu iki soruda kullanılmaz (bir parçaya bağlı ikili sorular dışında). Aynı bilgi başka bir durumla, başka bir açıdan sorulur (tekrarın tam tanımı: `deneme-denetci.md`, 3. bölüm, "Tekrar yok").
 - **Dersle çözülür.** Her soru öncelikli dersteki (gerekiyorsa konunun diğer derslerindeki) bilgiyle çözülür; derste olmayan bilgi istemez. Cevabı ders kitaplarının farklı tanımladığı bir ayrıntıya göre değişen soru yazma (örn. kapalı aralığın uç noktası yerel ekstremum sayılır mı?): dersteki tanımı kullan ve soruyu iki tanımla da aynı cevabı verecek biçimde kur.
 - **Gerçek sınav tarzı** (`yazar.md` "Derse göre soru tarzı"): TYT soruları kısa bir parça, belge, harita, grafik ya da durum verir ve yorum ister; AYT soruları bilgi ve bağlantı da ister. Bir denemede aynı kalıp üst üste gelmez: öncüllü (I, II, III) sorular toplamın üçte birini geçmez.
 - **Zorluk** plandaki dağılımdadır. Kolay: tek adım, doğrudan kavram. Orta: iki adım ya da parçayı kavramla eşleştirme. Seçici: birden çok bilgiyi birleştirir, güçlü çeldiricisi vardır; yine de süresi içinde çözülür (hileli ya da belirsiz olmaz).
@@ -54,7 +54,7 @@ Derse göre:
 
 ## Rapor
 
-Son iletin kısa olsun (en çok 12 satır), yönetmen onu okuyacak:
+Son iletin kısa olsun (en çok 12 satır), yönetmen onu okuyacak. Göndermeden önce aynı raporu görev iletisinde adı verilen dosyaya da kaydet: rapor anahtarı içerdiği için denetçinin görev iletisine konmaz; denetçi onu kör çözümünü bitirdikten sonra o dosyadan okur.
 
 ```
 YAZILDI: denemeler/<ders-id>/NN.md, <n> soru, <şekil sayısı> şekil

@@ -85,7 +85,7 @@ I. $\lim\limits_{x \to 2} f(x) = 3$
 
 II. $f(2) = 3$
 
-III. $x = 2$, $f$'nin grafiğinde bir kritik noktadır.
+III. $f$'nin grafiğinde $(2, 3)$ noktasında içi boş bir daire (delik) vardır.
 
 ifadelerinden hangileri doğrudur?
 
@@ -96,7 +96,7 @@ D) I ve III
 E) II ve III
 
 **Cevap:** D
-**Çözüm:** Sağdan ve soldan limitler eşit, limit $3$'tür: I doğru. $f$, $2$'de tanımsız olduğu için $f(2)$ diye bir değer yoktur: II yanlış. Grafikte $(2, 3)$ noktasında bir delik vardır; kopukluk olduğu için $x = 2$ kritik noktadır: III doğru.
+**Çözüm:** Sağdan ve soldan limitler eşit, limit $3$'tür: I doğru. $f$, $2$'de tanımsız olduğu için $f(2)$ diye bir değer yoktur: II yanlış. Eğri iki taraftan $3$ yüksekliğine gidiyor ama $x = 2$'de fonksiyonun değeri yok; grafikte $(2, 3)$ noktasında içi boş daire (delik) kalır: III doğru.
 
 ### Soru 6 · Orta
 Aşağıda $f$ fonksiyonunun grafiği verilmiştir.

@@ -81,7 +81,7 @@ Bu süreçte Osmanlı dışarıda Safeviler ve Avusturya, içeride **Celali İsy
 
 - **IV. Mehmet** ve Sadrazam **Fazıl Ahmet Paşa** 1672'de Lehistan'a yürüyüp **Kamaniçe Kalesi**'ni fethetti.
 - **18 Ekim 1672 Bucaş Antlaşması** ile **Podolya** Osmanlı'ya katıldı.
-- Osmanlı bu antlaşmayla **Batı'da en geniş sınırlarına** ulaştı. Bucaş, Osmanlı'nın **topraklarına toprak kattığı son antlaşma** olarak bilinir (sonraki kazanımlar, kaybedilen yerlerin geri alınmasıdır).
+- Osmanlı bu antlaşmayla **Batı'da en geniş sınırlarına** ulaştı. Bucaş, Osmanlı'nın **Batı'da topraklarına toprak kattığı son antlaşma** olarak bilinir.
 
 ### Çehrin ve Bahçesaray (1681)
 

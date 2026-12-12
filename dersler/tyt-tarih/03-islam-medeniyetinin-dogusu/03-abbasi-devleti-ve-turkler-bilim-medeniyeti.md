@@ -220,7 +220,7 @@ E) Bîrûnî
 
 - Abbasiler 750'de Emevileri yıktı; Mansur Bağdat'ı kurdu, Arap-mevali farkını kaldırdı, vezirliği kurdu. En parlak dönem Harun Reşid. 1258 Hülagü Bağdat'ı aldı; halifelik Kahire'de 1517'ye kadar sürdü.
 - Türkler: Talas (751) → Memun ve Mutasım orduya aldı → Samarra → yönetimde güç → 1055 Tuğrul Bey Bağdat'ta.
-- Mısır sırası: Tolunoğulları (ilk Müslüman Türk devleti, Tulûniyye Camisi) → İhşîdîler → Eyyubiler (Hıttin 1187, Kudüs, Hadimü'l-Haremeyn) → Memlûklular (Aybek, 1517'de Yavuz yıktı).
+- Mısır sırası: Tolunoğulları (Mısır'da ilk Müslüman Türk devleti, Tulûniyye Camisi) → İhşîdîler → Eyyubiler (Hıttin 1187, Kudüs, Hadimü'l-Haremeyn) → Memlûklular (Aybek, 1517'de Yavuz yıktı).
 - İlk kütüphane Emeviler döneminde, ilk medrese Nişabur'da; Beytü'l-hikme ilim hareketini başlattı.
 - Endülüs: Sicilya ve İspanya'da Latince çeviriler, Aristo Avrupa'ya; kâğıt, pirinç, şeker kamışı, pamuk; Kurtuba Camisi.
 - Farabi: İkinci Öğretmen, siyaset felsefesi. İbn Sina: Avicenna, el-Kanûn. Gazali: şüphe, İhyâ. İbn Rüşd: Averroes, Aristo yorumcusu.

@@ -39,12 +39,12 @@ $\sin\alpha = -\frac{8}{17}$ ve $\cos\alpha = -\frac{15}{17}$ olduğuna göre $\
 
 A) $-\frac{289}{120}$
 B) $-\frac{161}{120}$
-C) $\frac{161}{120}$
-D) $1$
+C) $1$
+D) $\frac{161}{120}$
 E) $\frac{289}{120}$
 
 **Cevap:** E
-**Çözüm:** $\tan\alpha = \frac{-8/17}{-15/17} = \frac{8}{15}$, $\cot\alpha = \frac{15}{8}$; toplam $\frac{64 + 225}{120} = \frac{289}{120}$. İki eksi birbirini götürür; A işaret hatasıdır. B, $\tan\alpha - \cot\alpha$; D, çarpımlarıdır.
+**Çözüm:** $\tan\alpha = \frac{-8/17}{-15/17} = \frac{8}{15}$, $\cot\alpha = \frac{15}{8}$; toplam $\frac{64 + 225}{120} = \frac{289}{120}$. İki eksi birbirini götürür; A işaret hatasıdır. B, $\tan\alpha - \cot\alpha$; C, çarpımlarıdır.
 
 ## Orta
 

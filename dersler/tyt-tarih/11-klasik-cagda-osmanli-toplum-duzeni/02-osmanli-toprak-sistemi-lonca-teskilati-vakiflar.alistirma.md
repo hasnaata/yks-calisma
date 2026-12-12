@@ -75,7 +75,7 @@ E) Zeamet
 **Çözüm:** Bölgenin eski sahibi olan ve katılmayı sağlayan mahallî beylere yurtluk ve ocaklık verilirdi. Paşmaklık saray kadınlarına, arpalık görevdeki saray adamlarına verilir; mukataanın geliri hazineye gider; zeamet orta gelirli dirliktir.
 
 ### Soru 6 · Orta
-Bir Osmanlı kasabasında iki kişinin mülk toprağı vardır. Ahmet'in ailesi fetihten önce de Müslümandır; Nikola ise gayrimüslimdir. İkisi de bu yıl topraklarından 100'er kile buğday almıştır.
+Bir Osmanlı kasabasında iki kişinin mülk toprağı vardır. Ahmet'in ailesi fetihten önce de Müslümandır; Nikola ise gayrimüslimdir. İkisi de bu yıl topraklarından 100'er kile buğday almıştır. Bu kasabada öşür ürünün onda biri, haraç ise beşte biri olarak alınmaktadır.
 
 Ahmet ve Nikola'nın devlete ödeyeceği buğday miktarı sırasıyla aşağıdakilerden hangisidir?
 

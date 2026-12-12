@@ -2,7 +2,7 @@
 baslik: Mendel İlkeleri ve Çaprazlamalar · Alıştırma
 ders: tyt-biyoloji
 soru: 12
-guncelleme: 2026-11-16
+guncelleme: 2026-12-12
 ---
 # Alıştırma: Mendel İlkeleri ve Çaprazlamalar
 
@@ -54,24 +54,24 @@ Heterozigot uzun boylu bir bezelye ile kısa boylu bir bezelye çaprazlanıyor. 
 Bu çaprazlamadan kısa boylu bir bezelye oluşma olasılığı kaçtır?
 
 A) $\frac{1}{4}$
-B) $\frac{1}{2}$
-C) $\frac{3}{4}$
-D) $\frac{1}{3}$
+B) $\frac{1}{3}$
+C) $\frac{1}{2}$
+D) $\frac{3}{4}$
 E) $1$
 
-**Cevap:** B
+**Cevap:** C
 **Çözüm:** Çaprazlama Tt × tt'dir. Tt bireyi $\frac{1}{2}$ T, $\frac{1}{2}$ t gameti; tt bireyi yalnızca t gameti verir. Yavrular $\frac{1}{2}$ Tt (uzun), $\frac{1}{2}$ tt (kısa) olur.
 
 ### Soru 5 · Orta
 AaBb × AaBb çaprazlamasından, A karakteri bakımından baskın ve B karakteri bakımından çekinik fenotipli bir yavru oluşma olasılığı kaçtır?
 
 A) $\frac{1}{16}$
-B) $\frac{1}{4}$
-C) $\frac{9}{16}$
-D) $\frac{3}{16}$
-E) $\frac{3}{8}$
+B) $\frac{3}{16}$
+C) $\frac{1}{4}$
+D) $\frac{3}{8}$
+E) $\frac{9}{16}$
 
-**Cevap:** D
+**Cevap:** B
 **Çözüm:** Aa × Aa → baskın fenotip $\frac{3}{4}$. Bb × Bb → çekinik fenotip (bb) $\frac{1}{4}$. Birlikte: $\frac{3}{4} \cdot \frac{1}{4} = \frac{3}{16}$. Bu, 9 : 3 : 3 : 1 oranındaki "3"lerden biridir.
 
 ### Soru 6 · Orta
@@ -94,10 +94,10 @@ Bu tohumlardan kaç tanesinin heterozigot genotipli olması beklenir?
 A) 40
 B) 80
 C) 120
-D) 240
-E) 160
+D) 160
+E) 240
 
-**Cevap:** E
+**Cevap:** D
 **Çözüm:** Aa × Aa → 1 AA : 2 Aa : 1 aa. Heterozigot oranı $\frac{2}{4} = \frac{1}{2}$'dir: $320 \cdot \frac{1}{2} = 160$. 240, mor çiçekli (baskın fenotipli) olması beklenen tohum sayısıdır; 80 ise beyaz çiçekli olanların sayısıdır.
 
 ## ÖSYM tarzı
@@ -119,9 +119,9 @@ AaBb × Aabb çaprazlamasından aaBb genotipli bir yavru oluşma olasılığı k
 
 A) $\frac{1}{16}$
 B) $\frac{1}{8}$
-C) $\frac{1}{4}$
-D) $\frac{3}{8}$
-E) $\frac{3}{16}$
+C) $\frac{3}{16}$
+D) $\frac{1}{4}$
+E) $\frac{3}{8}$
 
 **Cevap:** B
 **Çözüm:** Aa × Aa → aa olasılığı $\frac{1}{4}$. Bb × bb → Bb olasılığı $\frac{1}{2}$. Birlikte: $\frac{1}{4} \cdot \frac{1}{2} = \frac{1}{8}$.
@@ -129,13 +129,13 @@ E) $\frac{3}{16}$
 ### Soru 10 · ÖSYM tarzı
 AaBbDd × aaBbDd çaprazlamasından üç karakter bakımından da baskın fenotipli bir yavru oluşma olasılığı kaçtır?
 
-A) $\frac{27}{64}$
-B) $\frac{3}{32}$
-C) $\frac{9}{16}$
-D) $\frac{9}{32}$
-E) $\frac{9}{64}$
+A) $\frac{3}{32}$
+B) $\frac{9}{64}$
+C) $\frac{9}{32}$
+D) $\frac{27}{64}$
+E) $\frac{9}{16}$
 
-**Cevap:** D
+**Cevap:** C
 **Çözüm:** Aa × aa → baskın $\frac{1}{2}$. Bb × Bb → baskın $\frac{3}{4}$. Dd × Dd → baskın $\frac{3}{4}$. Birlikte: $\frac{1}{2} \cdot \frac{3}{4} \cdot \frac{3}{4} = \frac{9}{32}$. $\frac{27}{64}$, A karakteri de Aa × Aa olsaydı bulunurdu.
 
 ### Soru 11 · ÖSYM tarzı
@@ -163,11 +163,11 @@ Bir karakter bakımından heterozigot iki bireyin çaprazlanmasından oluşan ya
 
 Ayrılan bu yavrular arasından rastgele seçilen bir bireyin heterozigot genotipli olma olasılığı kaçtır?
 
-A) $\frac{1}{2}$
-B) $\frac{2}{3}$
-C) $\frac{1}{3}$
-D) $\frac{3}{4}$
-E) $\frac{1}{4}$
+A) $\frac{1}{4}$
+B) $\frac{1}{3}$
+C) $\frac{1}{2}$
+D) $\frac{2}{3}$
+E) $\frac{3}{4}$
 
-**Cevap:** B
+**Cevap:** D
 **Çözüm:** Aa × Aa → 1 AA : 2 Aa : 1 aa. Baskın fenotipli olanlar 1 AA ve 2 Aa'dır; aa elenir. Bu üç eşit olasılıklı durumdan ikisi heterozigottur: $\frac{2}{3}$. $\frac{1}{2}$ cevabı, çekinik fenotipli yavrular da hesaba katılırsa bulunur.

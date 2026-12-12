@@ -177,10 +177,10 @@ A) Bedir Savaşı
 B) Hendek Savaşı
 C) Hayber'in Fethi
 D) Taif Seferi
-E) Tebük Seferi
+E) Mute Savaşı
 
 **Cevap:** D
-**Çözüm:** Taif Seferi (630) ile Müslümanlar Arabistan'a hâkim olmuştur. Hayber'in Fethi Şam ticaret yolunun denetimini, Tebük Arabistan dışına ilk seferi ifade eder; Bedir bir zafer, Hendek son savunma savaşıdır.
+**Çözüm:** Taif Seferi (630) ile Müslümanlar Arabistan'a hâkim olmuştur. Hayber'in Fethi Şam ticaret yolunun denetimini, Mute Bizans'la ilk savaşı ifade eder; Bedir bir zafer, Hendek son savunma savaşıdır.
 
 ### Soru 3
 Aşağıdakilerden hangisi Hz. Ali döneminde **görülmemiştir**?

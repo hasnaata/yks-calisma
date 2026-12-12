@@ -26,13 +26,13 @@ E) Paris Barış Konferansı – İzmir'in İtalya'ya bırakılması
 Fener Rum Patrikhanesinin desteğiyle Batı Anadolu'da Rum nüfusunu artırmaya ve Doğu Karadeniz'de bir Rum devleti kurmaya çalışan cemiyet aşağıdakilerden hangisidir?
 
 A) Etniki Eterya
-B) Mavri Mira
+B) Kürt Teâli
 C) Hınçak
 D) Alyans İsrailit
 E) Taşnaksutyun
 
 **Cevap:** A
-**Çözüm:** Batı Anadolu'da Rum nüfusunu artırma ve Doğu Karadeniz'de Rum devleti kurma amaçlarını birlikte taşıyan cemiyet Etniki Eterya'dır. Mavri Mira da Patrikhane destekli bir Rum cemiyetidir ama amacı Megali İdea'dır; Hınçak ve Taşnaksutyun Ermeni, Alyans İsrailit Yahudi cemiyetidir.
+**Çözüm:** Batı Anadolu'da Rum nüfusunu artırma ve Doğu Karadeniz'de Rum devleti kurma amaçlarını birlikte taşıyan cemiyet Etniki Eterya'dır. Kürt Teâli bir Rum cemiyeti değildir, Patrikhaneyle de ilgisi yoktur; Hınçak ve Taşnaksutyun Ermeni, Alyans İsrailit Yahudi cemiyetidir.
 
 ### Soru 3 · Kolay
 İzmir Redd-i İlhak Cemiyeti, aşağıdaki kongrelerin hangilerinin toplanmasında etkili olmuştur?

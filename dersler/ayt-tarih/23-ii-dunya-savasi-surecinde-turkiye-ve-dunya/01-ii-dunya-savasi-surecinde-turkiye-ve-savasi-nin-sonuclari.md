@@ -28,7 +28,7 @@ guncelleme: 2026-12-12
 ## Önce hatırla
 
 <details><summary>Geçen dersten: Balkan Antantı (1934) ve Sadabat Paktı (1937) hangi tehdide karşı kurulmuştu?</summary>
-İkisi de İtalya ve Almanya'daki totaliter rejimlerin saldırgan, yayılmacı politikasına karşı kuruldu. Sadabat Paktı'nda özellikle İtalya'nın Habeşistan'ı işgali etkili oldu. Bu derste o tehdidin dünya savaşına nasıl dönüştüğünü göreceksin.
+Balkan Antantı İtalya ve Almanya'daki totaliter rejimlerin saldırgan, yayılmacı politikasına, Sadabat Paktı ise İtalya'nın Habeşistan'ı işgaline ve doğuya yönelik yayılmacılığına karşı kuruldu. Bu derste o tehdidin dünya savaşına nasıl dönüştüğünü göreceksin.
 </details>
 
 <details><summary>Geçen dersten: Montrö Boğazlar Sözleşmesi (1936) Türkiye'ye ne kazandırdı?</summary>

@@ -2,7 +2,7 @@
 baslik: Üslü İfade İçeren Denklem ve Eşitsizlikler · Alıştırma
 ders: tyt-matematik
 soru: 12
-guncelleme: 2026-11-17
+guncelleme: 2026-12-12
 ---
 # Alıştırma: Üslü İfade İçeren Denklem ve Eşitsizlikler
 
@@ -177,4 +177,4 @@ D) 6
 E) 7
 
 **Cevap:** E
-**Çözüm:** Hepsini 3 tabanına çevir: $\left(\frac{1}{9}\right)^{x-6} = 3^{-2x+12}$ ve $\frac{1}{27} = 3^{-3}$. Eşitsizlik $3^{-2x+12} \ge 3^x > 3^{-3}$ olur. Taban $3 > 1$, yön aynı: $-2x + 12 \ge x$ ve $x > -3$. İlkinden $x \le 4$. Birlikte $-3 < x \le 4$: tam sayılar $-2, -1, 0, 1, 2, 3, 4$; toplam 7. $x = 4$'ü dahil etmeyen 6, alt sınırda $x > -3$ yerine $x > -2$ alan 5 bulur.
+**Çözüm:** Hepsini 3 tabanına çevir: $\left(\frac{1}{9}\right)^{x-6} = 3^{-2x+12}$ ve $\frac{1}{27} = 3^{-3}$. Eşitsizlik $3^{-2x+12} \ge 3^x > 3^{-3}$ olur. Taban $3 > 1$, yön aynı: $-2x + 12 \ge x$ ve $x > -3$. İlkinden $x \le 4$. Birlikte $-3 < x \le 4$: tam sayılar $-2, -1, 0, 1, 2, 3, 4$; toplam 7. $x = 4$'ü dahil etmeyen 6; bunun üstüne alt sınırda $x > -3$ yerine $x > -2$ alan 5 bulur.

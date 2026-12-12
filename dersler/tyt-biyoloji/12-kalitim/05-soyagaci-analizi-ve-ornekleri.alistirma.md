@@ -2,7 +2,7 @@
 baslik: Soyağacı Analizi ve Örnekleri · Alıştırma
 ders: tyt-biyoloji
 soru: 12
-guncelleme: 2026-11-16
+guncelleme: 2026-12-12
 ---
 # Alıştırma: Soyağacı Analizi ve Örnekleri
 
@@ -153,11 +153,11 @@ A kan gruplu bir baba ile B kan gruplu bir annenin iki çocuğundan biri O, diğ
 
 Bu çiftin doğacak üçüncü çocuğunun A kan gruplu bir kız olma olasılığı kaçtır?
 
-A) $\frac{1}{4}$
+A) $\frac{1}{16}$
 B) $\frac{1}{8}$
-C) $\frac{1}{16}$
-D) $\frac{1}{2}$
-E) $\frac{3}{8}$
+C) $\frac{1}{4}$
+D) $\frac{3}{8}$
+E) $\frac{1}{2}$
 
 **Cevap:** B
 **Çözüm:** O kan gruplu çocuk (OO) her iki ebeveynden de O aleli almıştır: baba AO, anne BO. AO × BO → AB, AO, BO, OO; A kan grubu (AO) olasılığı $\frac{1}{4}$. Kan grubu otozomal olduğundan cinsiyet ayrıca hesaplanır: kız olma olasılığı $\frac{1}{2}$. Birlikte: $\frac{1}{4} \cdot \frac{1}{2} = \frac{1}{8}$.
@@ -197,13 +197,13 @@ Otozomal çekinik bir hastalığın görüldüğü ailenin soyağacı tablo olar
 
 II-1 numaralı birey, bu hastalık bakımından heterozigot bir erkekle evlenirse doğacak çocuğun hasta olma olasılığı kaçtır?
 
-A) $\frac{1}{4}$
-B) $\frac{1}{2}$
-C) $\frac{1}{8}$
-D) $\frac{1}{6}$
+A) $\frac{1}{8}$
+B) $\frac{1}{6}$
+C) $\frac{1}{4}$
+D) $\frac{1}{2}$
 E) $\frac{3}{4}$
 
-**Cevap:** A
+**Cevap:** C
 **Çözüm:** I-1 aa genotiplidir ve bütün çocuklarına a aleli verir. II-1 sağlıklı olduğuna göre annesinden A almıştır; genotipi kesin Aa'dır. Aa × Aa → aa olasılığı $\frac{1}{4}$. II-1'in genotipi kesin olduğundan ayrıca bir taşıyıcılık olasılığıyla çarpılmaz.
 
 ### Soru 12 · ÖSYM tarzı

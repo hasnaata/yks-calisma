@@ -210,7 +210,7 @@ D) $49$
 E) $64$
 
 **Cevap:** C
-**Çözüm:** $(x - y)^2 = x^2 - 2xy + y^2$ olduğundan $x^2 + y^2 = (x - y)^2 + 2xy = 4 + 30 = 34$. Kontrol: $x = 5$, $y = 3$ için $25 + 9 = 34$. $26$, $2xy$'yi çıkarmaktır; $64$, $(x + y)^2$ değeridir.
+**Çözüm:** $(x - y)^2 = x^2 - 2xy + y^2$ olduğundan $x^2 + y^2 = (x - y)^2 + 2xy = 4 + 30 = 34$. Kontrol: $x = 5$, $y = 3$ için $25 + 9 = 34$. $26$, $2xy$ ile $(x - y)^2$'nin farkıdır ($30 - 4$): toplamak yerine çıkaran bunu bulur. $64$, $(x + y)^2$ değeridir.
 
 ## Özet kartı
 

@@ -51,7 +51,7 @@ S = 1.0
 print("AB", uz(A, B), "AD", uz(A, D), "BD", uz(B, D), "AK", uz(A, K), "CB", uz(C, B), "CD", uz(C, D))
 basla(*cerceve([A, B, C, D], 1.1), en=3.8)
 cokgen([A, B, C, D]); koseler(A, B, C, D, r=0.7)
-cizgi(B, D, SOLUK, 1.6); cizgi(A, C, MAVI, 1.8)
+cizgi(B, D, SOLUK, 1.6); cizgi(C, K, SOLUK, 1.6); cizgi(A, K, MAVI, 1.8)
 nokta(ax, *K, ""); harf(K, "K", 0.45, 0.45)
 harf(K, "BD = 16", -3.9, 0.5, SOLUK, 12)
 olcu(A, B, "17", -1.0); olcu(D, A, "17", -1.0)

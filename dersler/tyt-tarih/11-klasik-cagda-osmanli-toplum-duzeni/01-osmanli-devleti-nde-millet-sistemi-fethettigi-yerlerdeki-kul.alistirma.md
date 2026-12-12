@@ -29,10 +29,10 @@ A) Öşür
 B) Çiftbozan resmi
 C) Ağnam
 D) Cizye
-E) Haraç
+E) Avarız
 
 **Cevap:** D
-**Çözüm:** Gayrimüslimler can ve mal güvenliklerinin karşılığı olarak cizye öderdi. Öşür ve haraç toprağın ürününden alınan vergilerdir; ağnam küçükbaş hayvan vergisidir; çiftbozan resmi toprağını boş bırakan çiftçiden alınırdı.
+**Çözüm:** Gayrimüslimler can ve mal güvenliklerinin karşılığı olarak cizye öderdi. Öşür toprağın ürününden alınan vergidir; avarız olağanüstü durumlarda toplanan vergidir; ağnam küçükbaş hayvan vergisidir; çiftbozan resmi toprağını boş bırakan çiftçiden alınırdı.
 
 ### Soru 3 · Kolay
 Osmanlı şehirlerinde bir mahallenin idaresinden öncelikle kimler sorumluydu?

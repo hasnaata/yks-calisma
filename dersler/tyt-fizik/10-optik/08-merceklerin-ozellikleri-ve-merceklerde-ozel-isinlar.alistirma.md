@@ -2,7 +2,7 @@
 baslik: Merceklerin Özellikleri ve Merceklerde Özel Işınlar · Alıştırma
 ders: tyt-fizik
 soru: 12
-guncelleme: 2026-12-01
+guncelleme: 2026-12-12
 ---
 # Alıştırma: Merceklerin Özellikleri ve Merceklerde Özel Işınlar
 
@@ -214,4 +214,4 @@ D) İnce kenarlı, 4
 E) Kalın kenarlı, 8
 
 **Cevap:** C
-**Çözüm:** Paralel gelen ışın, kutudan çıkınca asal eksenden **uzaklaşıyor**; ışığı dağıtan mercek kalın kenarlıdır. Kalın kenarlı merceğe paralel gelen ışının uzantısı, geldiği taraftaki F'den geçer. Çıkan ışın her 2 karede 1 kare yükseliyor; geriye uzatılınca optik merkezde eksenin 2 kare üstünde, ondan 4 kare solda ise eksen üzerindedir. Öyleyse $f = 4$ kare. A ve D, ışının eksenden uzaklaştığını görmeyip toplayıcı mercek seçer. B, ışının yüksekliğini odak uzaklığı sanır. E, uzantının 2F'den geçtiğini düşünüp sonucu iki katına çıkarır.
+**Çözüm:** Paralel gelen ışın, kutudan çıkınca asal eksenden **uzaklaşıyor**; ışığı dağıtan mercek kalın kenarlıdır. Kalın kenarlı merceğe paralel gelen ışının uzantısı, geldiği taraftaki F'den geçer. Çıkan ışın her 2 karede 1 kare yükseliyor; geriye uzatılınca optik merkezde eksenin 2 kare üstünde, ondan 4 kare solda ise eksen üzerindedir. Öyleyse $f = 4$ kare. A ve D, ışının eksenden uzaklaştığını görmeyip toplayıcı mercek seçer. B, ışının yüksekliğini odak uzaklığı sanır. E, eksenle kesişme noktasına kadar olan 4 karelik uzaklığı odak uzaklığının yarısı sanıp iki katına çıkarır.

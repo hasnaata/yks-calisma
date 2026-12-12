@@ -151,7 +151,7 @@ E) $(0, 8)$
 **Çözüm:** $x$ ile $y$ yer değiştirir: $d_2\colon x = 2y - 4$. $x = 0$ için $y = 2$. Kısa yol: $d_1$ x eksenini $(2, 0)$'da keser; bu noktanın $y = x$'e göre simetriği $(0, 2)$'dir. $(0, -4)$, $d_1$'in kendi kesişim noktasıdır.
 
 ### Soru 12 · ÖSYM tarzı
-$a > 0$ olmak üzere $A(a, 2)$ noktasının x eksenine göre simetriği $B$, y eksenine göre simetriği $C$, orijine göre simetriği $D$'dir. Köşeleri $A$, $B$, $C$, $D$ olan dörtgenin alanı $48$ birimkare olduğuna göre $a$ kaçtır?
+$a > 0$ olmak üzere $A(a, 2)$ noktasının x eksenine göre simetriği $B$, y eksenine göre simetriği $C$, orijine göre simetriği $D$'dir. $ABDC$ dörtgeninin alanı $48$ birimkare olduğuna göre $a$ kaçtır?
 
 A) $4$
 B) $6$

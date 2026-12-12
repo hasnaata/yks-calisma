@@ -3,7 +3,7 @@ baslik: Mendel İlkeleri ve Çaprazlamalar
 ders: tyt-biyoloji
 sure: 25 dk
 kaynak: MEBİ Konu Özeti 3b0d17daba
-guncelleme: 2026-11-17
+guncelleme: 2026-12-12
 ---
 # Mendel İlkeleri ve Çaprazlamalar
 
@@ -192,13 +192,13 @@ E) Üç farklı genotip görülür.
 ### Soru 2
 Aa × Aa çaprazlamasından homozigot çekinik bir yavru oluşma olasılığı kaçtır?
 
-A) $\frac{1}{4}$
-B) $\frac{1}{2}$
-C) $\frac{3}{4}$
-D) $\frac{1}{8}$
-E) $\frac{2}{3}$
+A) $\frac{1}{8}$
+B) $\frac{1}{4}$
+C) $\frac{1}{2}$
+D) $\frac{2}{3}$
+E) $\frac{3}{4}$
 
-**Cevap:** A
+**Cevap:** B
 **Çözüm:** Her ebeveyn a gametini $\frac{1}{2}$ olasılıkla verir: $\frac{1}{2} \cdot \frac{1}{2} = \frac{1}{4}$. Punnett karesindeki dört kutudan yalnızca biri aa'dır.
 
 ### Soru 3

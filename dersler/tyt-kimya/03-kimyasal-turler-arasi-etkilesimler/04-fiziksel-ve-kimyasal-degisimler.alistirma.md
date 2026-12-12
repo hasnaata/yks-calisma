@@ -2,7 +2,7 @@
 baslik: Fiziksel ve Kimyasal Değişimler · Alıştırma
 ders: tyt-kimya
 soru: 12
-guncelleme: 2026-12-01
+guncelleme: 2026-12-12
 ---
 # Alıştırma: Fiziksel ve Kimyasal Değişimler
 
@@ -159,7 +159,7 @@ K, L ve M olaylarında taneciklerin birbirinden ayrılması için kopan etkileş
 
 ![Yatay çubuk grafik. Yatay eksende kopan etkileşimin enerjisi kJ/mol cinsinden 0'dan 500'e kadardır. K olayı 6, L olayı 25, M olayı 430 kJ/mol değerindedir.](gorsel/tyt-kimya/03-04-soru10-enerji.svg "Çubuklar ölçeklidir; her çubuğun ucundaki sayı enerjiyi kJ/mol cinsinden verir.")
 
-Güçlü ve zayıf etkileşimleri ayıran sınır yaklaşık 40 kJ/mol olduğuna göre,
+Güçlü ve zayıf etkileşimleri ayıran sınır yaklaşık 40 kJ/mol olduğuna ve M olayında kopan etkileşimin molekül içindeki bir kovalent bağ olduğuna göre,
 
 I. L olayı bir kimyasal değişimdir.
 II. K ve L olaylarında yalnızca zayıf etkileşimler kopar.
@@ -174,7 +174,7 @@ D) II ve III
 E) I, II ve III
 
 **Cevap:** D
-**Çözüm:** Güçlü–zayıf etkileşim sınırı 40 kJ/mol'dür. K (6 kJ/mol) ve L (25 kJ/mol) bu sınırın altındadır: kopan etkileşimler zayıftır, II doğrudur. Yalnızca zayıf etkileşimlerin koptuğu olaylar fizikseldir; bu yüzden L kimyasal değil fiziksel bir değişimdir, I yanlıştır. M'de 430 kJ/mol enerjili güçlü bir bağ kopar; güçlü bağın kopması kimyasal değişimin işaretidir, yeni madde oluşur ve kimlik özelliği değişir: III doğrudur. E'yi seçen, L'nin K'den büyük olmasını kimyasal değişim sanır; oysa ölçüt iki olayın birbirine göre değil, 40 kJ/mol sınırına göre durumudur.
+**Çözüm:** Güçlü–zayıf etkileşim sınırı 40 kJ/mol'dür. K (6 kJ/mol) ve L (25 kJ/mol) bu sınırın altındadır: kopan etkileşimler zayıftır, II doğrudur. Yalnızca zayıf etkileşimlerin koptuğu olaylar fizikseldir; bu yüzden L kimyasal değil fiziksel bir değişimdir, I yanlıştır. M'de 430 kJ/mol enerjili, molekül içindeki güçlü bir kovalent bağ kopar; molekül parçalandığı için yeni madde oluşur ve kimlik özelliği değişir: III doğrudur. (Güçlü etkileşimin koptuğu her olay kimyasal değildir, örneğin tuzun suda çözünmesi; bu yüzden kökte kopan bağın molekül içi kovalent bağ olduğu verilmiştir.) E'yi seçen, L'nin K'den büyük olmasını kimyasal değişim sanır; oysa ölçüt iki olayın birbirine göre değil, 40 kJ/mol sınırına göre durumudur.
 
 ### Soru 11 · ÖSYM tarzı
 Bir öğrenci laboratuvarda iki deney tüpüyle şu deneyleri yapıyor:

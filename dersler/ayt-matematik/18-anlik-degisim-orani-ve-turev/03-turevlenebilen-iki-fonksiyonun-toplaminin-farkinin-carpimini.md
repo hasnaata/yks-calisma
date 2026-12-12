@@ -176,7 +176,7 @@ D) $\frac{4}{3}$
 E) $3$
 
 **Cevap:** B
-**Çözüm:** Pay sabit: $f'(x) = -\frac{6 \cdot 2x}{(x^2 + 2)^2}$; $f'(1) = -\frac{12}{9} = -\frac{4}{3}$. Paydanın karesini unutan $-4$, eksiyi kaybeden $\frac{4}{3}$, paydanın türevini $2$ sanan $-\frac{2}{3}$ bulur.
+**Çözüm:** Pay sabit: $f'(x) = -\frac{6 \cdot 2x}{(x^2 + 2)^2}$; $f'(1) = -\frac{12}{9} = -\frac{4}{3}$. Paydanın karesini unutan $-4$, eksiyi kaybeden $\frac{4}{3}$, paydanın türevini $2x$ yerine $x$ alan $-\frac{2}{3}$ bulur.
 
 ### Soru 3
 $f$ ve $g$ türevlenebilir fonksiyonlar olmak üzere $f(1) = 2$, $f'(1) = 3$, $g(1) = -1$, $g'(1) = 4$ veriliyor. $h(x) = f(x) \cdot g(x) - 5x$ olduğuna göre $h'(1)$ kaçtır?

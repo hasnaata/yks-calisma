@@ -38,13 +38,13 @@ E) Salgın
 Fırtınaların en hızlı gelişen ve en yıkıcı etkiye sahip olanına ne ad verilir?
 
 A) Kasırga
-B) Hortum
+B) Tipi
 C) Lodos
 D) Poyraz
 E) Oraj
 
 **Cevap:** A
-**Çözüm:** Fırtınaların en hızlı gelişeni ve en yıkıcısı kasırgadır. Hortum dikey ve sarmal bir hava akımıdır; lodos ve poyraz belirli yönlerden esen yerel rüzgârların adıdır, oraj ise gök gürültülü sağanaktır.
+**Çözüm:** Fırtınaların en hızlı gelişeni ve en yıkıcısı kasırgadır. Tipi kar yağışıyla birlikte esen kuvvetli rüzgârdır; lodos ve poyraz belirli yönlerden esen yerel rüzgârların adıdır, oraj ise gök gürültülü sağanaktır.
 
 ## Orta
 

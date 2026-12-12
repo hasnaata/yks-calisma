@@ -2,7 +2,7 @@
 baslik: Zarf · Alıştırma
 ders: tyt-turkce
 soru: 10
-guncelleme: 2026-11-30
+guncelleme: 2026-12-12
 ---
 # Alıştırma: Zarf
 
@@ -32,7 +32,7 @@ D) Sunum, öğle arasından **sonra** başlayacak.
 E) Bu soruyu sınavda **neden** boş bıraktın?
 
 **Cevap:** A
-**Çözüm:** "Nasıl kapattı?" sorusunun cevabı "yavaşça"dır; fiili durum yönünden belirtir. B'deki "yavaş" arkasındaki ismi (tren) niteler, sıfattır. C'deki "dışarı" yer-yön, D'deki "sonra" zaman, E'deki "neden" soru zarfıdır.
+**Çözüm:** "Nasıl kapattı?" sorusunun cevabı "yavaşça"dır; fiili durum yönünden belirtir. B'deki "yavaş" arkasındaki ismi (tren) niteler, sıfattır. C'deki "dışarı" yer-yön, E'deki "neden" soru zarfıdır. D'deki "sonra" ise ayrılma eki almış bir sözcükten (arasından) sonra geldiği için edattır, zarf değildir.
 
 ### Soru 3 · Kolay
 Aşağıdaki cümlelerin hangisinde **kalın** yazılan miktar zarfı bir sıfatın anlamını belirtmektedir?

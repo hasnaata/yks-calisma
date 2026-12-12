@@ -231,7 +231,7 @@ E) Bir kısmının Wilson İlkeleri'ne dayanarak bölgenin Türklüğünü kanı
 - 30 Ekim 1918 Mondros, 3 Kasım Musul, Aralık 1918 Dörtyol (ilk direniş), 15 Mayıs 1919 İzmir, 19 Mayıs 1919 Samsun.
 - İzmir: gizli antlaşmalarda İtalya'ya, Paris'te Yunanistan'a; Megali İdea; Hasan Tahsin; mitingler; Kuvay-ı Millîye hızlandı.
 - Amiral Bristol Raporu: Türkler çoğunlukta, suçlu Yunanlar; Millî Mücadele'nin haklılığını gösteren **ilk uluslararası belge**.
-- Cemiyet türünü **amaç** belirler: manda ve saltanat (düşman), ayrı devlet (azınlık), bölgenin Türklüğü (millî). İngiltere destekli olanlar çoğunluktadır; Amerika'ya yönelen Wilson Prensipleri'dir.
+- Cemiyet türünü **amaç** belirler: manda ve saltanat (düşman), azınlığın ayrı devleti (azınlık), bölgenin Türklüğü (millî). Kürt Teâli de ayrı devlet ister ama azınlık cemiyeti değil, millî varlığa düşman cemiyettir. İngiltere destekli olanlar çoğunluktadır; Amerika'ya yönelen Wilson Prensipleri'dir.
 - Millî cemiyetler bölgeseldir; Karakol silah kaçırdı, Anadolu Kadınları yardım topladı, Millî Kongre basınla propaganda yaptı, İzmir Redd-i İlhak Balıkesir ve Alaşehir kongrelerinde etkili oldu.
 - Kuvay-ı Millîye: düzensiz, gönüllü, milliyetçi; düşmanı yavaşlattı ama durduramadı, yerini düzenli ordu aldı.
 

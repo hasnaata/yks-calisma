@@ -3,7 +3,7 @@ baslik: Koşullu Önerme
 ders: tyt-matematik
 sure: 20 dk
 kaynak: MEBİ Konu Özeti 946d4f187e
-guncelleme: 2026-11-18
+guncelleme: 2026-12-12
 ---
 # Koşullu Önerme
 
@@ -183,7 +183,7 @@ D) $q \Rightarrow p'$
 E) $p' \Rightarrow q'$
 
 **Cevap:** D
-**Çözüm:** Karşıt tersini al: yer değiştir ve ikisini de değille. $p \Rightarrow q'$ için hüküm $q'$, değili $q$; hipotez $p$, değili $p'$. Karşıt tersi $q \Rightarrow p'$ olur. Kontrol: $p \Rightarrow q' \equiv p' \vee q'$ ve $q \Rightarrow p' \equiv q' \vee p'$; aynı. A ve B ifadeleri $p \vee q$'ya denktir. C) $p \wedge q'$, $p \Rightarrow q$ önermesinin değilidir; denk değildir. E ise tersidir.
+**Çözüm:** Karşıt tersini al: yer değiştir ve ikisini de değille. $p \Rightarrow q'$ için hüküm $q'$, değili $q$; hipotez $p$, değili $p'$. Karşıt tersi $q \Rightarrow p'$ olur. Kontrol: $p \Rightarrow q' \equiv p' \vee q'$ ve $q \Rightarrow p' \equiv q' \vee p'$; aynı. A ve B ifadeleri $p \vee q$'ya denktir. C) $p \wedge q'$, $p \Rightarrow q$ önermesinin değilidir; denk değildir. E) $p' \Rightarrow q' \equiv p \vee q'$; o da denk değildir.
 
 ### Soru 3
 $(p \Rightarrow q) \Rightarrow r \equiv 0$ ve $q \equiv 0$ olduğuna göre $p$ ile $r$'nin doğruluk değerleri sırasıyla nedir?

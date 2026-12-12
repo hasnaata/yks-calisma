@@ -2,7 +2,7 @@
 baslik: Mitozun Genel Özellikleri ve Evreleri · Alıştırma
 ders: tyt-biyoloji
 soru: 10
-guncelleme: 2026-11-16
+guncelleme: 2026-12-12
 ---
 # Alıştırma: Mitozun Genel Özellikleri ve Evreleri
 
@@ -55,13 +55,13 @@ $2n = 14$ kromozomlu bir hücre mitoz geçiriyor.
 
 Oluşan yavru hücrelerin her birinde kaç kromozom bulunur?
 
-A) 14
-B) 7
-C) 28
-D) 21
+A) 7
+B) 14
+C) 21
+D) 28
 E) 56
 
-**Cevap:** A
+**Cevap:** B
 **Çözüm:** Mitozda kromozom sayısı değişmez; yavru hücreler ana hücreyle aynı sayıda, yani 14 kromozom taşır.
 
 ### Soru 5 · Orta
@@ -79,13 +79,13 @@ E) Golgi keseciklerinin orta lameli oluşturması
 ### Soru 6 · Orta
 $2n = 12$ kromozomlu bir hücrenin mitozunda, anafaz evresinde hücrede toplam kaç kromozom bulunur?
 
-A) 12
-B) 24
-C) 6
+A) 6
+B) 12
+C) 24
 D) 36
 E) 48
 
-**Cevap:** B
+**Cevap:** C
 **Çözüm:** Anafazda kardeş kromatitler ayrılır ve her biri kromozom sayılır; kromozom sayısı geçici olarak iki katına çıkar: $12 \cdot 2 = 24$.
 
 ## ÖSYM tarzı

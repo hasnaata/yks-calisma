@@ -82,7 +82,7 @@ Bu süreçte Osmanlı dışarıda Safeviler ve Avusturya, içeride **Celali İsy
 
 - **IV. Mehmet** ve Sadrazam **Fazıl Ahmet Paşa** 1672'de Lehistan'a yürüyüp **Kamaniçe Kalesi**'ni fethetti.
 - **18 Ekim 1672 Bucaş Antlaşması** ile **Podolya** Osmanlı'ya katıldı; Lehistan Osmanlı'ya **yıllık vergi** ödemeyi kabul etti.
-- Osmanlı bu antlaşmayla **Batı'da en geniş sınırlarına** ulaştı. Bucaş, Osmanlı'nın **topraklarına toprak kattığı son antlaşma** olarak bilinir (sonraki kazanımlar, kaybedilen yerlerin geri alınmasıdır).
+- Osmanlı bu antlaşmayla **Batı'da en geniş sınırlarına** ulaştı. Bucaş, Osmanlı'nın **Batı'da topraklarına toprak kattığı son antlaşma** olarak bilinir.
 
 ### Çehrin ve Bahçesaray (1681)
 
@@ -207,7 +207,7 @@ E) Fazıl Ahmet Paşa – Jan Sobieski
 ## Özet kartı
 
 - Avusturya: Eğri ve Haçova (1596), **Zitvatorok** (1606: arşidük padişaha eşit, yıllık vergi kalktı, 200.000 duka; prestij kaybı, **mütekabiliyet**), Uyvar (1663, Fazıl Ahmet Paşa), **Vasvar** (1664: Erdel onaylandı).
-- Lehistan ve Rusya: **Hotin** (1621, II. Osman; Kapıkulu'nu kaldırma fikri ilk kez), **Bucaş** (1672, Kamaniçe ve Podolya; Batı'da en geniş sınır, son toprak kazanılan antlaşma), Çehrin ve **Bahçesaray** (1681: Rusya ile ilk).
+- Lehistan ve Rusya: **Hotin** (1621, II. Osman; Kapıkulu'nu kaldırma fikri ilk kez), **Bucaş** (1672, Kamaniçe ve Podolya; Batı'da en geniş sınır, Batı'da son toprak kazanılan antlaşma), Çehrin ve **Bahçesaray** (1681: Rusya ile ilk).
 - Venedik: Girit 1645'te kuşatıldı, 1669'da Kandiye'yle alındı.
 - İran: Meşaleler Savaşı (1583, Özdemiroğlu Osman Paşa). Ferhat Paşa (1590: doğuda en geniş), **Nasuh Paşa** (1612: ilk toprak kaybı, 200 yük ipek), Serav (1618: 100 yük ipek), **Kasr-ı Şirin** (1639: Bağdat Osmanlı'da, Revan İran'da; bugünkü sınır).
 - 1683 II. Viyana (Merzifonlu Kara Mustafa Paşa; Jan Sobieski), Kutsal İttifak (Avusturya, Lehistan, Rusya, Venedik, Malta). **Karlofça** (1699): Avrupa'da ilk toprak kaybı, ilk arabuluculuk, askerî üstünlük bitti.

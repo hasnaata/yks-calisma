@@ -114,7 +114,7 @@ D) $2$
 E) $4$
 
 **Cevap:** E
-**Çözüm:** Pay $(x + 1)(x + 3)$. $x > -1$ iken $|x + 1| = x + 1$ ve $f(x) = x + 3$, sağdan limit $2$. $x < -1$ iken $|x + 1| = -(x + 1)$ ve $f(x) = -(x + 3)$, soldan limit $-2$. Fark $2 - (-2) = 4$. Mutlak değeri iki tarafta da $x - 2$ alan $0$, farkı ters alan $-4$ bulur.
+**Çözüm:** Pay $(x + 1)(x + 3)$. $x > -1$ iken $|x + 1| = x + 1$ ve $f(x) = x + 3$, sağdan limit $2$. $x < -1$ iken $|x + 1| = -(x + 1)$ ve $f(x) = -(x + 3)$, soldan limit $-2$. Fark $2 - (-2) = 4$. Mutlak değeri iki tarafta da $x + 1$ alan $0$, farkı ters alan $-4$ bulur.
 
 ## ÖSYM tarzı
 

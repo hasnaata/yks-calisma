@@ -166,7 +166,7 @@ D) $96$
 E) $192$
 
 **Cevap:** C
-**Çözüm:** $f'(x) = 4 \cdot 3 \cdot x^2 = 12x^2$, $f'(2) = 12 \cdot 4 = 48$. $32$, $f(2)$ değeridir; $24$, üssü bir azaltmayı unutup $12x$ yazanın sonucudur.
+**Çözüm:** $f'(x) = 4 \cdot 3 \cdot x^2 = 12x^2$, $f'(2) = 12 \cdot 4 = 48$. $32$, $f(2)$ değeridir; $96$, üssü bir azaltmayı unutup $12x^3$ yazanın sonucudur.
 
 ### Soru 2
 $f(x) = \sqrt{x}$ olduğuna göre $f'(4)$ kaçtır?

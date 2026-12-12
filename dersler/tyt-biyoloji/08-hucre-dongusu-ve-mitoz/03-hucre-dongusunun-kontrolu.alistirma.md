@@ -2,7 +2,7 @@
 baslik: Hücre Döngüsünün Kontrolü · Alıştırma
 ders: tyt-biyoloji
 soru: 10
-guncelleme: 2026-11-16
+guncelleme: 2026-12-12
 ---
 # Alıştırma: Hücre Döngüsünün Kontrolü
 
@@ -91,14 +91,14 @@ Mitoz geçirmekte olan bir hücrede kromozomlardan birinin kinetokoruna iğ ipli
 
 Kontrol noktaları sağlıklı çalışan bu hücrede aşağıdaki olaylardan hangisinin **başlamaması** beklenir?
 
-A) DNA'nın eşlenmesi
+A) İğ ipliklerinin oluşması
 B) Kromatin ipliklerin kısalıp kalınlaşması
 C) Kardeş kromatitlerin birbirinden ayrılması
 D) Çekirdek zarının parçalanması
 E) Sentrozomların zıt kutuplara gitmesi
 
 **Cevap:** C
-**Çözüm:** M kontrol noktası, bütün kinetokorlar iğ ipliklerine bağlanmadan anafazın başlamasına izin vermez; kardeş kromatitler ayrılmaz. Diğer olaylar bu aşamadan önce (interfazda ve profazda) zaten gerçekleşmiştir.
+**Çözüm:** M kontrol noktası, bütün kinetokorlar iğ ipliklerine bağlanmadan anafazın başlamasına izin vermez; kardeş kromatitler ayrılmaz. Diğer olaylar bu aşamadan önce, profazda zaten başlamıştır.
 
 ### Soru 8 · ÖSYM tarzı
 I. Hücre döngüsünü kontrol eden genlerde mutasyon olması

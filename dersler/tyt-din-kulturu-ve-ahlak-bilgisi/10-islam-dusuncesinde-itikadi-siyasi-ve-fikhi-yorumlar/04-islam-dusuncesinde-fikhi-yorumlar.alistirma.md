@@ -69,10 +69,10 @@ A) Hanbelilik
 B) Malikilik
 C) Caferilik
 D) Hanefilik
-E) Şafiilik
+E) Eş'arilik
 
 **Cevap:** D
-**Çözüm:** Nakil ile akıl, hadis ile rey arasında dengeli yol, Ebu Hanife'nin ve Hanefiliğin yöntemidir. Hanbelilik ise zorunlu olmadıkça reye başvurmaz; dengeyi değil hadisi öne çıkarır.
+**Çözüm:** Nakil ile akıl, hadis ile rey arasında dengeli yol, Ebu Hanife'nin ve Hanefiliğin yöntemidir. Hanbelilik ise zorunlu olmadıkça reye başvurmaz; dengeyi değil hadisi öne çıkarır. Eş'arilik fıkhi değil itikadi bir mezheptir.
 
 ### Soru 6 · Orta
 Caferilik ile ilgili,

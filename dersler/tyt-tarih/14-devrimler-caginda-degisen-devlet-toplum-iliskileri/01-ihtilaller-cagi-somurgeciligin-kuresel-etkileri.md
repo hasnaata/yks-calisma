@@ -31,7 +31,7 @@ guncelleme: 2026-12-12
 Layihalar çözümü Klasik Dönem'e, Kanuni dönemindeki düzene dönüşte arıyor ve Avrupa'ya bakmıyordu. Lâle Devri'nde ise Avrupa'ya geçici elçiler gönderildi, matbaa kuruldu; Avrupa tarzı ilk yenilikler başladı. Bu derste Avrupa'yı ve dünyayı değiştiren iki büyük devrimi göreceksin.
 </details>
 
-<details><summary>Önceki dersten: Halkın iktidarını ve eşitliği savunan, "Toplum Sözleşmesi"ni yazan Aydınlanma düşünürü kimdir?</summary>
+<details><summary>İki ders önceden: Halkın iktidarını ve eşitliği savunan, "Toplum Sözleşmesi"ni yazan Aydınlanma düşünürü kimdir?</summary>
 Jean Jacques Rousseau. Ona göre kan soyluluğuna dayalı ayrıcalıklar kaldırılmalı, mutlak monarşiler sona ermeliydi. Bu fikirler Fransız İhtilali'nin nedenleri arasındadır.
 </details>
 
@@ -85,7 +85,7 @@ Milliyetçilik, tek bir milletten oluşan devletleri güçlendirirken **birçok 
 |---|---|---|
 | Başlangıç | **1804**, Kara Yorgi önderliğinde | **1821**, Mora İsyanı |
 | Gelişme | **1812 Bükreş Antlaşması** ile Sırplara ayrıcalıklar verildi. | Rusya isyanda başrol oynadı. **1827 Navarin**'de Osmanlı donanması yakıldı. |
-| Sonuç | **1817**'de Osmanlı'ya bağlı, özerk Sırbistan Prensliği kuruldu; tam bağımsızlık daha sonra geldi. | **1829 Edirne Antlaşması** ile Osmanlı, Yunanistan'ın bağımsızlığını kabul etti. |
+| Sonuç | **1817**'de Osmanlı'ya bağlı Sırbistan Prensliği kuruldu; özerkliği 1829 Edirne Antlaşması ile tanındı, tam bağımsızlık daha sonra geldi. | **1829 Edirne Antlaşması** ile Osmanlı, Yunanistan'ın bağımsızlığını kabul etti. |
 | Akılda kalacak "ilk" | Milliyetçilik etkisiyle **ilk ayaklanan** Osmanlı toplumu | Milliyetçilik etkisiyle **ilk bağımsızlık kazanan** Osmanlı toplumu |
 
 Navarin'de Osmanlı-Mısır donanmasını yakan güç tek başına Rusya değil, **İngiltere, Fransa ve Rusya'nın birleşik donanmasıdır**. Bu, Avrupalı büyük devletlerin Yunan isyanına doğrudan müdahale ettiğini gösterir.

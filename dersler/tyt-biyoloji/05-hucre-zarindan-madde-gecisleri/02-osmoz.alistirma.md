@@ -2,7 +2,7 @@
 baslik: Osmoz · Alıştırma
 ders: tyt-biyoloji
 soru: 10
-guncelleme: 2026-11-16
+guncelleme: 2026-12-12
 ---
 # Alıştırma: Osmoz
 
@@ -55,11 +55,11 @@ Bu hücrenin emme kuvveti kaç birimdir?
 
 A) 3
 B) 6
-C) 15
-D) 21
-E) 9
+C) 9
+D) 15
+E) 21
 
-**Cevap:** E
+**Cevap:** C
 **Çözüm:** Emme kuvveti = osmotik basınç − turgor basıncı $= 15 - 6 = 9$ birim.
 
 ### Soru 5 · Orta

@@ -13,6 +13,9 @@ for P, ad, dx, dy in ((A, "A", -0.3, 0.45), (B, "B", -0.9, -0.6), (C, "C", 0.3, 
     nokta(ax, *P); ax.text(P[0] + dx, P[1] + dy, ad, fontsize=14)
 nokta(ax, *I, renk=MAVI); ax.text(I[0] + 0.3, I[1] + 0.2, "I", color=MAVI, fontsize=14)
 ax.text(1.6, 6.6, "13", fontsize=13); ax.text(10.2, 6.6, "15", fontsize=13)
-ax.text(9.5, -1.1, "14", fontsize=13); ax.text(4.0, 2.6, "12", fontsize=13, color=SOLUK)
-ax.set_xlim(-1.5, 15.5); ax.set_ylim(-1.8, 13.4)
+ax.text(4.55, 2.6, "12", fontsize=13, color=SOLUK, ha="right")
+# 14, BC kenarının tamamıdır: H'nin iki yanını da kapsayan ölçü oku
+ax.annotate("", xy=(0, -2.2), xytext=(14, -2.2), arrowprops=dict(arrowstyle="<->", color=SOLUK, lw=1.2))
+ax.text(7, -3.2, "14", fontsize=13, ha="center")
+ax.set_xlim(-1.5, 15.5); ax.set_ylim(-3.8, 13.4)
 kaydet(fig, __file__)

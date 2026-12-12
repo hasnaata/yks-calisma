@@ -166,8 +166,8 @@ $$\tan\theta = \frac{3 - \frac{1}{2}}{1 + 3\cdot\frac{1}{2}} = \frac{\frac{5}{2}
 $\tan 105^\circ$ kaçtır?
 
 A) $-2 - \sqrt{3}$
-B) $-2 + \sqrt{3}$
-C) $1 - \sqrt{3}$
+B) $1 - \sqrt{3}$
+C) $-2 + \sqrt{3}$
 D) $2 - \sqrt{3}$
 E) $2 + \sqrt{3}$
 

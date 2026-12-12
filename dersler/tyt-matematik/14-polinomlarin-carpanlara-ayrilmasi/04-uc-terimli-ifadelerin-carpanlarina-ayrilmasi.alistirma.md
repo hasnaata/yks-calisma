@@ -2,7 +2,7 @@
 baslik: Üç Terimli İfadelerin Çarpanlarına Ayrılması · Alıştırma
 ders: tyt-matematik
 soru: 12
-guncelleme: 2026-11-18
+guncelleme: 2026-12-12
 ---
 # Alıştırma: Üç Terimli İfadelerin Çarpanlarına Ayrılması
 
@@ -128,7 +128,7 @@ D) $8x + 22$
 E) $8x + 30$
 
 **Cevap:** C
-**Çözüm:** $x^2 + 9x + 20 = (x + 4)(x + 5)$ ve $x^2 + 6x + 8 = (x + 2)(x + 4)$. Ortak çarpan $x + 4$, ortak kenardır. Büyük dikdörtgenin kenarları $x + 4$ ve $(x + 5) + (x + 2) = 2x + 7$. Çevre $2(x + 4 + 2x + 7) = 6x + 22$. E seçeneği iki çevreyi doğrudan toplamaktır ($4x + 18 + 4x + 12$); ortak kenar iki kez sayılmış olur. B seçeneği $2$ ile çarpmayı unutmaktır.
+**Çözüm:** $x^2 + 9x + 20 = (x + 4)(x + 5)$ ve $x^2 + 6x + 8 = (x + 2)(x + 4)$. Ortak çarpan $x + 4$, ortak kenardır. Büyük dikdörtgenin kenarları $x + 4$ ve $(x + 5) + (x + 2) = 2x + 7$. Çevre $2(x + 4 + 2x + 7) = 6x + 22$. E seçeneği iki çevreyi doğrudan toplamaktır ($4x + 18 + 4x + 12$); ortak kenar iki kez sayılmış olur. A seçeneği yalnızca I numaralı parselin çevresidir.
 
 ### Soru 9 · ÖSYM tarzı
 Gerçek sayılar kümesinde $\ast$ işlemi

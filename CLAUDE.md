@@ -32,11 +32,14 @@ Yolu `data/mufredat.json` içindeki `yol` alanı belirler: `<yol>.md` ve `<yol>.
 Yanlış bulunan soru ya da bilgi için yalnızca ilgili dosyayı düzelt (cerrahi değişiklik), `guncelleme` tarihini değiştir, `log.md`'ye yaz.
 
 ### Denetle (lint)
-`python3 tools/denetle.py`: biçim, cevap anahtarı dağılımı, eksik dosya. Ayrıca istenirse içerik denetimi: derslerde çelişki, kaynakla uyumsuzluk, eksik çapraz bağlantı; alt ajanlarla iş akışı `.claude/uretim/icerik-denetimi.js` (bir dersin bütün özet kartları: `python3 .claude/uretim/deneme_plan.py kartlar <ders-id>`). Denemelerin plana uygunluğu: `python3 .claude/uretim/deneme_plan.py denetle`.
+`python3 tools/denetle.py`: biçim, cevap anahtarı dağılımı, sayı seçeneklerinin sırası, eksik dosya. Ayrıca istenirse içerik denetimi: derslerde çelişki, kaynakla uyumsuzluk, eksik çapraz bağlantı; alt ajanlarla iş akışı `.claude/uretim/icerik-denetimi.js` (bir dersin bütün özet kartları: `python3 .claude/uretim/deneme_plan.py kartlar <ders-id>`). Denemelerin plana uygunluğu ve aynı sorunun iki yerde (aynı denemede, başka denemede, derste ya da alıştırmada) geçmesi: `python3 .claude/uretim/deneme_plan.py denetle`.
 
 ### Toplu üretim (alt ajanlarla)
 Çok sayıda ders ya da deneme yazılacaksa iş `.claude/uretim/` altındaki hatla yürür: **yazar** (`yazar.md`; ortak kaynaklı AYT Tarih derslerinde `uyarlama.md`; denemede `deneme.md`) → **denetçi** (kör çözüm + editör: `denetci.md`, `deneme-denetci.md`) → **yönetmen** (sen: katalog, denetim, yayın).
-Görev blokları `gorev.py` ve `deneme_plan.py` ile, işleme denetimi `node .claude/uretim/isleme.cjs` ile, ara yayın `yayinla.py` ile yapılır; iş akışı betikleri `ders-uretim.js`, `uyarlama-uretim.js`, `deneme-uretim.js` dosyalarıdır.
+Her hattın sonunda **son kör çözüm** vardır: kör çözümden sonra kökü, seçeneği, şekli ya da cevabı değişen her soru, onu değiştirmemiş bir ajanca yeniden çözülür, değişiklik çıkmayan tura kadar (değişen sorular `deneme_plan.py iz` / `degisen` ile hesaplanır; derslerde `ders-son.js`, denemelerde `deneme-uretim.js`). Böylece yayımlanan her soru (dersteki "Kendini dene" soruları, alıştırma ve deneme), son hâliyle, onu yazmamış ve değiştirmemiş bir ajanca anahtar görülmeden çözülmüş olur.
+Denemelerde ayrıca **çapraz denetim** yapılır: bir dersin denemeleri arasında ve bir denemenin kendi içinde tekrar eden soru kalmaz. Yönetmenin tekrar saydığı soru elle değil, `deneme-uretim.js` iş akışının `yenile` girdisiyle yeniden yazdırılır.
+Kör çözüm kördür: denetçinin görev iletisine yazarın raporu (cevap anahtarı içerir) konmaz; yazar raporunu dosyaya kaydeder, denetçi onu kör cevaplarını yazdıktan sonra okur.
+Görev blokları `gorev.py` ve `deneme_plan.py` ile, işleme denetimi `node .claude/uretim/isleme.cjs` ile, ara yayın `yayinla.py` ile yapılır; iş akışı betikleri `ders-uretim.js`, `uyarlama-uretim.js`, `ders-son.js`, `deneme-uretim.js` dosyalarıdır.
 
 ### Öğret (/teach)
 Öğrenci soru sorduğunda `.claude/skills/teach/SKILL.md` geçerlidir. Bu repoya özgü farklar:
@@ -116,7 +119,7 @@ Grafik, sayı doğrusu, Venn şeması, geometrik şekil gibi **ölçülü** çiz
 - Sayısal her sonucu yazmadan önce hesapla **doğrula** (`.venv/bin/python` ile `sympy` ya da doğrudan hesap). Alıştırmalar 12 soru: 3 Kolay, 4 Orta, 5 ÖSYM tarzı.
 - ÖSYM tarzı sorular TYT'nin "yeni nesil" biçimindedir: kısa bir günlük hayat durumu ya da tanımlanan bir işlem verilir, işlem yükü azdır, akıl yürütme ister.
 - Seçenekler küçükten büyüğe sıralanır (ÖSYM böyle yapar); kural tek bir sayı olan seçenekler içindir, nokta, aralık, ifade ya da küme olan seçeneklerde sıra aranmaz. Doğru cevap harfleri dosya içinde dağılır.
-- Kör denetim: `python3 tools/kor.py <yol>` alıştırmayı cevapsız yazdırır.
+- Kör denetim: `python3 tools/kor.py <yol>` dersin bütün sorularını (dersteki "Kendini dene" soruları K1–K3, sonra alıştırma) cevapsız yazdırır; `--anahtar` cevap satırını verir; `--ders` dersin metnini soruların cevapları silinmiş olarak verir (kör çözerken derse bakmak gerekirse; ders dosyasını açmak ya da içinde aramak cevapları gösterir).
 
 ## Alıştırma biçimi (`<yol>.alistirma.md`)
 

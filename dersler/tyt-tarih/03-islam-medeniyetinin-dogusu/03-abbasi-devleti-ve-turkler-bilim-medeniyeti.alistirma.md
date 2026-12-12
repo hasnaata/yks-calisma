@@ -38,13 +38,13 @@ E) Farabi
 İslam dünyasında ilk medrese aşağıdaki şehirlerden hangisinde kurulmuştur?
 
 A) Nişabur
-B) Bağdat
+B) Şam
 C) Kurtuba
 D) Kahire
 E) Semerkant
 
 **Cevap:** A
-**Çözüm:** İlk medrese Nişabur'da kurulmuştur. Bağdat'ta Beytü'l-hikme ve sonraki dönemde Selçuklu medreseleri bulunur; Semerkant da medreselerin kurulduğu şehirlerdendir ama ilk değildir.
+**Çözüm:** İlk medrese Nişabur'da kurulmuştur. Şam Emevilerin, Kurtuba Endülüs Emevilerinin, Kahire Fatımilerin merkezidir; Semerkant da medreselerin kurulduğu şehirlerdendir ama ilk değildir.
 
 ## Orta
 

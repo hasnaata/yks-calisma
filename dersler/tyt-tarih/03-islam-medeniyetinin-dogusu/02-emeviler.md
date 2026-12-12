@@ -70,7 +70,7 @@ Emeviler, Arap olmayan Müslümanları **mevali** diye adlandırıp ikinci sın�
 - Müslüman olan Arap olmayan halklar, kendilerini dışlanmış hissetti.
 - Bu durum özellikle **İslamiyet'in Türkler arasında yayılmasını geciktirdi**.
 
-> Bağlantı: Geçen derste Türgişlerin Emevilerle savaşarak Orta Asya'nın İslamlaşmasını bir süre engellediğini görmüştün. Emevi orduları Türkistan'da fetih yaparken mevali politikası Türklerin bu dine ısınmasını zorlaştırıyordu.
+> Bağlantı: "Kavimler Göçü" dersinde Türgişlerin Emevilerle savaşarak Orta Asya'nın İslamlaşmasını bir süre engellediğini görmüştün. Emevi orduları Türkistan'da fetih yaparken mevali politikası Türklerin bu dine ısınmasını zorlaştırıyordu.
 
 "Mevali" kelimesi İslamiyet öncesi Arabistan'da azat edilmiş köleler ve bir kabilenin himayesine girenler için kullanılıyordu. Emeviler bu sınıf adını Arap olmayan bütün Müslümanlara uyguladı.
 

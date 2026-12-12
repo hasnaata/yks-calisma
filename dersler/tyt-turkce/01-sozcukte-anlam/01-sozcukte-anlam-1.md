@@ -93,7 +93,7 @@ Sınavda en çok karıştırılan ikili budur.
 | Gerçek anlamla bağ | Sürüyor (görülen bir benzerlik var) | Kopmuş (benzerlik soyut) |
 | Neyi anlatır? | Somut bir nesneyi ya da parçasını | Duygu, davranış, düşünce, durum |
 | Yerine başka sözcük? | Genelde yok ("gömleğin kolu") | Var ("tatlı dil" → "nazik konuşma") |
-| Örnek | çaydanlığın **kulpu**, dağın **sırtı** | **kırık** kalp, **keskin** zekâ |
+| Örnek | iğnenin **gözü**, dağın **sırtı** | **kırık** kalp, **keskin** zekâ |
 
 > **Şunu sor:** "Bu sözcüğün yerine düz bir sözcük koyabilir miyim, ve anlattığı şey elle tutulamayan bir şey mi?" İkisine de evet diyorsan **mecaz**. Somut bir şeyin parçasına ad veriyorsa ve başka adı yoksa **yan anlam**.
 
@@ -155,19 +155,19 @@ D) Yeni evimizin **bahçesi** çok geniş.
 E) Toplantı tam bir **saat** sürdü.
 
 **Cevap:** B
-**Çözüm:** "Yüklem" dil bilgisinin tanımlı bir kavramıdır: cümlede yargıyı bildiren öge. Mont, kitap, bahçe, saat günlük anlamlarıyla kullanılmıştır.
+**Çözüm:** "Yüklem" dil bilgisinin tanımlı bir kavramıdır: cümlede yargıyı bildiren öge. Yünlü, kitap, bahçe, saat günlük anlamlarıyla kullanılmıştır.
 
 ### Soru 3
 Aşağıdaki cümlelerin hangisinde **kalın** yazılan sözcük yan anlamda kullanılmıştır?
 
 A) Bu haber hepimizin **içini** acıttı.
 B) Onun **sıcak** sesi herkesi rahatlattı.
-C) Tencerenin **kulpu** ısınınca bez kullan.
+C) Masanın **ayağı** sallanınca altına kâğıt koydu.
 D) Sınav sonucu **ağır** bir darbe oldu.
 E) Arkadaşımın **parlak** fikirleri var.
 
 **Cevap:** C
-**Çözüm:** Tencerenin kulpu, kulak gibi kenardan çıkan tutma yeridir; somut bir parçanın adıdır, başka adı yoktur: yan anlam. İç acıtmak, sıcak ses, ağır darbe, parlak fikir soyut alana geçmiştir; dördü de mecazdır.
+**Çözüm:** Masanın ayağı, insanın ayağı gibi masayı yerde taşıyan parçadır; somut bir parçanın adıdır, başka adı yoktur: yan anlam. İç acıtmak, sıcak ses, ağır darbe, parlak fikir soyut alana geçmiştir; dördü de mecazdır.
 
 ## Özet kartı
 

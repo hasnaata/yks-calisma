@@ -2,7 +2,7 @@
 baslik: Kalıtımla İlgili Kavramlar, Olasılık İlkeleri ve Gamet Çeşitlerinin Bulunması · Alıştırma
 ders: tyt-biyoloji
 soru: 12
-guncelleme: 2026-11-16
+guncelleme: 2026-12-12
 ---
 # Alıştırma: Kalıtımla İlgili Kavramlar, Olasılık İlkeleri ve Gamet Çeşitlerinin Bulunması
 
@@ -37,13 +37,13 @@ E) AAbb
 ### Soru 3 · Kolay
 Havaya art arda iki kez atılan bir madeni paranın iki atışta da tura gelme olasılığı kaçtır?
 
-A) $\frac{1}{4}$
-B) $\frac{1}{2}$
-C) $\frac{3}{4}$
-D) $\frac{1}{8}$
+A) $\frac{1}{8}$
+B) $\frac{1}{4}$
+C) $\frac{1}{2}$
+D) $\frac{3}{4}$
 E) $1$
 
-**Cevap:** A
+**Cevap:** B
 **Çözüm:** Atışlar birbirinden bağımsızdır. İki olayın birlikte gerçekleşmesi için olasılıklar çarpılır: $\frac{1}{2} \cdot \frac{1}{2} = \frac{1}{4}$.
 
 ## Orta
@@ -63,25 +63,25 @@ E) 16
 ### Soru 5 · Orta
 AaBBDdEe genotipli bir bireyin aBDe genotipli gamet oluşturma olasılığı kaçtır?
 
-A) $\frac{1}{2}$
-B) $\frac{1}{4}$
-C) $\frac{1}{16}$
-D) $\frac{1}{8}$
-E) $\frac{3}{8}$
+A) $\frac{1}{16}$
+B) $\frac{1}{8}$
+C) $\frac{1}{4}$
+D) $\frac{3}{8}$
+E) $\frac{1}{2}$
 
-**Cevap:** D
+**Cevap:** B
 **Çözüm:** Her karaktere ayrı bak: a için $\frac{1}{2}$, B için $1$ (BB homozigot), D için $\frac{1}{2}$, e için $\frac{1}{2}$. Çarpım: $\frac{1}{2} \cdot 1 \cdot \frac{1}{2} \cdot \frac{1}{2} = \frac{1}{8}$.
 
 ### Soru 6 · Orta
 Bir ailenin doğacak iki çocuğundan birinin kız, diğerinin erkek olma olasılığı kaçtır? (Doğum sırası önemli değildir.)
 
-A) $\frac{1}{4}$
-B) $\frac{1}{2}$
-C) $\frac{1}{8}$
+A) $\frac{1}{8}$
+B) $\frac{1}{4}$
+C) $\frac{1}{2}$
 D) $\frac{3}{4}$
 E) $1$
 
-**Cevap:** B
+**Cevap:** C
 **Çözüm:** Olay iki yolla gerçekleşir: önce kız sonra erkek ($\frac{1}{2} \cdot \frac{1}{2} = \frac{1}{4}$) ya da önce erkek sonra kız ($\frac{1}{4}$). Yollar toplanır: $\frac{1}{4} + \frac{1}{4} = \frac{1}{2}$. Tek yolu sayarsan $\frac{1}{4}$ yanlışına düşersin.
 
 ## ÖSYM tarzı

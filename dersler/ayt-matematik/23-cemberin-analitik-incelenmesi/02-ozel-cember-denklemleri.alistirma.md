@@ -85,7 +85,7 @@ E) $20$
 **Çözüm:** Merkez $M(2, b)$ ve x eksenine teğet olduğu için $r = |b|$. Noktayı yaz: $(-4 - 2)^2 + (2 - b)^2 = b^2$, yani $36 + 4 - 4b = 0$, $b = 10$, $r = 10$. A, noktayla merkez arasındaki yatay uzaklıktır; E, çaptır.
 
 ### Soru 7 · Orta
-Merkezi $M(a, b)$ ve yarıçapı $4$ birim olan çember x eksenine teğettir. Merkez I. bölgededir ve $y = x + 1$ doğrusu üzerindedir.
+Merkezi $M(a, b)$ ve yarıçapı $r = 4$ birim olan çember x eksenine teğettir. Merkez I. bölgededir ve $y = x + 1$ doğrusu üzerindedir.
 
 Buna göre $a + b + r$ toplamı kaçtır?
 
@@ -126,7 +126,7 @@ D) $(6, 1)$
 E) $(7, 7)$
 
 **Cevap:** E
-**Çözüm:** Yarıçap $4$, merkez I. bölgede ve iki eksene teğet: $M(4, 4)$. Bir nokta, merkeze uzaklığının karesi $16$'dan küçükse içeridedir. $(7, 7)$ için $9 + 9 = 18 > 16$, dışarıda. Diğerleri sırasıyla $13$, $13$, $10$ ve $13$ verir; hepsi sulanır. Yarıçapı $8$ alan hiçbir ağacı dışarıda bulamaz.
+**Çözüm:** Yarıçap $4$, merkez I. bölgede ve iki eksene teğet: $M(4, 4)$. Bir nokta, merkeze uzaklığının karesi $16$'dan küçükse içeridedir. $(7, 7)$ için $9 + 9 = 18 > 16$, dışarıda. Diğerleri sırasıyla $13$, $13$, $10$ ve $13$ verir; hepsi sulanır. Yarıçapı $8$ alan, merkezi $(8, 8)$ bulur ve yalnızca $(1, 2)$'yi dışarıda sanıp A'yı seçer ($49 + 36 = 85 > 64$).
 
 ### Soru 10 · ÖSYM tarzı
 Merkezi x ekseni üzerinde olan ve y eksenine teğet olan bir çember $(2, 4)$ noktasından geçmektedir.

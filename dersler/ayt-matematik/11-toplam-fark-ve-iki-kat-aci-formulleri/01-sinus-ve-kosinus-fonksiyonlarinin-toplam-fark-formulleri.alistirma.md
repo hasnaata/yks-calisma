@@ -20,7 +20,7 @@ D) $\frac{\sqrt{6} - \sqrt{2}}{4}$
 E) $\frac{\sqrt{6} + \sqrt{2}}{4}$
 
 **Cevap:** A
-**Çözüm:** $165^\circ = 120^\circ + 45^\circ$: $\cos 165^\circ = \cos 120^\circ\cos 45^\circ - \sin 120^\circ\sin 45^\circ = -\frac{1}{2}\cdot\frac{\sqrt{2}}{2} - \frac{\sqrt{3}}{2}\cdot\frac{\sqrt{2}}{2} = -\frac{\sqrt{2} + \sqrt{6}}{4}$. $165^\circ$ II. bölgede, kosinüsü negatif olmalı; bu yüzden D ve E elenir. C, formülde artı işareti kullanmaktır.
+**Çözüm:** $165^\circ = 120^\circ + 45^\circ$: $\cos 165^\circ = \cos 120^\circ\cos 45^\circ - \sin 120^\circ\sin 45^\circ = -\frac{1}{2}\cdot\frac{\sqrt{2}}{2} - \frac{\sqrt{3}}{2}\cdot\frac{\sqrt{2}}{2} = -\frac{\sqrt{2} + \sqrt{6}}{4}$. $165^\circ$ II. bölgede, kosinüsü negatif olmalı; bu yüzden D ve E elenir. Formülde artı işareti kullanan pozitif D'yi bulur; C ise $-\sin 15^\circ$'dir ($-\cos 15^\circ$ yerine sinüs alınmış).
 
 ### Soru 2 · Kolay
 $\sin 40^\circ\cos 20^\circ + \cos 40^\circ\sin 20^\circ$ ifadesinin değeri kaçtır?

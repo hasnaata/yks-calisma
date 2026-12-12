@@ -13,14 +13,14 @@ Sorular özgündür ve ÖSYM soru tarzında yazılmıştır. Derse bakmadan çö
 ### Soru 1 · Kolay
 Toplumcu gerçekçi Türk romanının ilk önemli eseri sayılan roman aşağıdakilerden hangisidir?
 
-A) Kuyucaklı Yusuf
+A) Yılanların Öcü
 B) Çıkrıklar Durunca
 C) Bereketli Topraklar Üzerinde
 D) İnce Memed
 E) Sarı Traktör
 
 **Cevap:** B
-**Çözüm:** Toplumcu yazarların ilki Sadri Ertem'dir ve Çıkrıklar Durunca bu anlayışın ilk önemli romanı sayılır. Öteki romanlar da toplumcu gerçekçidir ama sırasıyla Sabahattin Ali, Orhan Kemal, Yaşar Kemal ve Talip Apaydın'ın, ilk önemli eser olarak anılmayan eserleridir.
+**Çözüm:** Toplumcu yazarların ilki Sadri Ertem'dir ve Çıkrıklar Durunca bu anlayışın ilk önemli romanı sayılır. Öteki romanlar da toplumcu gerçekçidir ama sırasıyla Fakir Baykurt, Orhan Kemal, Yaşar Kemal ve Talip Apaydın'ın, ilk önemli eser olarak anılmayan eserleridir.
 
 ### Soru 2 · Kolay
 Tutunamayanlar ve Tehlikeli Oyunlar romanlarının yazarı aşağıdakilerden hangisidir?

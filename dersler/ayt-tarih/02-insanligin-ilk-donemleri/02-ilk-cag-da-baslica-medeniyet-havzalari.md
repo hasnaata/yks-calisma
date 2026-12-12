@@ -53,7 +53,7 @@ Dicle ile Fırat nehirleri arasındaki bölgedir ("iki nehir arası"). Çevresi 
 - **Site** adı verilen **şehir devletleri** hâlinde örgütlendiler (Ur, Uruk, Lagaş gibi).
 - **MÖ 3200**'lerde **yazıyı icat ederek** tarih çağlarını başlattılar.
 - **Ziggurat** adlı tapınaklarını aynı zamanda **rasathane** (gözlemevi) olarak kullandılar. Astronomide ilerlediler, **ilk Ay takvimini** hazırladılar.
-- Bilinen **ilk yazılı hukuk kuralları** olan **Urukagina Kanunları**'nı yaptılar.
+- Bilinen **ilk yazılı hukuk kuralları** olan **Urkagina Kanunları**'nı yaptılar (kralın adı kaynaklarda Urgakina ya da Urukagina olarak da yazılır).
 - Matematik ve geometride ilerlediler; **daireyi 360 derece** olarak hesapladılar.
 - Bilinen **ilk destan** olan **Gılgamış Destanı**'nı, ayrıca **Tufan** ve **Yaratılış** destanlarını oluşturdular.
 
@@ -72,7 +72,7 @@ Dicle ile Fırat nehirleri arasındaki bölgedir ("iki nehir arası"). Çevresi 
 
 | Medeniyet | Akılda kalsın |
 |---|---|
-| Sümer | Yazı, site, ziggurat, Ay takvimi, Urukagina, 360 derece, Gılgamış |
+| Sümer | Yazı, site, ziggurat, Ay takvimi, Urkagina, 360 derece, Gılgamış |
 | Babil | Hammurabi Kanunları, mimari |
 | Asur | Ninova, kütüphane, karum, Anadolu'ya yazı |
 
@@ -218,7 +218,7 @@ E) Kral Yolu'nun yapılması
 
 ## Özet kartı
 
-- **Mezopotamya:** Sümer (yazı, site, ziggurat, Ay takvimi, Urukagina, Gılgamış), Babil (Hammurabi), Asur (Ninova kütüphanesi, karum, Anadolu'ya yazı).
+- **Mezopotamya:** Sümer (yazı, site, ziggurat, Ay takvimi, Urkagina, Gılgamış), Babil (Hammurabi), Asur (Ninova kütüphanesi, karum, Anadolu'ya yazı).
 - **Mısır:** Nil, geometri, piramit, mumya, Güneş takvimi, hiyeroglif.
 - **Anadolu:** Hitit (ilk merkezî devlet, Hattuşaş, Pankuş, Tavananna, Anal, Kadeş), Frig (Gordion, tarım, Kibele), Lidya (Sard, para), Urartu (Tuşpa, kaya mezarı).
 - **Doğu Akdeniz:** Fenike (alfabe, deniz ticareti), İbrani (ilk tek tanrılı inanç, din = millî kimlik).

@@ -2,7 +2,7 @@
 baslik: Eş Baskınlık, Çok Alellilik, Kan Gruplarının Kalıtımı · Alıştırma
 ders: tyt-biyoloji
 soru: 12
-guncelleme: 2026-11-16
+guncelleme: 2026-12-12
 ---
 # Alıştırma: Eş Baskınlık, Çok Alellilik, Kan Gruplarının Kalıtımı
 
@@ -51,13 +51,13 @@ E) 9
 ### Soru 4 · Orta
 Heterozigot A kan gruplu bir anne ile heterozigot B kan gruplu bir babanın çocuklarının O kan gruplu olma olasılığı kaçtır?
 
-A) $\frac{1}{2}$
-B) $\frac{1}{4}$
-C) $\frac{1}{8}$
-D) $\frac{3}{4}$
-E) $0$
+A) $0$
+B) $\frac{1}{8}$
+C) $\frac{1}{4}$
+D) $\frac{1}{2}$
+E) $\frac{3}{4}$
 
-**Cevap:** B
+**Cevap:** C
 **Çözüm:** AO × BO çaprazlamasında anne $\frac{1}{2}$ olasılıkla O, baba $\frac{1}{2}$ olasılıkla O aleli verir: $\frac{1}{2} \cdot \frac{1}{2} = \frac{1}{4}$. Yavrular AB, AO, BO, OO olur; her biri $\frac{1}{4}$.
 
 ### Soru 5 · Orta
@@ -68,10 +68,10 @@ Bu türde kürk rengi bakımından en fazla kaç çeşit genotip bulunabilir?
 A) 4
 B) 6
 C) 8
-D) 16
-E) 10
+D) 10
+E) 16
 
-**Cevap:** E
+**Cevap:** D
 **Çözüm:** $\frac{n(n+1)}{2}$ formülünde $n = 4$: $\frac{4 \cdot 5}{2} = 10$. Bunların 4'ü homozigot, 6'sı heterozigottur.
 
 ### Soru 6 · Orta
@@ -105,25 +105,25 @@ A kan gruplu bir anne ile B kan gruplu bir babanın ilk çocukları O kan gruplu
 
 Bu çiftin ikinci çocuğunun AB kan gruplu olma olasılığı kaçtır?
 
-A) $\frac{1}{4}$
-B) $\frac{1}{2}$
-C) $\frac{1}{8}$
-D) $\frac{3}{4}$
-E) $0$
+A) $0$
+B) $\frac{1}{8}$
+C) $\frac{1}{4}$
+D) $\frac{1}{2}$
+E) $\frac{3}{4}$
 
-**Cevap:** A
+**Cevap:** C
 **Çözüm:** O kan gruplu çocuk (OO) her ebeveynden bir O aleli almıştır; anne AO, baba BO'dur. AO × BO → AB olasılığı $\frac{1}{2} \cdot \frac{1}{2} = \frac{1}{4}$. İlk çocuğun kan grubu ikinci çocuğun olasılığını değiştirmez; yalnızca anne babanın genotipini belirlemeye yarar.
 
 ### Soru 9 · ÖSYM tarzı
 Genotipi AORr olan bir anne ile genotipi BORr olan bir babanın A Rh− kan gruplu bir çocuğunun olma olasılığı kaçtır?
 
-A) $\frac{1}{2}$
-B) $\frac{1}{4}$
+A) $\frac{1}{16}$
+B) $\frac{1}{8}$
 C) $\frac{3}{16}$
-D) $\frac{1}{8}$
-E) $\frac{1}{16}$
+D) $\frac{1}{4}$
+E) $\frac{1}{2}$
 
-**Cevap:** E
+**Cevap:** A
 **Çözüm:** İki sistemi ayrı çaprazla. AO × BO → AB, AO, BO, OO; A kan grubu yalnızca AO'dur, olasılığı $\frac{1}{4}$. Rr × Rr → rr olasılığı $\frac{1}{4}$. Birlikte: $\frac{1}{4} \cdot \frac{1}{4} = \frac{1}{16}$. $\frac{3}{16}$, A Rh+ olasılığıdır.
 
 ### Soru 10 · ÖSYM tarzı

@@ -2,7 +2,7 @@
 baslik: Hücre Teorisi, Prokaryot ve Ökaryot Hücre Yapısı · Alıştırma
 ders: tyt-biyoloji
 soru: 10
-guncelleme: 2026-11-16
+guncelleme: 2026-12-12
 ---
 # Alıştırma: Hücre Teorisi, Prokaryot ve Ökaryot Hücre Yapısı
 
@@ -111,7 +111,7 @@ A) Theodor Schwann – Bitki hücrelerini inceleme
 B) Antonie van Leeuwenhoek – Bakterileri gözlemleme
 C) Robert Hooke – Mantar dokusundaki odacıkları adlandırma
 D) Zacharias Janssen – İlk mikroskobu yapma
-E) Rudolf Virchow – Hücrelerin hücrelerden oluştuğunu belirtme
+E) Rudolf Virchow – Hücrelerin var olan hücrelerden meydana geldiğini belirtme
 
 **Cevap:** A
 **Çözüm:** Bitki hücrelerini inceleyen Schleiden'dir. Schwann hayvan hücrelerini incelemiş ve hücrelerin canlıların yapı birimi olduğunu belirtmiştir.

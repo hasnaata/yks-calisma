@@ -63,7 +63,7 @@ Sıra şöyledir: saltanatın kaldırılması → Ankara'nın başkent olması �
 ### Saltanatın kaldırılması (1 Kasım 1922)
 
 - **Neden:** Lozan'a iki hükûmetin çağrılması, masada **ikilik** doğması tehlikesini getirdi.
-- O gün Meclis önce saltanat ile halifeliği birbirinden **ayırdı**, sonra saltanatı kaldırdı. **Halifelik kaldırılmadı**; Meclis **Abdülmecit Efendi**'yi halife seçti.
+- O gün Meclis önce saltanat ile halifeliği birbirinden **ayırdı**, sonra saltanatı kaldırdı. **Halifelik kaldırılmadı**; Meclis aynı ay içinde **Abdülmecit Efendi**'yi halife seçti.
 - Sonuç: Osmanlı Devleti sona erdi; ulus devletin önündeki en büyük engel kalktı. Millî egemenlik ilkesi güçlendi.
 
 ### Ankara'nın başkent olması (13 Ekim 1923)
@@ -140,7 +140,7 @@ Medeni Kanun hem **laiklik** (din kurallarına değil, akla dayalı hukuk) hem *
 
 ## ÖSYM tuzakları
 
-> **Saltanat ve halifelik aynı gün kalkmadı.** 1 Kasım 1922'de yalnız saltanat kalktı, halifelik ayrıldı ve Abdülmecit Efendi halife seçildi. Halifelik 3 Mart 1924'te kalktı.
+> **Saltanat ve halifelik aynı gün kalkmadı.** 1 Kasım 1922'de yalnız saltanat kalktı; halifelik saltanattan ayrılarak sürdü ve Meclis aynı ay içinde Abdülmecit Efendi'yi halife seçti. Halifelik 3 Mart 1924'te kalktı.
 
 > **Ankara başkent, Cumhuriyet'ten önce oldu.** 13 Ekim 1923 Ankara, 29 Ekim 1923 Cumhuriyet. Sıralama sorularında bu iki tarihi karıştırma.
 

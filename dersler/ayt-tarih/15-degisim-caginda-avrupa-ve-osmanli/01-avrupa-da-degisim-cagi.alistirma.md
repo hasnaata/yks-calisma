@@ -23,7 +23,7 @@ E) Kant
 **Çözüm:** Teleskopla gözlem yapıp Güneş merkezli modeli savunan ve Engizisyon'da yargılanan Galileo'dur. Copernicus modeli ilk ortaya koyan kişidir; Kepler elips yörüngeleri, Newton evrensel çekimi bulmuş, Kant ise aklın önemini vurgulamıştır.
 
 ### Soru 2 · Kolay
-Aydınlanma düşüncesinin felsefi temellerine kavuştuğu ülke aşağıdakilerden hangisidir?
+İngiltere'de toplumsal değişimle başlayıp Fransa'da özgürlük hareketine dönüşen Aydınlanma düşüncesinin felsefi temellerine kavuştuğu ülke aşağıdakilerden hangisidir?
 
 A) İngiltere
 B) Fransa

@@ -145,13 +145,13 @@ E) Bütün beyitlerin ilk beyitle kafiyeli olması
 Aşağıdakilerden hangisi Dede Korkut Hikâyeleri için **söylenemez**?
 
 A) Türk edebiyatında destandan halk hikâyesine geçiş örneğidir.
-B) Bir mukaddime ve on üç hikâyeden oluşur.
+B) Hikâyelerden önce bir mukaddime (ön söz) yer alır.
 C) Oğuzların düşmanlarla ve olağanüstü güçlerle mücadelesini anlatır.
 D) XV. yüzyılda oluşmuş, XIX. yüzyılda yazıya geçirilmiştir.
 E) Dresden ve Vatikan nüshaları vardır.
 
 **Cevap:** D
-**Çözüm:** Dede Korkut Hikâyeleri IX–XI. yüzyıllar arasında oluşmuş, XV. yüzyılın sonunda yazıya geçirilmiştir; D'deki iki tarih de yanlıştır. Diğer seçenekler doğrudur: geçiş örneği olması, mukaddime ve on üç hikâye, Oğuzların mücadeleleri, Dresden ve Vatikan nüshaları.
+**Çözüm:** Dede Korkut Hikâyeleri IX–XI. yüzyıllar arasında oluşmuş, XV. yüzyılın sonunda yazıya geçirilmiştir; D'deki iki tarih de yanlıştır. Diğer seçenekler doğrudur: geçiş örneği olması, hikâyelerden önce gelen mukaddime, Oğuzların mücadeleleri, Dresden ve Vatikan nüshaları.
 
 ### Soru 3
 Âşık, kahramanın sevgilisinin köyüne doğru yola çıkışını, geçtiği dağları, karşılaştığı çobanı düz bir dille anlatıyordu. Kahramanın yürek acısını dile getireceği yere gelince sesini yükseltti, sazını aldı ve özlemini bir türküyle söyledi.

@@ -2,7 +2,7 @@
 baslik: Eşeye Bağlı Kalıtım, Akraba Evliliği · Alıştırma
 ders: tyt-biyoloji
 soru: 12
-guncelleme: 2026-11-16
+guncelleme: 2026-12-12
 ---
 # Alıştırma: Eşeye Bağlı Kalıtım, Akraba Evliliği
 
@@ -121,25 +121,25 @@ E) II ve III
 ### Soru 9 · ÖSYM tarzı
 Kısmi renk körlüğü bakımından taşıyıcı bir anne ile renk körü bir babanın doğacak çocuğunun renk körü bir kız olma olasılığı kaçtır?
 
-A) $\frac{1}{2}$
-B) $\frac{1}{4}$
-C) $\frac{1}{8}$
-D) $\frac{3}{4}$
-E) $0$
+A) $0$
+B) $\frac{1}{8}$
+C) $\frac{1}{4}$
+D) $\frac{1}{2}$
+E) $\frac{3}{4}$
 
-**Cevap:** B
+**Cevap:** C
 **Çözüm:** $X^RX^r \times X^rY$ → $X^RX^r$ (taşıyıcı kız), $X^rX^r$ (renk körü kız), $X^RY$ (sağlıklı erkek), $X^rY$ (renk körü erkek); her biri $\frac{1}{4}$. Renk körü kız yalnızca bir kutudur: $\frac{1}{4}$. $\frac{1}{2}$, toplam renk körü çocuk olasılığıdır.
 
 ### Soru 10 · ÖSYM tarzı
 Kısmi renk körlüğü bakımından taşıyıcı olan AB kan gruplu bir anne ile renk körü olmayan O kan gruplu bir babanın, A kan gruplu ve renk körü bir erkek çocuğunun olma olasılığı kaçtır?
 
-A) $\frac{1}{2}$
-B) $\frac{1}{4}$
-C) $\frac{1}{16}$
+A) $\frac{1}{16}$
+B) $\frac{1}{8}$
+C) $\frac{1}{4}$
 D) $\frac{3}{8}$
-E) $\frac{1}{8}$
+E) $\frac{1}{2}$
 
-**Cevap:** E
+**Cevap:** B
 **Çözüm:** İki özelliği ayrı çaprazla. $X^RX^r \times X^RY$ → renk körü erkek ($X^rY$) olasılığı $\frac{1}{4}$ (cinsiyet bu kutunun içindedir). AB × OO → AO ya da BO; A kan grubu olasılığı $\frac{1}{2}$. Birlikte: $\frac{1}{4} \cdot \frac{1}{2} = \frac{1}{8}$. Cinsiyet için ayrıca $\frac{1}{2}$ ile çarparsan $\frac{1}{16}$ yanlışına düşersin.
 
 ### Soru 11 · ÖSYM tarzı
@@ -162,8 +162,8 @@ Bu çiftin ikinci çocuğunun hemofili bakımından sağlıklı fenotipte olma o
 A) $\frac{1}{4}$
 B) $\frac{1}{2}$
 C) $\frac{2}{3}$
-D) $1$
-E) $\frac{3}{4}$
+D) $\frac{3}{4}$
+E) $1$
 
-**Cevap:** E
+**Cevap:** D
 **Çözüm:** Hasta erkek çocuk $X^hY$ genotiplidir ve $X^h$ alelini annesinden almıştır; anne sağlıklı olduğuna göre taşıyıcıdır ($X^HX^h$). Baba sağlıklıdır ($X^HY$). Çocuklar: $X^HX^H$, $X^HX^h$, $X^HY$ (üçü de sağlıklı fenotipli) ve $X^hY$ (hasta). Sağlıklı fenotip olasılığı $\frac{3}{4}$'tür.

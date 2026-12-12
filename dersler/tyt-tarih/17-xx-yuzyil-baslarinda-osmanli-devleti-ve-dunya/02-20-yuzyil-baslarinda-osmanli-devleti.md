@@ -28,7 +28,7 @@ guncelleme: 2026-12-12
 ## Önce hatırla
 
 <details><summary>Geçen dersten: Mustafa Kemal'in doğduğu 1881 yılında Osmanlı maliyesinde hangi önemli gelişme yaşandı?</summary>
-Muharrem Kararnamesi ile devlet dış borçlarını ödeyemeyeceğini açıkladı ve aynı yıl Düyûn-ı Umûmiye İdaresi kuruldu. Bu derste o borç sarmalının 20. yüzyıla nasıl uzandığını göreceksin.
+Dış borçlarını ödeyemeyen devlet, Muharrem Kararnamesi ile gelirlerinin bir kısmını alacaklıların yönettiği Düyûn-ı Umûmiye İdaresi'ne bıraktı. Bu derste o borç sarmalının 20. yüzyıla nasıl uzandığını göreceksin.
 </details>
 
 <details><summary>Geçen dersten: Mustafa Kemal'in fikir hayatını etkileyen Türk düşünürlerinden Ziya Gökalp hangi fikir akımıyla ilişkilendirilir?</summary>

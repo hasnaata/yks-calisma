@@ -15,11 +15,13 @@ Görev iletisinde bir ders listesi (her biri için `yol` ve `pdf` kodu) ve kör 
 
 ## 1. Kör çözüm (dosyaları açmadan önce)
 
-Bu aşamada `dersler/` altındaki dosyaları **açma**; cevap anahtarını görmeden çözmen gerekiyor.
+Bu aşamada `dersler/` altındaki dosyaları da yazarın raporunu da (görev iletisinde adı verilen dosya; cevapları ele verebilir) **açma, yazdırma, içlerinde arama yapma**; cevap anahtarını görmeden çözmen gerekiyor. "Kendini dene" sorularının cevapları ders dosyasının içindedir ve bir arama (`grep`) o satırları da gösterir. Cevaplamadan önce bir bilgiye bakman gerekirse yalnızca şu ikisini kullan: `python3 tools/kor.py <yol> --ders` (dersin metni, sorularının cevapları ve çözümleri silinmiş; çıktısında arama yapabilirsin) ve kaynak metin `raw/mebi/metin/<pdf>.txt`.
 
-1. Her ders için `python3 tools/kor.py <yol>` çalıştır ve bütün soruları çöz. Sayısal sorularda hesabı `.venv/bin/python` ile yap. Soruda şekil varsa çözmeden önce şekle bak (`.venv/bin/python tools/gorsel.py bak <dosya>`, çıkan PNG'yi aç).
-2. Cevaplarını verilen klasöre, ders başına bir dosyaya yaz (`<KK>-<AA>.txt`), tek satır: `1:C 2:A 3:E …`. İki seçenek arasında kaldığın ya da birden çok cevabı savunulabilir bulduğun soruda harfin yanına `?` koy (`4:B?`) ve alt satıra nedenini yaz.
-3. Bütün dersler bitince her biri için `python3 tools/kor.py <yol> --anahtar` çalıştır ve kendi satırınla karşılaştır.
+1. Önce her dersin sorularının izini verilen klasöre kaydet (cevap yazdırmaz): `python3 .claude/uretim/deneme_plan.py iz <yol> > <klasör>/<KK>-<AA>-denetci.iz`. İz, kör çözdüğün metni saptar; sonradan değiştirdiğin sorular bununla bulunur.
+2. Her ders için `python3 tools/kor.py <yol>` çalıştır ve bütün soruları çöz: çıktıda önce dersin içindeki "Kendini dene" soruları (K1, K2, K3), sonra alıştırma gelir. Sayısal sorularda hesabı `.venv/bin/python` ile yap. Soruda şekil varsa çözmeden önce şekle bak (`.venv/bin/python tools/gorsel.py bak <dosya>`, çıkan PNG'yi aç).
+3. Cevaplarını verilen klasöre, ders başına bir dosyaya yaz (`<KK>-<AA>.txt`), tek satır: `K1:B K2:D K3:A 1:C 2:A 3:E …`. İki seçenek arasında kaldığın ya da birden çok cevabı savunulabilir bulduğun soruda harfin yanına `?` koy (`4:B?`) ve alt satıra nedenini yaz.
+4. Bütün dersler bitince her biri için `python3 tools/kor.py <yol> --anahtar` çalıştır ve kendi satırınla karşılaştır.
+5. Şimdi yazarın raporunu oku; `EMİN OLMADIKLARIM` satırındaki her noktaya editör okumasında ayrıca bak.
 
 ## 2. Uyuşmazlıkları çöz
 
@@ -70,6 +72,8 @@ Bulduğun her sorunu dosyada düzelt. Bir dosyayı değiştirdiysen `guncelleme`
 
 Her dersin için: `python3 tools/denetle.py | grep "<dosya adının başı>"` çıktısı boş, `node .claude/uretim/isleme.cjs <yol>` çıktısı `0 sorun` olmalı (yol uzantısız; site dosyayı böyle işler: KaTeX hatası, işlenmemiş `$` ya da `**`, bozuk tablo ve görsel burada çıkar).
 
+En son, her dersin için `python3 .claude/uretim/deneme_plan.py degisen <klasör>/<KK>-<AA>-denetci.iz` çalıştır ve çıktı satırını (`DEĞİŞEN SORULAR (<yol>): K2, Soru 7` ya da `… yok`) raporuna **aynen** koy. Kör çözümünden sonra kökünü, seçeneğini, şeklini ya da cevabını değiştirdiğin soruyu o hâliyle kimse çözmemiştir: iş akışı bu soruları, onları değiştirmemiş yeni bir ajana kör çözdürür (`ders-son.js`; değişiklik çıkmayan tura kadar). Yayımlanan her soru, son hâliyle, onu yazmamış ve değiştirmemiş bir ajanca anahtar görülmeden çözülmüş olur.
+
 ## Rapor
 
 Son iletin kısa olsun, yönetmen onu okuyacak:
@@ -80,4 +84,5 @@ DENETLENDİ: <n> ders
 ÖNEMLİ DÜZELTMELER: <bir iki cümleyle en önemlileri ya da "yok">
 YAZARLARA NOT: <tekrar eden hata türü varsa; yoksa "yok">
 ÇÖZEMEDİKLERİM: <yönetmenin karar vermesi gerekenler ya da "yok">
+DEĞİŞEN SORULAR (<yol>): <her ders için bir satır: degisen komutunun çıktısı, aynen>
 ```
