@@ -118,7 +118,7 @@ Grafik, sayı doğrusu, Venn şeması, geometrik şekil gibi **ölçülü** çiz
 - Her kural için önce **çözümlü örnek**, sonra kural. Çözümler adım adım yazılır.
 - Sayısal her sonucu yazmadan önce hesapla **doğrula** (`.venv/bin/python` ile `sympy` ya da doğrudan hesap). Alıştırmalar 12 soru: 3 Kolay, 4 Orta, 5 ÖSYM tarzı.
 - ÖSYM tarzı sorular TYT'nin "yeni nesil" biçimindedir: kısa bir günlük hayat durumu ya da tanımlanan bir işlem verilir, işlem yükü azdır, akıl yürütme ister.
-- Seçenekler küçükten büyüğe sıralanır (ÖSYM böyle yapar); kural tek bir sayı olan seçenekler içindir, nokta, aralık, ifade ya da küme olan seçeneklerde sıra aranmaz. Doğru cevap harfleri dosya içinde dağılır.
+- Seçenekler küçükten büyüğe sıralanır (ÖSYM böyle yapar); kural tek bir sayı olan seçenekler içindir (kesir ve $10 - 2\sqrt{5}$ gibi sade köklü biçim dâhil), nokta, aralık, ifade ya da küme olan seçeneklerde sıra aranmaz. Doğru cevap harfleri dosya içinde dağılır.
 - Kör denetim: `python3 tools/kor.py <yol>` dersin bütün sorularını (dersteki "Kendini dene" soruları K1–K3, sonra alıştırma) cevapsız yazdırır; `--anahtar` cevap satırını verir; `--ders` dersin metnini soruların cevapları silinmiş olarak verir (kör çözerken derse bakmak gerekirse; ders dosyasını açmak ya da içinde aramak cevapları gösterir).
 
 ## Alıştırma biçimi (`<yol>.alistirma.md`)

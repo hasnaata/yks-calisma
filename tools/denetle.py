@@ -10,12 +10,17 @@ BOLUMLER = ('<div class="giris" dir="rtl" lang="ar">', "**Bu dersin sonunda:**",
             "## Kendini dene", "## Özet kartı", "## Sonraki adım")
 GORSEL = re.compile(r"!\[[^\]]*\]\(([^ )]+)")
 def sayi(s):
-    """Seçenek tek bir sayıysa değeri (kesir, ondalık virgül, binlik nokta ya da boşluk), değilse None."""
+    """Seçenek tek bir sayıysa değeri (kesir, ondalık virgül, binlik nokta ya da boşluk, sade köklü biçim: p ± q√n, q√n/r), değilse None."""
     s = s.strip().strip("$").strip().replace("−", "-").replace("{,}", ",").replace("\\,", "").replace(" ", "")
     s = re.sub(r"^(-?)\\[dt]?frac\{(\d+)\}\{(\d+)\}$", r"\1\2/\3", s)
     if re.fullmatch(r"-?\d{1,3}(\.\d{3})+", s): s = s.replace(".", "")
     if re.fullmatch(r"-?\d+(,\d+)?", s): return Fraction(s.replace(",", "."))
     if re.fullmatch(r"-?\d+/0*[1-9]\d*", s): return Fraction(s)
+    m = re.fullmatch(r"(-?\d+)?([+-]?)(\d*)\\sqrt\{(\d+)\}", s) or re.fullmatch(r"()(-?)\\[dt]?frac\{(\d*)\\sqrt\{(\d+)\}\}\{(0*[1-9]\d*)\}", s)
+    if m:
+        p, isaret, q, n = m.group(1), m.group(2), m.group(3), int(m.group(4)); payda = int(m.group(5)) if m.lastindex == 5 else 1
+        if p and not isaret: p, q = None, p   # "2\sqrt{5}" ya da "-2\sqrt{5}": baştaki sayı katsayıdır
+        return int(p or 0) + (-1 if isaret == "-" else 1) * int(q or 1) * n ** 0.5 / payda
 def sira_denetle(ad, i, b):
     """Beş seçeneğin hepsi tek bir sayıysa küçükten büyüğe dizilmiş olmalı (ÖSYM düzeni)."""
     v = [sayi(t) for t in re.findall(r"^[A-E]\) (.*?) *$", b, flags=re.M)]
