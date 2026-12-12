@@ -3,7 +3,7 @@ baslik: Vitaminler ve Hormonlar
 ders: tyt-biyoloji
 sure: 20 dk
 kaynak: MEBİ Konu Özeti 3b535ed85a
-guncelleme: 2026-11-17
+guncelleme: 2026-12-13
 ---
 # Vitaminler ve Hormonlar
 
@@ -112,16 +112,18 @@ Akılda tutma: yağda çözünenlerin baş harfleri **ADEK**.
 ## Kendini dene
 
 ### Soru 1
-Aşağıdaki vitaminlerden hangisi vücutta **depolanmaz**?
+Bazı vitaminler besinlerle öncül madde (provitamin) biçiminde alındıktan ya da deride üretildikten sonra karaciğer gibi organlarda etkin vitamine dönüştürülür.
 
-A) A vitamini
-B) D vitamini
-C) C vitamini
-D) E vitamini
-E) K vitamini
+Bu biçimde etkin hâle dönüştürülen vitamin çifti aşağıdakilerden hangisidir?
+
+A) B ve C vitaminleri
+B) C ve E vitaminleri
+C) A ve D vitaminleri
+D) B ve K vitaminleri
+E) E ve K vitaminleri
 
 **Cevap:** C
-**Çözüm:** A, D, E ve K yağda çözünür ve depolanır. C vitamini (ve B grubu) suda çözünür; fazlası ter ve idrarla atılır, depolanmaz.
+**Çözüm:** A vitamini besinlerle provitamin A olarak alınıp ince bağırsak ve karaciğerde, D vitamini ise provitamin D olarak alınıp ya da deride üretilip karaciğer ve böbrekte etkin vitamine dönüştürülür. B ve C suda çözünen vitaminlerdir; E ve K vitaminleri de bu yolla öncül maddeden etkinleştirilmez (A, B, D ve E yanlıştır).
 
 ### Soru 2
 Kanın pıhtılaşmasını sağlayan proteinlerin sentezi için gerekli olan vitamin hangisidir?
@@ -136,16 +138,16 @@ E) D vitamini
 **Çözüm:** K vitamini pıhtılaşma proteinlerinin sentezinde görev alır; eksikliğinde kan geç pıhtılaşır. A görmeyle, D kalsiyum emilimiyle, C bağışıklık ve diş eti sağlığıyla, B koenzim göreviyle ilişkilidir.
 
 ### Soru 3
-Hormonlarla ilgili aşağıdaki ifadelerden hangisi doğrudur?
+Canlılarda düzenleyici olarak görev yapan enzim, vitamin ve hormon molekülleriyle ilgili aşağıdaki karşılaştırmalardan hangisi doğrudur?
 
-A) Enerji verici olarak kullanılırlar.
-B) Yalnızca hayvanlarda bulunurlar.
-C) Tümü protein yapılıdır.
-D) Çok fazla miktarda üretildiklerinde etkili olurlar.
-E) Hedef hücreler üzerinde düzenleyici etki gösterirler.
+A) Üç molekül grubunun tamamı insan vücudunda dışarıdan hazır alınır.
+B) Sindirim kanalında vitaminler parçalanırken enzimler hiç parçalanmaz.
+C) Enzimler ve hormonlar solunumda doğrudan enerji ham maddesi olur.
+D) Üç molekül grubunun tüm çeşitleri yalnızca amino asitlerden oluşur.
+E) Vitaminler sindirilmezken protein yapılı enzimler sindirilebilir.
 
 **Cevap:** E
-**Çözüm:** Hormonlar düzenleyicidir ve hedef hücreleri etkiler. Enerji vermezler, bitkilerde de bulunurlar, hepsi protein değildir (eşey hormonları steroittir) ve çok az miktarda etkilidirler.
+**Çözüm:** Vitaminler küçük organik moleküller olduğundan sindirilmeden doğrudan kana geçer; buna karşılık protein yapılı olan enzimler sindirimle amino asitlerine parçalanabilir. Enzim ve hormonlar vücutta sentezlenir (A yanlıştır), üç molekül grubu da enerji kaynağı olarak kullanılmaz (C yanlıştır) ve vitaminler ile steroit hormonlar amino asit yapılı değildir (D yanlıştır).
 
 ## Özet kartı
 

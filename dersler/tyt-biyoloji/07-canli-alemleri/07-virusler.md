@@ -3,7 +3,7 @@ baslik: Virüsler
 ders: tyt-biyoloji
 sure: 15 dk
 kaynak: MEBİ Konu Özeti 8abaf092e7
-guncelleme: 2026-11-17
+guncelleme: 2026-12-13
 ---
 # Virüsler
 
@@ -131,40 +131,42 @@ Korunma: aşı, el ve vücut hijyeni, temiz su, iyi pişirilmiş ve güvenli gı
 ## Kendini dene
 
 ### Soru 1
-Virüslerin yalnızca canlı hücre içinde çoğalabilmesinin temel nedeni aşağıdakilerden hangisidir?
+Bir virüs, konak hücre içinde çoğalırken yeni virüslerin üretilmesi sürecinde aşağıdakilerden hangisini konak hücreden **sağlamaz**?
 
-A) Çok küçük olmaları
-B) Protein kılıf taşımaları
-C) Mutasyona uğrayabilmeleri
-D) Kendi metabolizmalarının olmaması
-E) Kristalleşebilmeleri
+A) Amino asit ve nükleotit gibi ham maddeleri
+B) Protein sentezini yürüten ribozomları
+C) Sentez tepkimeleri için gereken ATP'yi
+D) Yeni virüslerin genetik şifresini
+E) Sentezde görev alan hücresel enzimleri
 
 **Cevap:** D
-**Çözüm:** Virüslerin ribozomu, enzim sistemi ve enerji üretimi yoktur. Çoğalmak için konak hücrenin enzimlerini, enerjisini ve ham maddelerini kullanmak zorundadırlar.
+**Çözüm:** Virüs konak hücrede çoğalırken konak hücrenin ribozomlarını, enzimlerini, ATP enerjisini ve amino asit ile nükleotit gibi ham maddelerini kullanır (A, B, C ve E konak hücreden sağlanır). Ancak yeni virüslerin üretilmesini yöneten genetik şifre konak hücreden değil, virüsün kendi nükleik asidinden gelir.
 
 ### Soru 2
-HIV insan vücudunda öncelikle hangi hücreleri enfekte eder?
+Grip hastalığına karşı geliştirilen aşıların neredeyse her yıl yeniden güncellenmesinin temel nedeni aşağıdakilerden hangisidir?
 
-A) Akyuvarlar
-B) Karaciğer hücreleri
-C) Sinir hücreleri
-D) Deri hücreleri
-E) Kas hücreleri
+A) Grip virüsünün sık mutasyona uğrayarak hızla form değiştirmesi
+B) Grip virüsünün bakteriler gibi ikiye bölünerek hızlı çoğalması
+C) Aşının insan vücudunda yalnızca birkaç gün boyunca etkili kalması
+D) Grip virüsünün yalnızca kan yoluyla ve doğrudan temasla bulaşması
+E) Virüslerin hücre dışında kristalleşerek yeni enzimler üretmesi
 
 **Cevap:** A
-**Çözüm:** HIV akyuvarları enfekte ederek bağışıklık sistemini çökertir. Karaciğeri hepatit virüsleri, sinir hücrelerini kuduz virüsü hedef alır.
+**Çözüm:** Virüsler kolayca mutasyona uğrayıp hızla form değiştirebildiği için grip virüsü her sezon farklı biçimlerde ortaya çıkabilir; grip aşısının her yıl yenilenmesinin nedeni budur. Grip virüsü hava yoluyla bulaşır (D yanlıştır), bölünerek çoğalmaz (B yanlıştır) ve hücre dışında kristal hâldeyken enzim üretemez (E yanlıştır).
 
 ### Soru 3
-Aşağıdakilerden hangisi virüsler ile bakterilerin ortak özelliğidir?
+Virüsler pek çok hastalığa yol açmalarının yanı sıra biyoloji ve tıp alanındaki çalışmalarda da önemli bir araç olarak kullanılmaktadır.
 
-A) Ribozom bulundurma
-B) Nükleik asit taşıma
-C) Bölünerek çoğalma
-D) Antibiyotikten etkilenme
-E) ATP üretme
+Aşağıdakilerden hangisi virüslerden yararlanılan alanlara örnektir?
+
+A) Yoğurt ve peynir yapımında fermantasyonu hızlandırma
+B) Genetik mühendisliğinde gen aktarımında taşıyıcı olma
+C) Topraktaki organik atıkları ayrıştırıp mineral üretme
+D) Bitkilerin tozlaşmasını sağlayarak tarım verimini artırma
+E) Bakteriyel enfeksiyonların tedavisinde antibiyotik üretme
 
 **Cevap:** B
-**Çözüm:** İkisi de nükleik asit taşır. Ribozom, bölünme, ATP üretimi ve antibiyotikten etkilenme yalnızca bakteriye aittir.
+**Çözüm:** Virüsler genetik mühendisliğinde bir canlıdan diğerine gen aktarımında taşıyıcı olarak ve kanser ile bazı kalıtsal hastalıkların gen terapisinde kullanılır. Yoğurt yapımı ve organik atık ayrıştırma bakteri ile mantarların, antibiyotik üretimi küf mantarlarının, tozlaşma ise böceklerin görevidir (A, C, D ve E yanlıştır).
 
 ## Özet kartı
 

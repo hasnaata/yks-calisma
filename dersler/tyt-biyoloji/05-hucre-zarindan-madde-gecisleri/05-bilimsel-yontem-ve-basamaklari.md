@@ -3,7 +3,7 @@ baslik: Bilimsel Yöntem ve Basamakları
 ders: tyt-biyoloji
 sure: 15 dk
 kaynak: MEBİ Konu Özeti 4a4b47ef3e
-guncelleme: 2026-11-17
+guncelleme: 2026-12-13
 ---
 # Bilimsel Yöntem ve Basamakları
 
@@ -129,16 +129,16 @@ Hipotezin çürümesi başarısızlık değildir; yöntemin olağan bir parças�
 ## Kendini dene
 
 ### Soru 1
-Aşağıdakilerden hangisi nitel gözlemdir?
+Bilimsel bir araştırmada kurulan iyi bir hipotez için aşağıdakilerden hangisi **söylenemez**?
 
-A) Fidenin boyu 14 cm'dir.
-B) Çözeltinin sıcaklığı 30 °C'dir.
-C) Tohumların kütlesi 5 gramdır.
-D) Kaba 200 mL su eklenmiştir.
-E) Yaprağın yüzeyi pürüzlüdür.
+A) Eldeki mevcut verilerle ve gözlemlerle uyumlu olmalıdır.
+B) Araştırılan problemin çözümüne yönelik kurulmuş olmalıdır.
+C) Kontrollü deney ve gözlem yoluyla sınanabilir olmalıdır.
+D) Konuyla ilgili yeni tahminler yapılmasına olanak tanımalıdır.
+E) Deney yapılmadan önce kesin doğru kabul edilmiş olmalıdır.
 
 **Cevap:** E
-**Çözüm:** "Pürüzlü" duyu organıyla yapılan, sayısal olmayan bir gözlemdir. Diğerleri ölçme aracıyla elde edilen sayısal değerlerdir, yani nicel gözlemdir.
+**Çözüm:** Hipotez kesin doğruluğu kanıtlanmış bir bilgi değildir; kontrollü deney ve gözlemlerle test edilmek üzere kurulur. İyi bir hipotez problemin çözümüne yönelik olmalı, eldeki verilerle uyumlu olmalı, test edilebilmeli ve yeni tahminlere olanak tanımalıdır (A, B, C ve D doğrudur).
 
 ### Soru 2
 Bir araştırmacı, sıcaklığın çimlenme süresine etkisini incelemek için özdeş tohumları 10 °C, 20 °C ve 30 °C'deki ortamlarda çimlendiriyor.

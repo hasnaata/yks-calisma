@@ -3,7 +3,7 @@ baslik: Osmoz
 ders: tyt-biyoloji
 sure: 20 dk
 kaynak: MEBİ Konu Özeti 58cafc184e
-guncelleme: 2026-12-12
+guncelleme: 2026-12-13
 ---
 # Osmoz
 
@@ -118,42 +118,44 @@ Not: Hemoliz sözcüğü aslında alyuvarın patlaması anlamına gelir. MEB kay
 ## Kendini dene
 
 ### Soru 1
-Bir bitki hücresi kendi sitoplazmasından daha yoğun bir çözeltiye konuyor.
+Uzun süre sulanmayan otsu bir saksı bitkisinin yapraklarının ve gövdesinin pörsüyerek solması, sulandıktan kısa süre sonra ise yeniden dikleşmesi gözlemlenmiştir.
 
-Bu hücrede aşağıdaki olaylardan hangisi gözlenir?
+Bitkinin yeniden diklik kazanmasında etkili olan temel etken aşağıdakilerden hangisidir?
 
-A) Turgor
-B) Deplazmoliz
-C) Hemoliz
-D) Plazmoliz
-E) Diyaliz
+A) Hücrelerdeki osmotik basıncın yükselmesi
+B) Hücre zarının seçici geçirgenliğini yitirmesi
+C) Suyun hücrelere aktif taşımayla pompalanması
+D) Hücrelerde turgor basıncının artması
+E) Kofulların su kaybederek büzülmesi
 
 **Cevap:** D
-**Çözüm:** Hücreden daha yoğun ortam hipertoniktir. Hücre su kaybeder, zar çeperden uzaklaşır; olayın adı plazmolizdir.
+**Çözüm:** Sulanmayan otsu bitkide hücreler su kaybettiği için turgor basıncı düşer ve bitki solar; sulandığında hücreler su alarak turgor basıncını artırır ve bitki yeniden diklik kazanır. Su alımı sırasında osmotik basınç yükselmez, aksine azalır (A yanlıştır). Ayrıca su hiçbir zaman aktif taşımayla değil pasif olan osmozla taşınır (C yanlıştır).
 
 ### Soru 2
-Osmotik basıncı 10 birim, turgor basıncı 4 birim olan bir bitki hücresinin emme kuvveti kaç birimdir?
+Tıpta kullanılan göz damlalarının ve damar içine verilen serumların, vücut hücreleriyle izotonik olacak biçimde hazırlanmasının temel nedeni aşağıdakilerden hangisidir?
 
-A) 4
-B) 6
-C) 10
-D) 14
-E) 40
+A) Hücre zarındaki aktif taşıma hızını en üst düzeye çıkarmak
+B) Vücut hücrelerinin ne büzülmesini ne de şişmesini sağlamak
+C) Hücrelere doğrudan ATP sağlayarak enerji açığını kapatmak
+D) Hücrelerdeki osmotik basıncı kalıcı olarak sıfıra indirmek
+E) Hücre zarının seçici geçirgen özelliğini ortadan kaldırmak
 
 **Cevap:** B
-**Çözüm:** Emme kuvveti = osmotik basınç − turgor basıncı $= 10 - 4 = 6$ birim.
+**Çözüm:** İzotonik çözeltilerin yoğunluğu hücre içi yoğunluğuna eşittir; bu nedenle serum ve göz damlaları uygulandığında vücut hücrelerinde net su kaybı (büzülme) ya da net su alımı (şişme) oluşmaz. İzotonik ortam osmozla ilgilidir; aktif taşımayı hızlandırmaz, ATP sağlamaz ya da zarın seçici geçirgenliğini bozmaz (A, C ve E yanlıştır).
 
 ### Soru 3
-Hipotonik bir ortama konulan hayvan hücresinin aşırı su alarak patlaması aşağıdakilerden hangisiyle adlandırılır?
+Seçici geçirgen bir zarla ayrılmış iki sulu ortam arasında osmoz gerçekleşmektedir.
 
-A) Plazmoliz
-B) Hemoliz
-C) Deplazmoliz
-D) Turgor
-E) Fagositoz
+Bu olayda suyun net geçiş yönü ve enerji kullanımıyla ilgili aşağıdakilerden hangisi doğrudur?
+
+A) Osmotik basıncın yüksek olduğu ortamdan düşük olana doğru, ATP harcanarak
+B) Osmotik basıncın düşük olduğu yerden yüksek olana doğru, ATP harcanmadan
+C) Çözünen maddenin çok olduğu ortamdan az olana doğru, ATP harcanmadan
+D) Çözünen maddenin az olduğu ortamdan çok olana doğru, ATP harcanarak
+E) Suyun az yoğun olduğu ortamdan çok yoğun olana doğru, ATP harcanarak
 
 **Cevap:** B
-**Çözüm:** Hayvan hücresinde çeper yoktur; hücre zarı içeri giren suyun basıncına dayanamayıp parçalanır. Bu olay hemolizdir.
+**Çözüm:** Osmoz pasif bir taşıma olduğundan ATP harcanmaz ve su hiçbir zaman aktif taşınmaz (A, D ve E yanlıştır). Su daima kendisinin çok olduğu, yani çözünen maddenin az ve osmotik basıncın düşük olduğu ortamdan osmotik basıncın yüksek olduğu ortama doğru geçer (C yanlıştır, B doğrudur).
 
 ## Özet kartı
 

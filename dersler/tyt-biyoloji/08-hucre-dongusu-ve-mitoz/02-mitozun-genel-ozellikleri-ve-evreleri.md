@@ -3,7 +3,7 @@ baslik: Mitozun Genel Özellikleri ve Evreleri
 ders: tyt-biyoloji
 sure: 25 dk
 kaynak: MEBİ Konu Özeti d932e2b90f
-guncelleme: 2026-11-17
+guncelleme: 2026-12-13
 ---
 # Mitozun Genel Özellikleri ve Evreleri
 
@@ -135,42 +135,42 @@ $$\text{hücre sayısı} = 2^n$$
 ## Kendini dene
 
 ### Soru 1
-Mitozda kardeş kromatitlerin birbirinden ayrılarak zıt kutuplara çekildiği evre aşağıdakilerden hangisidir?
+Kromozomların sayı ve şekil bakımından anormalliklerini saptayarak bazı kalıtsal hastalıkları erken teşhis etmek amacıyla çıkarılan karyotip analizinde, hücrelerin **özellikle** mitozun hangi evresindeki görüntüsünden yararlanılır?
 
-A) Anafaz
-B) Profaz
-C) Metafaz
+A) Metafaz
+B) İnterfaz
+C) Anafaz
 D) Telofaz
-E) İnterfaz
+E) Sitokinez
 
 **Cevap:** A
-**Çözüm:** Kardeş kromatitlerin ayrılması anafazın başlangıcıdır. Metafazda kromozomlar ekvatoral düzlemde dizilir; ayrılma henüz olmamıştır.
+**Çözüm:** Karyotip analizi, kromozomların büyüklük ve biçimlerine göre çiftler hâlinde dizilerek incelenmesidir ve kromozomların mikroskopta en belirgin görüldüğü metafaz evresinde çıkarılır. İnterfazda kalıtım maddesi kromatin iplik hâlindedir, telofazda da yeniden kromatine dönüşür (B ve D yanlıştır). Anafazda ise kromatitler kutuplara çekilmeye başlar (C yanlıştır).
 
 ### Soru 2
-Bir hücre art arda 5 kez mitoz geçiriyor.
+Memelilerde olgun alyuvar hücreleri belirli bir süre görev yaptıktan sonra ölür ve yenileri kemik iliğinde üretilir.
 
-Bu bölünmelerin sonunda toplam kaç hücre oluşur?
+Olgun alyuvarların kendi kendilerine mitoz bölünmeyle çoğalamamasının temel nedeni aşağıdakilerden hangisidir?
 
-A) 5
-B) 10
-C) 16
-D) 25
-E) 32
+A) Hücre zarlarının boğumlanmaya uygun esneklikte olmaması
+B) Diploit değil haploit kromozom takımına sahip olmaları
+C) Bölünme sırasında orta lamel oluşturamamaları
+D) Sitoplazmalarında su oranının çok düşük olması
+E) Olgunlaşma sürecinde çekirdeklerini kaybetmiş olmaları
 
 **Cevap:** E
-**Çözüm:** Hücre sayısı $2^n$ ile bulunur: $2^5 = 32$.
+**Çözüm:** Memelilerin olgun alyuvar hücreleri olgunlaşırken çekirdeklerini kaybettikleri için mitoz geçiremez; ölen alyuvarların yerine kemik iliğindeki hücrelerden yenileri üretilir. Mitoz yalnızca diploit değil haploit hücrelerde de gerçekleşebilir (B yanlıştır). Hayvan hücrelerinde orta lamel zaten oluşmaz ve alyuvarların zar esnekliği bölünememelerinin nedeni değildir (A ve C yanlıştır).
 
 ### Soru 3
-Aşağıdakilerden hangisi hayvan hücresinin mitozunda görülür, bitki hücresinin mitozunda **görülmez**?
+Ökaryot hücrelerde sitokinez (sitoplazma bölünmesi) süreciyle ilgili aşağıdaki ifadelerden hangisi doğrudur?
 
-A) İğ ipliklerinin oluşması
-B) Çekirdek zarının parçalanması
-C) Kardeş kromatitlerin ayrılması
-D) Sitoplazmanın boğumlanarak bölünmesi
-E) Kromozomların ekvatoral düzlemde dizilmesi
+A) Hayvan hücrelerinde merkezden kenarlara, yani içten dışa doğru ilerler.
+B) Bitki hücrelerinde mikrofilamentlerin kasılmasıyla dıştan içe gerçekleşir.
+C) Bütün ökaryot hücrelerde çekirdek bölünmesinden önce tamamlanmaktadır.
+D) Hayvan hücresinde dıştan içe, bitki hücresinde içten dışa gerçekleşir.
+E) Bitki hücrelerinde hücre duvarı olmadığı için zar kenardan içeri çöker.
 
 **Cevap:** D
-**Çözüm:** Bitki hücresinde hücre duvarı boğumlanmaya izin vermez; sitokinez orta lamel oluşumuyla gerçekleşir. Diğer olaylar iki hücre tipinde de görülür.
+**Çözüm:** Sitokinez hayvan hücrelerinde mikrofilamentlerin kasılmasıyla dıştan içe doğru, bitki hücrelerinde ise merkezden kenarlara doğru içten dışa gerçekleşir (A ve B yanlıştır). Sitokinez çekirdek bölünmesinden önce değil, genellikle telofazla birlikte başlayıp karyokinezin ardından tamamlanır (C yanlıştır). Ayrıca bitki hücrelerinde hücre duvarı bulunur ve bu duvar dıştan içe çökmeye izin vermez (E yanlıştır).
 
 ## Özet kartı
 

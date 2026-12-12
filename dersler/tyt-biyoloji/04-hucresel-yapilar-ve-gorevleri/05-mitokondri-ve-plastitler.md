@@ -3,7 +3,7 @@ baslik: Mitokondri ve Plastitler
 ders: tyt-biyoloji
 sure: 20 dk
 kaynak: MEBİ Konu Özeti 7f034d8cab
-guncelleme: 2026-11-17
+guncelleme: 2026-12-13
 ---
 # Mitokondri ve Plastitler
 
@@ -141,40 +141,42 @@ Kendine ait DNA taşıyan yapılar da çift zarlı olanlardır: **çekirdek, mit
 ## Kendini dene
 
 ### Soru 1
-Mitokondride iç zarın oluşturduğu ve yüzeyi artıran kıvrımlara ne ad verilir?
+Kloroplastın iç kısmında, üzerinde klorofil pigmentini taşıyan yassı kese biçimli tilakoit zarlarının üst üste dizilmesiyle oluşan yapıya ne ad verilir?
 
-A) Granum
-B) Stroma
-C) Tilakoit
-D) Krista
-E) Matriks
+A) Matriks
+B) Krista
+C) Stroma
+D) Granum
+E) Kromatin
 
 **Cevap:** D
-**Çözüm:** Mitokondrinin iç zar kıvrımları kristadır. Matriks mitokondrinin iç sıvısıdır. Granum, stroma ve tilakoit kloroplasta ait yapılardır.
+**Çözüm:** Kloroplastın içinde klorofil taşıyan yassı kese biçimli tilakoitlerin üst üste dizilmesiyle oluşan yığınlara granum (çoğulu grana) adı verilir. Stroma kloroplastın içini dolduran sıvıdır (C yanlıştır). Krista ve matriks ise kloroplasta değil mitokondriye ait yapılardır (A ve B yanlıştır).
 
 ### Soru 2
-Aşağıdakilerden hangisi mitokondri ve kloroplast için **ortak değildir**?
+Prokaryot yapılı bazı bakteriler oksijenli solunum, bazıları ise fotosentez yapabilmektedir.
 
-A) Çift katlı zarla çevrili olma
-B) Kendine ait DNA taşıma
-C) Klorofil pigmenti taşıma
-D) Ribozom bulundurma
-E) ATP sentezleme
+Bu bakterilerde mitokondri ve kloroplast bulunmamasına karşın söz konusu olayların gerçekleşebilmesi aşağıdakilerden hangisiyle açıklanır?
+
+A) Gereken zarlı organellerin yalnızca bölünme sırasında oluşmasıyla
+B) Oksijenli solunum ve fotosentezin hücre duvarında yürütülmesiyle
+C) İlgili enzimlerin sitoplazmada ve hücre zarında görev yapmasıyla
+D) Çekirdek sıvısında bulunan özel pigmentlerin enerji üretmesiyle
+E) Tepkimelerin dış ortamda gerçekleşip ürünlerin içeri alınmasıyla
 
 **Cevap:** C
-**Çözüm:** Klorofil yalnızca kloroplastın tilakoit zarlarında bulunur. Çift zar, DNA, ribozom ve ATP sentezi iki organelde de ortaktır.
+**Çözüm:** Prokaryot hücrelerde mitokondri ve kloroplast gibi zarlı organeller bulunmaz; ancak oksijenli solunum ve fotosentez yapan bakteriler bu tepkimeleri sitoplazmalarında ve hücre zarlarında bulunan enzimlerle gerçekleştirir. Prokaryotlarda bölünme sırasında da zarlı organel ya da çekirdek oluşmaz (A ve D yanlıştır). Hücre duvarı cansız olduğundan bu tepkimelerin yeri değildir (B yanlıştır).
 
 ### Soru 3
-Patates yumrusunda nişasta depolayan plastit çeşidi hangisidir?
+Ökaryot hücrelerde bulunan aşağıdaki yapı ve organel gruplarından hangisinin **tamamı** çift katlı zarla çevrilidir?
 
-A) Kloroplast
-B) Lökoplast
-C) Kromoplast
-D) Granum
-E) Tilakoit
+A) Ribozom, endoplazmik retikulum ve koful
+B) Çekirdek, mitokondri ve plastitler
+C) Peroksizom, Golgi aygıtı ve lizozom
+D) Sentrozom, peroksizom ve ribozom
+E) Golgi aygıtı, koful ve endoplazmik retikulum
 
 **Cevap:** B
-**Çözüm:** Lökoplastlar pigment içermeyen, depolama için özelleşmiş plastitlerdir; patateste nişasta depolar. Kloroplast fotosentez yapar, kromoplast renk verir. Granum ve tilakoit plastit çeşidi değil, kloroplastın kısımlarıdır.
+**Çözüm:** Ökaryot hücrelerde çekirdek, mitokondri ve plastitler çift katlı zarla çevrilidir. Endoplazmik retikulum, Golgi aygıtı, lizozom, koful ve peroksizom tek katlı zarlı yapılardır (C ve E yanlıştır). Ribozom ve sentrozom ise zarsız organellerdir (A ve D yanlıştır).
 
 ## Özet kartı
 

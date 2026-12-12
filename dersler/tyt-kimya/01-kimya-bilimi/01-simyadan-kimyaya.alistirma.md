@@ -2,7 +2,7 @@
 baslik: Simyadan Kimyaya · Alıştırma
 ders: tyt-kimya
 soru: 12
-guncelleme: 2026-12-01
+guncelleme: 2026-12-13
 ---
 # Alıştırma: Simyadan Kimyaya
 
@@ -181,22 +181,15 @@ E) II ve III
 **Çözüm:** Sistematik ölçüm ve kayıt (I) ile kuram–deney ilişkisi (III), simyanın kimyaya dönüşmesini sağlayan gelişmelerdir. Isıtma ve damıtma (II) ise simyacıların da kullandığı tekniklerdir; iki çalışmayı birbirinden ayırmaz. II'yi içeren C ve E bu yüzden yanlıştır.
 
 ### Soru 12 · ÖSYM tarzı
-Aşağıdaki tabloda bazı düşünür ve uygarlıkların atomla ilgili görüşleri verilmiştir.
+17. yüzyılda yayımlanan *Kuşkucu Kimyager* adlı eserde element, kendinden başka basit maddelere ayrılamayan saf madde olarak tanımlanmış; karışım ile bileşik arasındaki fark ortaya konmuştur.
 
-| Düşünür / Uygarlık | Görüş |
-|---|---|
-| Demokritos | Maddenin bölünemeyen en küçük parçası atomdur. |
-| Hintliler | Atom parçalanamaz. |
-| Câbir bin Hayyan | Atom parçalanabilir. |
-| Ebû Bekir er-Râzî | Atomlar sıkışık kümelenince yoğunluk artar. |
+Bu eser ve yazarıyla ilgili,
 
-Tabloya göre,
+I. Eser, Hermann Kopp'un dönemlendirmesinde 1700–1800 yılları arasındaki Filojiston Çağı'nda yazılmıştır.
+II. Eserin yazarı, "Hava sıkıştırılabilir." fikrini de ortaya atmıştır.
+III. Eserin yazarı, kroze ve kostik sodayı bulan bilim insanıdır.
 
-I. Hintlilerin görüşü Câbir bin Hayyan'ın görüşüyle uyumludur.
-II. Câbir bin Hayyan'ın görüşü Demokritos'un görüşüyle çelişir.
-III. Er-Râzî, atomun parçalanamadığını savunmuştur.
-
-yargılarından hangilerine ulaşılabilir?
+yargılarından hangileri doğrudur?
 
 A) Yalnız I
 B) Yalnız II
@@ -205,4 +198,4 @@ D) I ve II
 E) II ve III
 
 **Cevap:** B
-**Çözüm:** Demokritos ve Hintliler atomun bölünemediğini söyler; Câbir bin Hayyan bölünebildiğini söyler. Bu yüzden Câbir'in görüşü Demokritos'unkiyle çelişir (II doğru), Hintlilerinkiyle de uyumlu değildir (I yanlış). Er-Râzî'nin görüşü atomların yoğunluğuyla ilgilidir; bölünüp bölünmediği hakkında tabloda bir bilgi yoktur, bu yüzden III'e ulaşılamaz.
+**Çözüm:** *Kuşkucu Kimyager* eserinin yazarı Robert Boyle'dur ve "Hava sıkıştırılabilir." fikrini de o ortaya atmıştır (II doğru). 17. yüzyıl, Hermann Kopp'un dönemlendirmesinde 1600–1700 yıllarını kapsayan Tıbbi Kimya Çağı'dır; Filojiston Çağı 1700–1800 arasındadır (I yanlış). Kroze ve kostik sodayı bulan bilim insanı ise Ebû Bekir er-Râzî'dir (III yanlış).

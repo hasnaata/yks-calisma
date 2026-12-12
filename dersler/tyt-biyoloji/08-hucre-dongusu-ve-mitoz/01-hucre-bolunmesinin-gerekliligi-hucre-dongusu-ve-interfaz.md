@@ -3,7 +3,7 @@ baslik: Hücre Bölünmesinin Gerekliliği, Hücre Döngüsü ve İnterfaz
 ders: tyt-biyoloji
 sure: 20 dk
 kaynak: MEBİ Konu Özeti f3a2d630f0
-guncelleme: 2026-11-17
+guncelleme: 2026-12-13
 ---
 # Hücre Bölünmesinin Gerekliliği, Hücre Döngüsü ve İnterfaz
 
@@ -143,40 +143,42 @@ Not: MEB kaynağına göre embriyo hücreleri tam büyümeden DNA'larını eşle
 ## Kendini dene
 
 ### Soru 1
-Hücre döngüsünde DNA'nın kendini eşlediği evre aşağıdakilerden hangisidir?
+Eşlenmiş bir kromozomun sentromer bölgesinde yer alan ve bölünme sırasında iğ ipliklerinin tutunduğu protein yapıya ne ad verilir?
 
-A) G1
-B) G2
-C) Sitokinez
-D) Karyokinez
-E) S
+A) Kromatin
+B) Kromatit
+C) Sentrozom
+D) Nükleotit
+E) Kinetokor
 
 **Cevap:** E
-**Çözüm:** DNA eşlenmesi interfazın S evresinde gerçekleşir. G1 ve G2 büyüme ve hazırlık evreleridir; karyokinez ve sitokinez mitotik evrenin bölümleridir.
+**Çözüm:** Kinetokor, sentromerde yer alan ve hücre bölünmesi sırasında iğ ipliklerinin kromozoma bağlandığı özel protein yapıdır. Kromatin DNA ile proteinlerin oluşturduğu ince iplik, kromatit ise eşlenmiş bir kromozomun iki kolundan her biridir (A ve B yanlıştır). Sentrozom ise iğ ipliklerinin oluşumunda görevli organeldir (C yanlıştır).
 
 ### Soru 2
-Küp biçimli bir hücrenin kenar uzunluğu 1 birimden 2 birime çıkarsa yüzey/hacim oranı nasıl değişir?
+Diploit bir hücrenin interfazında DNA eşlendikten sonra kromozom sayısı ve kardeş kromatit sayısı nasıl değişir?
 
-A) Değişmez
-B) Yarıya iner
-C) İki katına çıkar
-D) Dörtte birine iner
-E) Dört katına çıkar
+A) Kromozom sayısı iki katına çıkar, kromatit sayısı değişmez.
+B) Kromozom sayısı değişmez, kromatit sayısı iki katına çıkar.
+C) Hem kromozom sayısı hem kromatit sayısı iki katına çıkar.
+D) Hem kromozom sayısı hem kromatit sayısı yarıya iner.
+E) Kromozom sayısı yarıya iner, kromatit sayısı sabit kalır.
 
 **Cevap:** B
-**Çözüm:** Kenar 1 iken yüzey 6, hacim 1, oran 6'dır. Kenar 2 iken yüzey $6 \cdot 2^2 = 24$, hacim $2^3 = 8$, oran 3'tür. Oran 6'dan 3'e, yani yarıya iner.
+**Çözüm:** İnterfazda DNA eşlendiğinde her kromozom birbirinin kopyası iki kardeş kromatitten oluşur; bu nedenle kromatit sayısı iki katına çıkar. Ancak iki kardeş kromatit tek bir sentromere bağlı kaldığı için kromozom sayısı değişmez (A ve C yanlıştır). Bölünme henüz gerçekleşmediğinden yarıya inme de söz konusu değildir (D ve E yanlıştır).
 
 ### Soru 3
-İnterfazdaki bir bitki hücresinde aşağıdakilerden hangisi **gerçekleşmez**?
+Embriyo gelişiminin ilk aşamalarındaki hücrelerin döngüsü, yetişkin dokulardaki birçok hücreye kıyasla çok daha kısa sürede tamamlanır.
 
-A) DNA'nın eşlenmesi
-B) Protein sentezi
-C) Sentrozomun eşlenmesi
-D) ATP sentezi
-E) Organel sayısının artması
+Bu durumun başlıca nedeni aşağıdakilerden hangisidir?
+
+A) Embriyo hücrelerinde DNA eşlenmesinin hiç gerçekleşmemesi
+B) Sitokinez olayının çekirdek bölünmesinden önce başlaması
+C) Hücrelerin tam büyümeden G1 evresini atlayıp S'ye geçmesi
+D) Embriyo hücrelerinin bölünme sürecinde ATP tüketmemesi
+E) Embriyo hücrelerinde kalıtım maddesinin kromatin hâlinde olmaması
 
 **Cevap:** C
-**Çözüm:** Bitki hücresinde sentrozom bulunmaz; eşlenmesi de söz konusu değildir. Diğer olaylar bitki ve hayvan hücrelerinin interfazında ortaktır.
+**Çözüm:** Embriyo hücreleri tam olarak büyümeden DNA'larını eşler ve G1 evresi görülmeden doğrudan S evresine geçer; bu nedenle hücre döngüleri çok kısa sürer. DNA eşlenmesi her bölünme öncesinde mutlaka gerçekleşir (A yanlıştır) ve hücre bölünmesi enerji gerektirdiğinden ATP tüketilir (D yanlıştır).
 
 ## Özet kartı
 

@@ -3,7 +3,7 @@ baslik: Hücre Zarından Madde Geçişleri, Basit Difüzyon, Kolaylaştırılmı
 ders: tyt-biyoloji
 sure: 20 dk
 kaynak: MEBİ Konu Özeti 74434844c5
-guncelleme: 2026-11-17
+guncelleme: 2026-12-13
 ---
 # Hücre Zarından Madde Geçişleri, Basit Difüzyon, Kolaylaştırılmış Difüzyon
 
@@ -128,40 +128,44 @@ Olayın mantığı difüzyondur: madde, yoğunluğunun düşük olduğu tarafa g
 ## Kendini dene
 
 ### Soru 1
-Aşağıdaki maddelerden hangisi hücre zarından basit difüzyonla geçer?
+Bir hücrenin içi ile dış ortamı arasında difüzyonla madde alışverişi yapılmakta ve bir süre sonra iki ortamın yoğunluğu birbirine eşitlenmektedir.
 
-A) Glikoz
-B) Amino asit
-C) Karbondioksit
-D) Sodyum iyonu
-E) Fruktoz
+Yoğunluklar eşitlendikten sonra bu maddenin hareketiyle ilgili aşağıdakilerden hangisi doğrudur?
+
+A) Moleküllerin kinetik enerjisi tamamen sıfırlanır.
+B) Madde geçişi yalnızca hücre dışından içine doğru sürer.
+C) Moleküller iki yöne eşit hızda geçmeye devam eder.
+D) Hücre zarı o maddeye karşı geçirgenliğini yitirir.
+E) Moleküller durur ve yalnızca ATP harcanarak hareket eder.
 
 **Cevap:** C
-**Çözüm:** Gazlar ve yağda çözünen maddeler fosfolipit tabakadan basit difüzyonla geçer. Glikoz, fruktoz, amino asit ve iyonlar suda çözünür; pasif geçişlerinde zar proteinlerine ihtiyaç duyar.
+**Çözüm:** İki ortam arasındaki yoğunluk farkı sıfırlandığında net madde geçişi durur, ancak moleküller kinetik enerjilerini koruduğu için zardan iki yöne eşit hızda geçmeye devam eder. Bu nedenle moleküllerin tamamen durduğunu ya da kinetik enerjisinin sıfırlandığını söyleyen A ve E seçenekleri yanlıştır. Yoğunluk eşitlendiğinde tek yönlü değil çift yönlü dengeli geçiş görülür (B yanlıştır).
 
 ### Soru 2
-Kolaylaştırılmış difüzyon için aşağıdakilerden hangisi doğrudur?
+Kolaylaştırılmış difüzyonda görev alan bir glikoz taşıyıcı proteininin hücre dışındaki amino asitleri hücre içine **taşıyamamasının** nedeni aşağıdakilerden hangisidir?
 
-A) ATP harcanarak gerçekleşir.
-B) Zar proteinleri görev alır.
-C) Madde az yoğun ortamdan çok yoğun ortama geçer.
-D) Büyük moleküllerin taşınmasını sağlar.
-E) Yalnızca gazların geçişinde görülür.
+A) Amino asitlerin hücre zarından hiçbir yolla geçememesi
+B) Taşıyıcı proteinin yalnızca kendi molekülüne özgü olması
+C) Amino asitlerin fosfolipit tabakadan doğrudan geçebilmesi
+D) Hücre zarında amino asit geçişini durduran engel bulunması
+E) Amino asit taşınması için ortamda oksijen bulunmaması
 
 **Cevap:** B
-**Çözüm:** Kolaylaştırılmış difüzyonda taşıyıcı ya da kanal proteinleri görev alır. ATP harcanmaz, yön çok yoğundan az yoğuna doğrudur ve küçük, suda çözünen moleküller taşınır.
+**Çözüm:** Kolaylaştırılmış difüzyonda görev yapan taşıyıcı proteinler ile taşıdıkları moleküller arasında yüzey uygunluğu vardır; her taşıyıcı protein yalnızca kendine özgü molekülü taşır. Bu nedenle glikoz taşıyıcı proteini amino asit taşımaz; amino asitler kendilerine özgü taşıyıcı proteinlerle geçer (A ve C yanlıştır).
 
 ### Soru 3
-Aşağıdaki değişikliklerden hangisi difüzyon hızını **azaltır**?
+Büyüklükleri benzer olan nötr bir molekül, negatif yüklü bir iyon ve pozitif yüklü bir iyonun hücre zarından geçiş kolaylıkları karşılaştırılmaktadır.
 
-A) Ortam sıcaklığının artması
-B) Yoğunluk farkının artması
-C) Difüzyon yüzeyinin artması
-D) Zardaki por sayısının artması
-E) Molekül ağırlığının artması
+Bu taneciklerin zardan **en kolaydan en zora** doğru geçiş sırası aşağıdakilerden hangisidir?
+
+A) Negatif iyon > Nötr molekül > Pozitif iyon
+B) Pozitif iyon > Negatif iyon > Nötr molekül
+C) Pozitif iyon > Nötr molekül > Negatif iyon
+D) Nötr molekül > Pozitif iyon > Negatif iyon
+E) Nötr molekül > Negatif iyon > Pozitif iyon
 
 **Cevap:** E
-**Çözüm:** Molekül ağırlığı büyüdükçe difüzyon yavaşlar. Diğer dört değişiklik difüzyonu hızlandırır.
+**Çözüm:** Elektrik yükü olmayan nötr moleküller, yüklü tanecikler olan iyonlara göre hücre zarından daha kolay geçer. Yüklü tanecikler kendi içinde karşılaştırıldığında ise negatif yüklü iyonlar pozitif yüklü iyonlardan daha kolay geçer. Bu nedenle en kolaydan en zora doğru sıralama nötr molekül > negatif iyon > pozitif iyon biçimindedir (D yanlıştır).
 
 ## Özet kartı
 

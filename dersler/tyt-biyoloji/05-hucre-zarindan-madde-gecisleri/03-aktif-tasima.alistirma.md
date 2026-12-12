@@ -2,7 +2,7 @@
 baslik: Aktif Taşıma · Alıştırma
 ders: tyt-biyoloji
 soru: 10
-guncelleme: 2026-11-16
+guncelleme: 2026-12-13
 ---
 # Alıştırma: Aktif Taşıma
 
@@ -107,18 +107,18 @@ E) I ve III
 **Çözüm:** İki olayda da zar proteinleri görev alır. ATP yalnızca aktif taşımada harcanır. Yoğunluk farkını azaltacak yönde (çok yoğundan az yoğuna) geçiş yalnızca kolaylaştırılmış difüzyonun özelliğidir.
 
 ### Soru 8 · ÖSYM tarzı
-Bir hücre, X ve Y maddelerinin bulunduğu bir ortama konuyor. X maddesinin hücre içi yoğunluğu, dış ortam yoğunluğuna eşitlenince artık değişmiyor. Y maddesinin hücre içi yoğunluğu ise dış ortam yoğunluğunu geçtikten sonra da artmaya devam ediyor.
+İnce bağırsak epitel hücrelerinin, yemek sonrası bağırsak boşluğunda glikoz yoğunluğu yüksekken glikozu ATP harcamadan, bağırsak boşluğundaki glikoz yoğunluğu hücre içindekinin altına düştüğünde ise ATP harcayarak hücre içine almaya devam ettiği gözlenmiştir.
 
-Buna göre Y maddesi için aşağıdakilerden hangisi **kesin olarak** söylenir?
+Bu gözlem aşağıdaki yargılardan hangisini doğrular?
 
-A) Fosfolipit tabakadan doğrudan geçmiştir.
-B) Taşınması sırasında ATP harcanmıştır.
-C) Yağda çözünen bir moleküldür.
-D) Hücre için zararlı bir maddedir.
-E) Hücreye pinositozla alınmıştır.
+A) Glikoz molekülleri hücre zarının fosfolipit tabakasından doğrudan geçer.
+B) Aynı molekül yoğunluk yönüne göre pasif ya da aktif taşınabilir.
+C) Suda çözünen moleküller hücre içine yalnızca aktif taşımayla girebilir.
+D) Aktif taşıma sırasında hücre zarındaki taşıyıcı proteinler görev almaz.
+E) Kolaylaştırılmış difüzyon yalnızca hücre içinde yoğunluk yüksekken olur.
 
 **Cevap:** B
-**Çözüm:** Y, hücre içinde daha yoğun olduğu hâlde alınmaya devam ediyor; yani yoğunluk farkına karşı taşınıyor. Bu, ATP harcanan bir taşımadır. X'in davranışı ise difüzyona uygundur. Diğer seçenekler verilen bilgiden çıkarılamaz.
+**Çözüm:** Glikoz dış ortamda daha yoğunken kolaylaştırılmış difüzyonla (pasif, ATP harcanmadan), hücre içinde daha yoğun duruma geçtiğinde ise aktif taşımayla (ATP harcanarak) hücreye alınabilir; dolayısıyla aynı küçük molekülün hangi yolla taşınacağını yoğunluk farkının yönü belirler. Glikoz suda çözündüğü için fosfolipit tabakadan doğrudan geçmez (A yanlıştır) ve yüksek yoğunluktan düşük yoğunluğa pasif olarak da alınabilir (C yanlıştır).
 
 ### Soru 9 · ÖSYM tarzı
 Bir bitkinin yetiştiği toprak uzun süre su altında kalınca kök hücrelerine ulaşan oksijen azalıyor ve bitkinin topraktan mineral alımı belirgin biçimde düşüyor.

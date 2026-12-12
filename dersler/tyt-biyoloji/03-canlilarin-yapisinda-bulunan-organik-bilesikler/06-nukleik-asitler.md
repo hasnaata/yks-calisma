@@ -3,7 +3,7 @@ baslik: Nükleik Asitler
 ders: tyt-biyoloji
 sure: 25 dk
 kaynak: MEBİ Konu Özeti 5715adcb61
-guncelleme: 2026-11-17
+guncelleme: 2026-12-13
 ---
 # Nükleik Asitler
 
@@ -166,30 +166,30 @@ E) 8 – 8
 **Çözüm:** Hücrede hem DNA hem RNA bulunur. Bazlar: A, G, C, T, U olmak üzere 5 çeşit. Nükleotitler: 4 çeşit DNA nükleotidi ve 4 çeşit RNA nükleotidi, toplam 8 çeşit (şekerleri farklı olduğu için aynı bazlı olanlar da ayrı sayılır).
 
 ### Soru 2
-Çift zincirli bir DNA molekülünde toplam 1600 nükleotit vardır ve bunların 300'ü timindir.
+Aynı hücreden elde edilen bir DNA adenin nükleotidi ile bir RNA adenin nükleotidi karşılaştırılmaktadır.
 
-Bu DNA'daki sitozin sayısı kaçtır?
+Bu iki nükleotit için aşağıdakilerden hangisi farklıdır?
 
-A) 300
-B) 500
-C) 600
-D) 1000
-E) 1300
+A) Yapılarındaki fosfat grubu
+B) Yapılarındaki beş karbonlu şeker
+C) Taşıdıkları azotlu organik baz
+D) Baz ile şeker arasındaki bağ türü
+E) Şeker ile fosfat arasındaki bağ türü
 
 **Cevap:** B
-**Çözüm:** $\text{A} = \text{T} = 300$, $\text{A} + \text{T} = 600$. Geriye $1600 - 600 = 1000$ nükleotit kalır; bunlar G ve C'dir ve sayıları eşittir: $\text{C} = 500$.
+**Çözüm:** DNA'daki adenin nükleotidinde deoksiriboz, RNA'daki adenin nükleotidinde ise riboz şekeri bulunur; bu nedenle iki nükleotidin beş karbonlu şekerleri farklıdır. Her ikisinde de azotlu baz (adenin), fosfat grubu ve nükleotit içi bağ türleri (baz–şeker arası glikozit, şeker–fosfat arası ester bağı) aynıdır (A, C, D ve E yanlıştır).
 
 ### Soru 3
-Aşağıdakilerden hangisi RNA'nın özelliklerinden biri **değildir**?
+RNA çeşitlerinin (mRNA, tRNA, rRNA) yapı ve görevleriyle ilgili aşağıdaki ifadelerden hangisi doğrudur?
 
-A) Kendini eşleyebilmesi
-B) Tek zincirli olması
-C) Riboz şekeri içermesi
-D) Urasil bazı içermesi
-E) DNA üzerinden sentezlenmesi
+A) tRNA, kendi üzerine katlandığı bölgelerde hidrojen bağı içerir.
+B) rRNA, DNA'daki genetik şifreyi kopyalayarak ribozoma taşımaktadır.
+C) mRNA sentezlenirken DNA'nın iki zinciri birden kalıp olarak kullanılır.
+D) Tüm RNA çeşitlerinin yapısında beş karbonlu deoksiriboz şekeri bulunur.
+E) rRNA, yalnızca prokaryot canlıların çekirdekçik bölgesinde üretilir.
 
 **Cevap:** A
-**Çözüm:** RNA kendini eşleyemez; bütün RNA çeşitleri DNA üzerinden sentezlenir. Kendini eşleyebilen nükleik asit DNA'dır. Diğer seçenekler RNA'nın özellikleridir.
+**Çözüm:** tRNA tek zincirli bir molekül olmasına karşın kendi üzerine katlanır ve katlanan bölgelerdeki karşılıklı bazlar hidrojen bağlarıyla bir arada tutulur. DNA'daki şifreyi ribozoma taşıyan molekül rRNA değil mRNA'dır ve sentezi sırasında DNA'nın yalnızca bir zinciri kalıp olarak kullanılır (B ve C yanlıştır). RNA'ların şekeri ribozdur (D yanlıştır) ve prokaryotlarda çekirdekçik bulunmaz (E yanlıştır).
 
 ## Özet kartı
 

@@ -2,7 +2,7 @@
 baslik: İnorganik Bileşikler · Alıştırma
 ders: tyt-biyoloji
 soru: 10
-guncelleme: 2026-11-16
+guncelleme: 2026-12-13
 ---
 # Alıştırma: İnorganik Bileşikler
 
@@ -127,15 +127,15 @@ E) Sodyum – Hemoglobin
 **Çözüm:** Hemoglobinin yapısındaki mineral demirdir. Sodyum sinirsel iletim, kas uyarılması ve su-pH dengesinde görev alır.
 
 ### Soru 10 · ÖSYM tarzı
-Bir öğrenci beslenmesinde yeterli kalsiyum aldığı hâlde kanındaki kalsiyum düzeyinin düşük olduğunu öğreniyor.
+Bir araştırmacı, toprağında yalnızca magnezyum eksikliği bulunan bir saksı bitkisinde klorofil sentezinin aksadığını gözlemliyor. Toprağa bol miktarda kalsiyum ve potasyum eklenmesine rağmen bitkinin klorofil sentezindeki aksama düzelmiyor.
 
-Bu durumun nedeni **en büyük olasılıkla** aşağıdakilerden hangisidir?
+Bu gözlem, minerallerle ilgili aşağıdaki yargılardan hangisini doğrular?
 
-A) C vitamini eksikliği
-B) D vitamini eksikliği
-C) Demir eksikliği
-D) İyot eksikliği
-E) Flor fazlalığı
+A) Bitkiler topraktaki mineralleri önce sindirerek hücrelerine alır.
+B) Bir mineralin eksikliği başka bir mineral alınarak giderilemez.
+C) Mineraller canlılarda organik moleküllerin yapısına katılamaz.
+D) Eksik kalan mineraller bitki tarafından hücre içinde sentezlenir.
+E) Fazla alınan mineraller hücre zarından geçişi tamamen engeller.
 
 **Cevap:** B
-**Çözüm:** Besinlerle alınan kalsiyum D vitamini varlığında emilerek kana geçer. C vitamini ise demirin emiliminde etkilidir; bu ikisi sık karıştırılır.
+**Çözüm:** Her mineralin canlıdaki görevi kendine özgüdür; bu nedenle magnezyum eksikliği kalsiyum ya da potasyum eklenerek telafi edilemez. İnorganik maddeler canlı tarafından sentezlenemez (D yanlıştır), sindirilmeden hücreye alınır (A yanlıştır) ve klorofil örneğindeki gibi organik moleküllerin yapısına katılabilir (C yanlıştır).

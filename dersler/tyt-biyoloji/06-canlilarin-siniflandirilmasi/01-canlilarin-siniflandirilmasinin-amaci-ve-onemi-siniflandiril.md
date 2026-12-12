@@ -3,7 +3,7 @@ baslik: Canlıların Sınıflandırılmasının Amacı ve Önemi, Sınıflandır
 ders: tyt-biyoloji
 sure: 25 dk
 kaynak: MEBİ Konu Özeti 07fce13a1e
-guncelleme: 2026-11-17
+guncelleme: 2026-12-13
 ---
 # Canlıların Sınıflandırılmasının Amacı ve Önemi, Sınıflandırılmada Kullanılan Kategoriler
 
@@ -148,40 +148,40 @@ Akrabalık çıkarımı:
 ## Kendini dene
 
 ### Soru 1
-Aşağıdaki kategorilerden hangisinde yer alan canlıların ortak özellikleri **en fazladır**?
+Canlıların sınıflandırılmasında kullanılan yedi kategori, **en dar kapsamlıdan en geniş kapsamlıya** doğru sıralandığında aşağıdakilerden hangisi doğru olur?
 
-A) Âlem
-B) Şube
-C) Takım
-D) Cins
-E) Sınıf
+A) Tür – Aile – Cins – Takım – Sınıf – Şube – Âlem
+B) Tür – Cins – Takım – Aile – Sınıf – Şube – Âlem
+C) Tür – Cins – Aile – Sınıf – Takım – Şube – Âlem
+D) Tür – Cins – Aile – Takım – Sınıf – Şube – Âlem
+E) Tür – Cins – Aile – Takım – Şube – Sınıf – Âlem
 
 **Cevap:** D
-**Çözüm:** Kategori daraldıkça ortak özellik artar. Seçenekler içinde en dar kategori cinstir.
+**Çözüm:** Sınıflandırma kategorileri en dar kapsamlı olan türden en geniş kapsamlı olan âleme doğru Tür – Cins – Aile – Takım – Sınıf – Şube – Âlem biçiminde sıralanır. Cins aileden daha dardır (A yanlıştır); aile takımdan, takım sınıftan ve sınıf şubeden daha dardır (B, C ve E yanlıştır).
 
 ### Soru 2
-Aşağıdakilerden hangisi homolog organlara örnektir?
+Canlıların sınıflandırılmasında kullanılan basamakların her birine kategori denir; belirli bir kategoride toplanan ortak özellikli canlı grubuna ise ne ad verilir?
 
-A) İnsanın kolu – Balinanın ön yüzgeci
-B) Kuşun kanadı – Sineğin kanadı
-C) Arının kanadı – Yarasanın kanadı
-D) Sineğin kanadı – Yarasanın kanadı
-E) Kuşun kanadı – Arının kanadı
+A) Takson
+B) Homolog
+C) Analog
+D) Sistematik
+E) Taksonomi
 
 **Cevap:** A
-**Çözüm:** İnsan kolu ile balina yüzgeci aynı embriyonik kökene ve kemik planına sahiptir; görevleri farklı olsa da homologdur. Böcek kanadı ile omurgalı kanadı kökence farklı, görevce aynıdır: analogdur.
+**Çözüm:** Sınıflandırmadaki hiyerarşik basamakların her biri kategori, belirli bir kategoride toplanan ortak özellikli canlı grubu ise takson olarak adlandırılır. Taksonomi ve sistematik bu sınıflandırmayı ve akrabalık ilişkilerini inceleyen bilim dallarıdır (D ve E yanlıştır). Homolog ve analog ise organ sınıflandırmasında kullanılan kavramlardır (B ve C yanlıştır).
 
 ### Soru 3
-*Canis lupus* ve *Canis familiaris* canlıları için aşağıdakilerden hangisi **kesin olarak** söylenir?
+İkili adlandırma sisteminin yazım ve anlam kurallarıyla ilgili aşağıdaki ifadelerden hangisi doğrudur?
 
-A) Aynı türdendirler.
-B) Tamamlayıcı adları aynıdır.
-C) Aynı cinste yer alırlar.
-D) Kromozom sayıları farklıdır.
-E) Farklı ailelerde yer alırlar.
+A) Birinci sözcük tamamlayıcı addır ve tamamı küçük harfle yazılır.
+B) İkinci sözcük tek başına canlının türünü tanımlamaya yeterlidir.
+C) İki sözcük birlikte tür adını verir, ilki büyük harfle başlar.
+D) İkinci sözcük canlının bulunduğu cinsin adını göstermektedir.
+E) Her iki sözcüğün de baş harfi her zaman büyük harfle yazılır.
 
 **Cevap:** C
-**Çözüm:** İkili adlandırmada ilk sözcük cins adıdır; ikisinde de *Canis* olduğuna göre aynı cinstedirler, dolayısıyla aynı ailededirler. Tamamlayıcı adları (lupus, familiaris) ve tür adları farklıdır.
+**Çözüm:** İkili adlandırmada tür adı Latince iki sözcükten oluşur; birinci sözcüğün yalnızca ilk harfi büyük, ikinci sözcüğün ise tüm harfleri küçük yazılır (A ve E yanlıştır). İkinci sözcük tamamlayıcı addır, cins adını göstermez ve tek başına türü tanımlamak için yeterli değildir (B ve D yanlıştır).
 
 ## Özet kartı
 

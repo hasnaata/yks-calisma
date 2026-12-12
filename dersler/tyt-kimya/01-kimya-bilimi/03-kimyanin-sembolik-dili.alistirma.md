@@ -2,7 +2,7 @@
 baslik: Kimyanın Sembolik Dili · Alıştırma
 ders: tyt-kimya
 soru: 12
-guncelleme: 2026-12-01
+guncelleme: 2026-12-13
 ---
 # Alıştırma: Kimyanın Sembolik Dili
 
@@ -145,20 +145,19 @@ E) Elementlerin çoğu doğada bileşikler hâlinde bulunur.
 **Çözüm:** Yanıcı hidrojen ile yakıcı oksijenden oluşan su ne yanar ne yakar; tersine yangını söndürür. Yani bileşiğin özellikleri, onu oluşturan elementlerin özelliklerinden farklıdır. Diğer yargılar kendi başına doğrudur, ama metinde ne bir karışım, ne bir ayırma işlemi, ne sembol kökeni, ne de doğada bulunuş anlatılmaktadır.
 
 ### Soru 10 · ÖSYM tarzı
-Bir öğrenci laboratuvar defterine dört gösterim yazmıştır.
+Üç farklı maddenin (X, Y ve Z) bazı özellikleri aşağıdaki tabloda verilmiştir.
 
-| Gösterim | Maddenin adı |
-|---|---|
-| CO | Karbon monoksit |
-| Co | Kobalt |
-| $\text{Cl}_2$ | Klor gazı |
-| NaCl | Yemek tuzu |
+| Madde | Sabit kaynama noktası | Daha basit maddelere ayrılma |
+|---|---|---|
+| X | Var | Fiziksel ve kimyasal yöntemlerle ayrılamaz. |
+| Y | Var | Yalnızca kimyasal yöntemlerle ayrılabilir. |
+| Z | Yok | Fiziksel yöntemlerle bileşenlerine ayrılabilir. |
 
-Bu gösterimlerle ilgili,
+Bu tabloya göre,
 
-I. CO ve Co aynı elementleri içerir.
-II. $\text{Cl}_2$ çok atomlu bir elementi gösterir.
-III. NaCl iki cins element içerir.
+I. X maddesi bir bileşik formülüyle gösterilir.
+II. Y maddesi, hâl değişimi sıcaklıkları dışında homojendir.
+III. Z maddesinde bileşenlerin oranı değişebilir.
 
 yargılarından hangileri doğrudur?
 
@@ -169,7 +168,7 @@ D) II ve III
 E) I, II ve III
 
 **Cevap:** D
-**Çözüm:** I yanlış: CO'da iki büyük harf var, C (karbon) ve O (oksijen) elementlerini içerir; Co ise tek bir sembol, yalnızca kobalt elementidir. II doğru: $\text{Cl}_2$ iki atomlu ama tek cins atomdan oluşur, bir elementtir. III doğru: NaCl'de iki büyük harf vardır, Na ve Cl. I'i içeren A, C ve E seçenekleri aynı harflerin aynı madde olduğu yanılgısından gelir.
+**Çözüm:** Sabit kaynama noktasına sahip olup hiçbir yöntemle daha basit maddelere ayrılamayan X bir elementtir; bu yüzden formülle değil sembolle gösterilir (I yanlış). Yalnızca kimyasal yöntemlerle ayrılabilen Y bir bileşiktir ve saf madde olduğu için hâl değişimi sıcaklıkları dışında homojendir (II doğru). Sabit kaynama noktası olmayan ve fiziksel yöntemlerle ayrılan Z bir karışımdır; karışımlarda bileşen oranı sabit değildir (III doğru).
 
 ### Soru 11 · ÖSYM tarzı
 Bir duvar ustası badana için sönmüş kireç kullanıyor. Sönmüş kirecin formülü $\text{Ca(OH)}_2$'dir. Bir öğrenci $2\,\text{Ca(OH)}_2$ gösterimiyle ilgili şunları yazıyor:

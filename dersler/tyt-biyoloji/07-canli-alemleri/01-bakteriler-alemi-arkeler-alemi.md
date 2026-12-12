@@ -3,7 +3,7 @@ baslik: Bakteriler Âlemi, Arkeler Âlemi
 ders: tyt-biyoloji
 sure: 20 dk
 kaynak: MEBİ Konu Özeti 05be472e60
-guncelleme: 2026-11-17
+guncelleme: 2026-12-13
 ---
 # Bakteriler Âlemi, Arkeler Âlemi
 
@@ -141,16 +141,18 @@ E) Plazmit
 **Çözüm:** Ribozom, hücre zarı, sitoplazma, DNA ve hücre duvarı bütün bakterilerde bulunur. Kapsül, kamçı, pilus ve plazmit yalnızca bazı bakterilerde vardır.
 
 ### Soru 2
-Uygun ortamda 30 dakikada bir bölünen tek bir bakteriden 2 saat sonunda kaç bakteri oluşur?
+İnsanın kalın bağırsağında yaşayan yararlı bakteriler, insan vücudunun gereksinim duyduğu bazı vitaminleri sentezleyerek yaşama katkı sağlar.
 
-A) 4
-B) 8
-C) 16
-D) 32
-E) 64
+Bu bakterilerin insan kalın bağırsağında ürettiği vitamin çifti aşağıdakilerden hangisidir?
+
+A) A ve C vitaminleri
+B) A ve D vitaminleri
+C) B ve K vitaminleri
+D) C ve D vitaminleri
+E) D ve E vitaminleri
 
 **Cevap:** C
-**Çözüm:** 2 saat = 120 dakika, $120 / 30 = 4$ bölünme gerçekleşir. Bakteri sayısı $2^4 = 16$ olur.
+**Çözüm:** İnsanın kalın bağırsağında yaşayan yararlı bakteriler B ve K vitaminlerini sentezleyerek vücuda katkı sağlar. A, C, D ve E vitaminleri bu bakteriler tarafından üretilmez; besinlerle ya da öncül maddeler hâlinde alınır (A, B, D ve E yanlıştır).
 
 ### Soru 3
 Aşağıdakilerden hangisi arkeleri bakterilerden ayıran bir özelliktir?

@@ -3,7 +3,7 @@ baslik: Enzimler
 ders: tyt-biyoloji
 sure: 25 dk
 kaynak: MEBİ Konu Özeti bdfd85462b
-guncelleme: 2026-11-17
+guncelleme: 2026-12-13
 ---
 # Enzimler
 
@@ -133,30 +133,30 @@ E) İnhibitör
 **Çözüm:** Apoenzim enzimin protein kısmıdır ve substratı tanır. Koenzim (organik) ve kofaktör (inorganik) yardımcı kısımlardır; asıl etkiyi onlar yapar. Aktivatör ve inhibitör enzimin parçası değil, hızını değiştiren maddelerdir.
 
 ### Soru 2
-Enzim miktarının sabit tutulduğu bir ortama sürekli substrat ekleniyor.
+İnce bağırsak boşluğunda görev yapan bir sindirim enzimiyle ilgili aşağıdaki ifadelerden hangisi doğrudur?
 
-Tepkime hızındaki değişim aşağıdakilerden hangisinde doğru verilmiştir?
-
-A) Sürekli artar.
-B) Sürekli azalır.
-C) Hiç değişmez.
-D) Önce artar, sonra sabit kalır.
-E) Önce artar, sonra sıfıra iner.
+A) Görev yaptığı bağırsak boşluğunda doğrudan sentezlenir.
+B) Hem sentezlenmesi hem çalışması yalnızca hücre içinde olur.
+C) Hücre dışında çalıştığı için tepkime sırasında hızla tükenir.
+D) Hücre içinde üretilir ancak hücre dışında da işlev görür.
+E) Tepkimeleri çift yönlü olarak katalizleme özelliği taşır.
 
 **Cevap:** D
-**Çözüm:** Substrat arttıkça daha çok enzim çalışır ve hız artar. Bütün enzimler substratla dolduğunda hız en yüksek değerinde sabitlenir. Sıfıra inmesi için substratın tükenmesi gerekir; burada substrat sürekli eklenmektedir.
+**Çözüm:** Tüm enzimler protein yapılı olduğundan hücre içinde ribozomlarda üretilir, ancak sindirim enzimleri gibi bazıları hücre dışına salgılanarak orada da çalışabilir. Bu nedenle enzimlerin hücre dışında sentezlendiğini ya da yalnızca hücre içinde çalışabildiğini söyleyen A ve B seçenekleri yanlıştır. Ayrıca sindirim enzimleri çift yönlü değil tek yönlü çalışır (E yanlıştır).
 
 ### Soru 3
-0 °C'de bekletilen bir enzim çözeltisi 37 °C'ye getirildiğinde aşağıdakilerden hangisi beklenir?
+İnsanda sindirim kanalının farklı bölgelerinde çalışan pepsin ve tripsin enzimlerinin en yüksek etkinliği gösterdiği pH değerleri birbirinden farklıdır.
 
-A) Enzim yeniden çalışmaya başlar.
-B) Enzimin peptit bağları kopar.
-C) Enzim amino asitlerine ayrılır.
-D) Enzim substratını tanıyamaz.
-E) Enzimin yapısı kalıcı olarak bozulur.
+Bu bilgiye dayanarak enzimler ve ortam pH'ı hakkında aşağıdakilerden hangisine ulaşılır?
+
+A) Her enzimin en iyi çalıştığı pH aralığı kendine özgüdür.
+B) Tüm sindirim enzimleri yalnızca asidik ortamda görev yapar.
+C) Bazik ortam tüm protein yapılı enzimleri hemen parçalar.
+D) Enzimlerin çalışma hızı ortamın pH değişiminden etkilenmez.
+E) Aynı canlıdaki bütün enzimlerin optimum pH değeri eşittir.
 
 **Cevap:** A
-**Çözüm:** Düşük sıcaklık enzimi inaktif duruma getirir ama yapısını bozmaz. Ortam optimum sıcaklığa getirilince enzim yeniden çalışır. Kalıcı bozulma yüksek sıcaklıkta görülür.
+**Çözüm:** Her enzimin en yüksek hızla çalıştığı kendine özgü bir optimum pH değeri vardır; örneğin pepsin asidik ortamda, tripsin ise bazik ortamda en iyi çalışır. Bu durum aynı canlıdaki tüm enzimlerin aynı pH'ta çalışmadığını (E yanlıştır) ve tüm sindirim enzimlerinin asidik ortam gerektirmediğini (B yanlıştır) gösterir.
 
 ## Özet kartı
 

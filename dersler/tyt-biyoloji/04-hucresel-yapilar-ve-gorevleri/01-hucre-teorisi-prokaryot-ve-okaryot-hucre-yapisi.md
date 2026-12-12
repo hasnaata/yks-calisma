@@ -3,7 +3,7 @@ baslik: Hücre Teorisi, Prokaryot ve Ökaryot Hücre Yapısı
 ders: tyt-biyoloji
 sure: 20 dk
 kaynak: MEBİ Konu Özeti 2178f5e829
-guncelleme: 2026-11-17
+guncelleme: 2026-12-13
 ---
 # Hücre Teorisi, Prokaryot ve Ökaryot Hücre Yapısı
 
@@ -125,40 +125,42 @@ Bu organelleri konunun sonraki dört dersinde tek tek öğreneceksin.
 ## Kendini dene
 
 ### Soru 1
-"Var olan hücreler, kendinden önceki hücrelerden meydana gelir." görüşünü ortaya koyan bilim insanı kimdir?
+Zarlı organelleri bulunmayan bir prokaryot hücrede yaşamsal olayların yürütülmesiyle ilgili aşağıdaki ifadelerden hangisi doğrudur?
 
-A) Robert Hooke
-B) Rudolf Virchow
-C) Zacharias Janssen
-D) Marcello Malpighi
-E) Antonie van Leeuwenhoek
+A) Solunum gibi olaylar yalnızca hücre duvarının dış yüzeyinde yapılır.
+B) Yaşamsal olaylar sitoplazma ile hücre zarında gerçekleştirilir.
+C) Organel iş bölümü olmadığı için hücresel metabolizma durmuştur.
+D) Yaşamsal tepkimelerin tamamı yalnızca kapsül tabakasında yürütülür.
+E) Yalnızca protein sentezi sitoplazmada, diğer olaylar hücre dışında olur.
 
 **Cevap:** B
-**Çözüm:** Hücrelerin var olan hücrelerden oluştuğunu Virchow belirtmiştir. Hooke hücre terimini ilk kullanan, Janssen ilk mikroskobu yapan, Leeuwenhoek bakterileri gözlemleyen kişidir.
+**Çözüm:** Prokaryot hücrelerde zarlı organeller bulunmadığı için solunum ve diğer metabolik süreçler sitoplazmada ya da hücre zarında gerçekleştirilir. Hücre teorisine göre tüm metabolik olaylar hücre içinde yürütülür; dolayısıyla olayların hücre dışında ya da hücre duvarının dış yüzeyinde gerçekleştiğini söyleyen A ve E seçenekleri yanlıştır. Kapsül ise her bakteride bile bulunmayan koruyucu bir dış tabakadır (D yanlıştır).
 
 ### Soru 2
-Aşağıdaki yapılardan hangisi hem prokaryot hem ökaryot hücrelerde bulunur?
+Bazı bakterilerin sitoplazmasında ana DNA'ya ek olarak bulunan küçük, halkasal DNA molekülüne ne ad verilir?
 
-A) Çekirdek zarı
-B) Mitokondri
-C) Golgi aygıtı
-D) Endoplazmik retikulum
-E) Ribozom
+A) Kapsül
+B) Pilus
+C) Kamçı
+D) Ribozom
+E) Plazmit
 
 **Cevap:** E
-**Çözüm:** Ribozom zarsız bir organeldir ve bütün hücrelerde bulunur. Çekirdek zarı, mitokondri, Golgi aygıtı ve endoplazmik retikulum zarlı yapılardır; yalnızca ökaryotlarda bulunur.
+**Çözüm:** Bazı bakterilerde ana halkasal DNA'nın yanı sıra sitoplazmada bulunan küçük, halkasal ek DNA molekülüne plazmit adı verilir. Kapsül hücre duvarının dışındaki koruyucu tabakadır; kamçı harekette, pilus ise yüzeylere tutunmada görev alır (A, B ve C yanlıştır). Ribozom ise protein sentezinin yapıldığı zarsız organeldir (D yanlıştır).
 
 ### Soru 3
-Aşağıdaki canlılardan hangisi prokaryot hücre yapısına sahiptir?
+Mikroskopta incelenen ökaryot bir hücrede büyük bir merkezî koful, hücre duvarı ve yeşil renkli kloroplastlar gözlemlenmiştir.
 
-A) Amip
-B) Maya mantarı
-C) Arke
-D) Öglena
-E) Paramesyum
+Bu hücreyle ilgili aşağıdaki yargılardan hangisi doğrudur?
+
+A) Gelişmiş bir hayvan dokusundan alınmış bir hücredir.
+B) Zarlı organelleri bulunmadığı için protein sentezleyemez.
+C) Gelişmiş bitki hücresidir ve sentrozom bulundurmaz.
+D) Kloroplast taşıdığı için mitokondriye gereksinim duymaz.
+E) Çekirdek ve Golgi aygıtı içermeyen ilkel bir yapıdadır.
 
 **Cevap:** C
-**Çözüm:** Prokaryot canlılar bakteriler ve arkelerdir. Amip, öglena ve paramesyum protist, maya ise mantardır; hepsi tek hücreli ökaryottur.
+**Çözüm:** Büyük merkezî koful, hücre duvarı ve kloroplast bitki hücrelerine özgü özelliklerdir; gelişmiş bitki hücrelerinde sentrozom bulunmaz. Bitki hücreleri ökaryot olduğundan çekirdek, mitokondri ve Golgi aygıtını taşır (D ve E yanlıştır). Hayvan hücrelerinde ise hücre duvarı ve kloroplast yoktur, kofullar küçüktür (A yanlıştır).
 
 ## Özet kartı
 

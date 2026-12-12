@@ -3,7 +3,7 @@ baslik: Hayvanlar Âlemi - Omurgalı Hayvanlar
 ders: tyt-biyoloji
 sure: 20 dk
 kaynak: MEBİ Konu Özeti 4d5b059bd6
-guncelleme: 2026-11-17
+guncelleme: 2026-12-13
 ---
 # Hayvanlar Âlemi: Omurgalı Hayvanlar
 
@@ -121,16 +121,18 @@ Sinir şeridi <b>karın</b> tarafındadır. Toprak solucanı, ahtapot ve kalamar
 ## Kendini dene
 
 ### Soru 1
-Aşağıdaki omurgalı gruplarından hangisinde başkalaşım görülür?
+Omurgalı hayvan gruplarında temel boşaltım atıkları gruplara göre farklılık gösterir.
 
-A) Balıklar
-B) Sürüngenler
-C) İki yaşamlılar
-D) Kuşlar
-E) Memeliler
+Buna göre, boşaltım atığı **ürik asit** olan omurgalı grupları aşağıdakilerden hangisinde birlikte verilmiştir?
+
+A) Balıklar ve iki yaşamlılar
+B) İki yaşamlılar ve sürüngenler
+C) Sürüngenler ve kuşlar
+D) Kuşlar ve memeliler
+E) Balıklar ve memeliler
 
 **Cevap:** C
-**Çözüm:** İki yaşamlılarda solungaçlı larva başkalaşım geçirerek akciğerli ergine dönüşür. Diğer omurgalı gruplarında başkalaşım yoktur.
+**Çözüm:** Sürüngenlerin ve kuşların temel boşaltım atığı ürik asittir. Balıklar ve iki yaşamlıların larvaları amonyak atarken, ergin iki yaşamlılar ve memeliler üre atar. Bu nedenle A, B, D ve E seçeneklerindeki eşleştirmeler yanlıştır.
 
 ### Soru 2
 Balıkların kalbiyle ilgili aşağıdakilerden hangisi doğrudur?

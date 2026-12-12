@@ -3,7 +3,7 @@ baslik: Peroksizom, Sentrozom, Hücre İskeleti
 ders: tyt-biyoloji
 sure: 15 dk
 kaynak: MEBİ Konu Özeti 3bab89a462
-guncelleme: 2026-11-17
+guncelleme: 2026-12-13
 ---
 # Peroksizom, Sentrozom, Hücre İskeleti
 
@@ -124,28 +124,28 @@ Bu noktaya kadar gördüğün organeller:
 ## Kendini dene
 
 ### Soru 1
-Hidrojen peroksiti su ve oksijene ayrıştıran katalaz enzimini bulunduran organel hangisidir?
+Ökaryot hücrelerde tek katlı zarla çevrili olan peroksizom organeliyle ilgili aşağıdaki ifadelerden hangisi doğrudur?
 
-A) Peroksizom
-B) Lizozom
-C) Ribozom
-D) Sentrozom
-E) Golgi aygıtı
+A) Yağ asitlerini mitokondrinin kullanacağı küçük moleküllere parçalar.
+B) Sindirim enzimleriyle yıpranmış organelleri hücre içinde parçalar.
+C) Yalnızca hayvan hücrelerinde bulunur, bitki hücrelerinde yer almaz.
+D) Zarsız bir organel olduğu için prokaryot canlılarda da görev yapar.
+E) Çift katlı zar taşıyarak besinlerden doğrudan ATP sentezi gerçekleştirir.
 
 **Cevap:** A
-**Çözüm:** Peroksizom katalaz enzimi içerir ve hücrede oluşan zehirli hidrojen peroksiti su ve oksijene ayrıştırır. Lizozom sindirim enzimleri taşır.
+**Çözüm:** Bazı peroksizomlar yağ asitlerini mitokondrinin kullanabileceği daha küçük moleküllere parçalayarak metabolizmaya destek olur. Yıpranmış organelleri sindirim enzimleriyle parçalamak peroksizomun değil lizozomun görevidir (B yanlıştır). Peroksizom tek katlı zarlıdır, prokaryotlarda bulunmaz ve bitkilerin özellikle tohum ile yaprak hücrelerinde bolca yer alır (C, D ve E yanlıştır).
 
 ### Soru 2
-Aşağıdaki hücrelerden hangisinde sentrozom **bulunmaz**?
+Ökaryot bir hücrede çekirdek ve diğer organellerin sitoplazma içinde belirli konumlarda sabit kalmasını ve hücrenin mekanik gerilmelere karşı dayanıklı olmasını sağlayan hücre iskeleti elemanı aşağıdakilerden hangisidir?
 
-A) İnsanın deri hücresi
-B) İnsanın karaciğer hücresi
-C) Kurbağanın bağırsak hücresi
-D) Çiçekli bir bitkinin yaprak hücresi
-E) Balığın solungaç hücresi
+A) Mikrofilament
+B) Mikrotübül
+C) Sentriyol
+D) Ara filament
+E) İğ ipliği
 
 **Cevap:** D
-**Çözüm:** Gelişmiş (yüksek yapılı) bitki hücrelerinde sentrozom bulunmaz. Diğer seçeneklerdeki hücreler bölünebilen hayvan hücreleridir ve sentrozom taşır.
+**Çözüm:** Ara filamentler birbirine sarılmış gerilmeye dayanıklı ipliksi yapılardır; hücreye şekil verir, dokuların gerginliğini korur ve organellerin hücre içindeki yerini sabitler. Organellerin hücre içinde yer değiştirmesinde ise ara filamentler değil mikrotübüller görev alır (B yanlıştır). Mikrofilamentler kas hareketi, boğumlanma ve yalancı ayak oluşumu gibi hareketlerde rol oynar (A yanlıştır).
 
 ### Soru 3
 Aktin proteininden oluşan ve amipte yalancı ayak oluşumunu sağlayan hücre iskeleti elemanı hangisidir?

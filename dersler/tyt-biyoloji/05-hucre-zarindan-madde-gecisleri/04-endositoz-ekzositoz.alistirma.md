@@ -2,7 +2,7 @@
 baslik: Endositoz, Ekzositoz · Alıştırma
 ders: tyt-biyoloji
 soru: 10
-guncelleme: 2026-11-16
+guncelleme: 2026-12-13
 ---
 # Alıştırma: Endositoz, Ekzositoz
 
@@ -117,18 +117,18 @@ E) Taşımanın yoğunluk farkına bağlı olup olmaması
 **Çözüm:** Fagositozda katı parçacıklar, pinositozda sıvıda çözünmüş büyük moleküller alınır. ATP harcanması, koful oluşumu, zarın küçülmesi ve yoğunluk farkına bağlı olmama iki olayda da aynıdır.
 
 ### Soru 9 · ÖSYM tarzı
-Canlı bir hücrenin zar yüzey alanının kısa süre içinde arttığı belirleniyor.
+Bir hücrede dış ortamdaki bir maddenin ATP harcanarak hücre içine alındığı belirlenmiştir.
 
-Bu artışa aşağıdaki olaylardan hangisi neden olmuş **olabilir**?
+Bu maddenin hücreye aktif taşımayla değil, endositozla alındığını kesin olarak anlamak için aşağıdakilerden hangisinin gözlenmesi yeterlidir?
 
-A) Salgı kofullarının hücre zarıyla kaynaşarak içeriğini dışarı vermesi
-B) Çözünmüş büyük moleküllerin pinositoz cepleriyle alınması
-C) Katı parçacıkların yalancı ayaklarla hücre içine alınması
-D) Oksijenin fosfolipit tabakadan hücreye girmesi
-E) Glikozun taşıyıcı proteinlerle hücreye alınması
+A) Maddenin zarın içeri çökmesiyle oluşan koful içinde alınması
+B) Taşıma sırasında hücrede solunum tepkimelerinin hızlanması
+C) Taşımanın yalnızca hücre canlılığını korurken gerçekleşmesi
+D) Olayın gerçekleşmesinde belirli enzimlerin görev alması
+E) Maddenin hücre dışından sitoplazmaya doğru tek yönlü geçmesi
 
 **Cevap:** A
-**Çözüm:** Ekzositozda koful zarı hücre zarına eklenir ve yüzey artar. Pinositoz ve fagositoz zar yüzeyini azaltır; difüzyon olayları zar yüzeyini değiştirmez.
+**Çözüm:** Hem aktif taşımada hem de endositozda canlılık, ATP harcanması ve enzim kullanımı ortaktır (B, C ve D ayırt edici değildir). Aktif taşımada küçük moleküller taşıyıcı proteinlerle geçer ve koful oluşmaz; buna karşılık endositozda büyük moleküller zarın içeri çökmesiyle oluşan koful içinde hücreye alınır. Bu nedenle koful oluşumunun gözlenmesi olayın endositoz olduğunu kesin olarak gösterir.
 
 ### Soru 10 · ÖSYM tarzı
 Canlı bir bitki hücresinde aşağıdaki olaylardan hangisi **gerçekleşmez**?

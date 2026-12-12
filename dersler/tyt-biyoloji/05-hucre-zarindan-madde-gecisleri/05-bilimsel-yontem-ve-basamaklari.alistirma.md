@@ -2,7 +2,7 @@
 baslik: Bilimsel Yöntem ve Basamakları · Alıştırma
 ders: tyt-biyoloji
 soru: 10
-guncelleme: 2026-11-16
+guncelleme: 2026-12-13
 ---
 # Alıştırma: Bilimsel Yöntem ve Basamakları
 
@@ -136,17 +136,15 @@ E) Problemi çözülemez sayıp çalışmayı sonlandırmak
 **Çözüm:** Sonuçlar hipotezi desteklemiyorsa hipotez gözden geçirilir ya da terk edilir ve yenisi kurulur. Verileri değiştirmek ya da kontrol grubunu çıkarmak bilimsel yönteme aykırıdır.
 
 ### Soru 10 · ÖSYM tarzı
-I. Yaprağın rengi koyu yeşildir.
-II. Yaprağın boyu 8 cm'dir.
-III. Çözeltinin sıcaklığı 25 °C'dir.
+Bir öğrenci, sulama sıklığının fasulye fidelerinin büyümesine etkisini araştırmak için iki özdeş fide grubu oluşturuyor. Birinci grubu iki günde bir sulayıp aydınlık pencere önüne, ikinci grubu ise haftada bir sulayıp karanlık bir dolaba koyuyor. İki hafta sonunda birinci gruptaki fidelerin daha uzun olduğunu görüyor.
 
-Yukarıdaki gözlemlerden hangileri nicel gözlemdir?
+Bu deneyin, sulama sıklığının etkisini tek başına kanıtlamak için **yetersiz** olmasının nedeni aşağıdakilerden hangisidir?
 
-A) Yalnız I
-B) II ve III
-C) Yalnız II
-D) I ve II
-E) I, II ve III
+A) İki gruptaki fidelerin başlangıçta özdeş seçilmiş olması
+B) Sulama sıklığı yanında ışık koşulunun da farklı tutulması
+C) Fidelerin boy uzunluklarının ölçme aracıyla belirlenmesi
+D) Deneyin iki hafta boyunca düzenli olarak gözlemlenmesi
+E) Deney öncesinde konuyla ilgili bir hipotez kurulmamış olması
 
 **Cevap:** B
-**Çözüm:** II ve III ölçme aracıyla (cetvel, termometre) elde edilen sayısal değerlerdir; nicel gözlemdir. I duyu organıyla yapılan nitel gözlemdir.
+**Çözüm:** Kontrollü bir deneyde sonucu etkileyebilecek etkenlerden yalnızca etkisi araştırılan bağımsız değişken değiştirilir, diğer tüm koşullar sabit tutulur. Bu deneyde sulama sıklığının yanı sıra ışık koşulu da farklı tutulduğu için boy farkının sudan mı yoksa ışıktan mı kaynaklandığı ayırt edilemez. Fidelerin özdeş seçilmesi ve boyların ölçülmesi ise kontrollü deneyin doğruluğunu artıran uygulamalardır (A ve C yanlıştır).

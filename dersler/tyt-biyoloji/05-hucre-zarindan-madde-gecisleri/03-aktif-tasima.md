@@ -3,7 +3,7 @@ baslik: Aktif Taşıma
 ders: tyt-biyoloji
 sure: 15 dk
 kaynak: MEBİ Konu Özeti a57e9854ec
-guncelleme: 2026-11-17
+guncelleme: 2026-12-13
 ---
 # Aktif Taşıma
 
@@ -101,40 +101,42 @@ Aynı mantıkla: sıcaklığın aşırı düşmesi ya da enzimleri bozan etkenle
 ## Kendini dene
 
 ### Soru 1
-Aşağıdakilerden hangisi aktif taşımanın özelliklerinden biri **değildir**?
+Canlı bir hücrenin sitoplazmasındaki belirli bir iyonun yoğunluğunu, dış ortamdaki yoğunluktan sürekli farklı düzeyde koruyabilmesini sağlayan taşıma mekanizmasıyla ilgili aşağıdakilerden hangisi doğrudur?
 
-A) ATP harcanması
-B) Taşıyıcı proteinlerin görev alması
-C) Canlı hücrede gerçekleşmesi
-D) Maddenin çok yoğundan az yoğuna taşınması
-E) Enzimlerin görev alması
+A) İki ortam arasındaki yoğunluk farkını zamanla sıfırlayarak eşitler.
+B) Maddelerin yalnızca fosfolipit tabakadan sızmasıyla gerçekleşir.
+C) Hücre ölse bile dış ortamdaki kinetik enerjiyle kesintisiz sürer.
+D) Yoğunluk farkını koruyup artırır ve ATP harcanarak gerçekleşir.
+E) Yalnızca büyük yapılı polimer maddelerin hücreye alınmasını sağlar.
 
 **Cevap:** D
-**Çözüm:** Aktif taşımada madde az yoğun ortamdan çok yoğun ortama taşınır. Çok yoğundan az yoğuna geçiş pasif taşımanın özelliğidir.
+**Çözüm:** Hücrenin iç ortamını dış ortamdan farklı yoğunlukta tutabilmesi aktif taşımayla sağlanır; aktif taşıma yoğunluk farkını eşitlemez, korur ya da artırır ve ATP harcanarak gerçekleşir. Yoğunluk farkını sıfırlamaya çalışan olay difüzyondur (A yanlıştır). Aktif taşıma yalnızca canlı hücrelerde, küçük moleküller için ve taşıyıcı proteinlerle yapılır (B, C ve E yanlıştır).
 
 ### Soru 2
-Aşağıdaki maddelerden hangisi hücre zarından aktif taşımayla **geçemez**?
+Bir hücrede aktif taşıma hızının, ortam sıcaklığının aşırı düşmesi ya da enzim yapısını bozan maddelerin eklenmesiyle belirgin biçimde azalmasının temel nedeni aşağıdakilerden hangisidir?
 
-A) Su
-B) Sodyum iyonu
-C) Potasyum iyonu
-D) Glikoz
-E) Amino asit
+A) Aktif taşımada enzimlerin ve solunum tepkimelerinin görev alması
+B) Aktif taşımanın yalnızca yüksek sıcaklıktaki cansız ortamlarda olması
+C) Sıcaklık düştüğünde hücre zarındaki fosfolipitlerin tamamen erimesi
+D) Aktif taşıma sırasında suyun taşıyıcı proteinlerden geçememesi
+E) Enzim inhibitörlerinin moleküllerin kinetik enerjisini sıfırlaması
 
 **Cevap:** A
-**Çözüm:** Su hiçbir zaman aktif taşınmaz; yalnızca osmozla yer değiştirir. İyonlar, glikoz ve amino asit yoğunluk farkına karşı aktif taşımayla alınabilir.
+**Çözüm:** Aktif taşıma hem zarda görev yapan enzimlere hem de ATP üreten hücresel solunum tepkimelerine bağlıdır; bu nedenle sıcaklığın aşırı düşmesi ya da enzimleri bozan etkenler aktif taşımayı yavaşlatır. Aktif taşıma cansız ortamda gerçekleşmez (B yanlıştır) ve su aktif taşımayla taşınmaz (D yanlıştır).
 
 ### Soru 3
-Aktif taşıma ve kolaylaştırılmış difüzyon için aşağıdakilerden hangisi ortaktır?
+Bir hücrede ATP harcanarak gerçekleşen taşıma olayları incelenirken nişasta ve protein gibi büyük moleküllerin aktif taşımayla taşınmadığı belirtilmektedir.
 
-A) ATP harcanması
-B) Maddenin fosfolipit tabakadan doğrudan geçmesi
-C) Maddenin az yoğundan çok yoğuna taşınması
-D) Büyük moleküllerin taşınması
-E) Zar proteinlerinin görev alması
+Bu moleküllerin aktif taşımayla **taşınamamasının** ve bunun yerine endositoz ya da ekzositozla taşınmasının nedeni aşağıdakilerden hangisidir?
+
+A) Büyük moleküllerin taşınmasında hiç ATP harcanmaması
+B) Aktif taşımanın yalnızca gazlar ve su için geçerli olması
+C) Endositoz ve ekzositozun cansız hücrelerde de görülmesi
+D) Aktif taşımanın yalnızca hücre dışından hücre içine yapılması
+E) Büyük moleküllerin zardaki taşıyıcı proteinlerden geçememesi
 
 **Cevap:** E
-**Çözüm:** İki olayda da zar proteinleri görev alır. ATP harcanması ve az yoğundan çok yoğuna taşıma yalnızca aktif taşımaya aittir. İkisinde de madde fosfolipit tabakadan değil proteinlerden geçer ve ikisi de küçük molekülleri taşır.
+**Çözüm:** Aktif taşıma zardaki taşıyıcı proteinler aracılığıyla yalnızca küçük moleküller ve iyonlar için gerçekleşir; nişasta ve protein gibi büyük moleküller taşıyıcı proteinlerden geçemediği için endositoz ya da ekzositozla taşınır. Endositoz ve ekzositoz da yalnızca canlı hücrelerde ve ATP harcanarak gerçekleşir (A ve C yanlıştır). Ayrıca aktif taşıma hem hücre içine hem hücre dışına doğru yapılabilir (D yanlıştır).
 
 ## Özet kartı
 

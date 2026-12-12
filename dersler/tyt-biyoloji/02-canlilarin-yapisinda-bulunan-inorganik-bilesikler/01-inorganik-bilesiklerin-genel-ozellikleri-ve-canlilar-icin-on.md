@@ -3,7 +3,7 @@ baslik: İnorganik Bileşiklerin Genel Özellikleri ve Canlılar İçin Önemi
 ders: tyt-biyoloji
 sure: 25 dk
 kaynak: MEBİ Konu Özeti dcbf4d3c9a
-guncelleme: 2026-11-17
+guncelleme: 2026-12-13
 ---
 # İnorganik Bileşikler: Su, Asit-Baz, Tuz ve Mineraller
 
@@ -150,16 +150,18 @@ E) Adhezyon kuvvetinin olması
 **Çözüm:** Buz, sıvı sudan daha az yoğundur; yüzeyde kalır ve alttaki suyun soğuk havayla temasını keser.
 
 ### Soru 3
-Aşağıdakilerden hangisi inorganik bileşiklerin ortak özelliği **değildir**?
+İnsan kanının normal pH değeri 7,4'tür; bu değerin 7'ye düşmesi ya da 7,8'e çıkması ölümcül sonuçlar doğurur.
 
-A) Sindirilmeden hücreye alınmaları
-B) Düzenleyici olarak görev yapmaları
-C) Canlı tarafından sentezlenememeleri
-D) Solunumda enerji kaynağı olmaları
-E) Dışarıdan hazır olarak alınmaları
+Bu bilgiye göre insan kanı ve pH dengesiyle ilgili aşağıdakilerden hangisi doğrudur?
+
+A) Normal kan çözeltisi hafif asidik özellik göstermektedir.
+B) Kanın nötr değere inmesi metabolizmayı en uygun hâle getirir.
+C) Kan pH'ı 7,8'e doğru yükseldikçe ortamın asitliği de artar.
+D) Normal kan hafif baziktir ve dar bir pH aralığında tutulur.
+E) Kan pH'ındaki küçük değişimler homeostaziyi olumsuz etkilemez.
 
 **Cevap:** D
-**Çözüm:** İnorganik bileşikler solunum tepkimelerinde enerji ham maddesi olarak kullanılmaz.
+**Çözüm:** pH ölçeğinde 7 nötr, 7'den büyük değerler baziktir; bu nedenle pH değeri 7,4 olan insan kanı hafif baziktir ve çok dar bir aralıkta sabit tutulmalıdır. Kan pH'ının nötr olan 7'ye inmesi ölümcül olduğundan B yanlıştır. pH değeri yükseldikçe asitlik değil baziklik artar (C yanlıştır).
 
 ## Özet kartı
 

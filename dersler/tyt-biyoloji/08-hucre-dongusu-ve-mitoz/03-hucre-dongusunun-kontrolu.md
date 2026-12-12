@@ -3,7 +3,7 @@ baslik: Hücre Döngüsünün Kontrolü
 ders: tyt-biyoloji
 sure: 15 dk
 kaynak: MEBİ Konu Özeti 548dd015dd
-guncelleme: 2026-11-17
+guncelleme: 2026-12-13
 ---
 # Hücre Döngüsünün Kontrolü
 
@@ -120,16 +120,16 @@ Genetik yatkınlık, genlerdeki bozukluklar, yaşlanma, tütün ürünleri, alko
 ## Kendini dene
 
 ### Soru 1
-Hücre döngüsünde kromozomların iğ ipliklerine bağlanıp bağlanmadığı hangi kontrol noktasında denetlenir?
+İleri derecede özelleşmiş bazı sinir hücreleri gibi G0 evresinde bulunan bir hücre için aşağıdakilerden hangisi doğrudur?
 
-A) G1
-B) G2
-C) S
-D) G0
-E) M
+A) Hücre canlılığını yitirmiştir ve metabolik olayları durmuştur.
+B) Bölünmeye hazırlanmak için S evresinde sürekli DNA eşler.
+C) Kontrol noktaları bozulduğu için hızla tümör oluşturur.
+D) Kinetokorları iğ ipliklerine bağlanamadığı için beklemektedir.
+E) Canlılığını ve metabolizmasını sürdürür ancak bölünmez.
 
 **Cevap:** E
-**Çözüm:** M kontrol noktasında kinetokorların iğ ipliklerine bağlanması denetlenir; bağlanma tamamlanmadan anafaz başlamaz. G1'de büyüklük, besin ve büyüme faktörü; G2'de DNA eşlenmesinin doğruluğu denetlenir.
+**Çözüm:** G0 evresindeki bir hücre ölü değildir; canlılığını, metabolizmasını ve dokudaki görevlerini sürdürür, yalnızca hücre bölünmesi geçirmez (A yanlıştır). Bu hücreler bölünme döngüsünden çıktıkları için DNA eşlemez ve kontrolsüz çoğalma göstermez (B ve C yanlıştır).
 
 ### Soru 2
 G1 kontrol noktasında "Devam et." sinyali alan bir hücrede bundan sonra gerçekleşecek ilk olay aşağıdakilerden hangisidir?
@@ -144,16 +144,16 @@ E) Kromozomların ekvatoral düzlemde dizilmesi
 **Çözüm:** G1 kontrol noktasını geçen hücre S evresine girer ve DNA'sını eşler. Diğer olaylar daha sonra, mitotik evrede gerçekleşir.
 
 ### Soru 3
-Kanser hücrelerinin kan ya da lenf yoluyla vücudun diğer bölgelerine taşınıp yayılmasına ne ad verilir?
+Normal bir vücut hücresinde onarılamayacak düzeyde DNA hasarı oluştuğunda aşağıdakilerden hangisinin gerçekleşmesi beklenir?
 
-A) Mutasyon
-B) Metastaz
-C) Tümör
-D) Mitoz
-E) Karyotip
+A) Hücre, kontrol noktalarını atlayarak hızla mitoz geçirir.
+B) Hücre bölünmeyi sürdürmez ve canlılığını sonlandırarak ölür.
+C) Hücre, DNA hasarına karşın büyüme faktörü salgılamaya başlar.
+D) Hücre, hemen başka organlara taşınarak yeni kitleler oluşturur.
+E) Hücre, yalnızca G2 kontrol noktasını durdurup bölünmeyi sürdürür.
 
 **Cevap:** B
-**Çözüm:** Kanser hücrelerinin dolaşım yoluyla başka bölgelere yayılması metastazdır. Tümör anormal hücre kitlesinin adıdır; mutasyon ise kalıtım maddesindeki değişikliktir.
+**Çözüm:** Sağlıklı çalışan kontrol mekanizmalarına sahip normal bir hücre, DNA'sında oluşan hasarı önce onarmaya çalışır; hasar onarılamazsa bozuk kalıtım maddesini yavru hücrelere aktarmamak için bölünmez ve ölür. Hasarlı DNA'ya rağmen kontrol noktalarını aşarak bölünmeye devam etmek ve başka organlara yayılmak normal hücrelerin değil kanser hücrelerinin özelliğidir (A, D ve E yanlıştır).
 
 ## Özet kartı
 

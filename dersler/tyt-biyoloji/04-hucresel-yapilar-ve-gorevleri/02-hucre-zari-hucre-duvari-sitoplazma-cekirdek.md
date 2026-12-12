@@ -3,7 +3,7 @@ baslik: Hücre Zarı, Hücre Duvarı, Sitoplazma, Çekirdek
 ders: tyt-biyoloji
 sure: 25 dk
 kaynak: MEBİ Konu Özeti d08b25252e
-guncelleme: 2026-11-17
+guncelleme: 2026-12-13
 ---
 # Hücre Zarı, Hücre Duvarı, Sitoplazma, Çekirdek
 
@@ -152,40 +152,42 @@ Hücrenin **yönetim ve kalıtım merkezidir**. Kalıtsal bilgiyi saklar ve akta
 ## Kendini dene
 
 ### Soru 1
-Hücre zarının dış yüzeyinde bulunan ve hücrelerin birbirini tanımasını sağlayan moleküller hangileridir?
+Hücre zarının yapısını açıklayan akıcı-mozaik zar modelinde "akıcı" ve "mozaik" nitelemelerinin kullanılma nedeni aşağıdakilerden hangisinde doğru verilmiştir?
 
-A) Fosfolipitler
-B) Kolesterol molekülleri
-C) Kanal proteinleri
-D) Glikoproteinler ve glikolipitler
-E) Selüloz lifleri
+A) Kolesterolün su içinde çözünmesi ve selüloz liflerinin dizilmesi
+B) Karbonhidratların iç yüzeye geçmesi ve lipitlerin sabit kalması
+C) Hücre duvarının esnemesi ve dış yüzeydeki geçitlerin açılması
+D) Fosfolipitlerin hareketli olması ve proteinlerin gömülü durması
+E) Porların sürekli büyümesi ve karbonhidratların katılaşması
 
 **Cevap:** D
-**Çözüm:** Karbonhidratların proteinlere bağlanmasıyla glikoprotein, lipitlere bağlanmasıyla glikolipit oluşur. Bunlar zarın dış yüzeyinde bulunur, reseptör görevi yapar ve hücreye özgüllük kazandırır. Selüloz hücre zarının değil bitki hücre duvarının maddesidir.
+**Çözüm:** Akıcı-mozaik zar modelinde fosfolipitlerin sürekli hareket hâlinde olması zara akıcılık kazandırır; fosfolipit tabakasına gömülü proteinler ise yukarıdan bakıldığında mozaik görüntüsü oluşturur. Karbonhidratlar zarın iç değil dış yüzeyinde yer alır (B yanlıştır), selüloz ve geçitler ise hücre zarına değil hücre duvarına aittir (A ve C yanlıştır).
 
 ### Soru 2
-Hücre duvarıyla ilgili aşağıdaki ifadelerden hangisi doğrudur?
+Hücrenin içini dolduran sitoplazmayla ilgili aşağıdaki ifadelerden hangisi doğrudur?
 
-A) Tam geçirgendir.
-B) Canlı bir yapıdır.
-C) Bütün hücrelerde bulunur.
-D) Hücre zarının iç kısmında yer alır.
-E) Fosfolipit ve proteinden oluşur.
+A) Sürekli hareketiyle maddelerin hücreye dengeli dağılmasını sağlar.
+B) Yapısının büyük bölümünü suda çözünmeyen depo lipitler oluşturur.
+C) İçinde enzim, ATP ve RNA bulunur ancak mineral ve su bulunmaz.
+D) Ökaryot hücrelerde çekirdek sıvısından çok daha yoğun bir yapıdadır.
+E) Yalnızca prokaryot hücrelerde metabolik tepkimelere ortam oluşturur.
 
 **Cevap:** A
-**Çözüm:** Hücre duvarı cansızdır ve üzerindeki geçitler sayesinde tam geçirgendir. Hücre zarının dışında yer alır, hayvan hücrelerinde bulunmaz ve canlıya göre selüloz, kitin ya da peptidoglikandan oluşur.
+**Çözüm:** Sitoplazma %70–90 oranında sudan oluşan yarı akışkan bir sıvıdır ve sürekli hareket hâlinde olması maddelerin hücre içinde dengeli dağılmasını sağlar. Çekirdek sıvısı sitoplazmadan daha yoğundur (D yanlıştır) ve ökaryot hücrelerde de pek çok metabolik olay sitoplazmada gerçekleşir (E yanlıştır).
 
 ### Soru 3
-Ribozomların alt birimlerinin üretildiği yer aşağıdakilerden hangisidir?
+Çizgili kas hücreleri ve bazı karaciğer hücreleri gibi ökaryot hücrelerde birden fazla çekirdek bulunabilir.
 
-A) Çekirdek zarı
-B) Hücre zarı
-C) Çekirdekçik
-D) Hücre duvarı
-E) Çekirdek sıvısı
+Bir hücrenin birden fazla çekirdeğe sahip olması hangi durumun sonucunda ortaya çıkar?
+
+A) Sitoplazmanın bölünüp çekirdeğin bölünmemesi
+B) Hücre duvarının zarın dışından tamamen ayrılması
+C) Çekirdeğin bölünüp sitoplazmanın bölünmemesi
+D) Çekirdek zarındaki porların zamanla kapanması
+E) Kromatin ipliklerinin sitoplazmaya dağılması
 
 **Cevap:** C
-**Çözüm:** Çekirdekçikte rRNA sentezlenir; rRNA'lar proteinlerle birleşerek ribozomun büyük ve küçük alt birimlerini oluşturur. Alt birimler çekirdek zarındaki porlardan sitoplazmaya geçer.
+**Çözüm:** Bir hücrede çekirdek bölünmesi gerçekleştiği hâlde sitoplazma bölünmesi olmazsa aynı sitoplazma içinde birden fazla çekirdek kalır ve çok çekirdekli hücre oluşur. Sitoplazma bölünüp çekirdek bölünmezse çekirdeksiz bir parça ortaya çıkar (A yanlıştır). Çekirdek zarındaki porların kapanması ya da kromatinin dağılması çekirdek sayısını artırmaz (D ve E yanlıştır).
 
 ## Özet kartı
 

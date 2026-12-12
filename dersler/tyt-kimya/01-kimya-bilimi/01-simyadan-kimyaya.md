@@ -3,7 +3,7 @@ baslik: Simyadan Kimyaya
 ders: tyt-kimya
 sure: 20 dk
 kaynak: MEBİ Konu Özeti f56d278546
-guncelleme: 2026-12-01
+guncelleme: 2026-12-13
 ---
 # Simyadan Kimyaya
 
@@ -223,16 +223,18 @@ Lavoisier ayrıca **oksijenin** havada bulunan ve **yanmaya neden olan** gaz old
 ## Kendini dene
 
 ### Soru 1
-Kral suyunu bulan ve "atom parçalanabilir" fikrini ilk kez ortaya atan bilim insanı aşağıdakilerden hangisidir?
+Aristo'nun dört element kuramına göre her element sıcak, soğuk, kuru ve ıslak özelliklerinden ikisinin birleşimidir.
 
-A) Demokritos
-B) Câbir bin Hayyan
-C) Ebû Bekir er-Râzî
-D) Robert Boyle
-E) Antoine Lavoisier
+Buna göre, aşağıdaki element çiftlerinden hangisi ortak bir özelliğe sahip **değildir**?
+
+A) Ateş – Toprak
+B) Ateş – Su
+C) Toprak – Su
+D) Su – Hava
+E) Hava – Ateş
 
 **Cevap:** B
-**Çözüm:** Kral suyu, imbik ve "atom parçalanabilir" fikri Câbir bin Hayyan'a aittir. Demokritos tam tersini, atomun bölünemediğini söyledi. Râzî kroze, kostik soda ve gliserinle; Boyle basınç–hacim ilişkisiyle; Lavoisier kütlenin korunumuyla bilinir.
+**Çözüm:** Aristo'ya göre ateş sıcak ve kuru, su ise soğuk ve ıslaktır; bu iki elementin ortak bir özelliği yoktur. Ateş ile toprak kuru, toprak ile su soğuk, su ile hava ıslak, hava ile ateş ise sıcak özelliğini ortak taşır.
 
 ### Soru 2
 Aşağıdakilerden hangisi simyacıların kullandığı araçlardan biri **değildir**?
@@ -247,16 +249,16 @@ E) El kantarı
 **Çözüm:** Pil, elektrik ve elektroliz simyacıların bulamadığı şeylerdir; kimya bilim olduktan sonra geliştirildi. İmbik, kroze, su banyosu ve el kantarı simya döneminin araçlarıdır.
 
 ### Soru 3
-Sıcaklığı sabit tutulan bir miktar gazın hacmi 2 L, basıncı 3 atm'dir. Gazın hacmi 1 L'ye indirilirse basıncı kaç atm olur?
+Ağzı kapalı bir kapta bir miktar magnezyum katısı oksijen gazıyla tamamen tepkimeye girerek 40 g magnezyum oksit katısını oluşturuyor. Tepkimede 16 g oksijen gazı harcandığına göre kaç gram magnezyum tepkimeye girmiştir?
 
-A) 1,5
-B) 2
-C) 3
-D) 6
-E) 9
+A) 8
+B) 16
+C) 20
+D) 24
+E) 56
 
 **Cevap:** D
-**Çözüm:** Boyle'a göre $P_1 \cdot V_1 = P_2 \cdot V_2$: $3 \cdot 2 = P_2 \cdot 1$, $P_2 = 6$ atm. Hacim yarıya inince basınç iki katına çıkar. 1,5 atm, orantıyı doğru orantı sanmanın sonucudur.
+**Çözüm:** Kütlenin Korunumu Kanunu'na göre kapalı bir sistemde tepkimeye girenlerin toplam kütlesi ürünlerin kütlesine eşittir: $m_{\text{Mg}} + 16 = 40$, buradan $m_{\text{Mg}} = 24$ g bulunur. 56 g ürün ile oksijen kütlesinin toplanmasının, 8 g ise oksijen kütlesinin iki katının çıkarılmasının sonucudur.
 
 ## Özet kartı
 

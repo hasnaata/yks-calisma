@@ -2,7 +2,7 @@
 baslik: Lipitler · Alıştırma
 ders: tyt-biyoloji
 soru: 10
-guncelleme: 2026-11-16
+guncelleme: 2026-12-13
 ---
 # Alıştırma: Lipitler
 
@@ -129,15 +129,15 @@ E) K vitamini
 **Çözüm:** A, D, E ve K vitaminleri yağda çözünür ve emilimleri için lipit gerekir. C vitamini suda çözünür.
 
 ### Soru 10 · ÖSYM tarzı
-Eşit kütledeki karbonhidrat, yağ ve protein oksijenli solunumla tamamen yıkılıyor.
+Bir araştırmacı, incelediği bir bitki hücresi ile bir hayvan hücresinin zar ve depo lipitlerini karşılaştırmaktadır.
 
-Buna göre aşağıdaki karşılaştırmalardan hangisi doğrudur?
+Bu iki hücredeki lipit çeşitleriyle ilgili aşağıdaki yargılardan hangisi doğrudur?
 
-A) En çok enerji karbonhidrattan elde edilir.
-B) En az oksijen yağın yıkımında harcanır.
-C) En çok metabolik su yağın yıkımında oluşur.
-D) Üçünden de eşit miktarda enerji elde edilir.
-E) Azotlu atık yalnızca yağın yıkımında oluşur.
+A) Her iki hücrenin zarında da bol miktarda kolesterol yer alır.
+B) Hayvan hücresi enerji deposu olarak trigliserit kullanamaz.
+C) Fosfolipit ve trigliserit her iki hücrede de ortak bulunur.
+D) Bitki hücresinde lipitler suda çözünerek sitoplazmada dağılır.
+E) Yalnızca hayvan hücresinde gliserol ve yağ asidi birleşebilir.
 
 **Cevap:** C
-**Çözüm:** Yağların hidrojen oranı yüksektir; bu yüzden en çok enerjiyi ve en çok metabolik suyu verir, en çok oksijeni de harcar. Azotlu atık (amonyak) proteinlerin yıkımında oluşur.
+**Çözüm:** Fosfolipitler tüm hücrelerde hücre zarının temel yapısını oluşturur, trigliseritler ise hem bitki hem hayvan hücrelerinde depo yağı olarak bulunur. Kolesterol hayvansal bir steroit olduğundan bitki hücrelerinde yer almaz (A yanlıştır). Lipitler suda çözünmez (D yanlıştır) ve trigliserit sentezi her iki hücrede de gliserol ile yağ asitlerinin birleşmesiyle gerçekleşir (B ve E yanlıştır).

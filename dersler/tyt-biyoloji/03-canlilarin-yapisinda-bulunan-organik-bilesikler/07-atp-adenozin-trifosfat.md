@@ -3,7 +3,7 @@ baslik: ATP (Adenozin trifosfat)
 ders: tyt-biyoloji
 sure: 15 dk
 kaynak: MEBİ Konu Özeti 663ccdb712
-guncelleme: 2026-11-17
+guncelleme: 2026-12-13
 ---
 # ATP (Adenozin trifosfat)
 
@@ -110,16 +110,16 @@ ATP **sitoplazmada, mitokondride ve kloroplastta** sentezlenir.
 ## Kendini dene
 
 ### Soru 1
-ATP molekülünün yapısında aşağıdakilerden hangisi **bulunmaz**?
+Mitokondri ve kloroplast gibi zarlı organelleri bulunmayan bir bakteri hücresinin ATP senteziyle ilgili aşağıdaki ifadelerden hangisi doğrudur?
 
-A) Adenin
-B) Riboz
-C) Fosfat
-D) Deoksiriboz
-E) Ester bağı
+A) Gereksinim duyduğu ATP moleküllerini dış ortamdan hazır alır.
+B) Zarlı organeli olmadığı için ATP üretmeden yaşamını sürdürür.
+C) Sentezlediği ATP moleküllerini uzun süreli olarak depo eder.
+D) Kendi ATP'sini sitoplazmasındaki tepkimelerle sentezler.
+E) Besinlerdeki enerjiyi ATP'ye dönüştürmeden doğrudan kullanır.
 
 **Cevap:** D
-**Çözüm:** ATP adenin, riboz ve üç fosfattan oluşur; riboz ile fosfat arasında ester bağı vardır. Deoksiriboz DNA nükleotitlerinin şekeridir, ATP'de bulunmaz.
+**Çözüm:** Bütün canlı hücreler kendi ATP'sini üretmek zorundadır; mitokondrisi ve kloroplastı olmayan bakteriler gibi prokaryotlar ATP sentezini sitoplazmada gerçekleştirir. Hücreler besinlerdeki enerjiyi doğrudan kullanamaz (E yanlıştır), ATP dışarıdan alınamaz (A yanlıştır) ve hücrede depolanmaz (C yanlıştır).
 
 ### Soru 2
 Bir ATP molekülünde kaç tane yüksek enerjili fosfat bağı vardır?
@@ -134,16 +134,16 @@ E) 5
 **Çözüm:** Üç fosfat arasında iki bağ kurulur; yüksek enerjili olanlar bunlardır. Riboz ile ilk fosfat arasındaki bağ ester bağı, adenin ile riboz arasındaki bağ glikozit bağıdır.
 
 ### Soru 3
-Aşağıdaki olaylardan hangisinde ATP **harcanır**?
+Bir molekül ATP'den sırasıyla iki fosfat grubunun ayrılması sonucunda oluşan AMP (adenozin monofosfat) molekülüyle ilgili aşağıdakilerden hangisi doğrudur?
 
-A) Aktif taşıma
-B) Hücresel solunum
-C) Fermantasyon
-D) Fosforilasyon
-E) ADP'ye fosfat eklenmesi
+A) Yapı bakımından RNA'daki adenin nükleotidiyle aynıdır.
+B) Yapısında iki tane yüksek enerjili fosfat bağı taşır.
+C) Riboz ile fosfatı arasında yüksek enerjili bağ bulundurur.
+D) Yalnızca adenin bazı ile riboz şekerinden meydana gelir.
+E) ATP'den oluşumu sırasında ortama su molekülü açığa çıkar.
 
 **Cevap:** A
-**Çözüm:** Aktif taşıma enerji gerektirir ve ATP harcar. Hücresel solunum ve fermantasyon ATP üreten olaylardır; fosforilasyon da ADP'ye fosfat eklenerek ATP sentezlenmesinin adıdır.
+**Çözüm:** ATP'den iki fosfat ayrıldığında geriye adenin, riboz ve bir fosfattan oluşan AMP kalır; bu yapı RNA'daki adenin nükleotidiyle aynıdır. AMP'de tek fosfat bulunduğu için yüksek enerjili fosfat bağı yoktur; riboz ile bu fosfat arasındaki bağ ester bağıdır (B ve C yanlıştır). Yalnızca adenin ve ribozdan oluşan yapıya ise AMP değil adenozin denir (D yanlıştır).
 
 ## Özet kartı
 

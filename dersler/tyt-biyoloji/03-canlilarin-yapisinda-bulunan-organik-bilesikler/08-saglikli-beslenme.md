@@ -3,7 +3,7 @@ baslik: Sağlıklı Beslenme
 ders: tyt-biyoloji
 sure: 15 dk
 kaynak: MEBİ Konu Özeti 8d42a40d5b
-guncelleme: 2026-11-17
+guncelleme: 2026-12-13
 ---
 # Sağlıklı Beslenme
 
@@ -115,28 +115,30 @@ Olayların sırası:
 ## Kendini dene
 
 ### Soru 1
-Aşağıdaki besinlerden hangisi süt grubunda yer alır?
+İnsan beslenmesinde yer alan besin ögeleri enerji verici, yapıcı-onarıcı ve düzenleyici olarak gruplandırılır.
 
-A) Yumurta
-B) Bulgur
-C) Mercimek
-D) Kefir
-E) Ceviz
+Buna göre aşağıdaki besin ögelerinden hangisi bu üç görevin **tamamında** yer alır?
+
+A) Su
+B) Vitamin
+C) Mineral
+D) Protein
+E) Karbonhidrat
 
 **Cevap:** D
-**Çözüm:** Süt, yoğurt, peynir ve kefir süt grubundadır. Yumurta, mercimek ve ceviz et, yumurta ve kuru baklagil grubunda; bulgur ekmek ve tahıl grubundadır.
+**Çözüm:** Proteinler enerji verici, yapıcı-onarıcı ve düzenleyici görevlerin üçünde de yer alan tek besin ögesidir. Su ve mineraller yapıcı-onarıcı ve düzenleyici olmalarına karşın enerji vermez (A ve C yanlıştır). Vitaminler yalnızca düzenleyici, karbonhidratlar ise enerji verici ve yapıcı-onarıcıdır (B ve E yanlıştır).
 
 ### Soru 2
-İnsülin hormonunun görevi aşağıdakilerden hangisidir?
+İnsanların günlük enerji ve besin ögesi gereksinimiyle ilgili aşağıdaki ifadelerden hangisi doğrudur?
 
-A) Kandaki glikozun hücrelere girmesini sağlamak
-B) Kalsiyumun bağırsaktan emilmesini sağlamak
-C) Kan şekerini yükseltmek
-D) Yağların sindirimini hızlandırmak
-E) Kanın pıhtılaşmasını sağlamak
+A) Yaş, kilo ve sağlık durumuna göre bireyden bireye değişir.
+B) Aynı yaştaki tüm bireyler için her koşulda birbirine eşittir.
+C) Bir besin ögesinin ihtiyaçtan fazla alınması zararsızdır.
+D) Çocuklukta yalnızca bedensel gelişimi etkiler, zihni etkilemez.
+E) Yeterli enerji alındığında besin çeşitliliğine gerek kalmaz.
 
 **Cevap:** A
-**Çözüm:** İnsülin pankreastan salgılanır ve kandaki glikozun hücrelere girmesini sağlayarak kan şekerini düşürür. Kalsiyum emilimi D vitaminiyle, pıhtılaşma K vitaminiyle ilgilidir.
+**Çözüm:** Günlük besin ve enerji ihtiyacı bireyin yaşına, kilosuna ve sağlık durumuna göre farklılık gösterir; aynı yaştaki herkeste eşit değildir (B yanlıştır). Herhangi bir besin ögesinin ihtiyaçtan az alınması gibi fazla alınması da sağlık sorunlarına yol açar (C yanlıştır). Ayrıca yetersiz ve dengesiz beslenme çocuklarda hem bedensel hem de zihinsel gelişimi olumsuz etkiler (D yanlıştır).
 
 ### Soru 3
 Aşağıdakilerden hangisi sağlıklı beslenmeye uygun bir davranış **değildir**?

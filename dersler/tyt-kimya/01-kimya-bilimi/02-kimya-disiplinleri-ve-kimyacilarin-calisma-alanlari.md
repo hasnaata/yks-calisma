@@ -3,7 +3,7 @@ baslik: Kimya Disiplinleri ve Kimyacıların Çalışma Alanları
 ders: tyt-kimya
 sure: 20 dk
 kaynak: MEBİ Konu Özeti 30bfcf6706
-guncelleme: 2026-12-01
+guncelleme: 2026-12-13
 ---
 # Kimya Disiplinleri ve Kimyacıların Çalışma Alanları
 
@@ -165,30 +165,36 @@ E) Nitel analiz – Organik kimya
 **Çözüm:** "Var mı, yok mu?" sorusu bir cins sorusudur, miktar istenmiyor: **nitel** analiz. Bir örnekteki maddenin cinsini ya da miktarını belirlemek **analitik kimyanın** işidir. A ve D'deki "nicel" yanlış, çünkü sayı istenmiyor; biyokimya canlı içindeki olaylarla, organik kimya karbon bileşikleriyle ilgilenir.
 
 ### Soru 2
-Bir araştırmacı, bir pilin farklı sıcaklıklarda ürettiği elektrik enerjisini ve pildeki tepkimenin hızını karşılaştırıyor.
+Bir kimya tesisinde sanayide kullanılan ham maddelerin büyük ölçekte imalatı ve verimli üretimi üzerine çalışmalar yürütülüyor.
 
-Bu araştırma en çok hangi kimya disiplininin konusudur?
+Bu çalışmalar doğrudan hangi kimya disiplininin kapsamına girer?
 
 A) Analitik kimya
-B) Anorganik kimya
-C) Biyokimya
-D) Fizikokimya
-E) Polimer kimyası
+B) Biyokimya
+C) Fizikokimya
+D) Endüstriyel kimya
+E) Anorganik kimya
 
 **Cevap:** D
-**Çözüm:** Sıcaklık gibi fiziksel bir etkenin tepkimenin hızına ve enerji değişimine etkisi, pil örneğiyle birlikte **fizikokimyanın** tanımıdır. Analitik kimya cins ve miktar belirler, hız incelemez.
+**Çözüm:** Sanayide kullanılan ham maddelerin fabrika ölçeğinde imalatı ve üretimi **endüstriyel kimyanın** konusudur. Analitik kimya cins ve miktar belirler, biyokimya canlıdaki kimyasal değişimleri inceler, fizikokimya tepkime hızı ve enerji değişimiyle, anorganik kimya ise organik olmayan maddelerle ilgilenir.
 
 ### Soru 3
-Aşağıdaki maddelerden hangisi **organik** kimyanın inceleme alanına girer?
+Kimya biliminin alt disiplinlere ayrılmasıyla ilgili,
 
-A) Sofra tuzu
-B) Kireç taşı
-C) Sülfürik asit
-D) Su
-E) Benzin
+I. Üretilen ürün çeşitlerinin ve teknolojik imkânların artması uzmanlaşmayı gerektirmiştir.
+II. Aynı madde, yöneltilen soruya göre farklı kimya disiplinlerinin konusu olabilir.
+III. Kimya, alt dallara ayrılırken fizik ve biyoloji gibi bilimlerle iş birliğini sürdürür.
+
+yargılarından hangileri doğrudur?
+
+A) Yalnız I
+B) Yalnız II
+C) I ve II
+D) II ve III
+E) I, II ve III
 
 **Cevap:** E
-**Çözüm:** Benzin petrolden elde edilen karbon-hidrojen bileşiklerinin karışımıdır, organiktir. Sofra tuzu, sülfürik asit ve su karbon içermez. Kireç taşı ($\text{CaCO}_3$) karbon içerse de bir karbonattır ve **anorganik** kabul edilir; bu en sık düşülen tuzaktır.
+**Çözüm:** Teknolojik imkânlar ve ürün çeşitliliği arttıkça kimya alt dallara ayrılmıştır (I doğru). Disiplini incelenen madde değil, o maddeye yöneltilen soru belirler (II doğru). Kimya bu ayrım sırasında fizik, biyoloji, ekoloji, astronomi ve metalurji gibi alanlarla ortak çalışmaya devam eder (III doğru).
 
 ## Özet kartı
 

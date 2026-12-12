@@ -3,7 +3,7 @@ baslik: Mantarlar Âlemi
 ders: tyt-biyoloji
 sure: 15 dk
 kaynak: MEBİ Konu Özeti 1508675dc0
-guncelleme: 2026-11-17
+guncelleme: 2026-12-13
 ---
 # Mantarlar Âlemi
 
@@ -129,16 +129,16 @@ Miselyum mantarın ortama tutunmasını, yayılmasını ve beslenmesini sağlar.
 ## Kendini dene
 
 ### Soru 1
-Mantarların hücre duvarında bulunan temel madde hangisidir?
+Mantarlar âlemindeki canlıların yapı ve üreme özellikleriyle ilgili aşağıdaki ifadelerden hangisi **yanlıştır**?
 
-A) Selüloz
-B) Peptidoglikan
-C) Nişasta
-D) Kitin
-E) Glikojen
+A) Hücrelerinde bir ya da birden fazla çekirdek bulunabilir.
+B) Bira mayası gibi bazı türlerde tomurcuklanmayla üreme görülür.
+C) Çoğunda eşeyli ve eşeysiz üreme birbirini izleyerek gerçekleşir.
+D) Topraktan su emen özelleşmiş kök, gövde ve yaprakları vardır.
+E) Oluşturdukları dayanıklı sporlar rüzgâr, su ve böceklerle yayılır.
 
 **Cevap:** D
-**Çözüm:** Mantar hücre duvarı kitinden yapılmıştır. Glikojen mantarın depo polisakkaritidir, duvar maddesi değildir.
+**Çözüm:** Mantarlarda bitkilerde olduğu gibi kök, gövde ve yaprak gibi özelleşmiş yapılar bulunmaz; tutunma ve besin emilimi çok hücreli mantarlarda ipliksi yapılarla sağlanır. Mantar hücreleri bir ya da birden fazla çekirdek taşıyabilir, çoğu eşeyli ve eşeysiz üremenin birbirini izlediği bir döngü gösterir ve sporları rüzgâr, su ya da böceklerle yayılır (A, C ve E doğrudur). Bira mayasında ise tomurcuklanmayla eşeysiz üreme görülür (B doğrudur).
 
 ### Soru 2
 Aşağıdakilerden hangisi mantarlar ile bitkilerin ortak özelliğidir?

@@ -3,7 +3,7 @@ baslik: Canlıların Ortak Özellikleri
 ders: tyt-biyoloji
 sure: 20 dk
 kaynak: MEBİ Konu Özeti d4d0b9c404
-guncelleme: 2026-11-17
+guncelleme: 2026-12-13
 ---
 # Canlıların Ortak Özellikleri
 
@@ -105,16 +105,18 @@ E) Sünger
 **Çözüm:** Arke ve bakteri prokaryottur. Şapkalı mantar ve sünger çok hücrelidir. Paramesyum tek hücrelidir ve çekirdeği vardır.
 
 ### Soru 2
-Aşağıdaki olaylardan hangisi anabolizmaya örnektir?
+Üreme yeteneği olmayan bir birey, beslenme, solunum ve boşaltım gibi olayları sürdürdüğü sürece yaşamına devam eder.
 
-A) Nişastanın sindirilmesi
-B) Glikozun solunumla yıkılması
-C) Hamurun mayalanması
-D) Amino asitlerden protein sentezi
-E) Yağların yağ asitlerine ayrılması
+Bu durumdan hareketle üremeyle ilgili aşağıdaki yargılardan hangisine ulaşılır?
+
+A) Yalnızca çok hücreli canlı gruplarında görülen bir özelliktir.
+B) Metabolik olayların başlaması için ön koşul olarak gereklidir.
+C) Bir canlının canlı sayılabilmesi için her bireyde şarttır.
+D) Bireyin yaşaması için değil, türün devamı için zorunludur.
+E) İç ortam dengesini korumak amacıyla gerçekleştirilen bir olaydır.
 
 **Cevap:** D
-**Çözüm:** Küçük moleküllerden (amino asit) büyük molekül (protein) yapılıyor: yapım tepkimesi. Diğer seçeneklerin hepsinde büyük molekül parçalanıyor, yani katabolizma.
+**Çözüm:** Üreme, canlıların ortak özelliklerinden biridir ancak bir bireyin hayatta kalması için zorunlu değildir; canlı türünün neslini sürdürmesi için gereklidir. Bu nedenle üremeyen bir birey diğer yaşamsal işlevlerini sürdürdükçe canlılığını korur (C yanlıştır). İç ortam dengesinin korunması ise üremeyle değil homeostazi kavramıyla açıklanır (E yanlıştır).
 
 ### Soru 3
 Tatlı suda yaşayan bir amipin kontraktil kofulunun çalışması **öncelikle** hangi canlılık özelliğiyle ilgilidir?

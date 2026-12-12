@@ -3,7 +3,7 @@ baslik: Endositoz, Ekzositoz
 ders: tyt-biyoloji
 sure: 20 dk
 kaynak: MEBİ Konu Özeti 1911234502
-guncelleme: 2026-11-17
+guncelleme: 2026-12-13
 ---
 # Endositoz, Ekzositoz
 
@@ -129,40 +129,40 @@ Hücre içindeki büyük moleküllerin, kofullar aracılığıyla hücre dışı
 ## Kendini dene
 
 ### Soru 1
-Bir akyuvarın bakteriyi yalancı ayaklarıyla sararak hücre içine alması aşağıdakilerden hangisine örnektir?
+Büyük moleküllerin hücre zarından koful içinde taşınmasını sağlayan endositoz ve ekzositoz olaylarıyla ilgili aşağıdaki ifadelerden hangisi doğrudur?
 
-A) Pinositoz
-B) Ekzositoz
-C) Aktif taşıma
-D) Fagositoz
-E) Kolaylaştırılmış difüzyon
+A) İki olay da cansız ortamlarda kendiliğinden gerçekleşebilir.
+B) İki olayda da maddeler yalnızca çok yoğundan az yoğuna taşınır.
+C) Her iki olayda da zar proteinlerinden geçiş sağlanır.
+D) İki olay da tek yönlüdür ve yoğunluk farkına bağlı değildir.
+E) İki olayda da hücre zarının yüzey alanı aynı oranda küçülür.
 
 **Cevap:** D
-**Çözüm:** Katı ve büyük parçacıkların yalancı ayaklarla sarılarak koful içinde hücreye alınması fagositozdur.
+**Çözüm:** Endositoz yalnızca dışarıdan içeriye, ekzositoz ise yalnızca içeriden dışarıya gerçekleşen tek yönlü taşıma olaylarıdır ve ikisi de ortamlar arasındaki yoğunluk farkına bağlı değildir. Büyük moleküller zardaki proteinlerden geçemeyip koful içinde taşınır (C yanlıştır) ve iki olay da ATP gerektirdiği için cansız ortamlarda gerçekleşmez (A yanlıştır).
 
 ### Soru 2
-Aşağıdaki olayların hangisinde hücre zarının yüzeyi **büyür**?
+Hücre içinde sentezlediği enzim ve hormon gibi büyük molekülleri yoğun biçimde ekzositozla dış ortama salgılayan bir hücrede, salgı kofullarının üretiminden sorumlu olan hangi organelin özellikle iyi gelişmiş olması beklenir?
 
-A) Fagositoz
-B) Ekzositoz
-C) Pinositoz
-D) Osmoz
-E) Aktif taşıma
+A) Sentrozom
+B) Golgi aygıtı
+C) Kontraktil koful
+D) Peroksizom
+E) Lökoplast
 
 **Cevap:** B
-**Çözüm:** Ekzositozda salgı kofulunun zarı hücre zarına eklenir, yüzey büyür. Fagositoz ve pinositozda zar parçası kofula gittiği için yüzey küçülür; osmoz ve aktif taşımada zar yüzeyi bu yolla değişmez.
+**Çözüm:** Ekzositozla dışarı verilecek enzim ve hormon gibi salgılar Golgi aygıtında paketlenerek salgı kofullarına dönüştürülür; bu nedenle yoğun salgı yapan hücrelerde Golgi aygıtı iyi gelişmiştir. Sentrozom hücre bölünmesinde, peroksizom zehirli maddelerin parçalanmasında, kontraktil koful ise tatlı su tek hücrelilerinde fazla suyun atılmasında görev alır (A, C ve D yanlıştır).
 
 ### Soru 3
-Aşağıdaki canlılardan hangisinde endositoz da ekzositoz da **gerçekleşmez**?
+Sıvı içinde çözünmüş büyük moleküllerin hücre içine alındığı pinositoz olayıyla ilgili aşağıdaki ifadelerden hangisi **yanlıştır**?
 
-A) Amip
-B) Paramesyum
-C) Bakteri
-D) Öglena
-E) Çürükçül mantar
+A) Hücre zarının içeri çökmesiyle küçük bir pinositoz cebi oluşur.
+B) Oluşan cebin uçları birleşerek koful hâlinde sitoplazmaya geçer.
+C) Hücre dışına doğru yalancı ayaklar uzatılarak gerçekleştirilir.
+D) İşlem sırasında hücrede ATP harcanır ve ilgili enzimler görev alır.
+E) Koful oluşumu nedeniyle hücre zarının yüzey alanında küçülme olur.
 
 **Cevap:** C
-**Çözüm:** Bakteriler zarlı organel oluşturamadığı için iki olayı da yapamaz. Amip, paramesyum ve öglena ikisini de yapar; mantarlar endositoz yapamaz ama ekzositoz yapar.
+**Çözüm:** Pinositozda hücre zarından dışarıya doğru yalancı ayaklar uzatılmaz; yalancı ayak oluşumu katı parçacıkların alındığı fagositoza özgüdür. Pinositozda zar içeri doğru küçük bir cep oluşturur, cep koparak koful hâlinde sitoplazmaya geçer, ATP ile enzimler kullanılır ve zar yüzeyi küçülür (A, B, D ve E doğrudur).
 
 ## Özet kartı
 

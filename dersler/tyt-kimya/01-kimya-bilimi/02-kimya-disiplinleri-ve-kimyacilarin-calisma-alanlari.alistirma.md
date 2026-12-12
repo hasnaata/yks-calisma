@@ -2,7 +2,7 @@
 baslik: Kimya Disiplinleri ve Kimyacıların Çalışma Alanları · Alıştırma
 ders: tyt-kimya
 soru: 12
-guncelleme: 2026-12-01
+guncelleme: 2026-12-13
 ---
 # Alıştırma: Kimya Disiplinleri ve Kimyacıların Çalışma Alanları
 
@@ -130,33 +130,39 @@ E) I, II ve III
 **Çözüm:** 1. çalışma "var mı?" sorusunu sorar, sonuç bir cinstir: nitel analiz (I doğru). 2. çalışma "kaç gram?" sorusunu sorar, sonuç bir sayıdır: nicel analiz (II doğru). İki çalışma da bir örnekteki maddenin cinsini ya da miktarını belirlediği için **analitik kimyanın** konusudur; fizikokimya tepkime hızı ve enerjiyle ilgilenir (III yanlış).
 
 ### Soru 9 · ÖSYM tarzı
-Üç araştırmacının çalışmaları aşağıdaki tabloda verilmiştir.
+Üç farklı üretim tesisinde yürütülen çalışmalar aşağıdaki tabloda verilmiştir.
 
-| Araştırmacı | Çalışma |
+| Tesis | Çalışma |
 |---|---|
-| X | Bir tepkimenin farklı basınçlarda ne kadar hızlı gerçekleştiğini inceliyor. |
-| Y | Bir ağrı kesicinin vücutta hangi tepkimelere girdiğini kan örnekleriyle inceliyor. |
-| Z | Etilen moleküllerini uç uca bağlayarak poşet ham maddesi üretmeye çalışıyor. |
+| X | Doğal ve yapay etken maddelerden tablet üretiyor; kalite kontrol, ambalaj ve piyasa takibi yapıyor. |
+| Y | Metal, ahşap ve inşaat yüzeyleri için farklı kimyasal yapılarda kaplama malzemeleri geliştiriyor. |
+| Z | Ham elyaftan iplik elde ediyor, ipliği renklendirip kumaş hâline dokuyor. |
 
-X, Y ve Z'nin çalışmaları sırasıyla hangi disiplinlerin konusudur?
+X, Y ve Z tesislerinin faaliyet alanları sırasıyla hangi kimya endüstrilerine girer?
 
-A) Analitik kimya – Biyokimya – Polimer kimyası
-B) Fizikokimya – Analitik kimya – Polimer kimyası
-C) Biyokimya – Fizikokimya – Polimer kimyası
-D) Fizikokimya – Biyokimya – Polimer kimyası
-E) Fizikokimya – Biyokimya – Anorganik kimya
+A) İlaç – Tekstil – Boya
+B) Petrokimya – Boya – Tekstil
+C) İlaç – Petrokimya – Tekstil
+D) İlaç – Boya – Tekstil
+E) Arıtım – Boya – Tekstil
 
 **Cevap:** D
-**Çözüm:** X: basınç gibi fiziksel bir etkenin tepkime hızına etkisi **fizikokimya**dır. Y: ilacın vücuttaki etki mekanizması, kan örnekleriyle, **biyokimya**dır; ilacın miktarı ölçülmediği için analitik kimya değildir (B). Z: küçük moleküllerin (monomer) uç uca bağlanıp uzun zincir oluşturması **polimer kimyası**dır; etilen bir karbon bileşiği olduğundan anorganik kimya olamaz (E). A'da X, C'de X ve Y yanlıştır.
+**Çözüm:** Etken madde üretimi, kalite kontrol, ambalaj ve piyasa takibi **ilaç** endüstrisinin alanıdır (X). Metal, ahşap ve inşaat yüzeyleri için kimyasal kaplama üretimi **boya** endüstrisine (Y), iplik eldesi ile kumaş dokunması ve renklendirilmesi ise **tekstil** endüstrisine (Z) girer. Petrokimya petrol ürünleriyle, arıtım ise kirleticilerin temizlenmesiyle ilgilenir.
 
 ### Soru 10 · ÖSYM tarzı
-Bir öğrenci polimerlerle ilgili defterine şunları yazmıştır:
+Yeni bir ilacın geliştirilmesinden hastaya ulaşmasına ve bu bilginin yeni kuşaklara aktarılmasına kadar farklı meslek grupları görev alır:
 
-I. Polimerler, monomer adı verilen küçük birimlerin çok sayıda bağlanmasıyla oluşur.
-II. Naylon ve teflon yapay polimerlerdir.
-III. Nişasta ve protein canlılarda doğal olarak bulunan polimerlerdir.
+- 1. aşama: Laboratuvarda yeni etken madde sentezlenir ve madde analizi yapılır.
+- 2. aşama: Hazırlanan ilaç hastaya sunulur; ilacın doğru kullanımı ve etkileri hakkında bilgi verilir.
+- 3. aşama: Kimya bilgisi ve laboratuvar güvenliği öğrencilere öğretilir.
 
-Öğrencinin yazdıklarından hangileri doğrudur?
+Bu aşamalarda görev alan mesleklerle ilgili,
+
+I. 1. aşama kimyagerin çalışma alanına girer.
+II. 2. aşama eczacının görevleri arasındadır.
+III. 3. aşama kimya öğretmeninin görevidir.
+
+yargılarından hangileri doğrudur?
 
 A) Yalnız I
 B) Yalnız II
@@ -165,7 +171,7 @@ D) II ve III
 E) I, II ve III
 
 **Cevap:** E
-**Çözüm:** I polimerin tanımıdır. II doğrudur: naylon ve teflon fabrikada üretilir. III doğrudur: nişasta glikoz, protein amino asit monomerlerinden canlıda oluşan doğal polimerlerdir. Üç yargı da doğru olduğundan iki yargılı seçenekler eksik kalır.
+**Çözüm:** Laboratuvarda yeni madde sentezlemek ve analiz yapmak kimyagerin (I doğru), ilacı sunup doğru kullanımı ve etkileri hakkında bilgi vermek eczacının (II doğru), kimya bilgisini ve laboratuvar güvenliğini öğretmek kimya öğretmeninin (III doğru) görevidir. Bu nedenle üç yargı da doğrudur.
 
 ### Soru 11 · ÖSYM tarzı
 Bir şehrin içme suyu hazırlanırken şu basamaklar uygulanıyor:

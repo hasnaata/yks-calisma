@@ -3,7 +3,7 @@ baslik: Kimyanın Sembolik Dili
 ders: tyt-kimya
 sure: 20 dk
 kaynak: MEBİ Konu Özeti ed1f88f6b4
-guncelleme: 2026-12-01
+guncelleme: 2026-12-13
 ---
 # Kimyanın Sembolik Dili
 
@@ -197,18 +197,18 @@ Elementlerin yalnızca sistematik adı vardır; birçok bileşiğin ise günlük
 ## Kendini dene
 
 ### Soru 1
-Bir öğrenci defterine **Co** ve **CO** gösterimlerini yazmıştır.
+Bazı bileşiklerin günlük hayatta kullanılan yaygın adları ve formülleri aşağıda eşleştirilmiştir.
 
-Bu gösterimlerle ilgili aşağıdakilerden hangisi doğrudur?
+Bu eşleştirmelerden hangisi **yanlıştır**?
 
-A) İkisi de aynı maddeyi gösterir.
-B) İkisi de bir bileşik formülüdür.
-C) Co bir sembol, CO bir bileşik formülüdür.
-D) Co bir bileşik formülü, CO bir sembolüdür.
-E) İkisi de bir element sembolüdür.
+A) Tuz ruhu – $\text{HCl}$
+B) Sud kostik – $\text{NaOH}$
+C) Kezzap – $\text{H}_2\text{SO}_4$
+D) Kireç taşı – $\text{CaCO}_3$
+E) Yemek sodası – $\text{NaHCO}_3$
 
 **Cevap:** C
-**Çözüm:** Co'da yalnızca ilk harf büyüktür: tek bir sembol, kobalt elementi. CO'da iki büyük harf vardır: C ve O, iki ayrı sembol; yani karbon monoksit bileşiğinin formülü. A ve E büyük-küçük harf farkını görmezden gelir; D ise tam tersini söyler.
+**Çözüm:** Kezzap, nitrik asidin ($\text{HNO}_3$) yaygın adıdır; $\text{H}_2\text{SO}_4$ ise zaç yağı olarak bilinir. Tuz ruhu ($\text{HCl}$), sud kostik ($\text{NaOH}$), kireç taşı ($\text{CaCO}_3$) ve yemek sodası ($\text{NaHCO}_3$) eşleştirmeleri doğrudur.
 
 ### Soru 2
 Akü suyunda bulunan sülfürik asidin formülü $\text{H}_2\text{SO}_4$'tür.

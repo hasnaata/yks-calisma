@@ -3,7 +3,7 @@ baslik: Proteinler
 ders: tyt-biyoloji
 sure: 20 dk
 kaynak: MEBİ Konu Özeti 3e148ffcca
-guncelleme: 2026-11-17
+guncelleme: 2026-12-13
 ---
 # Proteinler
 
@@ -152,16 +152,18 @@ E) Radikal grubu
 **Çözüm:** Amino, karboksil ve hidrojen bütün amino asitlerde ortaktır. 20 çeşit amino asidi birbirinden ayıran R (radikal) grubudur.
 
 ### Soru 3
-Haşlanan bir yumurtadaki proteinler için aşağıdakilerden hangisi söylenebilir?
+Hücre içi ortamda pH değerinin ani değişimlere karşı tamponlanmasında amino asitlerin amfoter özelliği önemli rol oynar.
 
-A) Peptit bağları kopmuştur.
-B) Besin değeri kaybolmuştur.
-C) Üç boyutlu yapısı bozulmuştur.
-D) Amino asit dizilişi değişmiştir.
-E) Amino asitlerine ayrılmıştır.
+Bir amino asidin amfoter özellik göstermesi aşağıdakilerden hangisiyle açıklanır?
+
+A) Yapısında yalnızca karbon ve hidrojen atomları taşımasıyla
+B) Suda çözünmeyip yalnızca organik çözücülerde dağılmasıyla
+C) Asit karşısında baz, baz karşısında asit gibi davranmasıyla
+D) Tüm çeşitlerinin besinlerle dışarıdan hazır alınmasıyla
+E) Ribozomda bağlanırken yapısındaki radikal grubu kaybetmesiyle
 
 **Cevap:** C
-**Çözüm:** Isı proteini denatüre eder: üç boyutlu yapı ve işlev bozulur. Peptit bağları, amino asit dizilişi ve besin değeri korunur.
+**Çözüm:** Amfoter özellik, bir molekülün kuvvetli asit karşısında baz, kuvvetli baz karşısında ise asit gibi davranabilmesidir; amino asitler bu yolla ortamın pH değerini tamponlar. Suda çözünmeyip organik çözücülerde çözünme özelliği lipitlere aittir (B yanlıştır). Ayrıca insan 20 çeşit amino asidin 12'sini, bitkiler ise tamamını sentezleyebilir (D yanlıştır).
 
 ## Özet kartı
 

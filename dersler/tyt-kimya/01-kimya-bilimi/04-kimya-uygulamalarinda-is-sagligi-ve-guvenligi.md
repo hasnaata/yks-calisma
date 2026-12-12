@@ -3,7 +3,7 @@ baslik: Kimya Uygulamalarında İş Sağlığı ve Güvenliği
 ders: tyt-kimya
 sure: 20 dk
 kaynak: MEBİ Konu Özeti 69756fea77
-guncelleme: 2026-12-01
+guncelleme: 2026-12-13
 ---
 # Kimya Uygulamalarında İş Sağlığı ve Güvenliği
 
@@ -203,42 +203,44 @@ Havan üç sütunda da vardır; **kroze cam değildir** (porselen ya da metaldir
 ## Kendini dene
 
 ### Soru 1
-Aşağıdaki maddelerden hangisinin şişesinde **oksitleyici (yakıcı)** tehlike işareti bulunması beklenir?
+Sarı üçgen içinde üç kanatlı simgeyle gösterilen tehlike uyarı işareti aşağıdakilerden hangisini ifade eder?
 
-A) Aseton
-B) Hidrojen peroksit ($\text{H}_2\text{O}_2$)
-C) Nitrogliserin
-D) Sodyum hidroksit ($\text{NaOH}$)
-E) Etil alkol
+A) Patlayıcı madde
+B) Radyoaktif madde
+C) Tahriş edici madde
+D) Çevreye zararlı madde
+E) Yanıcı madde
 
 **Cevap:** B
-**Çözüm:** $\text{H}_2\text{O}_2$ yanmayı başlatıp besleyen bir oksitleyicidir. Aseton ve etil alkol kendileri yanan **yanıcı** maddelerdir; bu, en sık karıştırılan çifttir. Nitrogliserin **patlayıcı**, $\text{NaOH}$ **korozif (aşındırıcı)** işaret taşır.
+**Çözüm:** Sarı üçgen içindeki üç kanatlı simge **radyoaktif madde** işaretidir; bu maddeler ışıma yapar ve kanserojendir. Patlayıcı madde parçalanan küre, tahriş edici madde ünlem, çevreye zararlı madde kurumuş ağaç ve ölü balık, yanıcı madde ise alev simgesiyle gösterilir.
 
 ### Soru 2
-Bir öğrenci, derişimi tam olarak belli olan 250 mL çözelti hazırlamak istiyor.
+Bir öğrenci deney sırasında katı bir maddeyi ezerek toz hâline getirmek, ardından elde ettiği az miktardaki katıyı kurutmak istiyor.
 
-Öğrencinin bu iş için kullanması gereken cam malzeme aşağıdakilerden hangisidir?
+Öğrencinin bu iki işlem için sırasıyla kullanması gereken malzemeler aşağıdakilerden hangisinde doğru verilmiştir?
 
-A) Beher
-B) Cam balon
-C) Balon joje
-D) Erlen
-E) Saat camı
+A) Baget – Beher
+B) Spatül – Erlen
+C) Havan – Saat camı
+D) Huni – Mezür
+E) Kroze – Deney tüpü
 
 **Cevap:** C
-**Çözüm:** Balon jojenin boynundaki ölçü çizgisi hacmi hassas olarak belirler; belirli derişimde çözelti hazırlamak için kullanılır. Cam balon ısıtma ve kaynatma içindir, ölçü çizgisi yoktur. Beher ve erlen hassas hacim vermez. Saat camı katıyı kurutmak için kullanılır.
+**Çözüm:** Katı maddeleri ezerek toz hâline getirmek için **havan**, az miktardaki katıyı kurutmak için içbükey cam yapılı **saat camı** kullanılır. Baget karıştırma, spatül katı alma, huni süzme ve aktarma, kroze ise yüksek sıcaklıkta yakma işleminde kullanılır.
 
 ### Soru 3
-Derişik sülfürik asit ile seyreltik bir çözelti hazırlanırken aşağıdakilerden hangisi yapılmalıdır?
+Laboratuvarda deney yaparken bir öğrencinin eline yanlışlıkla asit çözeltisi sıçrıyor.
 
-A) Asidin üzerine hızla su dökülmelidir.
-B) Asit ve su aynı anda boş bir kaba dökülmelidir.
-C) Asit, kokusu kontrol edilerek pipetle ağızla çekilmelidir.
-D) Asit, suyun üzerine azar azar ve karıştırılarak eklenmelidir.
-E) Asit, su ile karıştırılmadan önce kaynatılmalıdır.
+Bu durumda öğrencinin yapması gereken **ilk** işlem aşağıdakilerden hangisidir?
+
+A) Elini kuru bir bezle silmek
+B) Eline doğrudan baz çözeltisi dökmek
+C) Deneyi bitirdikten sonra elini yıkamak
+D) Temas eden bölgeyi bol suyla yıkamak
+E) Eline krem sürerek sarmak
 
 **Cevap:** D
-**Çözüm:** Asit suda çözünürken çok ısı açığa çıkar. Asit suya azar azar eklenirse ısı büyük miktardaki suya dağılır. A'da az miktardaki su aniden kaynar ve asidi sıçratır. B'de de karışım denetimsiz ısınır. C iki kuralı birden çiğner: kimyasal koklanmaz, pipet puarla kullanılır. E gereksiz ve tehlikelidir.
+**Çözüm:** Bir kimyasal ciltle temas ettiğinde yapılacak ilk iş, o bölgeyi **bol suyla yıkayarak** maddeyi seyreltip uzaklaştırmak ve gerekirse 112'yi aramaktır. Kuru bezle silmek ya da krem sürmek maddeyi deride tutar; doğrudan baz dökmek ise ısı çıkaran tepkimeye yol açarak yanığı artırır.
 
 ## Özet kartı
 

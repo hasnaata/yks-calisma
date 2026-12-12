@@ -3,7 +3,7 @@ baslik: Hayvanlar Âlemi - Omurgasız Hayvanlar
 ders: tyt-biyoloji
 sure: 20 dk
 kaynak: MEBİ Konu Özeti 51885b5f36
-guncelleme: 2026-11-17
+guncelleme: 2026-12-13
 ---
 # Hayvanlar Âlemi: Omurgasız Hayvanlar
 
@@ -171,16 +171,16 @@ E) Nemli deri
 **Çözüm:** Böcekler trake solunumu yapar. Kitapsı akciğer örümceklerde, tüp ayak derisi dikenlilerde, deri solunumu solucanlarda görülür.
 
 ### Soru 3
-Sölenterlerle ilgili aşağıdakilerden hangisi doğrudur?
+Omurgasız hayvanlar içinde yer alan solucanlarla ilgili aşağıdaki ifadelerden hangisi doğrudur?
 
-A) Solunum sistemleri gelişmiştir.
-B) Tamamı karada yaşar.
-C) Dış iskeletleri vardır.
-D) Organ sistemleri tamdır.
-E) Sinir hücreleri bulunur.
+A) Türlerinin tamamında dolaşım sıvısı damar dışına çıkarak akar.
+B) Vücutlarının dışı esnek olmayan kitin yapılı dış iskeletle örtülüdür.
+C) Hermafrodit olan bütün türleri yalnızca kendi kendini dölleyerek ürer.
+D) Doku ve organ farklılaşması göstermeyen en basit hayvan grubudur.
+E) Hayvanlarda ilk organ farklılaşmasının görüldüğü omurgasız grubudur.
 
 **Cevap:** E
-**Çözüm:** Sinir hücreleri hayvanlar âleminde ilk kez sölenterlerde görülür. Solunum ve boşaltım sistemleri yoktur; sucul canlılardır.
+**Çözüm:** Solucanlar, hayvanlar âleminde doku ve organ farklılaşmasının ilk kez görüldüğü omurgasız grubudur. Toprak solucanında kapalı dolaşım görüldüğünden tamamında açık dolaşım yoktur (A yanlıştır). Ayrıca hermafrodit solucan türlerinde genellikle kendi kendini dölleme görülmez ve kitin dış iskelet solucanlarda değil eklem bacaklılarda bulunur (B ve C yanlıştır).
 
 ## Özet kartı
 

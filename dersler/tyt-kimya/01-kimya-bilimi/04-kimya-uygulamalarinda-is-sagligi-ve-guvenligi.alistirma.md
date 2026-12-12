@@ -2,7 +2,7 @@
 baslik: Kimya Uygulamalarında İş Sağlığı ve Güvenliği · Alıştırma
 ders: tyt-kimya
 soru: 12
-guncelleme: 2026-12-01
+guncelleme: 2026-12-13
 ---
 # Alıştırma: Kimya Uygulamalarında İş Sağlığı ve Güvenliği
 
@@ -69,11 +69,11 @@ E) $\text{NaOH}$ – $\text{H}_2\text{O}_2$ – Aseton
 **Çözüm:** I **yanıcı** işaretidir: aseton kendisi kolayca yanar. II **korozif (aşındırıcı)** işaretidir: $\text{NaOH}$ deriyi aşındırır. III, alevin altındaki daire nedeniyle **oksitleyici (yakıcı)** işaretidir: $\text{H}_2\text{O}_2$ yanmayı besler. A'da $\text{NaOH}$ oksitleyici sayılmış, B ve E'de $\text{NaOH}$, D'de $\text{H}_2\text{O}_2$ yanıcı sayılmış; bunlar yanlıştır.
 
 ### Soru 5 · Orta
-Pipet ile ilgili,
+Element ve bileşiklerin sağlık ve çevreye etkileriyle ilgili,
 
-I. Az miktardaki sıvıyı hassas olarak ölçüp aktarmak için kullanılır.
-II. Buharı zararlı sıvılar pipete ağızla çekilmelidir.
-III. Sıvı hacmini mezürden daha hassas ölçer.
+I. Magnezyum, yeşil bitkilerde klorofilin yapısında bulunur.
+II. Vücut için yararlı bir element olan sodyumun fazla alınması sağlık açısından sakınca oluşturmaz.
+III. Karbon dioksitin atmosferde artması iklim değişikliğine ve küresel ısınmaya neden olur.
 
 yargılarından hangileri doğrudur?
 
@@ -84,7 +84,7 @@ D) I ve III
 E) II ve III
 
 **Cevap:** D
-**Çözüm:** I pipetin kullanım amacıdır. III doğrudur: mezür çok hassas olmayan ölçüm için, pipet hassas ölçüm için kullanılır. II yanlıştır: hiçbir sıvı ağızla çekilmez; yutma ve buharı solumayı önlemek için **puar** kullanılır. II'yi içeren seçenekler (B, C, E) bu yüzden elenir.
+**Çözüm:** Magnezyum yeşil bitkilerde klorofilin yapısında yer alır (I doğru). Karbon dioksit küresel ısınmaya ve iklim değişikliğine yol açar (III doğru). Bir kimyasalın etkisi cinsine ve miktarına bağlıdır; sodyum gibi gerekli bir elementin bile fazlası sağlığa zararlıdır (II yanlış).
 
 ### Soru 6 · Orta
 Aşağıda bazı element ve bileşiklerle insan sağlığına etkileri eşleştirilmiştir.
@@ -115,13 +115,13 @@ E) Deney tüpü
 ## ÖSYM tarzı
 
 ### Soru 8 · ÖSYM tarzı
-Bir öğrencinin laboratuvardaki bazı davranışları şunlardır:
+Bir öğrencinin kimya laboratuvarında yaptığı bazı uygulamalar aşağıda verilmiştir:
 
-I. Çabuk buharlaşan ve buharı zararlı bir sıvıyı pipete ağzıyla çekiyor.
-II. Zararlı gaz çıkışı olan deneyi çeker ocakta yapıyor.
-III. Deneyden artan çözeltiyi, israf olmasın diye stok şişesine geri döküyor.
+I. Uçucu olup olmadığını anlamak için etiketi silinmiş şişedeki sıvıyı yakından kokluyor.
+II. Zararlı gaz çıkışı beklenen bir tepkimeyi çeker ocakta gerçekleştiriyor.
+III. Hafif çatlamış bir beheri, su sızdırmadığı için ısıtma işleminde kullanıyor.
 
-Bu davranışlardan hangileri laboratuvar güvenlik kurallarına **uygundur**?
+Bu uygulamalardan hangileri laboratuvar güvenlik kurallarına **uygundur**?
 
 A) Yalnız I
 B) Yalnız II
@@ -130,7 +130,7 @@ D) II ve III
 E) I, II ve III
 
 **Cevap:** B
-**Çözüm:** II uygundur: çeker ocak zararlı gazı ortamdan uzaklaştırır. I uygun değildir: sıvı ağızla çekilirse yutulabilir ve buharı solunur, puar kullanılmalıdır. III uygun değildir: artan çözelti stok şişesindeki maddeyi kirletir. "İsraf olmasın" gerekçesi kuralı haklı çıkarmaz.
+**Çözüm:** Zararlı gaz çıkışı olan deneylerin çeker ocakta yapılması gerekir (II doğru). Laboratuvarda kimyasallar koklanmaz ve etiketi belirsiz şişelerle işlem yapılmaz (I yanlış). Çatlak cam malzeme ısıtıldığında patlayarak yaralanmaya yol açabileceğinden kullanılmaz (III yanlış).
 
 ### Soru 9 · ÖSYM tarzı
 Bir öğretmen, derişik sülfürik asidi ($\text{H}_2\text{SO}_4$) seyreltmek için iki düzeneği tahtaya çiziyor.
