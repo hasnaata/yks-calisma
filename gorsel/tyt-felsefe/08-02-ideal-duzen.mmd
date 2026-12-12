@@ -1,0 +1,18 @@
+flowchart LR
+  S([İdeal düzen<br/>olanaklı mı?])
+  H[Hayır]
+  E[Evet]
+  S --> H
+  S --> E
+  H --> SO[Sofistler<br/>ölçü insandır]
+  H --> N[Nihilizm<br/>her otoriteyi reddeder]
+  E --> L[Liberalizm<br/>özgürlük]
+  E --> SY[Sosyalizm<br/>eşitlik]
+  E --> A[Adalet<br/>sosyal hukuk devleti]
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef kirmizi fill:#fbe9e7,stroke:#b3261e
+  class S kok
+  class H,SO,N kirmizi
+  class E,L,SY,A yesil

@@ -908,8 +908,8 @@
       "pdf": "8b13f6a962",
       "mebi": "2265d5c1-6257-4194-9bf9-08dc0a909075",
       "cikmis": false,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      }
     ],
     "slug": "06-yerlesmeler"
@@ -925,8 +925,8 @@
       "pdf": "6bb2051130",
       "mebi": "786c9ed8-2f98-4d34-9bfa-08dc0a909075",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      }
     ],
     "slug": "07-bolgeler-ve-ulkeler"
@@ -942,8 +942,8 @@
       "pdf": "67cc99a75c",
       "mebi": "7e8121e0-02dc-40c8-9bfb-08dc0a909075",
       "cikmis": false,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      }
     ],
     "slug": "08-insan-ve-cevre"
@@ -1130,8 +1130,8 @@
       "pdf": "07822ae1f2",
       "mebi": "102c36e1-3300-41a1-9f0d-08dc0a9f878d",
       "cikmis": false,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      }
     ],
     "slug": "12-ulasim"
@@ -1147,8 +1147,8 @@
       "pdf": "f90181f921",
       "mebi": "574c9052-4150-4c44-9f0e-08dc0a9f878d",
       "cikmis": false,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 2,
@@ -1157,8 +1157,8 @@
       "pdf": "2e721e1861",
       "mebi": "7ba582aa-308c-45ba-9f0f-08dc0a9f878d",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 3,
@@ -1174,7 +1174,78 @@
     "slug": "13-afetler"
    }
   ],
-  "denemeler": []
+  "denemeler": [
+   {
+    "no": 1,
+    "yol": "denemeler/tyt-cografya/01",
+    "baslik": "Deneme 1",
+    "soru": 5,
+    "sure": 6
+   },
+   {
+    "no": 2,
+    "yol": "denemeler/tyt-cografya/02",
+    "baslik": "Deneme 2",
+    "soru": 5,
+    "sure": 6
+   },
+   {
+    "no": 3,
+    "yol": "denemeler/tyt-cografya/03",
+    "baslik": "Deneme 3",
+    "soru": 5,
+    "sure": 6
+   },
+   {
+    "no": 4,
+    "yol": "denemeler/tyt-cografya/04",
+    "baslik": "Deneme 4",
+    "soru": 5,
+    "sure": 6
+   },
+   {
+    "no": 5,
+    "yol": "denemeler/tyt-cografya/05",
+    "baslik": "Deneme 5",
+    "soru": 5,
+    "sure": 6
+   },
+   {
+    "no": 6,
+    "yol": "denemeler/tyt-cografya/06",
+    "baslik": "Deneme 6",
+    "soru": 5,
+    "sure": 6
+   },
+   {
+    "no": 7,
+    "yol": "denemeler/tyt-cografya/07",
+    "baslik": "Deneme 7",
+    "soru": 5,
+    "sure": 6
+   },
+   {
+    "no": 8,
+    "yol": "denemeler/tyt-cografya/08",
+    "baslik": "Deneme 8",
+    "soru": 5,
+    "sure": 6
+   },
+   {
+    "no": 9,
+    "yol": "denemeler/tyt-cografya/09",
+    "baslik": "Deneme 9",
+    "soru": 5,
+    "sure": 6
+   },
+   {
+    "no": 10,
+    "yol": "denemeler/tyt-cografya/10",
+    "baslik": "Deneme 10",
+    "soru": 5,
+    "sure": 6
+   }
+  ]
  },
  {
   "id": "tyt-din-kulturu-ve-ahlak-bilgisi",
@@ -1229,8 +1300,8 @@
       "pdf": "9706e96269",
       "mebi": "687c2021-d4b2-4612-f51e-08dce6df7543",
       "cikmis": false,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 2,
@@ -1239,8 +1310,8 @@
       "pdf": "2d8ce6ffc7",
       "mebi": "da457694-15a4-4df5-f51f-08dce6df7543",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 3,
@@ -1249,8 +1320,8 @@
       "pdf": "c1ec5ee589",
       "mebi": "4bf489c6-6013-4a81-f520-08dce6df7543",
       "cikmis": false,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 4,
@@ -1259,8 +1330,8 @@
       "pdf": "b478aa5b22",
       "mebi": "96cbacbb-3226-498e-f521-08dce6df7543",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 5,
@@ -1269,8 +1340,8 @@
       "pdf": "fe49593846",
       "mebi": "f42f0267-b78f-4fcf-f522-08dce6df7543",
       "cikmis": false,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      }
     ],
     "slug": "02-din-ve-islam"
@@ -1286,8 +1357,8 @@
       "pdf": "cef29a89a6",
       "mebi": "4306bd8a-fb9c-4ac9-f523-08dce6df7543",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 2,
@@ -1296,8 +1367,8 @@
       "pdf": "356201b973",
       "mebi": "d6ba75ec-e1a4-4882-f524-08dce6df7543",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 3,
@@ -1306,8 +1377,8 @@
       "pdf": "4e9376e045",
       "mebi": "7518b336-06ee-4721-f525-08dce6df7543",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 4,
@@ -1316,8 +1387,8 @@
       "pdf": "d67f13a7fc",
       "mebi": "223ba090-4f41-4722-f526-08dce6df7543",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 5,
@@ -1400,8 +1471,8 @@
       "pdf": "0929429356",
       "mebi": "4aa356af-82bb-466e-f52d-08dce6df7543",
       "cikmis": false,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 2,
@@ -1410,8 +1481,8 @@
       "pdf": "bd1225cfe9",
       "mebi": "7fedfa2a-109c-4bec-f52e-08dce6df7543",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 3,
@@ -1420,8 +1491,8 @@
       "pdf": "908a693546",
       "mebi": "a3129a50-2ba8-4155-f52f-08dce6df7543",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      }
     ],
     "slug": "05-gonul-cografyamiz"
@@ -1437,8 +1508,8 @@
       "pdf": "171186d62c",
       "mebi": "89b709ee-ac11-4c67-f530-08dce6df7543",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 2,
@@ -1447,8 +1518,8 @@
       "pdf": "874d6aee58",
       "mebi": "d8fb4bb6-278a-42a7-f531-08dce6df7543",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 3,
@@ -1457,8 +1528,8 @@
       "pdf": "55ffc81882",
       "mebi": "b96cdb28-6e87-4475-f532-08dce6df7543",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 4,
@@ -1504,8 +1575,8 @@
       "pdf": "78eb8c26c1",
       "mebi": "9414313e-b89d-43c5-f536-08dce6df7543",
       "cikmis": false,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 2,
@@ -1514,8 +1585,8 @@
       "pdf": "67b55d2a18",
       "mebi": "51cf037a-7b30-462a-f537-08dce6df7543",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 3,
@@ -1524,8 +1595,8 @@
       "pdf": "0378e87ad2",
       "mebi": "85039fd5-9c3b-434f-f538-08dce6df7543",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 4,
@@ -1534,8 +1605,8 @@
       "pdf": "244e642488",
       "mebi": "c8b1003c-15bf-4a54-f539-08dce6df7543",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 5,
@@ -1544,8 +1615,8 @@
       "pdf": "51953935df",
       "mebi": "ed6dbe71-370f-4fe4-f53a-08dce6df7543",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      }
     ],
     "slug": "07-hz-muhammed-ve-genclik"
@@ -1561,8 +1632,8 @@
       "pdf": "ed263f1872",
       "mebi": "1170b366-aa03-4d5a-f53b-08dce6df7543",
       "cikmis": false,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 2,
@@ -1571,8 +1642,8 @@
       "pdf": "b5a475fdc9",
       "mebi": "3f151c46-71b5-43ca-f53c-08dce6df7543",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 3,
@@ -1581,8 +1652,8 @@
       "pdf": "09df30c96c",
       "mebi": "7f5d452b-a739-45e9-f53d-08dce6df7543",
       "cikmis": false,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 4,
@@ -1591,8 +1662,8 @@
       "pdf": "4aa76fe645",
       "mebi": "14998912-d9a6-4eb1-f53e-08dce6df7543",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 5,
@@ -1601,8 +1672,8 @@
       "pdf": "a43899e514",
       "mebi": "2293d746-12c7-407f-f53f-08dce6df7543",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 6,
@@ -1611,8 +1682,8 @@
       "pdf": "23f45b7ea6",
       "mebi": "4955bd27-dffb-492f-f540-08dce6df7543",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 7,
@@ -1621,8 +1692,8 @@
       "pdf": "83175790b8",
       "mebi": "019cfe27-a177-44a4-f541-08dce6df7543",
       "cikmis": false,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      }
     ],
     "slug": "08-din-ve-hayat"
@@ -1638,8 +1709,8 @@
       "pdf": "dd8c5af911",
       "mebi": "546c5227-049c-4719-f542-08dce6df7543",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 2,
@@ -1648,8 +1719,8 @@
       "pdf": "1dd7771dce",
       "mebi": "a7530bb4-d516-4de5-f544-08dce6df7543",
       "cikmis": false,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 3,
@@ -1658,8 +1729,8 @@
       "pdf": "e68f36da0f",
       "mebi": "c854ebdd-ae52-43f9-f545-08dce6df7543",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 4,
@@ -1668,8 +1739,8 @@
       "pdf": "6d4d228dbf",
       "mebi": "e694e4f7-7e03-4390-91c7-08dd3ad55a15",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 5,
@@ -1678,8 +1749,8 @@
       "pdf": "0d71a93c5d",
       "mebi": "100f5061-f31e-4d2f-f546-08dce6df7543",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      }
     ],
     "slug": "09-ahlaki-tutum-davranislar"
@@ -1695,8 +1766,8 @@
       "pdf": "fa4e53fc87",
       "mebi": "f3514470-3896-49be-f547-08dce6df7543",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 2,
@@ -1705,8 +1776,8 @@
       "pdf": "73dd36d977",
       "mebi": "83e5b389-0904-4bbe-f548-08dce6df7543",
       "cikmis": false,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 3,
@@ -1715,8 +1786,8 @@
       "pdf": "e7890f5b48",
       "mebi": "64f02fe9-2830-48a6-f549-08dce6df7543",
       "cikmis": false,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 4,
@@ -1725,8 +1796,8 @@
       "pdf": "2c6330968b",
       "mebi": "75df80de-87b6-4cf3-f54a-08dce6df7543",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 5,
@@ -1735,14 +1806,85 @@
       "pdf": "5229258676",
       "mebi": "756f4a0f-6206-4e73-f54b-08dce6df7543",
       "cikmis": false,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      }
     ],
     "slug": "10-islam-dusuncesinde-itikadi-siyasi-ve-fikhi-yorumlar"
    }
   ],
-  "denemeler": []
+  "denemeler": [
+   {
+    "no": 1,
+    "yol": "denemeler/tyt-din-kulturu-ve-ahlak-bilgisi/01",
+    "baslik": "Deneme 1",
+    "soru": 5,
+    "sure": 6
+   },
+   {
+    "no": 2,
+    "yol": "denemeler/tyt-din-kulturu-ve-ahlak-bilgisi/02",
+    "baslik": "Deneme 2",
+    "soru": 5,
+    "sure": 6
+   },
+   {
+    "no": 3,
+    "yol": "denemeler/tyt-din-kulturu-ve-ahlak-bilgisi/03",
+    "baslik": "Deneme 3",
+    "soru": 5,
+    "sure": 6
+   },
+   {
+    "no": 4,
+    "yol": "denemeler/tyt-din-kulturu-ve-ahlak-bilgisi/04",
+    "baslik": "Deneme 4",
+    "soru": 5,
+    "sure": 6
+   },
+   {
+    "no": 5,
+    "yol": "denemeler/tyt-din-kulturu-ve-ahlak-bilgisi/05",
+    "baslik": "Deneme 5",
+    "soru": 5,
+    "sure": 6
+   },
+   {
+    "no": 6,
+    "yol": "denemeler/tyt-din-kulturu-ve-ahlak-bilgisi/06",
+    "baslik": "Deneme 6",
+    "soru": 5,
+    "sure": 6
+   },
+   {
+    "no": 7,
+    "yol": "denemeler/tyt-din-kulturu-ve-ahlak-bilgisi/07",
+    "baslik": "Deneme 7",
+    "soru": 5,
+    "sure": 6
+   },
+   {
+    "no": 8,
+    "yol": "denemeler/tyt-din-kulturu-ve-ahlak-bilgisi/08",
+    "baslik": "Deneme 8",
+    "soru": 5,
+    "sure": 6
+   },
+   {
+    "no": 9,
+    "yol": "denemeler/tyt-din-kulturu-ve-ahlak-bilgisi/09",
+    "baslik": "Deneme 9",
+    "soru": 5,
+    "sure": 6
+   },
+   {
+    "no": 10,
+    "yol": "denemeler/tyt-din-kulturu-ve-ahlak-bilgisi/10",
+    "baslik": "Deneme 10",
+    "soru": 5,
+    "sure": 6
+   }
+  ]
  },
  {
   "id": "tyt-felsefe",
@@ -1834,8 +1976,8 @@
       "pdf": "e0f7ba4485",
       "mebi": "f1600897-bd25-4271-5fd1-08dc0b6b6139",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 3,
@@ -1844,8 +1986,8 @@
       "pdf": "31f870f553",
       "mebi": "769bbb3a-7210-458e-590c-08dc0b78c6d4",
       "cikmis": false,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      }
     ],
     "slug": "03-varlik-felsefesi"
@@ -1861,8 +2003,8 @@
       "pdf": "9d336991a7",
       "mebi": "a3010124-000c-44fb-590d-08dc0b78c6d4",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 2,
@@ -1908,8 +2050,8 @@
       "pdf": "854fbfd673",
       "mebi": "3e2aa265-ec3e-4690-5911-08dc0b78c6d4",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      }
     ],
     "slug": "05-bilim-felsefesi"
@@ -1925,8 +2067,8 @@
       "pdf": "5fcb4f2305",
       "mebi": "89ace329-7561-41c3-5912-08dc0b78c6d4",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 2,
@@ -1935,8 +2077,8 @@
       "pdf": "f21fe783fe",
       "mebi": "ba53ec89-c26a-4b31-5913-08dc0b78c6d4",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 3,
@@ -2019,8 +2161,8 @@
       "pdf": "f3b36e0119",
       "mebi": "d6d4752c-e3de-4411-591a-08dc0b78c6d4",
       "cikmis": false,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 3,
@@ -2029,8 +2171,8 @@
       "pdf": "a3a459e437",
       "mebi": "d96c50f6-5831-4c31-591b-08dc0b78c6d4",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      }
     ],
     "slug": "08-siyaset-felsefesi"
@@ -2046,8 +2188,8 @@
       "pdf": "e1d029c6ba",
       "mebi": "f61c74e7-30c6-4081-591c-08dc0b78c6d4",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 2,
@@ -2100,8 +2242,8 @@
       "pdf": "d6f166f5f2",
       "mebi": "c361b9b6-7172-461d-5920-08dc0b78c6d4",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 3,
@@ -2110,8 +2252,8 @@
       "pdf": "cdd67c2205",
       "mebi": "32d7431a-4410-47bb-5921-08dc0b78c6d4",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 4,
@@ -2120,8 +2262,8 @@
       "pdf": "7fdbe00da8",
       "mebi": "303a0103-f16f-4f4f-5922-08dc0b78c6d4",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 5,
@@ -2130,8 +2272,8 @@
       "pdf": "f204698a55",
       "mebi": "2f0125b3-a4ca-45bc-5923-08dc0b78c6d4",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 6,
@@ -2140,8 +2282,8 @@
       "pdf": "13ea8575a7",
       "mebi": "1cbf0470-0748-4002-5924-08dc0b78c6d4",
       "cikmis": false,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      }
     ],
     "slug": "11-mo-6-yuzyil-ms-2-yuzyil-felsefesi"
@@ -2157,8 +2299,8 @@
       "pdf": "2ca3a12d07",
       "mebi": "8492cf62-ec65-45f9-5925-08dc0b78c6d4",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 2,
@@ -2167,8 +2309,8 @@
       "pdf": "24c8597e41",
       "mebi": "85ca6d87-3ffa-494b-5926-08dc0b78c6d4",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 3,
@@ -2177,8 +2319,8 @@
       "pdf": "ab94fb16ee",
       "mebi": "404128ad-fe86-42eb-5927-08dc0b78c6d4",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 4,
@@ -2187,8 +2329,8 @@
       "pdf": "f4716e3b24",
       "mebi": "e04f475c-ab8a-49b6-5928-08dc0b78c6d4",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      }
     ],
     "slug": "12-ms-2-yuzyil-ms-15-yuzyil-felsefesi"
@@ -2204,8 +2346,8 @@
       "pdf": "8c052349d9",
       "mebi": "647fcee6-37ca-456f-5929-08dc0b78c6d4",
       "cikmis": false,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 2,
@@ -2214,8 +2356,8 @@
       "pdf": "ef51255df5",
       "mebi": "c2251095-272c-4691-592a-08dc0b78c6d4",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 3,
@@ -2224,8 +2366,8 @@
       "pdf": "0115e5bdaf",
       "mebi": "ab2f6801-fafc-42ac-592b-08dc0b78c6d4",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 4,
@@ -2234,8 +2376,8 @@
       "pdf": "af06641229",
       "mebi": "1a7b537d-f9df-4dbb-592c-08dc0b78c6d4",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      }
     ],
     "slug": "13-15-yuzyil-17-yuzyil-felsefesi"
@@ -2251,8 +2393,8 @@
       "pdf": "6a82e35658",
       "mebi": "b81895c5-62f2-46bf-592d-08dc0b78c6d4",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 2,
@@ -2261,8 +2403,8 @@
       "pdf": "5107e48c4a",
       "mebi": "20523cb7-5634-4cea-592e-08dc0b78c6d4",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 3,
@@ -2271,8 +2413,8 @@
       "pdf": "16702ec7ea",
       "mebi": "e632ff6d-2975-411f-592f-08dc0b78c6d4",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 4,
@@ -2281,8 +2423,8 @@
       "pdf": "ce7c01e4bc",
       "mebi": "0ed74389-44f8-4a43-5930-08dc0b78c6d4",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      }
     ],
     "slug": "14-18-yuzyil-19-yuzyil-felsefesi"
@@ -2298,8 +2440,8 @@
       "pdf": "770394a773",
       "mebi": "39e13cec-19fa-4284-5932-08dc0b78c6d4",
       "cikmis": false,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 2,
@@ -2308,8 +2450,8 @@
       "pdf": "a37e6bed9f",
       "mebi": "c57d351a-94d5-4dac-5933-08dc0b78c6d4",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 3,
@@ -2318,8 +2460,8 @@
       "pdf": "1212d6bea9",
       "mebi": "8aa2b4a6-0ae8-4261-5934-08dc0b78c6d4",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 4,
@@ -2328,8 +2470,8 @@
       "pdf": "ab1907df99",
       "mebi": "791ce0b7-40eb-470f-5935-08dc0b78c6d4",
       "cikmis": false,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 5,
@@ -2338,8 +2480,8 @@
       "pdf": "eba3de4dae",
       "mebi": "7ba9988e-107a-41e0-5936-08dc0b78c6d4",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 6,
@@ -2348,14 +2490,85 @@
       "pdf": "9d2f6242b5",
       "mebi": "ebf4d15f-434f-4111-5937-08dc0b78c6d4",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      }
     ],
     "slug": "15-20-yuzyil-felsefesi"
    }
   ],
-  "denemeler": []
+  "denemeler": [
+   {
+    "no": 1,
+    "yol": "denemeler/tyt-felsefe/01",
+    "baslik": "Deneme 1",
+    "soru": 5,
+    "sure": 6
+   },
+   {
+    "no": 2,
+    "yol": "denemeler/tyt-felsefe/02",
+    "baslik": "Deneme 2",
+    "soru": 5,
+    "sure": 6
+   },
+   {
+    "no": 3,
+    "yol": "denemeler/tyt-felsefe/03",
+    "baslik": "Deneme 3",
+    "soru": 5,
+    "sure": 6
+   },
+   {
+    "no": 4,
+    "yol": "denemeler/tyt-felsefe/04",
+    "baslik": "Deneme 4",
+    "soru": 5,
+    "sure": 6
+   },
+   {
+    "no": 5,
+    "yol": "denemeler/tyt-felsefe/05",
+    "baslik": "Deneme 5",
+    "soru": 5,
+    "sure": 6
+   },
+   {
+    "no": 6,
+    "yol": "denemeler/tyt-felsefe/06",
+    "baslik": "Deneme 6",
+    "soru": 5,
+    "sure": 6
+   },
+   {
+    "no": 7,
+    "yol": "denemeler/tyt-felsefe/07",
+    "baslik": "Deneme 7",
+    "soru": 5,
+    "sure": 6
+   },
+   {
+    "no": 8,
+    "yol": "denemeler/tyt-felsefe/08",
+    "baslik": "Deneme 8",
+    "soru": 5,
+    "sure": 6
+   },
+   {
+    "no": 9,
+    "yol": "denemeler/tyt-felsefe/09",
+    "baslik": "Deneme 9",
+    "soru": 5,
+    "sure": 6
+   },
+   {
+    "no": 10,
+    "yol": "denemeler/tyt-felsefe/10",
+    "baslik": "Deneme 10",
+    "soru": 5,
+    "sure": 6
+   }
+  ]
  },
  {
   "id": "tyt-fizik",
@@ -5052,8 +5265,8 @@
       "pdf": "f6f6416a49",
       "mebi": "f4183780-93af-4dee-138f-08dc0c366532",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 2,
@@ -5062,8 +5275,8 @@
       "pdf": "b7e21772e5",
       "mebi": "dc92cdb5-a8e1-466e-3bfa-08dc297154ce",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 3,
@@ -5072,8 +5285,8 @@
       "pdf": "73aa658945",
       "mebi": "a5e8e378-92fd-422b-3bfb-08dc297154ce",
       "cikmis": false,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 4,
@@ -5082,8 +5295,8 @@
       "pdf": "8bf0ccab54",
       "mebi": "a07c3e66-949c-42d1-3bfc-08dc297154ce",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      }
     ],
     "slug": "02-ilk-ve-orta-caglarda-turk-dunyasi"
@@ -5099,8 +5312,8 @@
       "pdf": "f6bffb99b6",
       "mebi": "228bbfa5-9fa6-4260-1196-08dc0c3729ba",
       "cikmis": false,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 2,
@@ -5109,8 +5322,8 @@
       "pdf": "92e2c384f2",
       "mebi": "c8011bdf-a273-4514-1197-08dc0c3729ba",
       "cikmis": false,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 3,
@@ -5119,8 +5332,8 @@
       "pdf": "bdf2931cba",
       "mebi": "afeba593-d31c-48dd-1198-08dc0c3729ba",
       "cikmis": false,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      }
     ],
     "slug": "03-islam-medeniyetinin-dogusu"
@@ -5136,8 +5349,8 @@
       "pdf": "2711c84bf7",
       "mebi": "f4474675-40a3-42d3-1199-08dc0c3729ba",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 2,
@@ -5146,8 +5359,8 @@
       "pdf": "e648505540",
       "mebi": "b32fb2f3-db2c-4bb5-119a-08dc0c3729ba",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 3,
@@ -5156,8 +5369,8 @@
       "pdf": "82bf4ad566",
       "mebi": "1523cbc4-add9-42e4-119b-08dc0c3729ba",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      }
     ],
     "slug": "04-turk-islam-tarihindeki-siyasi-gelismeler-turklerin-islamiyet"
@@ -5173,8 +5386,8 @@
       "pdf": "bc411500ae",
       "mebi": "e1349dfd-a0ed-42ed-7244-08dc0c38ed73",
       "cikmis": false,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 2,
@@ -5183,8 +5396,8 @@
       "pdf": "45dccfe01b",
       "mebi": "972caf13-38dd-4923-7245-08dc0c38ed73",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 3,
@@ -5193,8 +5406,8 @@
       "pdf": "b0ea7710f4",
       "mebi": "e3595a04-dd70-46b0-7246-08dc0c38ed73",
       "cikmis": false,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 4,
@@ -5203,8 +5416,8 @@
       "pdf": "b13a4b0970",
       "mebi": "4c96ecf1-f85f-4ce8-7247-08dc0c38ed73",
       "cikmis": false,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      }
     ],
     "slug": "05-yerlesme-ve-devletlesme-surecinde-selcuklu-turkiyesi"
@@ -5220,8 +5433,8 @@
       "pdf": "67ca055a0f",
       "mebi": "b30de759-6072-49de-7248-08dc0c38ed73",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 2,
@@ -5230,8 +5443,8 @@
       "pdf": "6d5ddb4a63",
       "mebi": "dff96c56-333f-407e-7249-08dc0c38ed73",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 3,
@@ -5240,8 +5453,8 @@
       "pdf": "ef2c6412d2",
       "mebi": "126e637a-e308-49e3-724a-08dc0c38ed73",
       "cikmis": false,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      }
     ],
     "slug": "06-beylikten-devlete-osmanli-siyaseti-1302-1453"
@@ -5257,8 +5470,8 @@
       "pdf": "02b80b9f48",
       "mebi": "ca29562d-a815-4dff-724b-08dc0c38ed73",
       "cikmis": false,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      }
     ],
     "slug": "07-devletlesme-surecinde-savascilar-ve-askerler"
@@ -5274,8 +5487,8 @@
       "pdf": "8e3712b9ae",
       "mebi": "b503c75d-b6c6-4c2e-119c-08dc0c3729ba",
       "cikmis": false,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      }
     ],
     "slug": "08-beylikten-devlete-osmanli-medeniyeti"
@@ -5291,8 +5504,8 @@
       "pdf": "1f3228c01f",
       "mebi": "5e348334-fd37-4cb7-119d-08dc0c3729ba",
       "cikmis": false,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 2,
@@ -5301,8 +5514,8 @@
       "pdf": "4c76a3bb2b",
       "mebi": "99dd0651-4ab0-4be4-e17f-08dc0c3ddf62",
       "cikmis": false,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 3,
@@ -5311,8 +5524,8 @@
       "pdf": "f0b713c695",
       "mebi": "645dfd25-bba3-4364-e180-08dc0c3ddf62",
       "cikmis": false,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 4,
@@ -5321,8 +5534,8 @@
       "pdf": "0dd2145c33",
       "mebi": "d4df3864-327b-4231-e181-08dc0c3ddf62",
       "cikmis": false,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      }
     ],
     "slug": "09-dunya-gucu-osmanli-1453-1595"
@@ -5338,8 +5551,8 @@
       "pdf": "dafe26c4e5",
       "mebi": "080382dd-0219-4fca-e182-08dc0c3ddf62",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      }
     ],
     "slug": "10-sultan-ve-osmanli-merkez-teskilati"
@@ -5355,8 +5568,8 @@
       "pdf": "ab59ceba46",
       "mebi": "3ede761d-0f2f-4c3c-e183-08dc0c3ddf62",
       "cikmis": false,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 2,
@@ -5365,8 +5578,8 @@
       "pdf": "0cc2ff3c03",
       "mebi": "799961c2-7508-4101-e184-08dc0c3ddf62",
       "cikmis": false,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      }
     ],
     "slug": "11-klasik-cagda-osmanli-toplum-duzeni"
@@ -5382,8 +5595,8 @@
       "pdf": "18f026237b",
       "mebi": "b7327b31-68c5-4892-724c-08dc0c38ed73",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 2,
@@ -5392,8 +5605,8 @@
       "pdf": "ee9964c272",
       "mebi": "7d209d9b-1ec1-4737-724d-08dc0c38ed73",
       "cikmis": false,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 3,
@@ -5402,8 +5615,8 @@
       "pdf": "400b3f37b3",
       "mebi": "036ecc04-9905-44ba-724e-08dc0c38ed73",
       "cikmis": false,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      }
     ],
     "slug": "12-degisen-dunya-dengeleri-karsisinda-osmanli-siyaseti-1595-177"
@@ -5419,8 +5632,8 @@
       "pdf": "c0a38ee620",
       "mebi": "1d9c7d00-1dff-4aa8-724f-08dc0c38ed73",
       "cikmis": false,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 2,
@@ -5429,8 +5642,8 @@
       "pdf": "83999b155e",
       "mebi": "af376b50-a702-4ce1-7250-08dc0c38ed73",
       "cikmis": false,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 3,
@@ -5439,8 +5652,8 @@
       "pdf": "47b053bcf0",
       "mebi": "9e4dc6e9-8a77-438d-7251-08dc0c38ed73",
       "cikmis": false,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      }
     ],
     "slug": "13-degisim-caginda-avrupa-ve-osmanli"
@@ -5456,8 +5669,8 @@
       "pdf": "522e0bf767",
       "mebi": "149f32ab-5eb4-46a2-40aa-08dc0c4c5ac8",
       "cikmis": false,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 2,
@@ -5466,8 +5679,8 @@
       "pdf": "0a2660d312",
       "mebi": "9b9c9b87-2692-402f-40ab-08dc0c4c5ac8",
       "cikmis": false,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 3,
@@ -5476,8 +5689,8 @@
       "pdf": "8e8649dce4",
       "mebi": "3f4430ed-ea21-47e5-40ac-08dc0c4c5ac8",
       "cikmis": false,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      }
     ],
     "slug": "14-devrimler-caginda-degisen-devlet-toplum-iliskileri"
@@ -5493,8 +5706,8 @@
       "pdf": "84b16624e8",
       "mebi": "0cf68405-2f4a-43f1-40ad-08dc0c4c5ac8",
       "cikmis": false,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 2,
@@ -5503,8 +5716,8 @@
       "pdf": "5e2ec66210",
       "mebi": "a26f2e69-3944-4436-40ae-08dc0c4c5ac8",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 3,
@@ -5513,8 +5726,8 @@
       "pdf": "3bdbb70513",
       "mebi": "9bde0f4a-907f-48d5-40af-08dc0c4c5ac8",
       "cikmis": false,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 4,
@@ -5523,8 +5736,8 @@
       "pdf": "953f9102f9",
       "mebi": "35743fb5-0439-4e87-ae18-08dc42a247db",
       "cikmis": false,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      }
     ],
     "slug": "15-uluslararasi-iliskilerde-denge-stratejisi-1774-1914"
@@ -5540,8 +5753,8 @@
       "pdf": "3debbaf936",
       "mebi": "544ed010-9d47-4889-40b0-08dc0c4c5ac8",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 2,
@@ -5550,8 +5763,8 @@
       "pdf": "04b864b401",
       "mebi": "452d6e49-c39c-4049-40b1-08dc0c4c5ac8",
       "cikmis": false,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      }
     ],
     "slug": "16-xix-ve-xx-yuzyilda-degisen-sosyo-ekonomik-hayat"
@@ -5567,8 +5780,8 @@
       "pdf": "abb4ff67e1",
       "mebi": "dcc31fe3-78d2-4c81-df14-08dc0c51228f",
       "cikmis": false,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 2,
@@ -5577,8 +5790,8 @@
       "pdf": "bf95675104",
       "mebi": "5c23fc41-4cff-4c04-df15-08dc0c51228f",
       "cikmis": false,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 3,
@@ -5587,8 +5800,8 @@
       "pdf": "752c172c2d",
       "mebi": "4d60daa4-3453-41da-df16-08dc0c51228f",
       "cikmis": false,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 4,
@@ -5597,8 +5810,8 @@
       "pdf": "ff3d4ce812",
       "mebi": "f95165f8-8929-4037-df17-08dc0c51228f",
       "cikmis": false,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      }
     ],
     "slug": "17-xx-yuzyil-baslarinda-osmanli-devleti-ve-dunya"
@@ -5614,8 +5827,8 @@
       "pdf": "a11dc433a0",
       "mebi": "ebb581c4-43c9-43ac-df18-08dc0c51228f",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 2,
@@ -5624,8 +5837,8 @@
       "pdf": "4fd5cb5704",
       "mebi": "5db09e81-8576-4523-5711-08dc48e1127d",
       "cikmis": false,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 3,
@@ -5634,8 +5847,8 @@
       "pdf": "b991f283a9",
       "mebi": "40d142e9-e23d-40fb-df19-08dc0c51228f",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 4,
@@ -5644,8 +5857,8 @@
       "pdf": "87d606308b",
       "mebi": "6e2f5a4b-4e77-41c0-df1a-08dc0c51228f",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 5,
@@ -5654,8 +5867,8 @@
       "pdf": "26d5a39bc2",
       "mebi": "51c2ef95-2c09-4551-df1b-08dc0c51228f",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      }
     ],
     "slug": "18-milli-mucadele"
@@ -5671,8 +5884,8 @@
       "pdf": "c6d94f26e1",
       "mebi": "b05cab19-d5e6-476e-df1c-08dc0c51228f",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 2,
@@ -5681,8 +5894,8 @@
       "pdf": "773aabcf89",
       "mebi": "34ca99d8-53b6-4510-df1d-08dc0c51228f",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      }
     ],
     "slug": "19-ataturkculuk-ve-turk-inkilabi"
@@ -6650,7 +6863,78 @@
     "slug": "13-dogal-cevrenin-sinirliligi-cevresel-orgut-ve-anlasmalar"
    }
   ],
-  "denemeler": []
+  "denemeler": [
+   {
+    "no": 1,
+    "yol": "denemeler/ayt-cografya/01",
+    "baslik": "Deneme 1",
+    "soru": 6,
+    "sure": 10
+   },
+   {
+    "no": 2,
+    "yol": "denemeler/ayt-cografya/02",
+    "baslik": "Deneme 2",
+    "soru": 6,
+    "sure": 10
+   },
+   {
+    "no": 3,
+    "yol": "denemeler/ayt-cografya/03",
+    "baslik": "Deneme 3",
+    "soru": 6,
+    "sure": 10
+   },
+   {
+    "no": 4,
+    "yol": "denemeler/ayt-cografya/04",
+    "baslik": "Deneme 4",
+    "soru": 6,
+    "sure": 10
+   },
+   {
+    "no": 5,
+    "yol": "denemeler/ayt-cografya/05",
+    "baslik": "Deneme 5",
+    "soru": 6,
+    "sure": 10
+   },
+   {
+    "no": 6,
+    "yol": "denemeler/ayt-cografya/06",
+    "baslik": "Deneme 6",
+    "soru": 6,
+    "sure": 10
+   },
+   {
+    "no": 7,
+    "yol": "denemeler/ayt-cografya/07",
+    "baslik": "Deneme 7",
+    "soru": 6,
+    "sure": 10
+   },
+   {
+    "no": 8,
+    "yol": "denemeler/ayt-cografya/08",
+    "baslik": "Deneme 8",
+    "soru": 6,
+    "sure": 10
+   },
+   {
+    "no": 9,
+    "yol": "denemeler/ayt-cografya/09",
+    "baslik": "Deneme 9",
+    "soru": 6,
+    "sure": 10
+   },
+   {
+    "no": 10,
+    "yol": "denemeler/ayt-cografya/10",
+    "baslik": "Deneme 10",
+    "soru": 6,
+    "sure": 10
+   }
+  ]
  },
  {
   "id": "ayt-matematik",
@@ -7943,8 +8227,8 @@
       "pdf": "94946a4be5",
       "mebi": "ecb10550-76e4-4b8b-5798-08dc12a4d276",
       "cikmis": false,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 3,
@@ -7953,8 +8237,8 @@
       "pdf": "e19090c01b",
       "mebi": "7f93b8a5-9e93-40fc-5799-08dc12a4d276",
       "cikmis": false,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 4,
@@ -7963,8 +8247,8 @@
       "pdf": "79de403c32",
       "mebi": "16660cb8-8fb7-49db-579a-08dc12a4d276",
       "cikmis": false,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      }
     ],
     "slug": "03-orta-cag-da-dunya"
@@ -8769,8 +9053,8 @@
       "pdf": "765842ffb2",
       "mebi": "d57ec53d-6820-49b4-02bb-08dc0976adfb",
       "cikmis": false,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      }
     ],
     "slug": "01-edebiyata-giris"
@@ -8786,8 +9070,8 @@
       "pdf": "1e11629c8e",
       "mebi": "5856b7b3-f5e5-4ea5-02bc-08dc0976adfb",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 2,
@@ -8796,8 +9080,8 @@
       "pdf": "16cc779076",
       "mebi": "c549735c-fce2-457a-02bd-08dc0976adfb",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      }
     ],
     "slug": "02-siir-bilgisi"
@@ -8901,8 +9185,8 @@
       "pdf": "f0b2d4fd8c",
       "mebi": "e125fa5f-3498-4fe8-02c9-08dc0976adfb",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 2,
@@ -8911,8 +9195,8 @@
       "pdf": "20a0dfc8cb",
       "mebi": "2d3f5beb-1754-40bb-02ca-08dc0976adfb",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 3,
@@ -8921,8 +9205,8 @@
       "pdf": "af5d5b937a",
       "mebi": "75b45b0a-8ec7-4573-02cb-08dc0976adfb",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      }
     ],
     "slug": "07-divan-siiri"
@@ -8938,8 +9222,8 @@
       "pdf": "d1163f55e5",
       "mebi": "c9c4b643-8b69-4686-02cc-08dc0976adfb",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      }
     ],
     "slug": "08-tanzimat-donemi-turk-siiri"
@@ -8955,8 +9239,8 @@
       "pdf": "9acdf802d8",
       "mebi": "5d15531c-2ca7-4e54-02ce-08dc0976adfb",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      }
     ],
     "slug": "09-servetifunun-donemi-turk-siiri"
@@ -8972,8 +9256,8 @@
       "pdf": "0afb96ecc2",
       "mebi": "4333b169-67d5-41b1-02d0-08dc0976adfb",
       "cikmis": false,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      }
     ],
     "slug": "10-fecriati-donemi-turk-siiri"
@@ -9086,8 +9370,8 @@
       "pdf": "a92f109823",
       "mebi": "f4edfb40-dd07-4016-02db-08dc0976adfb",
       "cikmis": false,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      }
     ],
     "slug": "12-cumhuriyet-donemi-turk-siiri"
@@ -9103,8 +9387,8 @@
       "pdf": "edac19a868",
       "mebi": "b5e603c0-1758-4458-02dc-08dc0976adfb",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      }
     ],
     "slug": "13-hikaye-turleri-ve-hikayenin-yapi-unsurlari"
@@ -9120,8 +9404,8 @@
       "pdf": "a3fd4700c9",
       "mebi": "2d027102-8e35-4556-02dd-08dc0976adfb",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      }
     ],
     "slug": "14-tanzimat-donemi-ne-kadar-halk-hikayesi-ve-mesneviler"
@@ -9181,8 +9465,8 @@
       "pdf": "66cf6f10b4",
       "mebi": "24cbb22e-dcdb-46df-02e1-08dc0976adfb",
       "cikmis": false,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      }
     ],
     "slug": "17-cumhuriyet-donemi-turk-hikayesi"
@@ -9198,8 +9482,8 @@
       "pdf": "f74192a7ea",
       "mebi": "9f875a1d-252a-4450-02e2-08dc0976adfb",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      }
     ],
     "slug": "18-roman-turu-ve-yapi-unsurlari"
@@ -9215,8 +9499,8 @@
       "pdf": "2f9daf1676",
       "mebi": "64413303-5504-49cc-02e3-08dc0976adfb",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      }
     ],
     "slug": "19-tanzimat-donemi-turk-romani"
@@ -9232,8 +9516,8 @@
       "pdf": "797beeaaf0",
       "mebi": "367ca461-f090-4681-02e4-08dc0976adfb",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      }
     ],
     "slug": "20-servetifunun-donemi-turk-romani"
@@ -9249,8 +9533,8 @@
       "pdf": "33f9910d4f",
       "mebi": "d16bc9e3-a533-4524-02e5-08dc0976adfb",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      }
     ],
     "slug": "21-milli-edebiyat-donemi-turk-romani"
@@ -9266,8 +9550,8 @@
       "pdf": "2012f812b0",
       "mebi": "5a570f7a-54c2-45ec-02e6-08dc0976adfb",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 2,
@@ -9276,8 +9560,8 @@
       "pdf": "c8c5e0970f",
       "mebi": "e3b3e7c6-d28e-4f4c-02e7-08dc0976adfb",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      }
     ],
     "slug": "22-cumhuriyet-donemi-turk-romani"
@@ -9293,8 +9577,8 @@
       "pdf": "ef7db4fcca",
       "mebi": "7d8a63fc-c1c3-47fd-02e8-08dc0976adfb",
       "cikmis": false,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      }
     ],
     "slug": "23-dunya-edebiyatinda-roman"
@@ -9310,8 +9594,8 @@
       "pdf": "9f0dd2c70a",
       "mebi": "0d383752-92c8-45dd-02e9-08dc0976adfb",
       "cikmis": false,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      }
     ],
     "slug": "24-tiyatro-turu-ve-yapi-unsurlari"
@@ -9327,8 +9611,8 @@
       "pdf": "e9ecabbc8b",
       "mebi": "cea2942a-ea39-45ea-02ea-08dc0976adfb",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      }
     ],
     "slug": "25-geleneksel-turk-tiyatrosu"
@@ -9344,8 +9628,8 @@
       "pdf": "20ad43d767",
       "mebi": "25307a27-9e42-43c6-02eb-08dc0976adfb",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      }
     ],
     "slug": "26-tanzimat-servetifunun-ve-milli-edebiyat-donemi-turk-tiyatros"
@@ -9361,8 +9645,8 @@
       "pdf": "395be88183",
       "mebi": "808a5f67-019e-43fd-02ec-08dc0976adfb",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 2,
@@ -9371,8 +9655,8 @@
       "pdf": "6ceb72088d",
       "mebi": "07cf175f-2bf4-4a2f-02ed-08dc0976adfb",
       "cikmis": false,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      }
     ],
     "slug": "27-cumhuriyet-donemi-turk-tiyatrosu"
@@ -9388,8 +9672,8 @@
       "pdf": "dcbccb4d3a",
       "mebi": "e8cda075-5aaa-4004-02ee-08dc0976adfb",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      }
     ],
     "slug": "28-masal-fabl"
@@ -9405,8 +9689,8 @@
       "pdf": "c209d57333",
       "mebi": "b472b8f7-1e99-4201-02f0-08dc0976adfb",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      }
     ],
     "slug": "29-destan-efsane"
@@ -9422,8 +9706,8 @@
       "pdf": "fc4bfd16c8",
       "mebi": "4c1d31c3-5219-4e38-02f1-08dc0976adfb",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      },
      {
       "no": 2,
@@ -9432,8 +9716,8 @@
       "pdf": "489dfece09",
       "mebi": "9db08c6b-db8f-4fc8-02f2-08dc0976adfb",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      }
     ],
     "slug": "30-ogretici-metinler"
@@ -9449,8 +9733,8 @@
       "pdf": "d60ccf9923",
       "mebi": "81b37843-1f92-4464-02f3-08dc0976adfb",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      }
     ],
     "slug": "31-divan-edebiyati-nesir-turleri"
@@ -9466,8 +9750,8 @@
       "pdf": "082738b774",
       "mebi": "aff33127-4b6d-4984-02f4-08dc0976adfb",
       "cikmis": true,
-      "ders": false,
-      "alistirma": false
+      "ders": true,
+      "alistirma": true
      }
     ],
     "slug": "32-edebi-akimlar"

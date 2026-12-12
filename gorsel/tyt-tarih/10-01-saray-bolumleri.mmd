@@ -1,0 +1,22 @@
+flowchart TD
+  S([Topkapı Sarayı])
+  B[Birun<br/>dış saray]
+  E[Enderun<br/>iç saray]
+  H[Harem]
+  B1[Elçi kabulü,<br/>ayak divanı]
+  E1[Devşirme mektebi,<br/>padişahın dairesi]
+  H1[Padişahın<br/>aile hayatı]
+  S --> B
+  S --> E
+  S --> H
+  B --> B1
+  E --> E1
+  H --> H1
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  class S kok
+  class B,B1 mavi
+  class E,E1 yesil
+  class H,H1 sari

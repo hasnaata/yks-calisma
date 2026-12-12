@@ -1,0 +1,17 @@
+flowchart TD
+  M([Montesquieu<br/>güçler ayrılığı])
+  M --> Y[Yasama<br/>yasa yapar]
+  M --> U[Yürütme<br/>yasayı uygular]
+  M --> G[Yargı<br/>yasaya göre yargılar]
+  Y --> D[Birbirini denetler]
+  U --> D
+  G --> D
+  D --> O([Özgürlük korunur])
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  class M kok
+  class Y,U,G mavi
+  class D sari
+  class O yesil

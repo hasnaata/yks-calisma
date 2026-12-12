@@ -1,0 +1,16 @@
+flowchart TD
+  K{Kalpte tasdik<br/>var mı?}
+  K -->|Hayır| X[Dış görünüş yetmez:<br/>iman yok]
+  K -->|Evet| D{Dil ve eyleme<br/>yansıyor mu?}
+  D -->|Evet| T[İman ve İslam<br/>birlikte: hedef]
+  D -->|Eksik| Z[Mümindir ama<br/>ameli eksiktir]
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  classDef kirmizi fill:#fbe9e7,stroke:#b3261e
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  class K kok
+  class D mavi
+  class T yesil
+  class Z sari
+  class X kirmizi

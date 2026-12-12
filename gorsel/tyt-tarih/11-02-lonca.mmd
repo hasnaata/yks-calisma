@@ -1,0 +1,22 @@
+flowchart TD
+  C[Çırak]
+  K[Kalfa]
+  U[Usta<br/>gedik sahibi]
+  Y([Şeyh, kethüda,<br/>yiğitbaşı])
+  G1[Çırak<br/>yetiştirir]
+  G2[Hammadde<br/>dağıtır]
+  G3[Kaliteyi<br/>denetler]
+  G4[Dayanışmayı<br/>sağlar]
+  C --> K
+  K --> U
+  U -->|seçer| Y
+  Y --> G1
+  Y --> G2
+  Y --> G3
+  Y --> G4
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  class Y kok
+  class C,K,U mavi
+  class G1,G2,G3,G4 yesil

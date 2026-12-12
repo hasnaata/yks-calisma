@@ -1,0 +1,20 @@
+flowchart TD
+  K[Klasisizm<br/>akıl, kural]
+  R[Romantizm<br/>duygu, hayal]
+  E[Realizm<br/>gözlem, gerçek]
+  N[Natüralizm<br/>deneysel gerçekçilik]
+  P[Parnasizm<br/>şiirde realizm]
+  S[Sembolizm<br/>musiki, sezgi]
+  K -->|tepki| R
+  R -->|tepki| E
+  E -->|daha ileri| N
+  E -->|şiire yansır| P
+  P -->|tepki| S
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  classDef kirmizi fill:#fbe9e7,stroke:#b3261e
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  class K mavi
+  class R kirmizi
+  class E,N yesil
+  class P,S sari

@@ -1,0 +1,17 @@
+flowchart TD
+  P([Problem])
+  P --> K[Aday kuram<br/>önerilir]
+  K --> S[Eleştiri ve<br/>çürütme denemesi]
+  S -->|çürütülemedi| G[Şimdilik geçerli<br/>tartışmaya açık]
+  S -->|çürütüldü| R[Kuram bırakılır]
+  R --> Y[Yeni aday<br/>kuram]
+  G -.yeni sınamalar.-> S
+  Y --> S
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  classDef kirmizi fill:#fbe9e7,stroke:#b3261e
+  class P kok
+  class K,Y,G yesil
+  class S sari
+  class R kirmizi

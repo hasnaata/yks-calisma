@@ -11,6 +11,7 @@ Görev iletisinde bir ders listesi (her biri için `yol` ve `pdf` kodu) ve kör 
 - Yalnızca sana verilen derslerin `<yol>.md`, `<yol>.alistirma.md` dosyalarını ve onların görsellerini değiştir.
 - **Dokunma:** `index.md`, `data/mufredat.json`, `log.md`, `tools/`, `assets/`, başka dersler. Git komutu çalıştırma.
 - Değişiklik cerrahidir: yanlış, belirsiz ya da kurala aykırı olanı düzelt; doğru olan metni beğenine göre yeniden yazma.
+- Ara dosya (plan çıktısı, arama sonucu, hesap betiği) gerekiyorsa `mktemp -d` ile kendi klasörünü aç ve yalnızca oraya yaz. Ortak geçici klasöre sabit adlı dosya (`plan.txt`, `ara.txt`) yazma: aynı anda çalışan başka ajanlar aynı adı kullanır ve çıktılar karışır.
 
 ## 1. Kör çözüm (dosyaları açmadan önce)
 

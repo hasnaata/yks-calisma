@@ -1,0 +1,9 @@
+flowchart TD
+  Y[Yaratır] --> S[Yaşatır]
+  S --> G[Korur, gözetir]
+  G --> I[Her an idare eder]
+  Y -.-> X[Yanlış: yaratıp<br/>ilişkiyi kesti]
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef kirmizi fill:#fbe9e7,stroke:#b3261e
+  class Y,S,G,I yesil
+  class X kirmizi

@@ -1,0 +1,13 @@
+flowchart TD
+  A[Alay etmek] --> D
+  B[Karalamak] --> D
+  C[Kötü lakap takmak] --> D
+  D{{Kusurları ortaya<br/>dökmek}}
+  D --> E[Haysiyet zedelenir,<br/>birlik bozulur]
+  D -.->|yerine| F([Doğrusu: kusuru<br/>örtmek])
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef kirmizi fill:#fbe9e7,stroke:#b3261e
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  class D kok
+  class A,B,C,E kirmizi
+  class F yesil

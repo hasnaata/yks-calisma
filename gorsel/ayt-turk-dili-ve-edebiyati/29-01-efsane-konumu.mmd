@@ -1,0 +1,16 @@
+flowchart TD
+  E([Efsane])
+  E --> D[Destanla]
+  E --> M[Masalla]
+  D --> DB[Benzer: gerçek<br/>kişi, yer, olay]
+  DB --> DA[Ayrılır: millî<br/>öge daha az]
+  M --> MB[Benzer:<br/>olağanüstü olaylar]
+  MB --> MA[Ayrılır: yer gerçek<br/>dinî konu var]
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef kirmizi fill:#fbe9e7,stroke:#b3261e
+  class E kok
+  class D,M mavi
+  class DB,MB yesil
+  class DA,MA kirmizi

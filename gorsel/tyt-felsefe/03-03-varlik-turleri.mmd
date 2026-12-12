@@ -1,0 +1,17 @@
+flowchart TD
+  V([Varlık])
+  G[Gerçek varlık<br/>zihinden bağımsız]
+  D[Düşünsel varlık<br/>zihne bağlı]
+  G2[Somut, değişken<br/>kedi, çiçek]
+  D2[Değişmez<br/>sayı, deniz kızı]
+  V --> G
+  V --> D
+  G --> G2
+  D --> D2
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  class V kok
+  class G,G2 yesil
+  class D,D2 sari

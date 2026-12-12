@@ -1,0 +1,18 @@
+flowchart TD
+  A([Ahlak])
+  E([Etik])
+  K[Kurallar bütünü<br/>davranışı yönlendirir]
+  F[Felsefe disiplini<br/>ahlakı sorgular]
+  D[Zamana ve topluma<br/>göre değişebilir]
+  S[Sistemli düşünür<br/>ilkeleri arar]
+  A --> K
+  K --> D
+  E --> F
+  F --> S
+  E -.->|inceler| A
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  class A,E kok
+  class K,D mavi
+  class F,S sari

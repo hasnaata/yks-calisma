@@ -1,0 +1,18 @@
+flowchart TD
+  H([Halk: seçmenler])
+  I[İkinci seçmenler]
+  M[Mebusan Meclisi]
+  P([Padişah])
+  A[Âyan Meclisi]
+  U([Meclis-i Umumi])
+  H -->|1. derece: seçer| I
+  I -->|2. derece: seçer| M
+  P -->|atar| A
+  M --> U
+  A --> U
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef halk fill:#e3f4e9,stroke:#1c7c45
+  classDef saray fill:#fdf3d8,stroke:#8a5a00
+  class U kok
+  class H,I,M halk
+  class P,A saray

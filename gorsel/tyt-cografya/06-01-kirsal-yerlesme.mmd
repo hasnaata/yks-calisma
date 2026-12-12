@@ -1,0 +1,15 @@
+flowchart TD
+  K([Kırsal yerleşme<br/>büyüklüğe göre])
+  K --> KS[Kasaba<br/>köy ile şehir arası]
+  K --> KY[Köy<br/>nüfus 2.000'den az]
+  K --> KA[Köy altı yerleşme<br/>köyden küçük]
+  KA --> S[Sürekli<br/>mezra, çiftlik, divan]
+  KA --> G[Geçici<br/>yayla, ağıl, oba]
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  class K kok
+  class KS,KY,KA mavi
+  class S yesil
+  class G sari

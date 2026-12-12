@@ -129,7 +129,7 @@ $$\text{düşme açısı} = 90^\circ - (\text{iki enlem arasındaki fark})$$
 **Çözümlü örnek:** 40° K'deki bir şehir.
 
 - 21 Mart ve 23 Eylül: dik yer Ekvator, fark 40°. Açı $90^\circ - 40^\circ = 50^\circ$.
-- 21 Haziran: dik yer 23° 27' K, fark 16° 33'. Açı $90^\circ - 16^\circ33' = 73^\circ33'$ (yılın en büyük açısı, en kısa gölge).
+- 21 Haziran: dik yer 23° 27' K, fark 16° 33'. Açı $90^\circ - 16^\circ33' = 73^\circ27'$ (yılın en büyük açısı, en kısa gölge).
 - 21 Aralık: dik yer 23° 27' G, fark 63° 27'. Açı $90^\circ - 63^\circ27' = 26^\circ33'$ (yılın en küçük açısı, en uzun gölge).
 
 Türkiye Yengeç Dönencesi'nin kuzeyinde olduğu için öğle vakti gölge **her zaman kuzeye** düşer.

@@ -1,0 +1,23 @@
+import sys; sys.path.insert(0, "tools")
+from cizim import *
+from harita import *
+
+# I. Haçlı Seferi'nin güzergâhı ve Haçlıların kurduğu devletlerin merkezleri (sınır çizilmez, yalnızca şehirler)
+fig, ax = sekil(6.5, 4.6)
+harita(ax, 25.5, 40.5, 30.8, 42.0)
+ok(ax, (29.2, 40.9), (29.75, 40.5), renk=KIRMIZI)
+ok(ax, (29.9, 40.3), (35.9, 36.35), renk=KIRMIZI, egri=0.25)
+ok(ax, (36.0, 36.0), (35.3, 31.95), renk=KIRMIZI, egri=-0.15)
+yer(ax, 28.98, 41.01, "İstanbul", dx=-5, dy=4)
+yer(ax, 29.72, 40.43, "İznik", dx=-6, dy=-4, renk=MAVI)
+yer(ax, 32.49, 37.87, "Konya", dx=-6, dy=-4, renk=MAVI)
+yer(ax, 33.93, 36.38, "Silifke", dx=-6, dy=-4)
+yer(ax, 36.16, 36.20, "Antakya", dx=6, dy=-2, renk=KIRMIZI)
+yer(ax, 38.79, 37.16, "Urfa", dx=0, dy=6, renk=KIRMIZI)
+yer(ax, 35.84, 34.43, "Trablus", dx=6, dy=0, renk=KIRMIZI)
+yer(ax, 35.21, 31.77, "Kudüs", dx=6, dy=-2, renk=KIRMIZI)
+yazi(ax, 33.2, 35.1, "Kıbrıs", boyut=11)
+yazi(ax, 31.0, 34.0, "Akdeniz", egik=True)
+yazi(ax, 34.5, 42.0 - 0.6, "Karadeniz", egik=True)
+yazi(ax, 33.2, 39.3, "ANADOLU", renk=SOLUK, boyut=11)
+kaydet(fig, __file__)

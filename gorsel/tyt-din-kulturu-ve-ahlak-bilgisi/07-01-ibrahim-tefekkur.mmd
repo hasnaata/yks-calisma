@@ -1,0 +1,14 @@
+flowchart TD
+  Y[Yıldız batar] --> A[Ay batar]
+  A --> G[Güneş batar]
+  G --> S{Batanlar<br/>Rab olabilir mi?}
+  S -->|Hayır| R[Gökleri ve yeri<br/>yaratana yönelir]
+  R --> T[Tevhit: ortak<br/>koşanlardan değilim]
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  class Y,A,G mavi
+  class S sari
+  class R kok
+  class T yesil

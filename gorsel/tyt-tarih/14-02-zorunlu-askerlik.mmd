@@ -1,0 +1,17 @@
+flowchart TD
+  F([Fransız İhtilali<br/>1789])
+  M[Milliyetçilik yayıldı]
+  I[Bağımsızlık isyanları arttı]
+  A[Asker ihtiyacı büyüdü]
+  Z([Zorunlu askerlik])
+  G[Askerî güç ve<br/>denetim arttı]
+  O[Ordu milletin okulu]
+  F --> M --> I --> A --> Z
+  Z --> G
+  Z --> O
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef sebep fill:#fdf3d8,stroke:#8a5a00
+  classDef sonuc fill:#e3f4e9,stroke:#1c7c45
+  class Z kok
+  class F,M,I,A sebep
+  class G,O sonuc

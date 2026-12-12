@@ -1,0 +1,18 @@
+flowchart TD
+  S([Doğru bilgi mümkün mü?])
+  K[Septikler<br/>Hayır]
+  D[Dogmatikler<br/>Evet]
+  K2[Duyular yanıltır,<br/>bilgi görecelidir]
+  D2[Bilginin kaynağı nedir?]
+  S --> K
+  S --> D
+  K --> K2
+  D --> D2
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  class S kok
+  class K,K2 sari
+  class D mavi
+  class D2 yesil

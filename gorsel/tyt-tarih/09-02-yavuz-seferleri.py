@@ -1,0 +1,20 @@
+import sys; sys.path.insert(0, "tools")
+from cizim import *
+from harita import *
+
+# Yavuz Sultan Selim döneminin savaşları (nokta ve ok; devlet sınırı çizilmez)
+fig, ax = sekil(6.5, 4.6)
+harita(ax, 26.0, 48.5, 28.5, 42.5)
+yer(ax, 28.98, 41.01, "İstanbul", dx=0, dy=7)
+yer(ax, 43.95, 39.15, "Çaldıran (1514)", dx=0, dy=8)
+yer(ax, 46.29, 38.08, "Tebriz", dx=0, dy=-8)
+yer(ax, 37.0, 38.2, "Turnadağ (1515)", dx=-5, dy=-5)
+yer(ax, 37.05, 36.5, "Mercidabık (1516)", dx=5, dy=-6)
+yer(ax, 31.3, 30.05, "Ridaniye (1517)", dx=5, dy=-5)
+yer(ax, 31.24, 30.04, "", renk=YAZI)
+ok(ax, (29.6, 40.8), (43.4, 39.1), egri=0.08)
+ok(ax, (36.6, 36.3), (31.8, 30.5), egri=-0.3)
+yazi(ax, 33.5, 34.2, "Akdeniz", egik=True)
+yazi(ax, 34.5, 42.1, "Karadeniz", egik=True)
+yazi(ax, 28.3, 29.4, "Mısır", boyut=11)
+kaydet(fig, __file__)

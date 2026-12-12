@@ -1,0 +1,21 @@
+import sys; sys.path.insert(0, "tools")
+from cizim import *
+
+# Tiyatro eserinde serim, düğüm, çözüm: gerilimin oyun boyunca değişimi (nitel çizim)
+fig, ax = sekil(6.2, 3.4)
+x = np.linspace(0, 10, 300)
+y = np.where(x < 7.2, 0.6 + 3.4 * (x / 7.2) ** 1.8, 4.0 - 3.0 * (np.clip(x - 7.2, 0, None) / 2.8) ** 0.9)
+ax.fill_between(x[x <= 3], 0, y[x <= 3], color=MAVI_ACIK, lw=0)
+ax.fill_between(x[(x >= 3) & (x <= 7.2)], 0, y[(x >= 3) & (x <= 7.2)], color=SARI_ACIK, lw=0)
+ax.fill_between(x[x >= 7.2], 0, y[x >= 7.2], color=YESIL_ACIK, lw=0)
+ax.plot(x, y, color=YAZI, lw=2.2)
+ax.text(1.5, 0.25, "Serim", ha="center", fontsize=12, color=MAVI, fontweight="bold")
+ax.text(5.1, 0.25, "Düğüm", ha="center", fontsize=12, color=SARI, fontweight="bold")
+ax.text(8.6, 0.25, "Çözüm", ha="center", fontsize=12, color=YESIL, fontweight="bold")
+ax.annotate("çatışma en yüksek", (7.2, 4.0), xytext=(4.2, 4.5), fontsize=10.5, color=SOLUK,
+            arrowprops=dict(arrowstyle="-|>", color=SOLUK, lw=1))
+ax.set_xlim(0, 10); ax.set_ylim(0, 5.1)
+ax.set_xticks([]); ax.set_yticks([])
+ax.set_xlabel("oyunun ilerleyişi", fontsize=11); ax.set_ylabel("gerilim", fontsize=11)
+for k in ("top", "right"): ax.spines[k].set_visible(False)
+kaydet(fig, __file__)

@@ -1,0 +1,18 @@
+flowchart TD
+  I[İyi: akli yaşama<br/>yardım eden]
+  K[Kötü: akli yaşamı<br/>engelleyen]
+  A[Aklını<br/>mükemmelleştir]
+  B[Tanrı'yı ve doğanın<br/>zorunluluğunu anla]
+  C([Kutluluk:<br/>ruh huzuru])
+  I -->|destekler| A
+  K -.->|engeller| A
+  A --> B
+  B --> C
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef kirmizi fill:#fbe9e7,stroke:#b3261e
+  class I yesil
+  class K kirmizi
+  class A,B mavi
+  class C kok

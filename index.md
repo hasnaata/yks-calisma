@@ -1,7 +1,7 @@
 # İçerik Kataloğu (index.md)
 
 Bu dosyayı `tools/mufredat.py` üretir; elle düzenleme. ✅ = ders ve alıştırma hazır, ⬜ = sırada.
-**Toplam: 525/740 ders hazır.** Son güncelleme: 2026-12-12
+**Toplam: 686/740 ders hazır.** Son güncelleme: 2026-12-12
 
 ## TYT Biyoloji (50/50)
 
@@ -73,7 +73,7 @@ Bu dosyayı `tools/mufredat.py` üretir; elle düzenleme. ✅ = ders ve alışt�
 - **17. Biyolojik Çeşitliliğin Korunması**
   - ✅ [Biyolojik Çeşitliliğin Yaşam İçin Önemi ve Korunması](dersler/tyt-biyoloji/17-biyolojik-cesitliligin-korunmasi/01-biyolojik-cesitliligin-yasam-icin-onemi-ve-korunmasi.md) · [alıştırma](dersler/tyt-biyoloji/17-biyolojik-cesitliligin-korunmasi/01-biyolojik-cesitliligin-yasam-icin-onemi-ve-korunmasi.alistirma.md)
 
-## TYT Coğrafya (32/38)
+## TYT Coğrafya (38/38)
 
 - **1. Coğrafya Bilimi, İnsan ve Doğa**
   - ✅ [Doğa ve İnsan Etkileşimi](dersler/tyt-cografya/01-cografya-bilimi-insan-ve-doga/01-doga-ve-insan-etkilesimi.md) · [alıştırma](dersler/tyt-cografya/01-cografya-bilimi-insan-ve-doga/01-doga-ve-insan-etkilesimi.alistirma.md)
@@ -97,11 +97,11 @@ Bu dosyayı `tools/mufredat.py` üretir; elle düzenleme. ✅ = ders ve alışt�
   - ✅ [İklim Tipleri](dersler/tyt-cografya/05-iklim-bilimi/05-iklim-tipleri.md) · [alıştırma](dersler/tyt-cografya/05-iklim-bilimi/05-iklim-tipleri.alistirma.md)
   - ✅ [Türkiye İklimi](dersler/tyt-cografya/05-iklim-bilimi/06-turkiye-iklimi.md) · [alıştırma](dersler/tyt-cografya/05-iklim-bilimi/06-turkiye-iklimi.alistirma.md)
 - **6. Yerleşmeler**
-  - ⬜ Yerleşme ve Türkiye'de Yerleşmeler — `dersler/tyt-cografya/06-yerlesmeler/01-yerlesme-ve-turkiye-de-yerlesmeler.md`
+  - ✅ [Yerleşme ve Türkiye'de Yerleşmeler](dersler/tyt-cografya/06-yerlesmeler/01-yerlesme-ve-turkiye-de-yerlesmeler.md) · [alıştırma](dersler/tyt-cografya/06-yerlesmeler/01-yerlesme-ve-turkiye-de-yerlesmeler.alistirma.md)
 - **7. Bölgeler ve Ülkeler**
-  - ⬜ Bölge Sınıflandırılması ve Türleri — `dersler/tyt-cografya/07-bolgeler-ve-ulkeler/01-bolge-siniflandirilmasi-ve-turleri.md`
+  - ✅ [Bölge Sınıflandırılması ve Türleri](dersler/tyt-cografya/07-bolgeler-ve-ulkeler/01-bolge-siniflandirilmasi-ve-turleri.md) · [alıştırma](dersler/tyt-cografya/07-bolgeler-ve-ulkeler/01-bolge-siniflandirilmasi-ve-turleri.alistirma.md)
 - **8. İnsan ve Çevre**
-  - ⬜ Doğal Çevrenin Kullanımı — `dersler/tyt-cografya/08-insan-ve-cevre/01-dogal-cevrenin-kullanimi.md`
+  - ✅ [Doğal Çevrenin Kullanımı](dersler/tyt-cografya/08-insan-ve-cevre/01-dogal-cevrenin-kullanimi.md) · [alıştırma](dersler/tyt-cografya/08-insan-ve-cevre/01-dogal-cevrenin-kullanimi.alistirma.md)
 - **9. Dünya'nın Yapısı ve Oluşum Süreci**
   - ✅ [Dünya'nın Tektonik Oluşumu ve Jeolojik Zamanlar](dersler/tyt-cografya/09-dunya-nin-yapisi-ve-olusum-sureci/01-dunya-nin-tektonik-olusumu-ve-jeolojik-zamanlar.md) · [alıştırma](dersler/tyt-cografya/09-dunya-nin-yapisi-ve-olusum-sureci/01-dunya-nin-tektonik-olusumu-ve-jeolojik-zamanlar.alistirma.md)
   - ✅ [İç Kuvvetler ve Kayaçlar](dersler/tyt-cografya/09-dunya-nin-yapisi-ve-olusum-sureci/02-ic-kuvvetler-ve-kayaclar.md) · [alıştırma](dersler/tyt-cografya/09-dunya-nin-yapisi-ve-olusum-sureci/02-ic-kuvvetler-ve-kayaclar.alistirma.md)
@@ -121,29 +121,29 @@ Bu dosyayı `tools/mufredat.py` üretir; elle düzenleme. ✅ = ders ve alışt�
   - ✅ [Göçler](dersler/tyt-cografya/11-nufus-goc-ekonomik-faaliyetler/04-gocler.md) · [alıştırma](dersler/tyt-cografya/11-nufus-goc-ekonomik-faaliyetler/04-gocler.alistirma.md)
   - ✅ [Ekonomik Faaliyetler](dersler/tyt-cografya/11-nufus-goc-ekonomik-faaliyetler/05-ekonomik-faaliyetler.md) · [alıştırma](dersler/tyt-cografya/11-nufus-goc-ekonomik-faaliyetler/05-ekonomik-faaliyetler.alistirma.md)
 - **12. Ulaşım**
-  - ⬜ Uluslararası Ulaşım Hatları — `dersler/tyt-cografya/12-ulasim/01-uluslararasi-ulasim-hatlari.md`
+  - ✅ [Uluslararası Ulaşım Hatları](dersler/tyt-cografya/12-ulasim/01-uluslararasi-ulasim-hatlari.md) · [alıştırma](dersler/tyt-cografya/12-ulasim/01-uluslararasi-ulasim-hatlari.alistirma.md)
 - **13. Afetler**
-  - ⬜ Afetlerin Genel Özellikleri ve Sınıflandırılması — `dersler/tyt-cografya/13-afetler/01-afetlerin-genel-ozellikleri-ve-siniflandirilmasi.md`
-  - ⬜ Deprem, Tsunami ve Volkanik Faaliyetler, Kütle Hareketleri, Erozyon — `dersler/tyt-cografya/13-afetler/02-deprem-tsunami-ve-volkanik-faaliyetler-kutle-hareketleri-ero.md`
+  - ✅ [Afetlerin Genel Özellikleri ve Sınıflandırılması](dersler/tyt-cografya/13-afetler/01-afetlerin-genel-ozellikleri-ve-siniflandirilmasi.md) · [alıştırma](dersler/tyt-cografya/13-afetler/01-afetlerin-genel-ozellikleri-ve-siniflandirilmasi.alistirma.md)
+  - ✅ [Deprem, Tsunami ve Volkanik Faaliyetler, Kütle Hareketleri, Erozyon](dersler/tyt-cografya/13-afetler/02-deprem-tsunami-ve-volkanik-faaliyetler-kutle-hareketleri-ero.md) · [alıştırma](dersler/tyt-cografya/13-afetler/02-deprem-tsunami-ve-volkanik-faaliyetler-kutle-hareketleri-ero.alistirma.md)
   - ✅ [Şiddetli Rüzgârlar, Sel ve Taşkın, Çığ, Orman Yangınları, Salgın Hastalıklar](dersler/tyt-cografya/13-afetler/03-siddetli-ruzgarlar-sel-ve-taskin-cig-orman-yanginlari-salgin.md) · [alıştırma](dersler/tyt-cografya/13-afetler/03-siddetli-ruzgarlar-sel-ve-taskin-cig-orman-yanginlari-salgin.alistirma.md)
 
-## TYT Din Kültürü ve Ahlak Bilgisi (12/49)
+## TYT Din Kültürü ve Ahlak Bilgisi (49/49)
 
 - **1. Bilgi ve İnanç**
   - ✅ [İslam'da Bilgi Kaynakları](dersler/tyt-din-kulturu-ve-ahlak-bilgisi/01-bilgi-ve-inanc/01-islam-da-bilgi-kaynaklari.md) · [alıştırma](dersler/tyt-din-kulturu-ve-ahlak-bilgisi/01-bilgi-ve-inanc/01-islam-da-bilgi-kaynaklari.alistirma.md)
   - ✅ [İslam İnancında İmanın Mahiyeti](dersler/tyt-din-kulturu-ve-ahlak-bilgisi/01-bilgi-ve-inanc/02-islam-inancinda-imanin-mahiyeti.md) · [alıştırma](dersler/tyt-din-kulturu-ve-ahlak-bilgisi/01-bilgi-ve-inanc/02-islam-inancinda-imanin-mahiyeti.alistirma.md)
   - ✅ [Kur'an'dan Mesajlar: İsrâ Suresi 36. Ayet ve Mülk Suresi 23. Ayet](dersler/tyt-din-kulturu-ve-ahlak-bilgisi/01-bilgi-ve-inanc/03-kur-an-dan-mesajlar-isra-suresi-36-ayet-ve-mulk-suresi-23-ay.md) · [alıştırma](dersler/tyt-din-kulturu-ve-ahlak-bilgisi/01-bilgi-ve-inanc/03-kur-an-dan-mesajlar-isra-suresi-36-ayet-ve-mulk-suresi-23-ay.alistirma.md)
 - **2. Din ve İslam**
-  - ⬜ Dinin Tanımı ve Kaynağı — `dersler/tyt-din-kulturu-ve-ahlak-bilgisi/02-din-ve-islam/01-dinin-tanimi-ve-kaynagi.md`
-  - ⬜ İnsanın Doğası ve Din — `dersler/tyt-din-kulturu-ve-ahlak-bilgisi/02-din-ve-islam/02-insanin-dogasi-ve-din.md`
-  - ⬜ İman ve İslam İlişkisi — `dersler/tyt-din-kulturu-ve-ahlak-bilgisi/02-din-ve-islam/03-iman-ve-islam-iliskisi.md`
-  - ⬜ İslam İnanç Esaslarının Özellikleri — `dersler/tyt-din-kulturu-ve-ahlak-bilgisi/02-din-ve-islam/04-islam-inanc-esaslarinin-ozellikleri.md`
-  - ⬜ Kur'an'dan Mesajlar: Nisâ Suresi 136. Ayet — `dersler/tyt-din-kulturu-ve-ahlak-bilgisi/02-din-ve-islam/05-kur-an-dan-mesajlar-nisa-suresi-136-ayet.md`
+  - ✅ [Dinin Tanımı ve Kaynağı](dersler/tyt-din-kulturu-ve-ahlak-bilgisi/02-din-ve-islam/01-dinin-tanimi-ve-kaynagi.md) · [alıştırma](dersler/tyt-din-kulturu-ve-ahlak-bilgisi/02-din-ve-islam/01-dinin-tanimi-ve-kaynagi.alistirma.md)
+  - ✅ [İnsanın Doğası ve Din](dersler/tyt-din-kulturu-ve-ahlak-bilgisi/02-din-ve-islam/02-insanin-dogasi-ve-din.md) · [alıştırma](dersler/tyt-din-kulturu-ve-ahlak-bilgisi/02-din-ve-islam/02-insanin-dogasi-ve-din.alistirma.md)
+  - ✅ [İman ve İslam İlişkisi](dersler/tyt-din-kulturu-ve-ahlak-bilgisi/02-din-ve-islam/03-iman-ve-islam-iliskisi.md) · [alıştırma](dersler/tyt-din-kulturu-ve-ahlak-bilgisi/02-din-ve-islam/03-iman-ve-islam-iliskisi.alistirma.md)
+  - ✅ [İslam İnanç Esaslarının Özellikleri](dersler/tyt-din-kulturu-ve-ahlak-bilgisi/02-din-ve-islam/04-islam-inanc-esaslarinin-ozellikleri.md) · [alıştırma](dersler/tyt-din-kulturu-ve-ahlak-bilgisi/02-din-ve-islam/04-islam-inanc-esaslarinin-ozellikleri.alistirma.md)
+  - ✅ [Kur'an'dan Mesajlar: Nisâ Suresi 136. Ayet](dersler/tyt-din-kulturu-ve-ahlak-bilgisi/02-din-ve-islam/05-kur-an-dan-mesajlar-nisa-suresi-136-ayet.md) · [alıştırma](dersler/tyt-din-kulturu-ve-ahlak-bilgisi/02-din-ve-islam/05-kur-an-dan-mesajlar-nisa-suresi-136-ayet.alistirma.md)
 - **3. İslam ve İbadet**
-  - ⬜ İslam'da İbadet ve Kapsamı — `dersler/tyt-din-kulturu-ve-ahlak-bilgisi/03-islam-ve-ibadet/01-islam-da-ibadet-ve-kapsami.md`
-  - ⬜ İslam'da İbadetin Amacı ve Önemi — `dersler/tyt-din-kulturu-ve-ahlak-bilgisi/03-islam-ve-ibadet/02-islam-da-ibadetin-amaci-ve-onemi.md`
-  - ⬜ İslam'da İbadet Yükümlülüğü — `dersler/tyt-din-kulturu-ve-ahlak-bilgisi/03-islam-ve-ibadet/03-islam-da-ibadet-yukumlulugu.md`
-  - ⬜ İslam'da İbadetlerin Temel İlkeleri — `dersler/tyt-din-kulturu-ve-ahlak-bilgisi/03-islam-ve-ibadet/04-islam-da-ibadetlerin-temel-ilkeleri.md`
+  - ✅ [İslam'da İbadet ve Kapsamı](dersler/tyt-din-kulturu-ve-ahlak-bilgisi/03-islam-ve-ibadet/01-islam-da-ibadet-ve-kapsami.md) · [alıştırma](dersler/tyt-din-kulturu-ve-ahlak-bilgisi/03-islam-ve-ibadet/01-islam-da-ibadet-ve-kapsami.alistirma.md)
+  - ✅ [İslam'da İbadetin Amacı ve Önemi](dersler/tyt-din-kulturu-ve-ahlak-bilgisi/03-islam-ve-ibadet/02-islam-da-ibadetin-amaci-ve-onemi.md) · [alıştırma](dersler/tyt-din-kulturu-ve-ahlak-bilgisi/03-islam-ve-ibadet/02-islam-da-ibadetin-amaci-ve-onemi.alistirma.md)
+  - ✅ [İslam'da İbadet Yükümlülüğü](dersler/tyt-din-kulturu-ve-ahlak-bilgisi/03-islam-ve-ibadet/03-islam-da-ibadet-yukumlulugu.md) · [alıştırma](dersler/tyt-din-kulturu-ve-ahlak-bilgisi/03-islam-ve-ibadet/03-islam-da-ibadet-yukumlulugu.alistirma.md)
+  - ✅ [İslam'da İbadetlerin Temel İlkeleri](dersler/tyt-din-kulturu-ve-ahlak-bilgisi/03-islam-ve-ibadet/04-islam-da-ibadetlerin-temel-ilkeleri.md) · [alıştırma](dersler/tyt-din-kulturu-ve-ahlak-bilgisi/03-islam-ve-ibadet/04-islam-da-ibadetlerin-temel-ilkeleri.alistirma.md)
   - ✅ [İslam'da İbadet Ahlak İlişkisi](dersler/tyt-din-kulturu-ve-ahlak-bilgisi/03-islam-ve-ibadet/05-islam-da-ibadet-ahlak-iliskisi.md) · [alıştırma](dersler/tyt-din-kulturu-ve-ahlak-bilgisi/03-islam-ve-ibadet/05-islam-da-ibadet-ahlak-iliskisi.alistirma.md)
   - ✅ [Kur'an'dan Mesajlar: Bakara Suresi 177. Ayet](dersler/tyt-din-kulturu-ve-ahlak-bilgisi/03-islam-ve-ibadet/06-kur-an-dan-mesajlar-bakara-suresi-177-ayet.md) · [alıştırma](dersler/tyt-din-kulturu-ve-ahlak-bilgisi/03-islam-ve-ibadet/06-kur-an-dan-mesajlar-bakara-suresi-177-ayet.alistirma.md)
 - **4. Gençlik ve Değerler**
@@ -152,44 +152,44 @@ Bu dosyayı `tools/mufredat.py` üretir; elle düzenleme. ✅ = ders ve alışt�
   - ✅ [Temel Değerler](dersler/tyt-din-kulturu-ve-ahlak-bilgisi/04-genclik-ve-degerler/03-temel-degerler.md) · [alıştırma](dersler/tyt-din-kulturu-ve-ahlak-bilgisi/04-genclik-ve-degerler/03-temel-degerler.alistirma.md)
   - ✅ [Kur'an'dan Mesajlar: İsrâ Suresi 23-29. Ayetler](dersler/tyt-din-kulturu-ve-ahlak-bilgisi/04-genclik-ve-degerler/04-kur-an-dan-mesajlar-isra-suresi-23-29-ayetler.md) · [alıştırma](dersler/tyt-din-kulturu-ve-ahlak-bilgisi/04-genclik-ve-degerler/04-kur-an-dan-mesajlar-isra-suresi-23-29-ayetler.alistirma.md)
 - **5. Gönül Coğrafyamız**
-  - ⬜ İslam Medeniyeti ve Özellikleri — `dersler/tyt-din-kulturu-ve-ahlak-bilgisi/05-gonul-cografyamiz/01-islam-medeniyeti-ve-ozellikleri.md`
-  - ⬜ İslam Medeniyetinin Farklı Coğrafyalardaki İzleri — `dersler/tyt-din-kulturu-ve-ahlak-bilgisi/05-gonul-cografyamiz/02-islam-medeniyetinin-farkli-cografyalardaki-izleri.md`
-  - ⬜ Kur'an'dan Mesajlar: Hucurât Suresi 13. Ayet — `dersler/tyt-din-kulturu-ve-ahlak-bilgisi/05-gonul-cografyamiz/03-kur-an-dan-mesajlar-hucurat-suresi-13-ayet.md`
+  - ✅ [İslam Medeniyeti ve Özellikleri](dersler/tyt-din-kulturu-ve-ahlak-bilgisi/05-gonul-cografyamiz/01-islam-medeniyeti-ve-ozellikleri.md) · [alıştırma](dersler/tyt-din-kulturu-ve-ahlak-bilgisi/05-gonul-cografyamiz/01-islam-medeniyeti-ve-ozellikleri.alistirma.md)
+  - ✅ [İslam Medeniyetinin Farklı Coğrafyalardaki İzleri](dersler/tyt-din-kulturu-ve-ahlak-bilgisi/05-gonul-cografyamiz/02-islam-medeniyetinin-farkli-cografyalardaki-izleri.md) · [alıştırma](dersler/tyt-din-kulturu-ve-ahlak-bilgisi/05-gonul-cografyamiz/02-islam-medeniyetinin-farkli-cografyalardaki-izleri.alistirma.md)
+  - ✅ [Kur'an'dan Mesajlar: Hucurât Suresi 13. Ayet](dersler/tyt-din-kulturu-ve-ahlak-bilgisi/05-gonul-cografyamiz/03-kur-an-dan-mesajlar-hucurat-suresi-13-ayet.md) · [alıştırma](dersler/tyt-din-kulturu-ve-ahlak-bilgisi/05-gonul-cografyamiz/03-kur-an-dan-mesajlar-hucurat-suresi-13-ayet.alistirma.md)
 - **6. Allah İnsan İlişkisi**
-  - ⬜ Allah İnancı ve İnsan — `dersler/tyt-din-kulturu-ve-ahlak-bilgisi/06-allah-insan-iliskisi/01-allah-inanci-ve-insan.md`
-  - ⬜ Allah'ın Varlığı ve Birliği — `dersler/tyt-din-kulturu-ve-ahlak-bilgisi/06-allah-insan-iliskisi/02-allah-in-varligi-ve-birligi.md`
-  - ⬜ Allah'ın İsim ve Sıfatları — `dersler/tyt-din-kulturu-ve-ahlak-bilgisi/06-allah-insan-iliskisi/03-allah-in-isim-ve-sifatlari.md`
+  - ✅ [Allah İnancı ve İnsan](dersler/tyt-din-kulturu-ve-ahlak-bilgisi/06-allah-insan-iliskisi/01-allah-inanci-ve-insan.md) · [alıştırma](dersler/tyt-din-kulturu-ve-ahlak-bilgisi/06-allah-insan-iliskisi/01-allah-inanci-ve-insan.alistirma.md)
+  - ✅ [Allah'ın Varlığı ve Birliği](dersler/tyt-din-kulturu-ve-ahlak-bilgisi/06-allah-insan-iliskisi/02-allah-in-varligi-ve-birligi.md) · [alıştırma](dersler/tyt-din-kulturu-ve-ahlak-bilgisi/06-allah-insan-iliskisi/02-allah-in-varligi-ve-birligi.alistirma.md)
+  - ✅ [Allah'ın İsim ve Sıfatları](dersler/tyt-din-kulturu-ve-ahlak-bilgisi/06-allah-insan-iliskisi/03-allah-in-isim-ve-sifatlari.md) · [alıştırma](dersler/tyt-din-kulturu-ve-ahlak-bilgisi/06-allah-insan-iliskisi/03-allah-in-isim-ve-sifatlari.alistirma.md)
   - ✅ [Kur'an-ı Kerim'de İnsan ve Özellikleri](dersler/tyt-din-kulturu-ve-ahlak-bilgisi/06-allah-insan-iliskisi/04-kur-an-i-kerim-de-insan-ve-ozellikleri.md) · [alıştırma](dersler/tyt-din-kulturu-ve-ahlak-bilgisi/06-allah-insan-iliskisi/04-kur-an-i-kerim-de-insan-ve-ozellikleri.alistirma.md)
   - ✅ [İnsanın Allah İle İrtibatı](dersler/tyt-din-kulturu-ve-ahlak-bilgisi/06-allah-insan-iliskisi/05-insanin-allah-ile-irtibati.md) · [alıştırma](dersler/tyt-din-kulturu-ve-ahlak-bilgisi/06-allah-insan-iliskisi/05-insanin-allah-ile-irtibati.alistirma.md)
   - ✅ [Kur'an'dan Mesajlar: Rûm Suresi 18-27. Ayetler](dersler/tyt-din-kulturu-ve-ahlak-bilgisi/06-allah-insan-iliskisi/06-kur-an-dan-mesajlar-rum-suresi-18-27-ayetler.md) · [alıştırma](dersler/tyt-din-kulturu-ve-ahlak-bilgisi/06-allah-insan-iliskisi/06-kur-an-dan-mesajlar-rum-suresi-18-27-ayetler.alistirma.md)
 - **7. Hz. Muhammed ve Gençlik**
-  - ⬜ Kur'an-ı Kerim'de Gençler — `dersler/tyt-din-kulturu-ve-ahlak-bilgisi/07-hz-muhammed-ve-genclik/01-kur-an-i-kerim-de-gencler.md`
-  - ⬜ Bir Genç Olarak Hz. Muhammed — `dersler/tyt-din-kulturu-ve-ahlak-bilgisi/07-hz-muhammed-ve-genclik/02-bir-genc-olarak-hz-muhammed.md`
-  - ⬜ Hz. Muhammed ve Gençler — `dersler/tyt-din-kulturu-ve-ahlak-bilgisi/07-hz-muhammed-ve-genclik/03-hz-muhammed-ve-gencler.md`
-  - ⬜ Bazı Genç Sahabiler — `dersler/tyt-din-kulturu-ve-ahlak-bilgisi/07-hz-muhammed-ve-genclik/04-bazi-genc-sahabiler.md`
-  - ⬜ Kur'an'dan Mesajlar: Âl-i İmrân Suresi 159. Ayet — `dersler/tyt-din-kulturu-ve-ahlak-bilgisi/07-hz-muhammed-ve-genclik/05-kur-an-dan-mesajlar-al-i-imran-suresi-159-ayet.md`
+  - ✅ [Kur'an-ı Kerim'de Gençler](dersler/tyt-din-kulturu-ve-ahlak-bilgisi/07-hz-muhammed-ve-genclik/01-kur-an-i-kerim-de-gencler.md) · [alıştırma](dersler/tyt-din-kulturu-ve-ahlak-bilgisi/07-hz-muhammed-ve-genclik/01-kur-an-i-kerim-de-gencler.alistirma.md)
+  - ✅ [Bir Genç Olarak Hz. Muhammed](dersler/tyt-din-kulturu-ve-ahlak-bilgisi/07-hz-muhammed-ve-genclik/02-bir-genc-olarak-hz-muhammed.md) · [alıştırma](dersler/tyt-din-kulturu-ve-ahlak-bilgisi/07-hz-muhammed-ve-genclik/02-bir-genc-olarak-hz-muhammed.alistirma.md)
+  - ✅ [Hz. Muhammed ve Gençler](dersler/tyt-din-kulturu-ve-ahlak-bilgisi/07-hz-muhammed-ve-genclik/03-hz-muhammed-ve-gencler.md) · [alıştırma](dersler/tyt-din-kulturu-ve-ahlak-bilgisi/07-hz-muhammed-ve-genclik/03-hz-muhammed-ve-gencler.alistirma.md)
+  - ✅ [Bazı Genç Sahabiler](dersler/tyt-din-kulturu-ve-ahlak-bilgisi/07-hz-muhammed-ve-genclik/04-bazi-genc-sahabiler.md) · [alıştırma](dersler/tyt-din-kulturu-ve-ahlak-bilgisi/07-hz-muhammed-ve-genclik/04-bazi-genc-sahabiler.alistirma.md)
+  - ✅ [Kur'an'dan Mesajlar: Âl-i İmrân Suresi 159. Ayet](dersler/tyt-din-kulturu-ve-ahlak-bilgisi/07-hz-muhammed-ve-genclik/05-kur-an-dan-mesajlar-al-i-imran-suresi-159-ayet.md) · [alıştırma](dersler/tyt-din-kulturu-ve-ahlak-bilgisi/07-hz-muhammed-ve-genclik/05-kur-an-dan-mesajlar-al-i-imran-suresi-159-ayet.alistirma.md)
 - **8. Din ve Hayat**
-  - ⬜ Din ve Aile — `dersler/tyt-din-kulturu-ve-ahlak-bilgisi/08-din-ve-hayat/01-din-ve-aile.md`
-  - ⬜ Din, Kültür ve Sanat — `dersler/tyt-din-kulturu-ve-ahlak-bilgisi/08-din-ve-hayat/02-din-kultur-ve-sanat.md`
-  - ⬜ Din ve Çevre — `dersler/tyt-din-kulturu-ve-ahlak-bilgisi/08-din-ve-hayat/03-din-ve-cevre.md`
-  - ⬜ Din ve Sosyal Değişim — `dersler/tyt-din-kulturu-ve-ahlak-bilgisi/08-din-ve-hayat/04-din-ve-sosyal-degisim.md`
-  - ⬜ Din ve Ekonomi — `dersler/tyt-din-kulturu-ve-ahlak-bilgisi/08-din-ve-hayat/05-din-ve-ekonomi.md`
-  - ⬜ Din ve Sosyal Adalet — `dersler/tyt-din-kulturu-ve-ahlak-bilgisi/08-din-ve-hayat/06-din-ve-sosyal-adalet.md`
-  - ⬜ Kur'an'dan Mesajlar: Âl-i İmrân Suresi 103-105. Ayetler — `dersler/tyt-din-kulturu-ve-ahlak-bilgisi/08-din-ve-hayat/07-kur-an-dan-mesajlar-al-i-imran-suresi-103-105-ayetler.md`
+  - ✅ [Din ve Aile](dersler/tyt-din-kulturu-ve-ahlak-bilgisi/08-din-ve-hayat/01-din-ve-aile.md) · [alıştırma](dersler/tyt-din-kulturu-ve-ahlak-bilgisi/08-din-ve-hayat/01-din-ve-aile.alistirma.md)
+  - ✅ [Din, Kültür ve Sanat](dersler/tyt-din-kulturu-ve-ahlak-bilgisi/08-din-ve-hayat/02-din-kultur-ve-sanat.md) · [alıştırma](dersler/tyt-din-kulturu-ve-ahlak-bilgisi/08-din-ve-hayat/02-din-kultur-ve-sanat.alistirma.md)
+  - ✅ [Din ve Çevre](dersler/tyt-din-kulturu-ve-ahlak-bilgisi/08-din-ve-hayat/03-din-ve-cevre.md) · [alıştırma](dersler/tyt-din-kulturu-ve-ahlak-bilgisi/08-din-ve-hayat/03-din-ve-cevre.alistirma.md)
+  - ✅ [Din ve Sosyal Değişim](dersler/tyt-din-kulturu-ve-ahlak-bilgisi/08-din-ve-hayat/04-din-ve-sosyal-degisim.md) · [alıştırma](dersler/tyt-din-kulturu-ve-ahlak-bilgisi/08-din-ve-hayat/04-din-ve-sosyal-degisim.alistirma.md)
+  - ✅ [Din ve Ekonomi](dersler/tyt-din-kulturu-ve-ahlak-bilgisi/08-din-ve-hayat/05-din-ve-ekonomi.md) · [alıştırma](dersler/tyt-din-kulturu-ve-ahlak-bilgisi/08-din-ve-hayat/05-din-ve-ekonomi.alistirma.md)
+  - ✅ [Din ve Sosyal Adalet](dersler/tyt-din-kulturu-ve-ahlak-bilgisi/08-din-ve-hayat/06-din-ve-sosyal-adalet.md) · [alıştırma](dersler/tyt-din-kulturu-ve-ahlak-bilgisi/08-din-ve-hayat/06-din-ve-sosyal-adalet.alistirma.md)
+  - ✅ [Kur'an'dan Mesajlar: Âl-i İmrân Suresi 103-105. Ayetler](dersler/tyt-din-kulturu-ve-ahlak-bilgisi/08-din-ve-hayat/07-kur-an-dan-mesajlar-al-i-imran-suresi-103-105-ayetler.md) · [alıştırma](dersler/tyt-din-kulturu-ve-ahlak-bilgisi/08-din-ve-hayat/07-kur-an-dan-mesajlar-al-i-imran-suresi-103-105-ayetler.alistirma.md)
 - **9. Ahlaki Tutum Davranışlar**
-  - ⬜ İslam Ahlakının Konusu ve Gayesi - İslam Ahlakının Kaynakları — `dersler/tyt-din-kulturu-ve-ahlak-bilgisi/09-ahlaki-tutum-davranislar/01-islam-ahlakinin-konusu-ve-gayesi-islam-ahlakinin-kaynaklari.md`
-  - ⬜ Ahlak ve Terbiye İlişkisi — `dersler/tyt-din-kulturu-ve-ahlak-bilgisi/09-ahlaki-tutum-davranislar/02-ahlak-ve-terbiye-iliskisi.md`
-  - ⬜ İslam Ahlakında Yerilen Bazı Davranışlar — `dersler/tyt-din-kulturu-ve-ahlak-bilgisi/09-ahlaki-tutum-davranislar/03-islam-ahlakinda-yerilen-bazi-davranislar.md`
-  - ⬜ Tutum ve Davranışlarda Ölçülü Olmak — `dersler/tyt-din-kulturu-ve-ahlak-bilgisi/09-ahlaki-tutum-davranislar/04-tutum-ve-davranislarda-olculu-olmak.md`
-  - ⬜ Kur'an'dan Mesajlar: Hucurât Suresi 11-12. Ayetler — `dersler/tyt-din-kulturu-ve-ahlak-bilgisi/09-ahlaki-tutum-davranislar/05-kur-an-dan-mesajlar-hucurat-suresi-11-12-ayetler.md`
+  - ✅ [İslam Ahlakının Konusu ve Gayesi - İslam Ahlakının Kaynakları](dersler/tyt-din-kulturu-ve-ahlak-bilgisi/09-ahlaki-tutum-davranislar/01-islam-ahlakinin-konusu-ve-gayesi-islam-ahlakinin-kaynaklari.md) · [alıştırma](dersler/tyt-din-kulturu-ve-ahlak-bilgisi/09-ahlaki-tutum-davranislar/01-islam-ahlakinin-konusu-ve-gayesi-islam-ahlakinin-kaynaklari.alistirma.md)
+  - ✅ [Ahlak ve Terbiye İlişkisi](dersler/tyt-din-kulturu-ve-ahlak-bilgisi/09-ahlaki-tutum-davranislar/02-ahlak-ve-terbiye-iliskisi.md) · [alıştırma](dersler/tyt-din-kulturu-ve-ahlak-bilgisi/09-ahlaki-tutum-davranislar/02-ahlak-ve-terbiye-iliskisi.alistirma.md)
+  - ✅ [İslam Ahlakında Yerilen Bazı Davranışlar](dersler/tyt-din-kulturu-ve-ahlak-bilgisi/09-ahlaki-tutum-davranislar/03-islam-ahlakinda-yerilen-bazi-davranislar.md) · [alıştırma](dersler/tyt-din-kulturu-ve-ahlak-bilgisi/09-ahlaki-tutum-davranislar/03-islam-ahlakinda-yerilen-bazi-davranislar.alistirma.md)
+  - ✅ [Tutum ve Davranışlarda Ölçülü Olmak](dersler/tyt-din-kulturu-ve-ahlak-bilgisi/09-ahlaki-tutum-davranislar/04-tutum-ve-davranislarda-olculu-olmak.md) · [alıştırma](dersler/tyt-din-kulturu-ve-ahlak-bilgisi/09-ahlaki-tutum-davranislar/04-tutum-ve-davranislarda-olculu-olmak.alistirma.md)
+  - ✅ [Kur'an'dan Mesajlar: Hucurât Suresi 11-12. Ayetler](dersler/tyt-din-kulturu-ve-ahlak-bilgisi/09-ahlaki-tutum-davranislar/05-kur-an-dan-mesajlar-hucurat-suresi-11-12-ayetler.md) · [alıştırma](dersler/tyt-din-kulturu-ve-ahlak-bilgisi/09-ahlaki-tutum-davranislar/05-kur-an-dan-mesajlar-hucurat-suresi-11-12-ayetler.alistirma.md)
 - **10. İslam Düşüncesinde İtikadi, Siyasi ve Fıkhi Yorumlar**
-  - ⬜ Dinî Yorum Farklılıklarının Sebepleri — `dersler/tyt-din-kulturu-ve-ahlak-bilgisi/10-islam-dusuncesinde-itikadi-siyasi-ve-fikhi-yorumlar/01-dini-yorum-farkliliklarinin-sebepleri.md`
-  - ⬜ Dinî Yorumlarla İlgili Bazı Kavramlar — `dersler/tyt-din-kulturu-ve-ahlak-bilgisi/10-islam-dusuncesinde-itikadi-siyasi-ve-fikhi-yorumlar/02-dini-yorumlarla-ilgili-bazi-kavramlar.md`
-  - ⬜ İslam Düşüncesinde İtikadi ve Siyasi Yorumlar — `dersler/tyt-din-kulturu-ve-ahlak-bilgisi/10-islam-dusuncesinde-itikadi-siyasi-ve-fikhi-yorumlar/03-islam-dusuncesinde-itikadi-ve-siyasi-yorumlar.md`
-  - ⬜ İslam Düşüncesinde Fıkhi Yorumlar — `dersler/tyt-din-kulturu-ve-ahlak-bilgisi/10-islam-dusuncesinde-itikadi-siyasi-ve-fikhi-yorumlar/04-islam-dusuncesinde-fikhi-yorumlar.md`
-  - ⬜ Kur'an'dan Mesajlar: Nisâ Suresi 59. Ayet — `dersler/tyt-din-kulturu-ve-ahlak-bilgisi/10-islam-dusuncesinde-itikadi-siyasi-ve-fikhi-yorumlar/05-kur-an-dan-mesajlar-nisa-suresi-59-ayet.md`
+  - ✅ [Dinî Yorum Farklılıklarının Sebepleri](dersler/tyt-din-kulturu-ve-ahlak-bilgisi/10-islam-dusuncesinde-itikadi-siyasi-ve-fikhi-yorumlar/01-dini-yorum-farkliliklarinin-sebepleri.md) · [alıştırma](dersler/tyt-din-kulturu-ve-ahlak-bilgisi/10-islam-dusuncesinde-itikadi-siyasi-ve-fikhi-yorumlar/01-dini-yorum-farkliliklarinin-sebepleri.alistirma.md)
+  - ✅ [Dinî Yorumlarla İlgili Bazı Kavramlar](dersler/tyt-din-kulturu-ve-ahlak-bilgisi/10-islam-dusuncesinde-itikadi-siyasi-ve-fikhi-yorumlar/02-dini-yorumlarla-ilgili-bazi-kavramlar.md) · [alıştırma](dersler/tyt-din-kulturu-ve-ahlak-bilgisi/10-islam-dusuncesinde-itikadi-siyasi-ve-fikhi-yorumlar/02-dini-yorumlarla-ilgili-bazi-kavramlar.alistirma.md)
+  - ✅ [İslam Düşüncesinde İtikadi ve Siyasi Yorumlar](dersler/tyt-din-kulturu-ve-ahlak-bilgisi/10-islam-dusuncesinde-itikadi-siyasi-ve-fikhi-yorumlar/03-islam-dusuncesinde-itikadi-ve-siyasi-yorumlar.md) · [alıştırma](dersler/tyt-din-kulturu-ve-ahlak-bilgisi/10-islam-dusuncesinde-itikadi-siyasi-ve-fikhi-yorumlar/03-islam-dusuncesinde-itikadi-ve-siyasi-yorumlar.alistirma.md)
+  - ✅ [İslam Düşüncesinde Fıkhi Yorumlar](dersler/tyt-din-kulturu-ve-ahlak-bilgisi/10-islam-dusuncesinde-itikadi-siyasi-ve-fikhi-yorumlar/04-islam-dusuncesinde-fikhi-yorumlar.md) · [alıştırma](dersler/tyt-din-kulturu-ve-ahlak-bilgisi/10-islam-dusuncesinde-itikadi-siyasi-ve-fikhi-yorumlar/04-islam-dusuncesinde-fikhi-yorumlar.alistirma.md)
+  - ✅ [Kur'an'dan Mesajlar: Nisâ Suresi 59. Ayet](dersler/tyt-din-kulturu-ve-ahlak-bilgisi/10-islam-dusuncesinde-itikadi-siyasi-ve-fikhi-yorumlar/05-kur-an-dan-mesajlar-nisa-suresi-59-ayet.md) · [alıştırma](dersler/tyt-din-kulturu-ve-ahlak-bilgisi/10-islam-dusuncesinde-itikadi-siyasi-ve-fikhi-yorumlar/05-kur-an-dan-mesajlar-nisa-suresi-59-ayet.alistirma.md)
 
-## TYT Felsefe (18/50)
+## TYT Felsefe (50/50)
 
 - **1. Felsefeyi Tanıma**
   - ✅ [Felsefenin Anlamı](dersler/tyt-felsefe/01-felsefeyi-tanima/01-felsefenin-anlami.md) · [alıştırma](dersler/tyt-felsefe/01-felsefeyi-tanima/01-felsefenin-anlami.alistirma.md)
@@ -200,18 +200,18 @@ Bu dosyayı `tools/mufredat.py` üretir; elle düzenleme. ✅ = ders ve alışt�
   - ✅ [Düşünme ve Dil İlişkisi - Felsefi Bir Görüşü veya Argümanı Sorgulama](dersler/tyt-felsefe/02-felsefe-ile-dusunme/02-dusunme-ve-dil-iliskisi-felsefi-bir-gorusu-veya-argumani-sor.md) · [alıştırma](dersler/tyt-felsefe/02-felsefe-ile-dusunme/02-dusunme-ve-dil-iliskisi-felsefi-bir-gorusu-veya-argumani-sor.alistirma.md)
 - **3. Varlık Felsefesi**
   - ✅ [Varlık Felsefesinin Konusu ve Problemleri](dersler/tyt-felsefe/03-varlik-felsefesi/01-varlik-felsefesinin-konusu-ve-problemleri.md) · [alıştırma](dersler/tyt-felsefe/03-varlik-felsefesi/01-varlik-felsefesinin-konusu-ve-problemleri.alistirma.md)
-  - ⬜ Varlık Felsefesi Alanındaki Çağdaş Yaklaşımlar — `dersler/tyt-felsefe/03-varlik-felsefesi/02-varlik-felsefesi-alanindaki-cagdas-yaklasimlar.md`
-  - ⬜ Evrende Amaçlılık ve Düzenlilik-Varlık Türlerinin Sınıflandırılması-Bir konunun Varlık Felsefesi Açısından Değerlendirilmesi — `dersler/tyt-felsefe/03-varlik-felsefesi/03-evrende-amaclilik-ve-duzenlilik-varlik-turlerinin-siniflandi.md`
+  - ✅ [Varlık Felsefesi Alanındaki Çağdaş Yaklaşımlar](dersler/tyt-felsefe/03-varlik-felsefesi/02-varlik-felsefesi-alanindaki-cagdas-yaklasimlar.md) · [alıştırma](dersler/tyt-felsefe/03-varlik-felsefesi/02-varlik-felsefesi-alanindaki-cagdas-yaklasimlar.alistirma.md)
+  - ✅ [Evrende Amaçlılık ve Düzenlilik-Varlık Türlerinin Sınıflandırılması-Bir konunun Varlık Felsefesi Açısından Değerlendirilmesi](dersler/tyt-felsefe/03-varlik-felsefesi/03-evrende-amaclilik-ve-duzenlilik-varlik-turlerinin-siniflandi.md) · [alıştırma](dersler/tyt-felsefe/03-varlik-felsefesi/03-evrende-amaclilik-ve-duzenlilik-varlik-turlerinin-siniflandi.alistirma.md)
 - **4. Bilgi Felsefesi**
-  - ⬜ Bilgi Felsefesinin Konusu ve Bilginin İmkânı Problemi — `dersler/tyt-felsefe/04-bilgi-felsefesi/01-bilgi-felsefesinin-konusu-ve-bilginin-imkani-problemi.md`
+  - ✅ [Bilgi Felsefesinin Konusu ve Bilginin İmkânı Problemi](dersler/tyt-felsefe/04-bilgi-felsefesi/01-bilgi-felsefesinin-konusu-ve-bilginin-imkani-problemi.md) · [alıştırma](dersler/tyt-felsefe/04-bilgi-felsefesi/01-bilgi-felsefesinin-konusu-ve-bilginin-imkani-problemi.alistirma.md)
   - ✅ [Bilginin Kaynağı İle İlgili Görüşler](dersler/tyt-felsefe/04-bilgi-felsefesi/02-bilginin-kaynagi-ile-ilgili-gorusler.md) · [alıştırma](dersler/tyt-felsefe/04-bilgi-felsefesi/02-bilginin-kaynagi-ile-ilgili-gorusler.alistirma.md)
   - ✅ [Bilginin Sınırları-Doğru Bilginin Ölçütü-Doğruluk ve Gerçeklik-Bilginin Değeri ve Güvenirliği](dersler/tyt-felsefe/04-bilgi-felsefesi/03-bilginin-sinirlari-dogru-bilginin-olcutu-dogruluk-ve-gercekl.md) · [alıştırma](dersler/tyt-felsefe/04-bilgi-felsefesi/03-bilginin-sinirlari-dogru-bilginin-olcutu-dogruluk-ve-gercekl.alistirma.md)
 - **5. Bilim Felsefesi**
   - ✅ [Bilim Felsefesinin Konusu ve Problemleri](dersler/tyt-felsefe/05-bilim-felsefesi/01-bilim-felsefesinin-konusu-ve-problemleri.md) · [alıştırma](dersler/tyt-felsefe/05-bilim-felsefesi/01-bilim-felsefesinin-konusu-ve-problemleri.alistirma.md)
-  - ⬜ Bilimin Değeri-Bilim Felsefe İlişkisi-Bilim ve Hayat İlişkisi — `dersler/tyt-felsefe/05-bilim-felsefesi/02-bilimin-degeri-bilim-felsefe-iliskisi-bilim-ve-hayat-iliskis.md`
+  - ✅ [Bilimin Değeri-Bilim Felsefe İlişkisi-Bilim ve Hayat İlişkisi](dersler/tyt-felsefe/05-bilim-felsefesi/02-bilimin-degeri-bilim-felsefe-iliskisi-bilim-ve-hayat-iliskis.md) · [alıştırma](dersler/tyt-felsefe/05-bilim-felsefesi/02-bilimin-degeri-bilim-felsefe-iliskisi-bilim-ve-hayat-iliskis.alistirma.md)
 - **6. Ahlak Felsefesi**
-  - ⬜ Ahlak Felsefesinin Konusu ve Problemleri-İyi ve Kötünün Ölçütü — `dersler/tyt-felsefe/06-ahlak-felsefesi/01-ahlak-felsefesinin-konusu-ve-problemleri-iyi-ve-kotunun-olcu.md`
-  - ⬜ Özgürlük ve Sorumluluk — `dersler/tyt-felsefe/06-ahlak-felsefesi/02-ozgurluk-ve-sorumluluk.md`
+  - ✅ [Ahlak Felsefesinin Konusu ve Problemleri-İyi ve Kötünün Ölçütü](dersler/tyt-felsefe/06-ahlak-felsefesi/01-ahlak-felsefesinin-konusu-ve-problemleri-iyi-ve-kotunun-olcu.md) · [alıştırma](dersler/tyt-felsefe/06-ahlak-felsefesi/01-ahlak-felsefesinin-konusu-ve-problemleri-iyi-ve-kotunun-olcu.alistirma.md)
+  - ✅ [Özgürlük ve Sorumluluk](dersler/tyt-felsefe/06-ahlak-felsefesi/02-ozgurluk-ve-sorumluluk.md) · [alıştırma](dersler/tyt-felsefe/06-ahlak-felsefesi/02-ozgurluk-ve-sorumluluk.alistirma.md)
   - ✅ [Evrensel Bir Ahlak Yasasını Kabul Eden Görüşler](dersler/tyt-felsefe/06-ahlak-felsefesi/03-evrensel-bir-ahlak-yasasini-kabul-eden-gorusler.md) · [alıştırma](dersler/tyt-felsefe/06-ahlak-felsefesi/03-evrensel-bir-ahlak-yasasini-kabul-eden-gorusler.alistirma.md)
   - ✅ [Evrensel Bir Ahlak Yasasını Reddeden Görüşler ve Filozoflar](dersler/tyt-felsefe/06-ahlak-felsefesi/04-evrensel-bir-ahlak-yasasini-reddeden-gorusler-ve-filozoflar.md) · [alıştırma](dersler/tyt-felsefe/06-ahlak-felsefesi/04-evrensel-bir-ahlak-yasasini-reddeden-gorusler-ve-filozoflar.alistirma.md)
   - ✅ [İyilik ve Mutluluk İlişkisi-Özgürlük, Sorumluluk ve Kural İlişkisi](dersler/tyt-felsefe/06-ahlak-felsefesi/05-iyilik-ve-mutluluk-iliskisi-ozgurluk-sorumluluk-ve-kural-ili.md) · [alıştırma](dersler/tyt-felsefe/06-ahlak-felsefesi/05-iyilik-ve-mutluluk-iliskisi-ozgurluk-sorumluluk-ve-kural-ili.alistirma.md)
@@ -220,42 +220,42 @@ Bu dosyayı `tools/mufredat.py` üretir; elle düzenleme. ✅ = ders ve alışt�
   - ✅ [Din Felsefesinin Soruları-Teoloji ve Din Felsefesi-Felsefe, Bilim ve Din Açısından Ben Kimim?](dersler/tyt-felsefe/07-din-felsefesi/02-din-felsefesinin-sorulari-teoloji-ve-din-felsefesi-felsefe-b.md) · [alıştırma](dersler/tyt-felsefe/07-din-felsefesi/02-din-felsefesinin-sorulari-teoloji-ve-din-felsefesi-felsefe-b.alistirma.md)
 - **8. Siyaset Felsefesi**
   - ✅ [Siyaset Felsefesinin Konusu ve Problemleri-Hak, Adalet, Özgürlük-İktidarın Kaynağı](dersler/tyt-felsefe/08-siyaset-felsefesi/01-siyaset-felsefesinin-konusu-ve-problemleri-hak-adalet-ozgurl.md) · [alıştırma](dersler/tyt-felsefe/08-siyaset-felsefesi/01-siyaset-felsefesinin-konusu-ve-problemleri-hak-adalet-ozgurl.alistirma.md)
-  - ⬜ İdeal Devlet Düzenine Yönelik Görüşler-Ütopya — `dersler/tyt-felsefe/08-siyaset-felsefesi/02-ideal-devlet-duzenine-yonelik-gorusler-utopya.md`
-  - ⬜ Egemenlik Sorunu-Toplumsal Sorunlara Felsefi Bakış — `dersler/tyt-felsefe/08-siyaset-felsefesi/03-egemenlik-sorunu-toplumsal-sorunlara-felsefi-bakis.md`
+  - ✅ [İdeal Devlet Düzenine Yönelik Görüşler-Ütopya](dersler/tyt-felsefe/08-siyaset-felsefesi/02-ideal-devlet-duzenine-yonelik-gorusler-utopya.md) · [alıştırma](dersler/tyt-felsefe/08-siyaset-felsefesi/02-ideal-devlet-duzenine-yonelik-gorusler-utopya.alistirma.md)
+  - ✅ [Egemenlik Sorunu-Toplumsal Sorunlara Felsefi Bakış](dersler/tyt-felsefe/08-siyaset-felsefesi/03-egemenlik-sorunu-toplumsal-sorunlara-felsefi-bakis.md) · [alıştırma](dersler/tyt-felsefe/08-siyaset-felsefesi/03-egemenlik-sorunu-toplumsal-sorunlara-felsefi-bakis.alistirma.md)
 - **9. Sanat Felsefesi**
-  - ⬜ Sanat Felsefesinin Konusu ve Problemleri-Güzellik-Sanat Nedir? — `dersler/tyt-felsefe/09-sanat-felsefesi/01-sanat-felsefesinin-konusu-ve-problemleri-guzellik-sanat-nedi.md`
+  - ✅ [Sanat Felsefesinin Konusu ve Problemleri-Güzellik-Sanat Nedir?](dersler/tyt-felsefe/09-sanat-felsefesi/01-sanat-felsefesinin-konusu-ve-problemleri-guzellik-sanat-nedi.md) · [alıştırma](dersler/tyt-felsefe/09-sanat-felsefesi/01-sanat-felsefesinin-konusu-ve-problemleri-guzellik-sanat-nedi.alistirma.md)
   - ✅ [Sanat Kuramları-Sanat Eserinin Özellikleri-Sanat ve Duyarlılık-Şehir, İnsan ve Sanat](dersler/tyt-felsefe/09-sanat-felsefesi/02-sanat-kuramlari-sanat-eserinin-ozellikleri-sanat-ve-duyarlil.md) · [alıştırma](dersler/tyt-felsefe/09-sanat-felsefesi/02-sanat-kuramlari-sanat-eserinin-ozellikleri-sanat-ve-duyarlil.alistirma.md)
 - **10. Felsefi Okuma ve Yazma**
   - ✅ [Felsefi Okuma ve Yazma](dersler/tyt-felsefe/10-felsefi-okuma-ve-yazma/01-felsefi-okuma-ve-yazma.md) · [alıştırma](dersler/tyt-felsefe/10-felsefi-okuma-ve-yazma/01-felsefi-okuma-ve-yazma.alistirma.md)
 - **11. MÖ 6. Yüzyıl-MS 2. Yüzyıl Felsefesi**
   - ✅ [İlk Medeniyetlerin Felsefenin Doğuşuna Etkisi-Anadolu’da Yaşamış Filozoflar](dersler/tyt-felsefe/11-mo-6-yuzyil-ms-2-yuzyil-felsefesi/01-ilk-medeniyetlerin-felsefenin-dogusuna-etkisi-anadolu-da-yas.md) · [alıştırma](dersler/tyt-felsefe/11-mo-6-yuzyil-ms-2-yuzyil-felsefesi/01-ilk-medeniyetlerin-felsefenin-dogusuna-etkisi-anadolu-da-yas.alistirma.md)
-  - ⬜ İlk Neden(Arkhe) ve Değişim Problemi — `dersler/tyt-felsefe/11-mo-6-yuzyil-ms-2-yuzyil-felsefesi/02-ilk-neden-arkhe-ve-degisim-problemi.md`
-  - ⬜ Sofistler ile Sokrates'in Bilgi ve Değer Anlayışları — `dersler/tyt-felsefe/11-mo-6-yuzyil-ms-2-yuzyil-felsefesi/03-sofistler-ile-sokrates-in-bilgi-ve-deger-anlayislari.md`
-  - ⬜ Platon’un Varlık, Bilgi ve Değer Anlayışı — `dersler/tyt-felsefe/11-mo-6-yuzyil-ms-2-yuzyil-felsefesi/04-platon-un-varlik-bilgi-ve-deger-anlayisi.md`
-  - ⬜ Aristoteles’in Varlık, Bilgi ve Değer Anlayışı — `dersler/tyt-felsefe/11-mo-6-yuzyil-ms-2-yuzyil-felsefesi/05-aristoteles-in-varlik-bilgi-ve-deger-anlayisi.md`
-  - ⬜ Görüş Analizi: Konfüçyüs, Sokrates, Platon ve Aristoteles — `dersler/tyt-felsefe/11-mo-6-yuzyil-ms-2-yuzyil-felsefesi/06-gorus-analizi-konfucyus-sokrates-platon-ve-aristoteles.md`
+  - ✅ [İlk Neden(Arkhe) ve Değişim Problemi](dersler/tyt-felsefe/11-mo-6-yuzyil-ms-2-yuzyil-felsefesi/02-ilk-neden-arkhe-ve-degisim-problemi.md) · [alıştırma](dersler/tyt-felsefe/11-mo-6-yuzyil-ms-2-yuzyil-felsefesi/02-ilk-neden-arkhe-ve-degisim-problemi.alistirma.md)
+  - ✅ [Sofistler ile Sokrates'in Bilgi ve Değer Anlayışları](dersler/tyt-felsefe/11-mo-6-yuzyil-ms-2-yuzyil-felsefesi/03-sofistler-ile-sokrates-in-bilgi-ve-deger-anlayislari.md) · [alıştırma](dersler/tyt-felsefe/11-mo-6-yuzyil-ms-2-yuzyil-felsefesi/03-sofistler-ile-sokrates-in-bilgi-ve-deger-anlayislari.alistirma.md)
+  - ✅ [Platon’un Varlık, Bilgi ve Değer Anlayışı](dersler/tyt-felsefe/11-mo-6-yuzyil-ms-2-yuzyil-felsefesi/04-platon-un-varlik-bilgi-ve-deger-anlayisi.md) · [alıştırma](dersler/tyt-felsefe/11-mo-6-yuzyil-ms-2-yuzyil-felsefesi/04-platon-un-varlik-bilgi-ve-deger-anlayisi.alistirma.md)
+  - ✅ [Aristoteles’in Varlık, Bilgi ve Değer Anlayışı](dersler/tyt-felsefe/11-mo-6-yuzyil-ms-2-yuzyil-felsefesi/05-aristoteles-in-varlik-bilgi-ve-deger-anlayisi.md) · [alıştırma](dersler/tyt-felsefe/11-mo-6-yuzyil-ms-2-yuzyil-felsefesi/05-aristoteles-in-varlik-bilgi-ve-deger-anlayisi.alistirma.md)
+  - ✅ [Görüş Analizi: Konfüçyüs, Sokrates, Platon ve Aristoteles](dersler/tyt-felsefe/11-mo-6-yuzyil-ms-2-yuzyil-felsefesi/06-gorus-analizi-konfucyus-sokrates-platon-ve-aristoteles.md) · [alıştırma](dersler/tyt-felsefe/11-mo-6-yuzyil-ms-2-yuzyil-felsefesi/06-gorus-analizi-konfucyus-sokrates-platon-ve-aristoteles.alistirma.md)
 - **12. MS 2. Yüzyıl-MS 15. Yüzyıl Felsefesi**
-  - ⬜ MS2.Yüzyıl-MS 15.Yüzyıl Felsefesinin Ortaya Çıkışı-Hristiyan Felsefesinin Özellikleri ve Problemleri — `dersler/tyt-felsefe/12-ms-2-yuzyil-ms-15-yuzyil-felsefesi/01-ms2-yuzyil-ms-15-yuzyil-felsefesinin-ortaya-cikisi-hristiyan.md`
-  - ⬜ İslam Felsefesinin Özellikleri ve Problemleri — `dersler/tyt-felsefe/12-ms-2-yuzyil-ms-15-yuzyil-felsefesi/02-islam-felsefesinin-ozellikleri-ve-problemleri.md`
-  - ⬜ İnanç-Akıl İlişkisi - Çeviri Faaliyetleri — `dersler/tyt-felsefe/12-ms-2-yuzyil-ms-15-yuzyil-felsefesi/03-inanc-akil-iliskisi-ceviri-faaliyetleri.md`
-  - ⬜ Görüş Analizi (Augustinus, Fârâbî, İbn Sîna, Gâzâlî ve İbn Rüşd)-Tasavvuf Düşüncesi — `dersler/tyt-felsefe/12-ms-2-yuzyil-ms-15-yuzyil-felsefesi/04-gorus-analizi-augustinus-farabi-ibn-sina-gazali-ve-ibn-rusd.md`
+  - ✅ [MS2.Yüzyıl-MS 15.Yüzyıl Felsefesinin Ortaya Çıkışı-Hristiyan Felsefesinin Özellikleri ve Problemleri](dersler/tyt-felsefe/12-ms-2-yuzyil-ms-15-yuzyil-felsefesi/01-ms2-yuzyil-ms-15-yuzyil-felsefesinin-ortaya-cikisi-hristiyan.md) · [alıştırma](dersler/tyt-felsefe/12-ms-2-yuzyil-ms-15-yuzyil-felsefesi/01-ms2-yuzyil-ms-15-yuzyil-felsefesinin-ortaya-cikisi-hristiyan.alistirma.md)
+  - ✅ [İslam Felsefesinin Özellikleri ve Problemleri](dersler/tyt-felsefe/12-ms-2-yuzyil-ms-15-yuzyil-felsefesi/02-islam-felsefesinin-ozellikleri-ve-problemleri.md) · [alıştırma](dersler/tyt-felsefe/12-ms-2-yuzyil-ms-15-yuzyil-felsefesi/02-islam-felsefesinin-ozellikleri-ve-problemleri.alistirma.md)
+  - ✅ [İnanç-Akıl İlişkisi - Çeviri Faaliyetleri](dersler/tyt-felsefe/12-ms-2-yuzyil-ms-15-yuzyil-felsefesi/03-inanc-akil-iliskisi-ceviri-faaliyetleri.md) · [alıştırma](dersler/tyt-felsefe/12-ms-2-yuzyil-ms-15-yuzyil-felsefesi/03-inanc-akil-iliskisi-ceviri-faaliyetleri.alistirma.md)
+  - ✅ [Görüş Analizi (Augustinus, Fârâbî, İbn Sîna, Gâzâlî ve İbn Rüşd)-Tasavvuf Düşüncesi](dersler/tyt-felsefe/12-ms-2-yuzyil-ms-15-yuzyil-felsefesi/04-gorus-analizi-augustinus-farabi-ibn-sina-gazali-ve-ibn-rusd.md) · [alıştırma](dersler/tyt-felsefe/12-ms-2-yuzyil-ms-15-yuzyil-felsefesi/04-gorus-analizi-augustinus-farabi-ibn-sina-gazali-ve-ibn-rusd.alistirma.md)
 - **13. 15. Yüzyıl-17. Yüzyıl Felsefesi**
-  - ⬜ 15. Yüzyıl-17. Yüzyıl Felsefesinin Ortaya Çıkışı — `dersler/tyt-felsefe/13-15-yuzyil-17-yuzyil-felsefesi/01-15-yuzyil-17-yuzyil-felsefesinin-ortaya-cikisi.md`
-  - ⬜ 15. Yüzyıl-17. Yüzyıl Felsefesinde Öne Çıkan Görüşler — `dersler/tyt-felsefe/13-15-yuzyil-17-yuzyil-felsefesi/02-15-yuzyil-17-yuzyil-felsefesinde-one-cikan-gorusler.md`
-  - ⬜ Bilimsel Çalışmaların 15. Yüzyıl-17. Yüzyıl Felsefesine Etkisi — `dersler/tyt-felsefe/13-15-yuzyil-17-yuzyil-felsefesi/03-bilimsel-calismalarin-15-yuzyil-17-yuzyil-felsefesine-etkisi.md`
-  - ⬜ Görüş Analizi: R. Descartes, B. Spinoza ve T. Hobbes — `dersler/tyt-felsefe/13-15-yuzyil-17-yuzyil-felsefesi/04-gorus-analizi-r-descartes-b-spinoza-ve-t-hobbes.md`
+  - ✅ [15. Yüzyıl-17. Yüzyıl Felsefesinin Ortaya Çıkışı](dersler/tyt-felsefe/13-15-yuzyil-17-yuzyil-felsefesi/01-15-yuzyil-17-yuzyil-felsefesinin-ortaya-cikisi.md) · [alıştırma](dersler/tyt-felsefe/13-15-yuzyil-17-yuzyil-felsefesi/01-15-yuzyil-17-yuzyil-felsefesinin-ortaya-cikisi.alistirma.md)
+  - ✅ [15. Yüzyıl-17. Yüzyıl Felsefesinde Öne Çıkan Görüşler](dersler/tyt-felsefe/13-15-yuzyil-17-yuzyil-felsefesi/02-15-yuzyil-17-yuzyil-felsefesinde-one-cikan-gorusler.md) · [alıştırma](dersler/tyt-felsefe/13-15-yuzyil-17-yuzyil-felsefesi/02-15-yuzyil-17-yuzyil-felsefesinde-one-cikan-gorusler.alistirma.md)
+  - ✅ [Bilimsel Çalışmaların 15. Yüzyıl-17. Yüzyıl Felsefesine Etkisi](dersler/tyt-felsefe/13-15-yuzyil-17-yuzyil-felsefesi/03-bilimsel-calismalarin-15-yuzyil-17-yuzyil-felsefesine-etkisi.md) · [alıştırma](dersler/tyt-felsefe/13-15-yuzyil-17-yuzyil-felsefesi/03-bilimsel-calismalarin-15-yuzyil-17-yuzyil-felsefesine-etkisi.alistirma.md)
+  - ✅ [Görüş Analizi: R. Descartes, B. Spinoza ve T. Hobbes](dersler/tyt-felsefe/13-15-yuzyil-17-yuzyil-felsefesi/04-gorus-analizi-r-descartes-b-spinoza-ve-t-hobbes.md) · [alıştırma](dersler/tyt-felsefe/13-15-yuzyil-17-yuzyil-felsefesi/04-gorus-analizi-r-descartes-b-spinoza-ve-t-hobbes.alistirma.md)
 - **14. 18. Yüzyıl-19. Yüzyıl Felsefesi**
-  - ⬜ 18. Yüzyıl-19. Yüzyıl Felsefesinin Ortaya Çıkışı-Genel Özellikleri - Dil ve Edebiyatla İlişkisi — `dersler/tyt-felsefe/14-18-yuzyil-19-yuzyil-felsefesi/01-18-yuzyil-19-yuzyil-felsefesinin-ortaya-cikisi-genel-ozellik.md`
-  - ⬜ 18. Yüzyıl-19. Yüzyıl Felsefesinin Öne Çıkan Problemleri-1 — `dersler/tyt-felsefe/14-18-yuzyil-19-yuzyil-felsefesi/02-18-yuzyil-19-yuzyil-felsefesinin-one-cikan-problemleri-1.md`
-  - ⬜ 18. Yüzyıl-19. Yüzyıl Felsefesinin Öne Çıkan Problemleri-2 — `dersler/tyt-felsefe/14-18-yuzyil-19-yuzyil-felsefesi/03-18-yuzyil-19-yuzyil-felsefesinin-one-cikan-problemleri-2.md`
-  - ⬜ Görüş Analizi: J. Locke, I. Kant ve F. Hegel — `dersler/tyt-felsefe/14-18-yuzyil-19-yuzyil-felsefesi/04-gorus-analizi-j-locke-i-kant-ve-f-hegel.md`
+  - ✅ [18. Yüzyıl-19. Yüzyıl Felsefesinin Ortaya Çıkışı-Genel Özellikleri - Dil ve Edebiyatla İlişkisi](dersler/tyt-felsefe/14-18-yuzyil-19-yuzyil-felsefesi/01-18-yuzyil-19-yuzyil-felsefesinin-ortaya-cikisi-genel-ozellik.md) · [alıştırma](dersler/tyt-felsefe/14-18-yuzyil-19-yuzyil-felsefesi/01-18-yuzyil-19-yuzyil-felsefesinin-ortaya-cikisi-genel-ozellik.alistirma.md)
+  - ✅ [18. Yüzyıl-19. Yüzyıl Felsefesinin Öne Çıkan Problemleri-1](dersler/tyt-felsefe/14-18-yuzyil-19-yuzyil-felsefesi/02-18-yuzyil-19-yuzyil-felsefesinin-one-cikan-problemleri-1.md) · [alıştırma](dersler/tyt-felsefe/14-18-yuzyil-19-yuzyil-felsefesi/02-18-yuzyil-19-yuzyil-felsefesinin-one-cikan-problemleri-1.alistirma.md)
+  - ✅ [18. Yüzyıl-19. Yüzyıl Felsefesinin Öne Çıkan Problemleri-2](dersler/tyt-felsefe/14-18-yuzyil-19-yuzyil-felsefesi/03-18-yuzyil-19-yuzyil-felsefesinin-one-cikan-problemleri-2.md) · [alıştırma](dersler/tyt-felsefe/14-18-yuzyil-19-yuzyil-felsefesi/03-18-yuzyil-19-yuzyil-felsefesinin-one-cikan-problemleri-2.alistirma.md)
+  - ✅ [Görüş Analizi: J. Locke, I. Kant ve F. Hegel](dersler/tyt-felsefe/14-18-yuzyil-19-yuzyil-felsefesi/04-gorus-analizi-j-locke-i-kant-ve-f-hegel.md) · [alıştırma](dersler/tyt-felsefe/14-18-yuzyil-19-yuzyil-felsefesi/04-gorus-analizi-j-locke-i-kant-ve-f-hegel.alistirma.md)
 - **15. 20. Yüzyıl Felsefesi**
-  - ⬜ 20. Yüzyıl Felsefesinin Ortaya Çıkışı — `dersler/tyt-felsefe/15-20-yuzyil-felsefesi/01-20-yuzyil-felsefesinin-ortaya-cikisi.md`
-  - ⬜ 20. Yüzyıl Felsefesi:Fenomenoloji, Hermeneutik, Varoluşçuluk — `dersler/tyt-felsefe/15-20-yuzyil-felsefesi/02-20-yuzyil-felsefesi-fenomenoloji-hermeneutik-varolusculuk.md`
-  - ⬜ 20. Yüzyıl Felsefesi: Diyalektik Materyalizm, Mantıksal Pozitivizm, Yeni Ontoloji — `dersler/tyt-felsefe/15-20-yuzyil-felsefesi/03-20-yuzyil-felsefesi-diyalektik-materyalizm-mantiksal-pozitiv.md`
-  - ⬜ Türkiye’de Felsefi Düşünceye Katkıda Bulunan Felsefeciler-Çağımızın Felsefecileri-Yaşadıkları Yerler — `dersler/tyt-felsefe/15-20-yuzyil-felsefesi/04-turkiye-de-felsefi-dusunceye-katkida-bulunan-felsefeciler-ca.md`
-  - ⬜ Görüş Analizi: F. Nietzsche, H. Bergson, J. P. Sartre ve T. Kuhn — `dersler/tyt-felsefe/15-20-yuzyil-felsefesi/05-gorus-analizi-f-nietzsche-h-bergson-j-p-sartre-ve-t-kuhn.md`
-  - ⬜ N. Topçu, T. Mengüşoğlu ve K. Popper’ın Görüşlerinin Tartışılması — `dersler/tyt-felsefe/15-20-yuzyil-felsefesi/06-n-topcu-t-mengusoglu-ve-k-popper-in-goruslerinin-tartisilmas.md`
+  - ✅ [20. Yüzyıl Felsefesinin Ortaya Çıkışı](dersler/tyt-felsefe/15-20-yuzyil-felsefesi/01-20-yuzyil-felsefesinin-ortaya-cikisi.md) · [alıştırma](dersler/tyt-felsefe/15-20-yuzyil-felsefesi/01-20-yuzyil-felsefesinin-ortaya-cikisi.alistirma.md)
+  - ✅ [20. Yüzyıl Felsefesi:Fenomenoloji, Hermeneutik, Varoluşçuluk](dersler/tyt-felsefe/15-20-yuzyil-felsefesi/02-20-yuzyil-felsefesi-fenomenoloji-hermeneutik-varolusculuk.md) · [alıştırma](dersler/tyt-felsefe/15-20-yuzyil-felsefesi/02-20-yuzyil-felsefesi-fenomenoloji-hermeneutik-varolusculuk.alistirma.md)
+  - ✅ [20. Yüzyıl Felsefesi: Diyalektik Materyalizm, Mantıksal Pozitivizm, Yeni Ontoloji](dersler/tyt-felsefe/15-20-yuzyil-felsefesi/03-20-yuzyil-felsefesi-diyalektik-materyalizm-mantiksal-pozitiv.md) · [alıştırma](dersler/tyt-felsefe/15-20-yuzyil-felsefesi/03-20-yuzyil-felsefesi-diyalektik-materyalizm-mantiksal-pozitiv.alistirma.md)
+  - ✅ [Türkiye’de Felsefi Düşünceye Katkıda Bulunan Felsefeciler-Çağımızın Felsefecileri-Yaşadıkları Yerler](dersler/tyt-felsefe/15-20-yuzyil-felsefesi/04-turkiye-de-felsefi-dusunceye-katkida-bulunan-felsefeciler-ca.md) · [alıştırma](dersler/tyt-felsefe/15-20-yuzyil-felsefesi/04-turkiye-de-felsefi-dusunceye-katkida-bulunan-felsefeciler-ca.alistirma.md)
+  - ✅ [Görüş Analizi: F. Nietzsche, H. Bergson, J. P. Sartre ve T. Kuhn](dersler/tyt-felsefe/15-20-yuzyil-felsefesi/05-gorus-analizi-f-nietzsche-h-bergson-j-p-sartre-ve-t-kuhn.md) · [alıştırma](dersler/tyt-felsefe/15-20-yuzyil-felsefesi/05-gorus-analizi-f-nietzsche-h-bergson-j-p-sartre-ve-t-kuhn.alistirma.md)
+  - ✅ [N. Topçu, T. Mengüşoğlu ve K. Popper’ın Görüşlerinin Tartışılması](dersler/tyt-felsefe/15-20-yuzyil-felsefesi/06-n-topcu-t-mengusoglu-ve-k-popper-in-goruslerinin-tartisilmas.md) · [alıştırma](dersler/tyt-felsefe/15-20-yuzyil-felsefesi/06-n-topcu-t-mengusoglu-ve-k-popper-in-goruslerinin-tartisilmas.alistirma.md)
 
 ## TYT Fizik (52/52)
 
@@ -521,81 +521,81 @@ Bu dosyayı `tools/mufredat.py` üretir; elle düzenleme. ✅ = ders ve alışt�
   - ✅ [Dik Piramitler](dersler/tyt-matematik/26-kati-cisimler/03-dik-piramitler.md) · [alıştırma](dersler/tyt-matematik/26-kati-cisimler/03-dik-piramitler.alistirma.md)
   - ✅ [Düzgün Dört Yüzlü](dersler/tyt-matematik/26-kati-cisimler/04-duzgun-dort-yuzlu.md) · [alıştırma](dersler/tyt-matematik/26-kati-cisimler/04-duzgun-dort-yuzlu.alistirma.md)
 
-## TYT Tarih (2/54)
+## TYT Tarih (54/54)
 
 - **1. Tarih ve Zaman**
   - ✅ [İnsanlığın Hafızası Tarih](dersler/tyt-tarih/01-tarih-ve-zaman/01-insanligin-hafizasi-tarih.md) · [alıştırma](dersler/tyt-tarih/01-tarih-ve-zaman/01-insanligin-hafizasi-tarih.alistirma.md)
   - ✅ [Zamanın Taksimi](dersler/tyt-tarih/01-tarih-ve-zaman/02-zamanin-taksimi.md) · [alıştırma](dersler/tyt-tarih/01-tarih-ve-zaman/02-zamanin-taksimi.alistirma.md)
 - **2. İlk ve Orta Çağlarda Türk Dünyası**
-  - ⬜ Avrasya’da İlk Türk İzleri-Coğrafya ile Oluşan Yaşam Tarzı — `dersler/tyt-tarih/02-ilk-ve-orta-caglarda-turk-dunyasi/01-avrasya-da-ilk-turk-izleri-cografya-ile-olusan-yasam-tarzi.md`
-  - ⬜ Boylardan Devlete-I — `dersler/tyt-tarih/02-ilk-ve-orta-caglarda-turk-dunyasi/02-boylardan-devlete-i.md`
-  - ⬜ Boylardan Devlete-II — `dersler/tyt-tarih/02-ilk-ve-orta-caglarda-turk-dunyasi/03-boylardan-devlete-ii.md`
-  - ⬜ Kavimler Göçü — `dersler/tyt-tarih/02-ilk-ve-orta-caglarda-turk-dunyasi/04-kavimler-gocu.md`
+  - ✅ [Avrasya’da İlk Türk İzleri-Coğrafya ile Oluşan Yaşam Tarzı](dersler/tyt-tarih/02-ilk-ve-orta-caglarda-turk-dunyasi/01-avrasya-da-ilk-turk-izleri-cografya-ile-olusan-yasam-tarzi.md) · [alıştırma](dersler/tyt-tarih/02-ilk-ve-orta-caglarda-turk-dunyasi/01-avrasya-da-ilk-turk-izleri-cografya-ile-olusan-yasam-tarzi.alistirma.md)
+  - ✅ [Boylardan Devlete-I](dersler/tyt-tarih/02-ilk-ve-orta-caglarda-turk-dunyasi/02-boylardan-devlete-i.md) · [alıştırma](dersler/tyt-tarih/02-ilk-ve-orta-caglarda-turk-dunyasi/02-boylardan-devlete-i.alistirma.md)
+  - ✅ [Boylardan Devlete-II](dersler/tyt-tarih/02-ilk-ve-orta-caglarda-turk-dunyasi/03-boylardan-devlete-ii.md) · [alıştırma](dersler/tyt-tarih/02-ilk-ve-orta-caglarda-turk-dunyasi/03-boylardan-devlete-ii.alistirma.md)
+  - ✅ [Kavimler Göçü](dersler/tyt-tarih/02-ilk-ve-orta-caglarda-turk-dunyasi/04-kavimler-gocu.md) · [alıştırma](dersler/tyt-tarih/02-ilk-ve-orta-caglarda-turk-dunyasi/04-kavimler-gocu.alistirma.md)
 - **3. İslam Medeniyetinin Doğuşu**
-  - ⬜ İslamiyet’in Doğduğu Dönemde Dünya, İslamiyet Yayılıyor — `dersler/tyt-tarih/03-islam-medeniyetinin-dogusu/01-islamiyet-in-dogdugu-donemde-dunya-islamiyet-yayiliyor.md`
-  - ⬜ Emeviler — `dersler/tyt-tarih/03-islam-medeniyetinin-dogusu/02-emeviler.md`
-  - ⬜ Abbasi Devleti ve Türkler-Bilim Medeniyeti — `dersler/tyt-tarih/03-islam-medeniyetinin-dogusu/03-abbasi-devleti-ve-turkler-bilim-medeniyeti.md`
+  - ✅ [İslamiyet’in Doğduğu Dönemde Dünya, İslamiyet Yayılıyor](dersler/tyt-tarih/03-islam-medeniyetinin-dogusu/01-islamiyet-in-dogdugu-donemde-dunya-islamiyet-yayiliyor.md) · [alıştırma](dersler/tyt-tarih/03-islam-medeniyetinin-dogusu/01-islamiyet-in-dogdugu-donemde-dunya-islamiyet-yayiliyor.alistirma.md)
+  - ✅ [Emeviler](dersler/tyt-tarih/03-islam-medeniyetinin-dogusu/02-emeviler.md) · [alıştırma](dersler/tyt-tarih/03-islam-medeniyetinin-dogusu/02-emeviler.alistirma.md)
+  - ✅ [Abbasi Devleti ve Türkler-Bilim Medeniyeti](dersler/tyt-tarih/03-islam-medeniyetinin-dogusu/03-abbasi-devleti-ve-turkler-bilim-medeniyeti.md) · [alıştırma](dersler/tyt-tarih/03-islam-medeniyetinin-dogusu/03-abbasi-devleti-ve-turkler-bilim-medeniyeti.alistirma.md)
 - **4. Türk İslam Tarihindeki Siyasi Gelişmeler, Türklerin İslamiyet'i Kabulü**
-  - ⬜ Türklerin İslamiyet’i Kabulü — `dersler/tyt-tarih/04-turk-islam-tarihindeki-siyasi-gelismeler-turklerin-islamiyet/01-turklerin-islamiyet-i-kabulu.md`
-  - ⬜ İslamiyet’in Türk Devlet ve Toplum Yapısına Etkisi — `dersler/tyt-tarih/04-turk-islam-tarihindeki-siyasi-gelismeler-turklerin-islamiyet/02-islamiyet-in-turk-devlet-ve-toplum-yapisina-etkisi.md`
-  - ⬜ Büyük Selçuklu Devleti — `dersler/tyt-tarih/04-turk-islam-tarihindeki-siyasi-gelismeler-turklerin-islamiyet/03-buyuk-selcuklu-devleti.md`
+  - ✅ [Türklerin İslamiyet’i Kabulü](dersler/tyt-tarih/04-turk-islam-tarihindeki-siyasi-gelismeler-turklerin-islamiyet/01-turklerin-islamiyet-i-kabulu.md) · [alıştırma](dersler/tyt-tarih/04-turk-islam-tarihindeki-siyasi-gelismeler-turklerin-islamiyet/01-turklerin-islamiyet-i-kabulu.alistirma.md)
+  - ✅ [İslamiyet’in Türk Devlet ve Toplum Yapısına Etkisi](dersler/tyt-tarih/04-turk-islam-tarihindeki-siyasi-gelismeler-turklerin-islamiyet/02-islamiyet-in-turk-devlet-ve-toplum-yapisina-etkisi.md) · [alıştırma](dersler/tyt-tarih/04-turk-islam-tarihindeki-siyasi-gelismeler-turklerin-islamiyet/02-islamiyet-in-turk-devlet-ve-toplum-yapisina-etkisi.alistirma.md)
+  - ✅ [Büyük Selçuklu Devleti](dersler/tyt-tarih/04-turk-islam-tarihindeki-siyasi-gelismeler-turklerin-islamiyet/03-buyuk-selcuklu-devleti.md) · [alıştırma](dersler/tyt-tarih/04-turk-islam-tarihindeki-siyasi-gelismeler-turklerin-islamiyet/03-buyuk-selcuklu-devleti.alistirma.md)
 - **5. Yerleşme ve Devletleşme Sürecinde Selçuklu Türkiyesi**
-  - ⬜ Türklerin Anadolu’ya Yerleşme Süreci — `dersler/tyt-tarih/05-yerlesme-ve-devletlesme-surecinde-selcuklu-turkiyesi/01-turklerin-anadolu-ya-yerlesme-sureci.md`
-  - ⬜ Anadolu’nun İlk Türk Siyasi Teşekkülleri — `dersler/tyt-tarih/05-yerlesme-ve-devletlesme-surecinde-selcuklu-turkiyesi/02-anadolu-nun-ilk-turk-siyasi-tesekkulleri.md`
-  - ⬜ Hilal ve Haç Mücadelesi — `dersler/tyt-tarih/05-yerlesme-ve-devletlesme-surecinde-selcuklu-turkiyesi/03-hilal-ve-hac-mucadelesi.md`
-  - ⬜ Moğol İstilası ve Anadolu — `dersler/tyt-tarih/05-yerlesme-ve-devletlesme-surecinde-selcuklu-turkiyesi/04-mogol-istilasi-ve-anadolu.md`
+  - ✅ [Türklerin Anadolu’ya Yerleşme Süreci](dersler/tyt-tarih/05-yerlesme-ve-devletlesme-surecinde-selcuklu-turkiyesi/01-turklerin-anadolu-ya-yerlesme-sureci.md) · [alıştırma](dersler/tyt-tarih/05-yerlesme-ve-devletlesme-surecinde-selcuklu-turkiyesi/01-turklerin-anadolu-ya-yerlesme-sureci.alistirma.md)
+  - ✅ [Anadolu’nun İlk Türk Siyasi Teşekkülleri](dersler/tyt-tarih/05-yerlesme-ve-devletlesme-surecinde-selcuklu-turkiyesi/02-anadolu-nun-ilk-turk-siyasi-tesekkulleri.md) · [alıştırma](dersler/tyt-tarih/05-yerlesme-ve-devletlesme-surecinde-selcuklu-turkiyesi/02-anadolu-nun-ilk-turk-siyasi-tesekkulleri.alistirma.md)
+  - ✅ [Hilal ve Haç Mücadelesi](dersler/tyt-tarih/05-yerlesme-ve-devletlesme-surecinde-selcuklu-turkiyesi/03-hilal-ve-hac-mucadelesi.md) · [alıştırma](dersler/tyt-tarih/05-yerlesme-ve-devletlesme-surecinde-selcuklu-turkiyesi/03-hilal-ve-hac-mucadelesi.alistirma.md)
+  - ✅ [Moğol İstilası ve Anadolu](dersler/tyt-tarih/05-yerlesme-ve-devletlesme-surecinde-selcuklu-turkiyesi/04-mogol-istilasi-ve-anadolu.md) · [alıştırma](dersler/tyt-tarih/05-yerlesme-ve-devletlesme-surecinde-selcuklu-turkiyesi/04-mogol-istilasi-ve-anadolu.alistirma.md)
 - **6. Beylikten Devlete Osmanlı Siyaseti (1302-1453)**
-  - ⬜ Osmanlı Beyliği'nin Kuruluşu ve İlk Fetihleri — `dersler/tyt-tarih/06-beylikten-devlete-osmanli-siyaseti-1302-1453/01-osmanli-beyligi-nin-kurulusu-ve-ilk-fetihleri.md`
-  - ⬜ Osmanlı Devleti’nin Rumeli’deki İskân ve İstimâlet Politikası — `dersler/tyt-tarih/06-beylikten-devlete-osmanli-siyaseti-1302-1453/02-osmanli-devleti-nin-rumeli-deki-iskan-ve-istimalet-politikas.md`
-  - ⬜ Anadolu’da Türk Siyasi Birliğini Sağlama Çabaları — `dersler/tyt-tarih/06-beylikten-devlete-osmanli-siyaseti-1302-1453/03-anadolu-da-turk-siyasi-birligini-saglama-cabalari.md`
+  - ✅ [Osmanlı Beyliği'nin Kuruluşu ve İlk Fetihleri](dersler/tyt-tarih/06-beylikten-devlete-osmanli-siyaseti-1302-1453/01-osmanli-beyligi-nin-kurulusu-ve-ilk-fetihleri.md) · [alıştırma](dersler/tyt-tarih/06-beylikten-devlete-osmanli-siyaseti-1302-1453/01-osmanli-beyligi-nin-kurulusu-ve-ilk-fetihleri.alistirma.md)
+  - ✅ [Osmanlı Devleti’nin Rumeli’deki İskân ve İstimâlet Politikası](dersler/tyt-tarih/06-beylikten-devlete-osmanli-siyaseti-1302-1453/02-osmanli-devleti-nin-rumeli-deki-iskan-ve-istimalet-politikas.md) · [alıştırma](dersler/tyt-tarih/06-beylikten-devlete-osmanli-siyaseti-1302-1453/02-osmanli-devleti-nin-rumeli-deki-iskan-ve-istimalet-politikas.alistirma.md)
+  - ✅ [Anadolu’da Türk Siyasi Birliğini Sağlama Çabaları](dersler/tyt-tarih/06-beylikten-devlete-osmanli-siyaseti-1302-1453/03-anadolu-da-turk-siyasi-birligini-saglama-cabalari.md) · [alıştırma](dersler/tyt-tarih/06-beylikten-devlete-osmanli-siyaseti-1302-1453/03-anadolu-da-turk-siyasi-birligini-saglama-cabalari.alistirma.md)
 - **7. Devletleşme Sürecinde Savaşçılar ve Askerler**
-  - ⬜ Devletleşme Sürecinde Savaşçılar ve Askerler — `dersler/tyt-tarih/07-devletlesme-surecinde-savascilar-ve-askerler/01-devletlesme-surecinde-savascilar-ve-askerler.md`
+  - ✅ [Devletleşme Sürecinde Savaşçılar ve Askerler](dersler/tyt-tarih/07-devletlesme-surecinde-savascilar-ve-askerler/01-devletlesme-surecinde-savascilar-ve-askerler.md) · [alıştırma](dersler/tyt-tarih/07-devletlesme-surecinde-savascilar-ve-askerler/01-devletlesme-surecinde-savascilar-ve-askerler.alistirma.md)
 - **8. Beylikten Devlete Osmanlı Medeniyeti**
-  - ⬜ Beylikten Devlete Osmanlı Medeniyeti — `dersler/tyt-tarih/08-beylikten-devlete-osmanli-medeniyeti/01-beylikten-devlete-osmanli-medeniyeti.md`
+  - ✅ [Beylikten Devlete Osmanlı Medeniyeti](dersler/tyt-tarih/08-beylikten-devlete-osmanli-medeniyeti/01-beylikten-devlete-osmanli-medeniyeti.md) · [alıştırma](dersler/tyt-tarih/08-beylikten-devlete-osmanli-medeniyeti/01-beylikten-devlete-osmanli-medeniyeti.alistirma.md)
 - **9. Dünya Gücü Osmanlı (1453-1595)**
-  - ⬜ İstanbul’un Fethi ve Fethin Sonuçları — `dersler/tyt-tarih/09-dunya-gucu-osmanli-1453-1595/01-istanbul-un-fethi-ve-fethin-sonuclari.md`
-  - ⬜ Türk İslam Dünyasında Birliği Sağlama Çabaları — `dersler/tyt-tarih/09-dunya-gucu-osmanli-1453-1595/02-turk-islam-dunyasinda-birligi-saglama-cabalari.md`
-  - ⬜ Dünyanın Muhteşem Gücü Osmanlı — `dersler/tyt-tarih/09-dunya-gucu-osmanli-1453-1595/03-dunyanin-muhtesem-gucu-osmanli.md`
-  - ⬜ Stratejik Siyaset ve Dünya Gücü Olan Osmanlı Devleti — `dersler/tyt-tarih/09-dunya-gucu-osmanli-1453-1595/04-stratejik-siyaset-ve-dunya-gucu-olan-osmanli-devleti.md`
+  - ✅ [İstanbul’un Fethi ve Fethin Sonuçları](dersler/tyt-tarih/09-dunya-gucu-osmanli-1453-1595/01-istanbul-un-fethi-ve-fethin-sonuclari.md) · [alıştırma](dersler/tyt-tarih/09-dunya-gucu-osmanli-1453-1595/01-istanbul-un-fethi-ve-fethin-sonuclari.alistirma.md)
+  - ✅ [Türk İslam Dünyasında Birliği Sağlama Çabaları](dersler/tyt-tarih/09-dunya-gucu-osmanli-1453-1595/02-turk-islam-dunyasinda-birligi-saglama-cabalari.md) · [alıştırma](dersler/tyt-tarih/09-dunya-gucu-osmanli-1453-1595/02-turk-islam-dunyasinda-birligi-saglama-cabalari.alistirma.md)
+  - ✅ [Dünyanın Muhteşem Gücü Osmanlı](dersler/tyt-tarih/09-dunya-gucu-osmanli-1453-1595/03-dunyanin-muhtesem-gucu-osmanli.md) · [alıştırma](dersler/tyt-tarih/09-dunya-gucu-osmanli-1453-1595/03-dunyanin-muhtesem-gucu-osmanli.alistirma.md)
+  - ✅ [Stratejik Siyaset ve Dünya Gücü Olan Osmanlı Devleti](dersler/tyt-tarih/09-dunya-gucu-osmanli-1453-1595/04-stratejik-siyaset-ve-dunya-gucu-olan-osmanli-devleti.md) · [alıştırma](dersler/tyt-tarih/09-dunya-gucu-osmanli-1453-1595/04-stratejik-siyaset-ve-dunya-gucu-olan-osmanli-devleti.alistirma.md)
 - **10. Sultan ve Osmanlı Merkez Teşkilatı**
-  - ⬜ Saray ve Şehir Kültürü- Gelenekler Işığında Devlet İdaresi — `dersler/tyt-tarih/10-sultan-ve-osmanli-merkez-teskilati/01-saray-ve-sehir-kulturu-gelenekler-isiginda-devlet-idaresi.md`
+  - ✅ [Saray ve Şehir Kültürü- Gelenekler Işığında Devlet İdaresi](dersler/tyt-tarih/10-sultan-ve-osmanli-merkez-teskilati/01-saray-ve-sehir-kulturu-gelenekler-isiginda-devlet-idaresi.md) · [alıştırma](dersler/tyt-tarih/10-sultan-ve-osmanli-merkez-teskilati/01-saray-ve-sehir-kulturu-gelenekler-isiginda-devlet-idaresi.alistirma.md)
 - **11. Klasik Çağda Osmanlı Toplum Düzeni**
-  - ⬜ Osmanlı Devleti’nde Millet Sistemi-Fethettiği Yerlerdeki Kültürel Değişim — `dersler/tyt-tarih/11-klasik-cagda-osmanli-toplum-duzeni/01-osmanli-devleti-nde-millet-sistemi-fethettigi-yerlerdeki-kul.md`
-  - ⬜ Osmanlı Toprak Sistemi-Lonca Teşkilatı-Vakıflar — `dersler/tyt-tarih/11-klasik-cagda-osmanli-toplum-duzeni/02-osmanli-toprak-sistemi-lonca-teskilati-vakiflar.md`
+  - ✅ [Osmanlı Devleti’nde Millet Sistemi-Fethettiği Yerlerdeki Kültürel Değişim](dersler/tyt-tarih/11-klasik-cagda-osmanli-toplum-duzeni/01-osmanli-devleti-nde-millet-sistemi-fethettigi-yerlerdeki-kul.md) · [alıştırma](dersler/tyt-tarih/11-klasik-cagda-osmanli-toplum-duzeni/01-osmanli-devleti-nde-millet-sistemi-fethettigi-yerlerdeki-kul.alistirma.md)
+  - ✅ [Osmanlı Toprak Sistemi-Lonca Teşkilatı-Vakıflar](dersler/tyt-tarih/11-klasik-cagda-osmanli-toplum-duzeni/02-osmanli-toprak-sistemi-lonca-teskilati-vakiflar.md) · [alıştırma](dersler/tyt-tarih/11-klasik-cagda-osmanli-toplum-duzeni/02-osmanli-toprak-sistemi-lonca-teskilati-vakiflar.alistirma.md)
 - **12. Değişen Dünya Dengeleri Karşısında Osmanlı Siyaseti (1595-1774)**
-  - ⬜ Uzun Savaşlardan Diplomasiye — `dersler/tyt-tarih/12-degisen-dunya-dengeleri-karsisinda-osmanli-siyaseti-1595-177/01-uzun-savaslardan-diplomasiye.md`
-  - ⬜ Okyanusların Önem Kazanması ve Sömürgecilik Faaliyetleri — `dersler/tyt-tarih/12-degisen-dunya-dengeleri-karsisinda-osmanli-siyaseti-1595-177/02-okyanuslarin-onem-kazanmasi-ve-somurgecilik-faaliyetleri.md`
-  - ⬜ Fetihlerden Savunmaya — `dersler/tyt-tarih/12-degisen-dunya-dengeleri-karsisinda-osmanli-siyaseti-1595-177/03-fetihlerden-savunmaya.md`
+  - ✅ [Uzun Savaşlardan Diplomasiye](dersler/tyt-tarih/12-degisen-dunya-dengeleri-karsisinda-osmanli-siyaseti-1595-177/01-uzun-savaslardan-diplomasiye.md) · [alıştırma](dersler/tyt-tarih/12-degisen-dunya-dengeleri-karsisinda-osmanli-siyaseti-1595-177/01-uzun-savaslardan-diplomasiye.alistirma.md)
+  - ✅ [Okyanusların Önem Kazanması ve Sömürgecilik Faaliyetleri](dersler/tyt-tarih/12-degisen-dunya-dengeleri-karsisinda-osmanli-siyaseti-1595-177/02-okyanuslarin-onem-kazanmasi-ve-somurgecilik-faaliyetleri.md) · [alıştırma](dersler/tyt-tarih/12-degisen-dunya-dengeleri-karsisinda-osmanli-siyaseti-1595-177/02-okyanuslarin-onem-kazanmasi-ve-somurgecilik-faaliyetleri.alistirma.md)
+  - ✅ [Fetihlerden Savunmaya](dersler/tyt-tarih/12-degisen-dunya-dengeleri-karsisinda-osmanli-siyaseti-1595-177/03-fetihlerden-savunmaya.md) · [alıştırma](dersler/tyt-tarih/12-degisen-dunya-dengeleri-karsisinda-osmanli-siyaseti-1595-177/03-fetihlerden-savunmaya.alistirma.md)
 - **13. Değişim Çağında Avrupa ve Osmanlı**
-  - ⬜ Avrupa’da Değişim Çağı — `dersler/tyt-tarih/13-degisim-caginda-avrupa-ve-osmanli/01-avrupa-da-degisim-cagi.md`
-  - ⬜ Osmanlı Devleti’nde Değişim — `dersler/tyt-tarih/13-degisim-caginda-avrupa-ve-osmanli/02-osmanli-devleti-nde-degisim.md`
-  - ⬜ Osmanlı Devleti’nde İsyanlar ve Düzeni Koruma Çabaları — `dersler/tyt-tarih/13-degisim-caginda-avrupa-ve-osmanli/03-osmanli-devleti-nde-isyanlar-ve-duzeni-koruma-cabalari.md`
+  - ✅ [Avrupa’da Değişim Çağı](dersler/tyt-tarih/13-degisim-caginda-avrupa-ve-osmanli/01-avrupa-da-degisim-cagi.md) · [alıştırma](dersler/tyt-tarih/13-degisim-caginda-avrupa-ve-osmanli/01-avrupa-da-degisim-cagi.alistirma.md)
+  - ✅ [Osmanlı Devleti’nde Değişim](dersler/tyt-tarih/13-degisim-caginda-avrupa-ve-osmanli/02-osmanli-devleti-nde-degisim.md) · [alıştırma](dersler/tyt-tarih/13-degisim-caginda-avrupa-ve-osmanli/02-osmanli-devleti-nde-degisim.alistirma.md)
+  - ✅ [Osmanlı Devleti’nde İsyanlar ve Düzeni Koruma Çabaları](dersler/tyt-tarih/13-degisim-caginda-avrupa-ve-osmanli/03-osmanli-devleti-nde-isyanlar-ve-duzeni-koruma-cabalari.md) · [alıştırma](dersler/tyt-tarih/13-degisim-caginda-avrupa-ve-osmanli/03-osmanli-devleti-nde-isyanlar-ve-duzeni-koruma-cabalari.alistirma.md)
 - **14. Devrimler Çağında Değişen Devlet -Toplum İlişkileri**
-  - ⬜ İhtilaller Çağı-Sömürgeciliğin Küresel Etkileri — `dersler/tyt-tarih/14-devrimler-caginda-degisen-devlet-toplum-iliskileri/01-ihtilaller-cagi-somurgeciligin-kuresel-etkileri.md`
-  - ⬜ Osmanlı Devleti’nde Modern Orduya Geçiş — `dersler/tyt-tarih/14-devrimler-caginda-degisen-devlet-toplum-iliskileri/02-osmanli-devleti-nde-modern-orduya-gecis.md`
-  - ⬜ XIX. Yüzyılda Sosyal Hayattaki Değişimler — `dersler/tyt-tarih/14-devrimler-caginda-degisen-devlet-toplum-iliskileri/03-xix-yuzyilda-sosyal-hayattaki-degisimler.md`
+  - ✅ [İhtilaller Çağı-Sömürgeciliğin Küresel Etkileri](dersler/tyt-tarih/14-devrimler-caginda-degisen-devlet-toplum-iliskileri/01-ihtilaller-cagi-somurgeciligin-kuresel-etkileri.md) · [alıştırma](dersler/tyt-tarih/14-devrimler-caginda-degisen-devlet-toplum-iliskileri/01-ihtilaller-cagi-somurgeciligin-kuresel-etkileri.alistirma.md)
+  - ✅ [Osmanlı Devleti’nde Modern Orduya Geçiş](dersler/tyt-tarih/14-devrimler-caginda-degisen-devlet-toplum-iliskileri/02-osmanli-devleti-nde-modern-orduya-gecis.md) · [alıştırma](dersler/tyt-tarih/14-devrimler-caginda-degisen-devlet-toplum-iliskileri/02-osmanli-devleti-nde-modern-orduya-gecis.alistirma.md)
+  - ✅ [XIX. Yüzyılda Sosyal Hayattaki Değişimler](dersler/tyt-tarih/14-devrimler-caginda-degisen-devlet-toplum-iliskileri/03-xix-yuzyilda-sosyal-hayattaki-degisimler.md) · [alıştırma](dersler/tyt-tarih/14-devrimler-caginda-degisen-devlet-toplum-iliskileri/03-xix-yuzyilda-sosyal-hayattaki-degisimler.alistirma.md)
 - **15. Uluslararası İlişkilerde Denge Stratejisi (1774-1914)**
-  - ⬜ Osmanlı Devleti’ne Yönelik Tehditler-I — `dersler/tyt-tarih/15-uluslararasi-iliskilerde-denge-stratejisi-1774-1914/01-osmanli-devleti-ne-yonelik-tehditler-i.md`
-  - ⬜ Osmanlı Devleti’nde Demokratikleşme Hareketleri — `dersler/tyt-tarih/15-uluslararasi-iliskilerde-denge-stratejisi-1774-1914/02-osmanli-devleti-nde-demokratiklesme-hareketleri.md`
-  - ⬜ Osmanlı Devleti’nde Darbeler — `dersler/tyt-tarih/15-uluslararasi-iliskilerde-denge-stratejisi-1774-1914/03-osmanli-devleti-nde-darbeler.md`
-  - ⬜ Osmanlı Devletine Yönelik Tehditler-II — `dersler/tyt-tarih/15-uluslararasi-iliskilerde-denge-stratejisi-1774-1914/04-osmanli-devletine-yonelik-tehditler-ii.md`
+  - ✅ [Osmanlı Devleti’ne Yönelik Tehditler-I](dersler/tyt-tarih/15-uluslararasi-iliskilerde-denge-stratejisi-1774-1914/01-osmanli-devleti-ne-yonelik-tehditler-i.md) · [alıştırma](dersler/tyt-tarih/15-uluslararasi-iliskilerde-denge-stratejisi-1774-1914/01-osmanli-devleti-ne-yonelik-tehditler-i.alistirma.md)
+  - ✅ [Osmanlı Devleti’nde Demokratikleşme Hareketleri](dersler/tyt-tarih/15-uluslararasi-iliskilerde-denge-stratejisi-1774-1914/02-osmanli-devleti-nde-demokratiklesme-hareketleri.md) · [alıştırma](dersler/tyt-tarih/15-uluslararasi-iliskilerde-denge-stratejisi-1774-1914/02-osmanli-devleti-nde-demokratiklesme-hareketleri.alistirma.md)
+  - ✅ [Osmanlı Devleti’nde Darbeler](dersler/tyt-tarih/15-uluslararasi-iliskilerde-denge-stratejisi-1774-1914/03-osmanli-devleti-nde-darbeler.md) · [alıştırma](dersler/tyt-tarih/15-uluslararasi-iliskilerde-denge-stratejisi-1774-1914/03-osmanli-devleti-nde-darbeler.alistirma.md)
+  - ✅ [Osmanlı Devletine Yönelik Tehditler-II](dersler/tyt-tarih/15-uluslararasi-iliskilerde-denge-stratejisi-1774-1914/04-osmanli-devletine-yonelik-tehditler-ii.md) · [alıştırma](dersler/tyt-tarih/15-uluslararasi-iliskilerde-denge-stratejisi-1774-1914/04-osmanli-devletine-yonelik-tehditler-ii.alistirma.md)
 - **16. XIX. ve XX. Yüzyılda Değişen Sosyo-Ekonomik Hayat**
-  - ⬜ Osmanlı Devleti’nde Sanayileşme Çabaları — `dersler/tyt-tarih/16-xix-ve-xx-yuzyilda-degisen-sosyo-ekonomik-hayat/01-osmanli-devleti-nde-sanayilesme-cabalari.md`
-  - ⬜ XIX ve XX. Yüzyılda Osmanlı Nüfusu, Metropoller, Salgınlar ve Kamuoyu — `dersler/tyt-tarih/16-xix-ve-xx-yuzyilda-degisen-sosyo-ekonomik-hayat/02-xix-ve-xx-yuzyilda-osmanli-nufusu-metropoller-salginlar-ve-k.md`
+  - ✅ [Osmanlı Devleti’nde Sanayileşme Çabaları](dersler/tyt-tarih/16-xix-ve-xx-yuzyilda-degisen-sosyo-ekonomik-hayat/01-osmanli-devleti-nde-sanayilesme-cabalari.md) · [alıştırma](dersler/tyt-tarih/16-xix-ve-xx-yuzyilda-degisen-sosyo-ekonomik-hayat/01-osmanli-devleti-nde-sanayilesme-cabalari.alistirma.md)
+  - ✅ [XIX ve XX. Yüzyılda Osmanlı Nüfusu, Metropoller, Salgınlar ve Kamuoyu](dersler/tyt-tarih/16-xix-ve-xx-yuzyilda-degisen-sosyo-ekonomik-hayat/02-xix-ve-xx-yuzyilda-osmanli-nufusu-metropoller-salginlar-ve-k.md) · [alıştırma](dersler/tyt-tarih/16-xix-ve-xx-yuzyilda-degisen-sosyo-ekonomik-hayat/02-xix-ve-xx-yuzyilda-osmanli-nufusu-metropoller-salginlar-ve-k.alistirma.md)
 - **17. XX. Yüzyıl Başlarında Osmanlı Devleti ve Dünya**
-  - ⬜ Mustafa Kemal’in Lider Olarak Yetişmesinde Etkili Koşullar — `dersler/tyt-tarih/17-xx-yuzyil-baslarinda-osmanli-devleti-ve-dunya/01-mustafa-kemal-in-lider-olarak-yetismesinde-etkili-kosullar.md`
-  - ⬜ 20. Yüzyıl Başlarında Osmanlı Devleti — `dersler/tyt-tarih/17-xx-yuzyil-baslarinda-osmanli-devleti-ve-dunya/02-20-yuzyil-baslarinda-osmanli-devleti.md`
-  - ⬜ I. Dünya Savaşı Sürecinde Osmanlı Devleti — `dersler/tyt-tarih/17-xx-yuzyil-baslarinda-osmanli-devleti-ve-dunya/03-i-dunya-savasi-surecinde-osmanli-devleti.md`
-  - ⬜ I. Dünya Savaşı’nın Sonuçları — `dersler/tyt-tarih/17-xx-yuzyil-baslarinda-osmanli-devleti-ve-dunya/04-i-dunya-savasi-nin-sonuclari.md`
+  - ✅ [Mustafa Kemal’in Lider Olarak Yetişmesinde Etkili Koşullar](dersler/tyt-tarih/17-xx-yuzyil-baslarinda-osmanli-devleti-ve-dunya/01-mustafa-kemal-in-lider-olarak-yetismesinde-etkili-kosullar.md) · [alıştırma](dersler/tyt-tarih/17-xx-yuzyil-baslarinda-osmanli-devleti-ve-dunya/01-mustafa-kemal-in-lider-olarak-yetismesinde-etkili-kosullar.alistirma.md)
+  - ✅ [20. Yüzyıl Başlarında Osmanlı Devleti](dersler/tyt-tarih/17-xx-yuzyil-baslarinda-osmanli-devleti-ve-dunya/02-20-yuzyil-baslarinda-osmanli-devleti.md) · [alıştırma](dersler/tyt-tarih/17-xx-yuzyil-baslarinda-osmanli-devleti-ve-dunya/02-20-yuzyil-baslarinda-osmanli-devleti.alistirma.md)
+  - ✅ [I. Dünya Savaşı Sürecinde Osmanlı Devleti](dersler/tyt-tarih/17-xx-yuzyil-baslarinda-osmanli-devleti-ve-dunya/03-i-dunya-savasi-surecinde-osmanli-devleti.md) · [alıştırma](dersler/tyt-tarih/17-xx-yuzyil-baslarinda-osmanli-devleti-ve-dunya/03-i-dunya-savasi-surecinde-osmanli-devleti.alistirma.md)
+  - ✅ [I. Dünya Savaşı’nın Sonuçları](dersler/tyt-tarih/17-xx-yuzyil-baslarinda-osmanli-devleti-ve-dunya/04-i-dunya-savasi-nin-sonuclari.md) · [alıştırma](dersler/tyt-tarih/17-xx-yuzyil-baslarinda-osmanli-devleti-ve-dunya/04-i-dunya-savasi-nin-sonuclari.alistirma.md)
 - **18. Millî Mücadele**
-  - ⬜ Millî Mücadele’ye Hazırlık Dönemi-I — `dersler/tyt-tarih/18-milli-mucadele/01-milli-mucadele-ye-hazirlik-donemi-i.md`
-  - ⬜ Millî Mücadele’ye Hazırlık Dönemi-II — `dersler/tyt-tarih/18-milli-mucadele/02-milli-mucadele-ye-hazirlik-donemi-ii.md`
-  - ⬜ Büyük Millet Meclisinin Açılması-Sevr Antlaşması — `dersler/tyt-tarih/18-milli-mucadele/03-buyuk-millet-meclisinin-acilmasi-sevr-antlasmasi.md`
-  - ⬜ Doğu, Güney ve Batı Cepheleri — `dersler/tyt-tarih/18-milli-mucadele/04-dogu-guney-ve-bati-cepheleri.md`
-  - ⬜ Millî Mücadele’nin Sona Ermesi ve Lozan Barış Antlaşması — `dersler/tyt-tarih/18-milli-mucadele/05-milli-mucadele-nin-sona-ermesi-ve-lozan-baris-antlasmasi.md`
+  - ✅ [Millî Mücadele’ye Hazırlık Dönemi-I](dersler/tyt-tarih/18-milli-mucadele/01-milli-mucadele-ye-hazirlik-donemi-i.md) · [alıştırma](dersler/tyt-tarih/18-milli-mucadele/01-milli-mucadele-ye-hazirlik-donemi-i.alistirma.md)
+  - ✅ [Millî Mücadele’ye Hazırlık Dönemi-II](dersler/tyt-tarih/18-milli-mucadele/02-milli-mucadele-ye-hazirlik-donemi-ii.md) · [alıştırma](dersler/tyt-tarih/18-milli-mucadele/02-milli-mucadele-ye-hazirlik-donemi-ii.alistirma.md)
+  - ✅ [Büyük Millet Meclisinin Açılması-Sevr Antlaşması](dersler/tyt-tarih/18-milli-mucadele/03-buyuk-millet-meclisinin-acilmasi-sevr-antlasmasi.md) · [alıştırma](dersler/tyt-tarih/18-milli-mucadele/03-buyuk-millet-meclisinin-acilmasi-sevr-antlasmasi.alistirma.md)
+  - ✅ [Doğu, Güney ve Batı Cepheleri](dersler/tyt-tarih/18-milli-mucadele/04-dogu-guney-ve-bati-cepheleri.md) · [alıştırma](dersler/tyt-tarih/18-milli-mucadele/04-dogu-guney-ve-bati-cepheleri.alistirma.md)
+  - ✅ [Millî Mücadele’nin Sona Ermesi ve Lozan Barış Antlaşması](dersler/tyt-tarih/18-milli-mucadele/05-milli-mucadele-nin-sona-ermesi-ve-lozan-baris-antlasmasi.md) · [alıştırma](dersler/tyt-tarih/18-milli-mucadele/05-milli-mucadele-nin-sona-ermesi-ve-lozan-baris-antlasmasi.alistirma.md)
 - **19. Atatürkçülük ve Türk İnkılabı**
-  - ⬜ Atatürk İlkeleri, Siyasi ve Hukuk Alanındaki Gelişmeler — `dersler/tyt-tarih/19-ataturkculuk-ve-turk-inkilabi/01-ataturk-ilkeleri-siyasi-ve-hukuk-alanindaki-gelismeler.md`
-  - ⬜ Atatürk Dönemi'nde Yapılan İnkılaplar — `dersler/tyt-tarih/19-ataturkculuk-ve-turk-inkilabi/02-ataturk-donemi-nde-yapilan-inkilaplar.md`
+  - ✅ [Atatürk İlkeleri, Siyasi ve Hukuk Alanındaki Gelişmeler](dersler/tyt-tarih/19-ataturkculuk-ve-turk-inkilabi/01-ataturk-ilkeleri-siyasi-ve-hukuk-alanindaki-gelismeler.md) · [alıştırma](dersler/tyt-tarih/19-ataturkculuk-ve-turk-inkilabi/01-ataturk-ilkeleri-siyasi-ve-hukuk-alanindaki-gelismeler.alistirma.md)
+  - ✅ [Atatürk Dönemi'nde Yapılan İnkılaplar](dersler/tyt-tarih/19-ataturkculuk-ve-turk-inkilabi/02-ataturk-donemi-nde-yapilan-inkilaplar.md) · [alıştırma](dersler/tyt-tarih/19-ataturkculuk-ve-turk-inkilabi/02-ataturk-donemi-nde-yapilan-inkilaplar.alistirma.md)
 
 ## TYT Türkçe (36/36)
 
@@ -827,7 +827,7 @@ Bu dosyayı `tools/mufredat.py` üretir; elle düzenleme. ✅ = ders ve alışt�
   - ✅ [Dik Dairesel Konide Hacim](dersler/ayt-matematik/29-kati-cisimler/04-dik-dairesel-konide-hacim.md) · [alıştırma](dersler/ayt-matematik/29-kati-cisimler/04-dik-dairesel-konide-hacim.alistirma.md)
   - ✅ [Kürede Uzunluk, Alan ve Hacim](dersler/ayt-matematik/29-kati-cisimler/05-kurede-uzunluk-alan-ve-hacim.md) · [alıştırma](dersler/ayt-matematik/29-kati-cisimler/05-kurede-uzunluk-alan-ve-hacim.alistirma.md)
 
-## AYT Tarih (16/73)
+## AYT Tarih (19/73)
 
 - **1. Tarih ve Zaman**
   - ⬜ İnsanlığın Hafızası Tarih — `dersler/ayt-tarih/01-tarih-ve-zaman/01-insanligin-hafizasi-tarih.md`
@@ -840,9 +840,9 @@ Bu dosyayı `tools/mufredat.py` üretir; elle düzenleme. ✅ = ders ve alışt�
   - ✅ [Kanunlar Doğuyor](dersler/ayt-tarih/02-insanligin-ilk-donemleri/05-kanunlar-doguyor.md) · [alıştırma](dersler/ayt-tarih/02-insanligin-ilk-donemleri/05-kanunlar-doguyor.alistirma.md)
 - **3. Orta Çağ’da Dünya**
   - ✅ [Orta Çağ’da Siyasi Yapılar](dersler/ayt-tarih/03-orta-cag-da-dunya/01-orta-cag-da-siyasi-yapilar.md) · [alıştırma](dersler/ayt-tarih/03-orta-cag-da-dunya/01-orta-cag-da-siyasi-yapilar.alistirma.md)
-  - ⬜ Tarımdan Ticarete Ekonomi — `dersler/ayt-tarih/03-orta-cag-da-dunya/02-tarimdan-ticarete-ekonomi.md`
-  - ⬜ Orta Çağ’da Ordu — `dersler/ayt-tarih/03-orta-cag-da-dunya/03-orta-cag-da-ordu.md`
-  - ⬜ Kanunlar Gelişiyor — `dersler/ayt-tarih/03-orta-cag-da-dunya/04-kanunlar-gelisiyor.md`
+  - ✅ [Tarımdan Ticarete Ekonomi](dersler/ayt-tarih/03-orta-cag-da-dunya/02-tarimdan-ticarete-ekonomi.md) · [alıştırma](dersler/ayt-tarih/03-orta-cag-da-dunya/02-tarimdan-ticarete-ekonomi.alistirma.md)
+  - ✅ [Orta Çağ’da Ordu](dersler/ayt-tarih/03-orta-cag-da-dunya/03-orta-cag-da-ordu.md) · [alıştırma](dersler/ayt-tarih/03-orta-cag-da-dunya/03-orta-cag-da-ordu.alistirma.md)
+  - ✅ [Kanunlar Gelişiyor](dersler/ayt-tarih/03-orta-cag-da-dunya/04-kanunlar-gelisiyor.md) · [alıştırma](dersler/ayt-tarih/03-orta-cag-da-dunya/04-kanunlar-gelisiyor.alistirma.md)
 - **4. İlk ve Orta Çağlarda Türk Dünyası**
   - ⬜ Avrasya’da İlk Türk İzleri, Coğrafya ile Oluşan Yaşam Tarzı — `dersler/ayt-tarih/04-ilk-ve-orta-caglarda-turk-dunyasi/01-avrasya-da-ilk-turk-izleri-cografya-ile-olusan-yasam-tarzi.md`
   - ⬜ Boylardan Devlete-I — `dersler/ayt-tarih/04-ilk-ve-orta-caglarda-turk-dunyasi/02-boylardan-devlete-i.md`
@@ -929,13 +929,13 @@ Bu dosyayı `tools/mufredat.py` üretir; elle düzenleme. ✅ = ders ve alışt�
   - ✅ [1990 Sonrasında Türkiye](dersler/ayt-tarih/26-xxi-yuzyilin-esiginde-turkiye-ve-dunya/01-1990-sonrasinda-turkiye.md) · [alıştırma](dersler/ayt-tarih/26-xxi-yuzyilin-esiginde-turkiye-ve-dunya/01-1990-sonrasinda-turkiye.alistirma.md)
   - ✅ [1990 Sonrasında Meydana Gelen Siyasi Gelişmelerin Türkiye’ye Etkileri](dersler/ayt-tarih/26-xxi-yuzyilin-esiginde-turkiye-ve-dunya/02-1990-sonrasinda-meydana-gelen-siyasi-gelismelerin-turkiye-ye.md) · [alıştırma](dersler/ayt-tarih/26-xxi-yuzyilin-esiginde-turkiye-ve-dunya/02-1990-sonrasinda-meydana-gelen-siyasi-gelismelerin-turkiye-ye.alistirma.md)
 
-## AYT Türk Dili ve Edebiyatı (18/49)
+## AYT Türk Dili ve Edebiyatı (49/49)
 
 - **1. Edebiyata Giriş**
-  - ⬜ Edebiyata Giriş — `dersler/ayt-turk-dili-ve-edebiyati/01-edebiyata-giris/01-edebiyata-giris.md`
+  - ✅ [Edebiyata Giriş](dersler/ayt-turk-dili-ve-edebiyati/01-edebiyata-giris/01-edebiyata-giris.md) · [alıştırma](dersler/ayt-turk-dili-ve-edebiyati/01-edebiyata-giris/01-edebiyata-giris.alistirma.md)
 - **2. Şiir Bilgisi**
-  - ⬜ Şiir Bilgisi-1 — `dersler/ayt-turk-dili-ve-edebiyati/02-siir-bilgisi/01-siir-bilgisi-1.md`
-  - ⬜ Şiir Bilgisi-2 — `dersler/ayt-turk-dili-ve-edebiyati/02-siir-bilgisi/02-siir-bilgisi-2.md`
+  - ✅ [Şiir Bilgisi-1](dersler/ayt-turk-dili-ve-edebiyati/02-siir-bilgisi/01-siir-bilgisi-1.md) · [alıştırma](dersler/ayt-turk-dili-ve-edebiyati/02-siir-bilgisi/01-siir-bilgisi-1.alistirma.md)
+  - ✅ [Şiir Bilgisi-2](dersler/ayt-turk-dili-ve-edebiyati/02-siir-bilgisi/02-siir-bilgisi-2.md) · [alıştırma](dersler/ayt-turk-dili-ve-edebiyati/02-siir-bilgisi/02-siir-bilgisi-2.alistirma.md)
 - **3. Edebî Sanatlar**
   - ✅ [Edebî Sanatlar](dersler/ayt-turk-dili-ve-edebiyati/03-edebi-sanatlar/01-edebi-sanatlar.md) · [alıştırma](dersler/ayt-turk-dili-ve-edebiyati/03-edebi-sanatlar/01-edebi-sanatlar.alistirma.md)
 - **4. İslamiyet Öncesi Türk Şiiri**
@@ -947,15 +947,15 @@ Bu dosyayı `tools/mufredat.py` üretir; elle düzenleme. ✅ = ders ve alışt�
   - ✅ [Halk Şiiri 2](dersler/ayt-turk-dili-ve-edebiyati/06-halk-siiri/02-halk-siiri-2.md) · [alıştırma](dersler/ayt-turk-dili-ve-edebiyati/06-halk-siiri/02-halk-siiri-2.alistirma.md)
   - ✅ [Halk Şiiri 3](dersler/ayt-turk-dili-ve-edebiyati/06-halk-siiri/03-halk-siiri-3.md) · [alıştırma](dersler/ayt-turk-dili-ve-edebiyati/06-halk-siiri/03-halk-siiri-3.alistirma.md)
 - **7. Divan Şiiri**
-  - ⬜ Divan Şiiri 1 — `dersler/ayt-turk-dili-ve-edebiyati/07-divan-siiri/01-divan-siiri-1.md`
-  - ⬜ Divan Şiiri 2 — `dersler/ayt-turk-dili-ve-edebiyati/07-divan-siiri/02-divan-siiri-2.md`
-  - ⬜ Divan Şiiri 3 — `dersler/ayt-turk-dili-ve-edebiyati/07-divan-siiri/03-divan-siiri-3.md`
+  - ✅ [Divan Şiiri 1](dersler/ayt-turk-dili-ve-edebiyati/07-divan-siiri/01-divan-siiri-1.md) · [alıştırma](dersler/ayt-turk-dili-ve-edebiyati/07-divan-siiri/01-divan-siiri-1.alistirma.md)
+  - ✅ [Divan Şiiri 2](dersler/ayt-turk-dili-ve-edebiyati/07-divan-siiri/02-divan-siiri-2.md) · [alıştırma](dersler/ayt-turk-dili-ve-edebiyati/07-divan-siiri/02-divan-siiri-2.alistirma.md)
+  - ✅ [Divan Şiiri 3](dersler/ayt-turk-dili-ve-edebiyati/07-divan-siiri/03-divan-siiri-3.md) · [alıştırma](dersler/ayt-turk-dili-ve-edebiyati/07-divan-siiri/03-divan-siiri-3.alistirma.md)
 - **8. Tanzimat Dönemi Türk Şiiri**
-  - ⬜ Tanzimat Dönemi Türk Şiiri — `dersler/ayt-turk-dili-ve-edebiyati/08-tanzimat-donemi-turk-siiri/01-tanzimat-donemi-turk-siiri.md`
+  - ✅ [Tanzimat Dönemi Türk Şiiri](dersler/ayt-turk-dili-ve-edebiyati/08-tanzimat-donemi-turk-siiri/01-tanzimat-donemi-turk-siiri.md) · [alıştırma](dersler/ayt-turk-dili-ve-edebiyati/08-tanzimat-donemi-turk-siiri/01-tanzimat-donemi-turk-siiri.alistirma.md)
 - **9. Servetifünun Dönemi Türk Şiiri**
-  - ⬜ Servetifünun Dönemi Türk Şiiri — `dersler/ayt-turk-dili-ve-edebiyati/09-servetifunun-donemi-turk-siiri/01-servetifunun-donemi-turk-siiri.md`
+  - ✅ [Servetifünun Dönemi Türk Şiiri](dersler/ayt-turk-dili-ve-edebiyati/09-servetifunun-donemi-turk-siiri/01-servetifunun-donemi-turk-siiri.md) · [alıştırma](dersler/ayt-turk-dili-ve-edebiyati/09-servetifunun-donemi-turk-siiri/01-servetifunun-donemi-turk-siiri.alistirma.md)
 - **10. Fecriati Dönemi Türk Şiiri**
-  - ⬜ Fecriati Dönemi Türk Şiiri Genel Özellikleri ve Sanatçıları — `dersler/ayt-turk-dili-ve-edebiyati/10-fecriati-donemi-turk-siiri/01-fecriati-donemi-turk-siiri-genel-ozellikleri-ve-sanatcilari.md`
+  - ✅ [Fecriati Dönemi Türk Şiiri Genel Özellikleri ve Sanatçıları](dersler/ayt-turk-dili-ve-edebiyati/10-fecriati-donemi-turk-siiri/01-fecriati-donemi-turk-siiri-genel-ozellikleri-ve-sanatcilari.md) · [alıştırma](dersler/ayt-turk-dili-ve-edebiyati/10-fecriati-donemi-turk-siiri/01-fecriati-donemi-turk-siiri-genel-ozellikleri-ve-sanatcilari.alistirma.md)
 - **11. Millî Edebiyat Dönemi Türk Şiiri**
   - ✅ [Millî Edebiyat Dönemi Türk Şiiri](dersler/ayt-turk-dili-ve-edebiyati/11-milli-edebiyat-donemi-turk-siiri/01-milli-edebiyat-donemi-turk-siiri.md) · [alıştırma](dersler/ayt-turk-dili-ve-edebiyati/11-milli-edebiyat-donemi-turk-siiri/01-milli-edebiyat-donemi-turk-siiri.alistirma.md)
 - **12. Cumhuriyet Dönemi Türk Şiiri**
@@ -967,48 +967,48 @@ Bu dosyayı `tools/mufredat.py` üretir; elle düzenleme. ✅ = ders ve alışt�
   - ✅ [Cumhuriyet Dönemi Türk Şiiri 6](dersler/ayt-turk-dili-ve-edebiyati/12-cumhuriyet-donemi-turk-siiri/06-cumhuriyet-donemi-turk-siiri-6.md) · [alıştırma](dersler/ayt-turk-dili-ve-edebiyati/12-cumhuriyet-donemi-turk-siiri/06-cumhuriyet-donemi-turk-siiri-6.alistirma.md)
   - ✅ [Cumhuriyet Dönemi Türk Şiiri 7](dersler/ayt-turk-dili-ve-edebiyati/12-cumhuriyet-donemi-turk-siiri/07-cumhuriyet-donemi-turk-siiri-7.md) · [alıştırma](dersler/ayt-turk-dili-ve-edebiyati/12-cumhuriyet-donemi-turk-siiri/07-cumhuriyet-donemi-turk-siiri-7.alistirma.md)
   - ✅ [Cumhuriyet Dönemi Türk Şiiri 8](dersler/ayt-turk-dili-ve-edebiyati/12-cumhuriyet-donemi-turk-siiri/08-cumhuriyet-donemi-turk-siiri-8.md) · [alıştırma](dersler/ayt-turk-dili-ve-edebiyati/12-cumhuriyet-donemi-turk-siiri/08-cumhuriyet-donemi-turk-siiri-8.alistirma.md)
-  - ⬜ Cumhuriyet Dönemi Türk Şiiri 9 — `dersler/ayt-turk-dili-ve-edebiyati/12-cumhuriyet-donemi-turk-siiri/09-cumhuriyet-donemi-turk-siiri-9.md`
+  - ✅ [Cumhuriyet Dönemi Türk Şiiri 9](dersler/ayt-turk-dili-ve-edebiyati/12-cumhuriyet-donemi-turk-siiri/09-cumhuriyet-donemi-turk-siiri-9.md) · [alıştırma](dersler/ayt-turk-dili-ve-edebiyati/12-cumhuriyet-donemi-turk-siiri/09-cumhuriyet-donemi-turk-siiri-9.alistirma.md)
 - **13. Hikâye Türleri ve Hikâyenin Yapı Unsurları**
-  - ⬜ Hikâye Türleri ve Hikâyenin Yapı Unsurları — `dersler/ayt-turk-dili-ve-edebiyati/13-hikaye-turleri-ve-hikayenin-yapi-unsurlari/01-hikaye-turleri-ve-hikayenin-yapi-unsurlari.md`
+  - ✅ [Hikâye Türleri ve Hikâyenin Yapı Unsurları](dersler/ayt-turk-dili-ve-edebiyati/13-hikaye-turleri-ve-hikayenin-yapi-unsurlari/01-hikaye-turleri-ve-hikayenin-yapi-unsurlari.md) · [alıştırma](dersler/ayt-turk-dili-ve-edebiyati/13-hikaye-turleri-ve-hikayenin-yapi-unsurlari/01-hikaye-turleri-ve-hikayenin-yapi-unsurlari.alistirma.md)
 - **14. Tanzimat Dönemi'ne Kadar Halk Hikâyesi ve Mesneviler**
-  - ⬜ Tanzimat Dönemi'ne Kadar Halk Hikâyesi ve Mesneviler — `dersler/ayt-turk-dili-ve-edebiyati/14-tanzimat-donemi-ne-kadar-halk-hikayesi-ve-mesneviler/01-tanzimat-donemi-ne-kadar-halk-hikayesi-ve-mesneviler.md`
+  - ✅ [Tanzimat Dönemi'ne Kadar Halk Hikâyesi ve Mesneviler](dersler/ayt-turk-dili-ve-edebiyati/14-tanzimat-donemi-ne-kadar-halk-hikayesi-ve-mesneviler/01-tanzimat-donemi-ne-kadar-halk-hikayesi-ve-mesneviler.md) · [alıştırma](dersler/ayt-turk-dili-ve-edebiyati/14-tanzimat-donemi-ne-kadar-halk-hikayesi-ve-mesneviler/01-tanzimat-donemi-ne-kadar-halk-hikayesi-ve-mesneviler.alistirma.md)
 - **15. Tanzimat ve Servetifünun Dönemi Türk Hikâyesi**
   - ✅ [Tanzimat ve Servetifünun Dönemi Türk Hikâyesi](dersler/ayt-turk-dili-ve-edebiyati/15-tanzimat-ve-servetifunun-donemi-turk-hikayesi/01-tanzimat-ve-servetifunun-donemi-turk-hikayesi.md) · [alıştırma](dersler/ayt-turk-dili-ve-edebiyati/15-tanzimat-ve-servetifunun-donemi-turk-hikayesi/01-tanzimat-ve-servetifunun-donemi-turk-hikayesi.alistirma.md)
 - **16. Millî Edebiyat Dönemi Türk Hikâyesi**
   - ✅ [Millî Edebiyat Dönemi Türk Hikâyesi](dersler/ayt-turk-dili-ve-edebiyati/16-milli-edebiyat-donemi-turk-hikayesi/01-milli-edebiyat-donemi-turk-hikayesi.md) · [alıştırma](dersler/ayt-turk-dili-ve-edebiyati/16-milli-edebiyat-donemi-turk-hikayesi/01-milli-edebiyat-donemi-turk-hikayesi.alistirma.md)
 - **17. Cumhuriyet Dönemi Türk Hikâyesi**
   - ✅ [Cumhuriyet Dönemi Türk Hikâyesi-1](dersler/ayt-turk-dili-ve-edebiyati/17-cumhuriyet-donemi-turk-hikayesi/01-cumhuriyet-donemi-turk-hikayesi-1.md) · [alıştırma](dersler/ayt-turk-dili-ve-edebiyati/17-cumhuriyet-donemi-turk-hikayesi/01-cumhuriyet-donemi-turk-hikayesi-1.alistirma.md)
-  - ⬜ Cumhuriyet Dönemi Türk Hikâyesi-2 — `dersler/ayt-turk-dili-ve-edebiyati/17-cumhuriyet-donemi-turk-hikayesi/02-cumhuriyet-donemi-turk-hikayesi-2.md`
+  - ✅ [Cumhuriyet Dönemi Türk Hikâyesi-2](dersler/ayt-turk-dili-ve-edebiyati/17-cumhuriyet-donemi-turk-hikayesi/02-cumhuriyet-donemi-turk-hikayesi-2.md) · [alıştırma](dersler/ayt-turk-dili-ve-edebiyati/17-cumhuriyet-donemi-turk-hikayesi/02-cumhuriyet-donemi-turk-hikayesi-2.alistirma.md)
 - **18. Roman Türü ve Yapı Unsurları**
-  - ⬜ Roman Türü ve Yapı Unsurları — `dersler/ayt-turk-dili-ve-edebiyati/18-roman-turu-ve-yapi-unsurlari/01-roman-turu-ve-yapi-unsurlari.md`
+  - ✅ [Roman Türü ve Yapı Unsurları](dersler/ayt-turk-dili-ve-edebiyati/18-roman-turu-ve-yapi-unsurlari/01-roman-turu-ve-yapi-unsurlari.md) · [alıştırma](dersler/ayt-turk-dili-ve-edebiyati/18-roman-turu-ve-yapi-unsurlari/01-roman-turu-ve-yapi-unsurlari.alistirma.md)
 - **19. Tanzimat Dönemi Türk Romanı**
-  - ⬜ Tanzimat Dönemi Türk Romanı — `dersler/ayt-turk-dili-ve-edebiyati/19-tanzimat-donemi-turk-romani/01-tanzimat-donemi-turk-romani.md`
+  - ✅ [Tanzimat Dönemi Türk Romanı](dersler/ayt-turk-dili-ve-edebiyati/19-tanzimat-donemi-turk-romani/01-tanzimat-donemi-turk-romani.md) · [alıştırma](dersler/ayt-turk-dili-ve-edebiyati/19-tanzimat-donemi-turk-romani/01-tanzimat-donemi-turk-romani.alistirma.md)
 - **20. Servetifünun Dönemi Türk Romanı**
-  - ⬜ Servetifünun Dönemi Türk Romanı — `dersler/ayt-turk-dili-ve-edebiyati/20-servetifunun-donemi-turk-romani/01-servetifunun-donemi-turk-romani.md`
+  - ✅ [Servetifünun Dönemi Türk Romanı](dersler/ayt-turk-dili-ve-edebiyati/20-servetifunun-donemi-turk-romani/01-servetifunun-donemi-turk-romani.md) · [alıştırma](dersler/ayt-turk-dili-ve-edebiyati/20-servetifunun-donemi-turk-romani/01-servetifunun-donemi-turk-romani.alistirma.md)
 - **21. Millî Edebiyat Dönemi Türk Romanı**
-  - ⬜ Millî Edebiyat Dönemi Türk Romanı — `dersler/ayt-turk-dili-ve-edebiyati/21-milli-edebiyat-donemi-turk-romani/01-milli-edebiyat-donemi-turk-romani.md`
+  - ✅ [Millî Edebiyat Dönemi Türk Romanı](dersler/ayt-turk-dili-ve-edebiyati/21-milli-edebiyat-donemi-turk-romani/01-milli-edebiyat-donemi-turk-romani.md) · [alıştırma](dersler/ayt-turk-dili-ve-edebiyati/21-milli-edebiyat-donemi-turk-romani/01-milli-edebiyat-donemi-turk-romani.alistirma.md)
 - **22. Cumhuriyet Dönemi Türk Romanı**
-  - ⬜ Cumhuriyet Dönemi Türk Romanı-1 — `dersler/ayt-turk-dili-ve-edebiyati/22-cumhuriyet-donemi-turk-romani/01-cumhuriyet-donemi-turk-romani-1.md`
-  - ⬜ Cumhuriyet Dönemi Türk Romanı-2 — `dersler/ayt-turk-dili-ve-edebiyati/22-cumhuriyet-donemi-turk-romani/02-cumhuriyet-donemi-turk-romani-2.md`
+  - ✅ [Cumhuriyet Dönemi Türk Romanı-1](dersler/ayt-turk-dili-ve-edebiyati/22-cumhuriyet-donemi-turk-romani/01-cumhuriyet-donemi-turk-romani-1.md) · [alıştırma](dersler/ayt-turk-dili-ve-edebiyati/22-cumhuriyet-donemi-turk-romani/01-cumhuriyet-donemi-turk-romani-1.alistirma.md)
+  - ✅ [Cumhuriyet Dönemi Türk Romanı-2](dersler/ayt-turk-dili-ve-edebiyati/22-cumhuriyet-donemi-turk-romani/02-cumhuriyet-donemi-turk-romani-2.md) · [alıştırma](dersler/ayt-turk-dili-ve-edebiyati/22-cumhuriyet-donemi-turk-romani/02-cumhuriyet-donemi-turk-romani-2.alistirma.md)
 - **23. Dünya Edebiyatında Roman**
-  - ⬜ Dünya Edebiyatında Roman — `dersler/ayt-turk-dili-ve-edebiyati/23-dunya-edebiyatinda-roman/01-dunya-edebiyatinda-roman.md`
+  - ✅ [Dünya Edebiyatında Roman](dersler/ayt-turk-dili-ve-edebiyati/23-dunya-edebiyatinda-roman/01-dunya-edebiyatinda-roman.md) · [alıştırma](dersler/ayt-turk-dili-ve-edebiyati/23-dunya-edebiyatinda-roman/01-dunya-edebiyatinda-roman.alistirma.md)
 - **24. Tiyatro Türü ve Yapı Unsurları**
-  - ⬜ Tiyatro Türü ve Yapı Unsurları — `dersler/ayt-turk-dili-ve-edebiyati/24-tiyatro-turu-ve-yapi-unsurlari/01-tiyatro-turu-ve-yapi-unsurlari.md`
+  - ✅ [Tiyatro Türü ve Yapı Unsurları](dersler/ayt-turk-dili-ve-edebiyati/24-tiyatro-turu-ve-yapi-unsurlari/01-tiyatro-turu-ve-yapi-unsurlari.md) · [alıştırma](dersler/ayt-turk-dili-ve-edebiyati/24-tiyatro-turu-ve-yapi-unsurlari/01-tiyatro-turu-ve-yapi-unsurlari.alistirma.md)
 - **25. Geleneksel Türk Tiyatrosu**
-  - ⬜ Geleneksel Türk Tiyatrosu — `dersler/ayt-turk-dili-ve-edebiyati/25-geleneksel-turk-tiyatrosu/01-geleneksel-turk-tiyatrosu.md`
+  - ✅ [Geleneksel Türk Tiyatrosu](dersler/ayt-turk-dili-ve-edebiyati/25-geleneksel-turk-tiyatrosu/01-geleneksel-turk-tiyatrosu.md) · [alıştırma](dersler/ayt-turk-dili-ve-edebiyati/25-geleneksel-turk-tiyatrosu/01-geleneksel-turk-tiyatrosu.alistirma.md)
 - **26. Tanzimat, Servetifünun ve Millî Edebiyat Dönemi Türk Tiyatrosu**
-  - ⬜ Tanzimat, Servetifünun ve Millî Edebiyat Dönemi Türk Tiyatrosu — `dersler/ayt-turk-dili-ve-edebiyati/26-tanzimat-servetifunun-ve-milli-edebiyat-donemi-turk-tiyatros/01-tanzimat-servetifunun-ve-milli-edebiyat-donemi-turk-tiyatros.md`
+  - ✅ [Tanzimat, Servetifünun ve Millî Edebiyat Dönemi Türk Tiyatrosu](dersler/ayt-turk-dili-ve-edebiyati/26-tanzimat-servetifunun-ve-milli-edebiyat-donemi-turk-tiyatros/01-tanzimat-servetifunun-ve-milli-edebiyat-donemi-turk-tiyatros.md) · [alıştırma](dersler/ayt-turk-dili-ve-edebiyati/26-tanzimat-servetifunun-ve-milli-edebiyat-donemi-turk-tiyatros/01-tanzimat-servetifunun-ve-milli-edebiyat-donemi-turk-tiyatros.alistirma.md)
 - **27. Cumhuriyet Dönemi Türk Tiyatrosu**
-  - ⬜ Cumhuriyet Dönemi Türk Tiyatrosu-1 — `dersler/ayt-turk-dili-ve-edebiyati/27-cumhuriyet-donemi-turk-tiyatrosu/01-cumhuriyet-donemi-turk-tiyatrosu-1.md`
-  - ⬜ Cumhuriyet Dönemi Türk Tiyatrosu-2 — `dersler/ayt-turk-dili-ve-edebiyati/27-cumhuriyet-donemi-turk-tiyatrosu/02-cumhuriyet-donemi-turk-tiyatrosu-2.md`
+  - ✅ [Cumhuriyet Dönemi Türk Tiyatrosu-1](dersler/ayt-turk-dili-ve-edebiyati/27-cumhuriyet-donemi-turk-tiyatrosu/01-cumhuriyet-donemi-turk-tiyatrosu-1.md) · [alıştırma](dersler/ayt-turk-dili-ve-edebiyati/27-cumhuriyet-donemi-turk-tiyatrosu/01-cumhuriyet-donemi-turk-tiyatrosu-1.alistirma.md)
+  - ✅ [Cumhuriyet Dönemi Türk Tiyatrosu-2](dersler/ayt-turk-dili-ve-edebiyati/27-cumhuriyet-donemi-turk-tiyatrosu/02-cumhuriyet-donemi-turk-tiyatrosu-2.md) · [alıştırma](dersler/ayt-turk-dili-ve-edebiyati/27-cumhuriyet-donemi-turk-tiyatrosu/02-cumhuriyet-donemi-turk-tiyatrosu-2.alistirma.md)
 - **28. Masal/Fabl**
-  - ⬜ Masal/Fabl — `dersler/ayt-turk-dili-ve-edebiyati/28-masal-fabl/01-masal-fabl.md`
+  - ✅ [Masal/Fabl](dersler/ayt-turk-dili-ve-edebiyati/28-masal-fabl/01-masal-fabl.md) · [alıştırma](dersler/ayt-turk-dili-ve-edebiyati/28-masal-fabl/01-masal-fabl.alistirma.md)
 - **29. Destan/Efsane**
-  - ⬜ Destan/Efsane — `dersler/ayt-turk-dili-ve-edebiyati/29-destan-efsane/01-destan-efsane.md`
+  - ✅ [Destan/Efsane](dersler/ayt-turk-dili-ve-edebiyati/29-destan-efsane/01-destan-efsane.md) · [alıştırma](dersler/ayt-turk-dili-ve-edebiyati/29-destan-efsane/01-destan-efsane.alistirma.md)
 - **30. Öğretici Metinler**
-  - ⬜ Öğretici Metinler 1 — `dersler/ayt-turk-dili-ve-edebiyati/30-ogretici-metinler/01-ogretici-metinler-1.md`
-  - ⬜ Öğretici Metinler 2 — `dersler/ayt-turk-dili-ve-edebiyati/30-ogretici-metinler/02-ogretici-metinler-2.md`
+  - ✅ [Öğretici Metinler 1](dersler/ayt-turk-dili-ve-edebiyati/30-ogretici-metinler/01-ogretici-metinler-1.md) · [alıştırma](dersler/ayt-turk-dili-ve-edebiyati/30-ogretici-metinler/01-ogretici-metinler-1.alistirma.md)
+  - ✅ [Öğretici Metinler 2](dersler/ayt-turk-dili-ve-edebiyati/30-ogretici-metinler/02-ogretici-metinler-2.md) · [alıştırma](dersler/ayt-turk-dili-ve-edebiyati/30-ogretici-metinler/02-ogretici-metinler-2.alistirma.md)
 - **31. Divan Edebiyatı Nesir Türleri**
-  - ⬜ Divan Edebiyatı Nesir Türleri — `dersler/ayt-turk-dili-ve-edebiyati/31-divan-edebiyati-nesir-turleri/01-divan-edebiyati-nesir-turleri.md`
+  - ✅ [Divan Edebiyatı Nesir Türleri](dersler/ayt-turk-dili-ve-edebiyati/31-divan-edebiyati-nesir-turleri/01-divan-edebiyati-nesir-turleri.md) · [alıştırma](dersler/ayt-turk-dili-ve-edebiyati/31-divan-edebiyati-nesir-turleri/01-divan-edebiyati-nesir-turleri.alistirma.md)
 - **32. Edebî Akımlar**
-  - ⬜ Edebî Akımlar — `dersler/ayt-turk-dili-ve-edebiyati/32-edebi-akimlar/01-edebi-akimlar.md`
+  - ✅ [Edebî Akımlar](dersler/ayt-turk-dili-ve-edebiyati/32-edebi-akimlar/01-edebi-akimlar.md) · [alıştırma](dersler/ayt-turk-dili-ve-edebiyati/32-edebi-akimlar/01-edebi-akimlar.alistirma.md)

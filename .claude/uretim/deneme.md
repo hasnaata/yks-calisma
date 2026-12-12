@@ -11,6 +11,7 @@ Bu dosya, deneme sınavı yazan alt ajanın iş tanımıdır. Biçim kuralları 
 - Yalnızca kendi deneme dosyanı (`denemeler/<ders-id>/NN.md`) ve onun şekillerini (`gorsel/<ders-id>/dNN-*`) yaz.
 - **Dokunma:** dersler, başka denemeler, `index.md`, `data/mufredat.json`, `log.md`, `tools/`, `assets/`. Git komutu çalıştırma. Başka ajanlar aynı anda başka denemeleri yazıyor.
 - Dosya varsa ve yarımsa kaldığı sorudan devam et; tam ve denetimden geçiyorsa yeniden yazma.
+- Ara dosya (plan çıktısı, arama sonucu, hesap betiği) gerekiyorsa `mktemp -d` ile kendi klasörünü aç ve yalnızca oraya yaz. Ortak geçici klasöre sabit adlı dosya (`plan.txt`, `ara.txt`) yazma: aynı anda çalışan başka ajanlar aynı adı kullanır ve çıktılar karışır.
 
 ## İş sırası
 

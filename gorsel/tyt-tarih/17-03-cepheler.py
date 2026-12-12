@@ -1,0 +1,22 @@
+import sys; sys.path.insert(0, "tools")
+from cizim import *
+from harita import *
+
+# I. Dünya Savaşı'nda Osmanlı cephelerinden önemli yerler (devlet sınırı çizilmez; yalnızca yerler gösterilir)
+fig, ax = sekil(6.5, 5.6)
+harita(ax, 24, 52, 21, 44)
+yer(ax, 26.40, 40.15, "Çanakkale", dx=5, dy=-12, renk=KIRMIZI)
+yer(ax, 42.58, 40.33, "Sarıkamış", dx=-6, dy=-12, renk=MAVI)
+yer(ax, 49.87, 40.41, "Bakü", dx=-6, dy=6, renk=MAVI)
+yer(ax, 45.82, 32.50, "Kut'ül-Amâre", dx=-6, dy=-10, renk=KIRMIZI)
+yer(ax, 44.37, 33.31, "Bağdat", dx=-6, dy=4)
+yer(ax, 47.81, 30.51, "Basra", dx=5, dy=-10)
+yer(ax, 32.55, 30.60, "Süveyş Kanalı", dx=-6, dy=-8)
+yer(ax, 35.21, 31.77, "Kudüs", dx=5, dy=-6)
+yer(ax, 39.61, 24.47, "Medine", dx=6, dy=0, renk=KIRMIZI)
+yer(ax, 28.97, 41.01, "İstanbul", dx=5, dy=4)
+yazi(ax, 34.0, 43.0, "Karadeniz", egik=True, boyut=11)
+yazi(ax, 29.0, 33.6, "Akdeniz", egik=True, boyut=11)
+yazi(ax, 37.0, 22.6, "Kızıldeniz", egik=True, boyut=10, aci=-55)
+yazi(ax, 50.9, 38.0, "Hazar\nDenizi", egik=True, boyut=10)
+kaydet(fig, __file__)

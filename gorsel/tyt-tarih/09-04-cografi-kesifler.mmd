@@ -1,0 +1,20 @@
+flowchart TD
+  S1[Pusula,<br/>sağlam gemiler]
+  S2[Doğu'nun<br/>zenginliği]
+  S3[Ticaret yolları<br/>Türklerde]
+  K([Coğrafi Keşifler])
+  R1[Sömürgecilik,<br/>köle ticareti]
+  R2[Klasik yollar<br/>önemsizleşti]
+  R3[Osmanlı ekonomisi<br/>zarar gördü]
+  S1 --> K
+  S2 --> K
+  S3 --> K
+  K --> R1
+  K --> R2
+  R2 --> R3
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef neden fill:#fdf3d8,stroke:#8a5a00
+  classDef sonuc fill:#fbe9e7,stroke:#b3261e
+  class K kok
+  class S1,S2,S3 neden
+  class R1,R2,R3 sonuc

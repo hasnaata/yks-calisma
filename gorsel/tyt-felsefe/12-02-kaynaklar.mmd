@@ -1,0 +1,18 @@
+flowchart TD
+  Y[Antik Yunan<br/>felsefesi]
+  I[İran ve Hint<br/>kültürü]
+  C[Çeviri<br/>faaliyetleri]
+  F([İslam felsefesi<br/>MS 7. yüzyıl sonrası])
+  B[Batı felsefesi<br/>ve Rönesans]
+  Y --> C
+  I --> C
+  C --> F
+  F -->|etkiler| B
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  class F kok
+  class Y,I mavi
+  class C sari
+  class B yesil

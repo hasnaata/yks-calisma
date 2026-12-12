@@ -1,0 +1,19 @@
+flowchart TD
+  B([Büyük Divan<br/>başkanı vezir])
+  B --> I[Divan-ı İnşa<br/>yazışmalar]
+  B --> S[Divan-ı İstifa<br/>mali işler]
+  B --> R[Divan-ı İşraf<br/>denetim]
+  B --> A[Divan-ı Arz<br/>askerî işler]
+  I ~~~ D
+  S ~~~ D
+  D([Büyük Divan'a bağlı olmayanlar])
+  D --> P[Divan-ı Berid<br/>posta]
+  D --> M[Divan-ı Mezalim<br/>adalet]
+  D --> H[Divan-ı Hatun<br/>hatunun işleri]
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  class B kok
+  class D sari
+  class I,S,R,A yesil
+  class P,M,H sari

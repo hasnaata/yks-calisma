@@ -13,6 +13,7 @@ Görev iletisinde art arda gelen birkaç ders bulunur. Her ders için: `yol`, `p
 - Başka ajanlar aynı anda başka dersleri yazıyor. Sana ait olmayan dosyalardaki eksik ya da hata seni ilgilendirmez.
 - Bir dersin iki dosyası da varsa ve tamamsa o dersi atla (yeniden yazma).
 - Bugünün tarihi görev iletisinde verilir; `guncelleme` alanına onu yaz.
+- Ara dosya (plan çıktısı, arama sonucu, hesap betiği) gerekiyorsa `mktemp -d` ile kendi klasörünü aç ve yalnızca oraya yaz. Ortak geçici klasöre sabit adlı dosya (`plan.txt`, `ara.txt`) yazma: aynı anda çalışan başka ajanlar aynı adı kullanır ve çıktılar karışır.
 
 ## Her ders için iş sırası
 
@@ -87,7 +88,7 @@ Derse özel dikkat:
 - **Din Kültürü:** MEB ders kitabının saygı ifadelerini kullan: Allah (cc), Hz. Muhammed (sav), Hz. Ali, sahabe adları "Hz." ile. Ayet meali ve hadisi **kaynaktaki sözlerle** ver; kaynakta meali yoksa tırnak içinde meal uydurma, "ayette … bildirilir" diye anlamını aktar. Mezhepler ve yorumlar konusunda kaynağın tarafsız dilini koru. Peygamber, sahabe ya da melek tasviri içeren görsel kullanma; cami, hat, mushaf sayfası, mimari, harita, şema kullan.
 - **Felsefe:** Filozofun görüşünü kaynakta geçtiği biçimde ver; bir görüşü yanlış filozofa bağlama. Uydurma "alıntı" yazıp filozofa mal etme: parça soruları filozofun görüşünü kendi cümlelerinle anlatır ("Bir düşünüre göre…").
 - **Tarih:** Tarih, ad ve antlaşma maddelerinde kaynağa bağlı kal. Bugünkü sınırları tarihî harita gibi gösterme. Devlet sınırını elle çizme; şehir, savaş yeri ve güzergâhı nokta ve okla göster.
-- **Edebiyat:** Eser–yazar, dönem–sanatçı eşleşmeleri en sık yapılan hatadır: kaynakta olmayan eşleşmeyi ancak kesin biliyorsan yaz. Telifi süren şairlerden (1956'dan sonra ölenler) en çok 2–4 dize alıntıla ve şairi belirt; edebî sanat sorularında kendi yazdığın dizeleri ya da eski şiiri tercih et.
+- **Edebiyat:** Eser–yazar, dönem–sanatçı eşleşmeleri en sık yapılan hatadır: kaynakta olmayan eşleşmeyi ancak kesin biliyorsan yaz. Telifi süren şairlerden (1956'dan sonra ölenler) en çok 2–4 dize alıntıla ve şairi belirt; edebî sanat sorularında kendi yazdığın dizeleri ya da eski şiiri tercih et. Dizeleri alt alta, her birini kendi satırında yaz (kıtalar arasında boş satır); site paragraf içindeki satır sonlarını korur, satır sonuna `\` ya da çift boşluk gerekmez.
 - **Coğrafya:** Grafik (iklim, nüfus piramidi), profil ve koordinat çizimleri matplotlib ile, haritalar `tools/harita.py` ile üretilir. Harita sorusu yazıyorsan haritayı soruya ekle.
 
 ## Görseller

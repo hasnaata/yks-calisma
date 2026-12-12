@@ -1,0 +1,21 @@
+import sys; sys.path.insert(0, "tools")
+from cizim import *
+from harita import *
+
+# Millî Mücadele'nin üç cephesi: başlıca şehir ve savaş yerleri (devlet sınırı çizilmez)
+fig, ax = sekil(6.5, 3.6)
+harita(ax, 25.5, 45.0, 35.6, 42.4)
+yer(ax, 32.85, 39.93, "Ankara", dx=0, dy=6)
+yer(ax, 43.10, 40.60, "Kars", dx=-5, dy=4, renk=KIRMIZI)
+yer(ax, 43.85, 40.79, "Gümrü", dx=0, dy=6, renk=KIRMIZI)
+yer(ax, 36.94, 37.58, "Maraş", dx=-5, dy=4, renk=SARI)
+yer(ax, 37.38, 37.07, "Antep", dx=-5, dy=-4, renk=SARI)
+yer(ax, 38.79, 37.16, "Urfa", dx=5, dy=-4, renk=SARI)
+yer(ax, 30.15, 39.82, "İnönü", dx=-5, dy=4, renk=MAVI)
+yer(ax, 27.14, 38.42, "İzmir", dx=-5, dy=-5, renk=MAVI)
+yazi(ax, 41.6, 39.2, "DOĞU CEPHESİ", renk=KIRMIZI, boyut=11)
+yazi(ax, 36.6, 38.5, "GÜNEY CEPHESİ", renk=SARI, boyut=11)
+yazi(ax, 28.6, 37.4, "BATI CEPHESİ", renk=MAVI, boyut=11)
+yazi(ax, 35.0, 41.9, "Karadeniz", egik=True)
+yazi(ax, 31.0, 35.9, "Akdeniz", egik=True)
+kaydet(fig, __file__)

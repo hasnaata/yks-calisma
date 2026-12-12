@@ -1,0 +1,17 @@
+flowchart TD
+  K[Toprak kayıpları:<br/>Girit, Bosna, Bulgaristan]
+  A[Alaylı subaylar tasfiye<br/>medreselilere askerlik]
+  S[Hasan Fehmi suikastı<br/>muhalefet kışkırtır]
+  V([31 Mart Vakası<br/>13 Nisan 1909])
+  H[Hareket Ordusu<br/>Selanik'ten gelir]
+  T([II. Abdülhamid<br/>tahttan indirilir])
+  K --> V
+  A --> V
+  S --> V
+  V --> H --> T
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef sebep fill:#fdf3d8,stroke:#8a5a00
+  classDef sonuc fill:#e3f4e9,stroke:#1c7c45
+  class V kok
+  class K,A,S sebep
+  class H,T sonuc

@@ -1,0 +1,20 @@
+import sys; sys.path.insert(0, "tools")
+from cizim import *
+from harita import *
+
+# Lozan'da sınırla ilgili başlıca yerler: yeşil Türkiye'de kalanlar, kırmızı dışarıda kalanlar (devlet sınırı çizilmez)
+fig, ax = sekil(6.5, 3.8)
+harita(ax, 23.0, 45.5, 34.6, 42.6)
+yer(ax, 26.53, 41.66, "Karaağaç", dx=5, dy=5, renk=YESIL)
+yer(ax, 25.83, 40.18, "Gökçeada", dx=-5, dy=4, renk=YESIL)
+yer(ax, 26.03, 39.83, "Bozcaada", dx=-5, dy=-5, renk=YESIL)
+yer(ax, 28.88, 40.38, "Mudanya", dx=5, dy=4)
+yer(ax, 28.22, 36.43, "Rodos", dx=-5, dy=-5, renk=KIRMIZI)
+yer(ax, 36.16, 36.20, "Hatay", dx=-6, dy=-5, renk=KIRMIZI)
+yer(ax, 43.13, 36.34, "Musul", dx=0, dy=-8, renk=KIRMIZI)
+yer(ax, 41.64, 41.64, "Batum", dx=5, dy=4, renk=KIRMIZI)
+yazi(ax, 34.5, 39.2, "ANADOLU", boyut=13)
+yazi(ax, 34.0, 42.0, "Karadeniz", egik=True)
+yazi(ax, 31.5, 35.2, "Akdeniz", egik=True)
+yazi(ax, 24.6, 38.0, "Ege\nDenizi", egik=True, boyut=10)
+kaydet(fig, __file__)

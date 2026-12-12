@@ -1,0 +1,15 @@
+flowchart TD
+  A([Akıl ve irade])
+  O[Özgürlük<br/>iyiyle kötü arasında seçer]
+  R[Sorumluluk<br/>sonucu üstlenir]
+  Y[Özgürlük yoksa]
+  N[Sorumluluk da yok]
+  A --> O
+  O --> R
+  Y --> N
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef kirmizi fill:#fbe9e7,stroke:#b3261e
+  class A kok
+  class O,R yesil
+  class Y,N kirmizi

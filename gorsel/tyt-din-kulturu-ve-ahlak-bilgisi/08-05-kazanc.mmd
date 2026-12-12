@@ -1,0 +1,15 @@
+flowchart TD
+  K[Kazanç yolu]
+  K --> M[Meşru yol<br/>emek, ticaret]
+  K --> H[Haksız yol]
+  M --> S[Helal: dilediği kadar<br/>servet, zekâtı verilir]
+  H --> O[Gasp, aldatma,<br/>yolsuzluk, rüşvet]
+  H --> F[Tefecilik, faiz]
+  O --> Y[Haram]
+  F --> Y
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef kirmizi fill:#fbe9e7,stroke:#b3261e
+  class K kok
+  class M,S yesil
+  class H,O,F,Y kirmizi

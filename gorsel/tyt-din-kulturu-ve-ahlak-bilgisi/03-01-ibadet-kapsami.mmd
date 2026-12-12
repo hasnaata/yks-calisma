@@ -1,0 +1,17 @@
+flowchart TD
+  I[İbadet]
+  I --> O[Özel anlamda:<br/>vakti, şekli belli]
+  I --> G[Geniş anlamda:<br/>salih amel]
+  O --> F[Namaz, oruç,<br/>zekât, hac]
+  O --> N[Nafile<br/>ibadetler]
+  G --> Y[Güzel<br/>davranışlar]
+  G --> K[Kötülükten<br/>sakınmak]
+  F & N & Y & K --> R[Şart: Allah'ın<br/>rızası niyeti]
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  class I kok
+  class O,F,N mavi
+  class G,Y,K yesil
+  class R sari

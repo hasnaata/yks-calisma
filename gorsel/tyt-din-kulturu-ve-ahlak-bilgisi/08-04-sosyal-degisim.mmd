@@ -1,0 +1,15 @@
+flowchart TD
+  S([Sosyal değişim])
+  S -->|nerede| N[Değerler, kurumlar,<br/>fertler]
+  S -->|etkenler| E[İnsan, zaman,<br/>mekân]
+  S -->|yönü| Y[İlerleme ya da<br/>gerileme]
+  Y --> O{İslam'ın temel<br/>prensiplerine uygun mu?}
+  O -->|evet| T[Tasvip edilir]
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  class S kok
+  class N,E,Y mavi
+  class O sari
+  class T yesil

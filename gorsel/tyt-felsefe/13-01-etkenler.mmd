@@ -1,0 +1,20 @@
+flowchart TD
+  C[Arapçadan<br/>çeviriler]
+  K[Coğrafi<br/>keşifler]
+  E[Ekonomik<br/>faaliyetler]
+  S[Siyasal<br/>hareketlilik]
+  R([Rönesans<br/>İtalya'da başlar])
+  H[Hümanizm:<br/>insan aklı merkezde]
+  B[Felsefe ve bilim<br/>kiliseden bağımsızlaşır]
+  C --> R
+  K --> R
+  E --> R
+  S --> R
+  R --> H
+  R --> B
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  class R kok
+  class C,K,E,S mavi
+  class H,B yesil

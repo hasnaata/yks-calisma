@@ -1,0 +1,23 @@
+flowchart TD
+  S1{Kimin hayatı<br/>anlatılıyor?}
+  B[Biyografi<br/>başkasının hayatı]
+  S2{Günü gününe<br/>mi yazılmış?}
+  G[Günlük<br/>tarihli, kendisi için]
+  S3{Yalnız kendi<br/>hayatı mı?}
+  O[Otobiyografi<br/>kendi yaşam öyküsü]
+  A[Anı<br/>tanık olunan dönem]
+  S1 -->|başkasının| B
+  S1 -->|yazarın kendisinin| S2
+  S2 -->|evet| G
+  S2 -->|hayır, sonradan| S3
+  S3 -->|evet| O
+  S3 -->|hayır, çevre ve olaylar da| A
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  classDef kirmizi fill:#fbe9e7,stroke:#b3261e
+  class S1,S2,S3 mavi
+  class B yesil
+  class G sari
+  class O kirmizi
+  class A yesil

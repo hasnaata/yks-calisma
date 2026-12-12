@@ -1,0 +1,14 @@
+flowchart TD
+  M1[Masal: Döşeme<br/>tekerlemeyle açılış] --> M2[Serim<br/>kişiler tanıtılır]
+  M2 --> M3[Düğüm<br/>çatışma gelişir]
+  M3 --> M4[Çözüm<br/>iyi ödül, kötü ceza]
+  M4 --> M5[Dilek<br/>tekerlemeyle kapanış]
+  F1[Fabl: Serim<br/>kişiler, çevre] --> F2[Düğüm<br/>çatışma, merak]
+  F2 --> F3[Çözüm<br/>beklenmedik son]
+  F3 --> F4[Öğüt<br/>atasözü, özdeyiş]
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  class M2,M3,M4,F1,F2,F3 mavi
+  class M1,M5 sari
+  class F4 yesil

@@ -1,0 +1,17 @@
+flowchart TD
+  subgraph G[Geleneksel görüş]
+    G1[Önce öz]
+    G2[Sonra varoluş]
+    G1 --> G2
+  end
+  subgraph V[Varoluşçuluk]
+    V1[Önce varoluş]
+    V2[Sonra öz<br/>seçimlerle kurulur]
+    V1 --> V2
+  end
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  class G1,G2 sari
+  class V1 mavi
+  class V2 yesil

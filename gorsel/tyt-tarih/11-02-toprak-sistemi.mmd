@@ -1,0 +1,24 @@
+flowchart TD
+  T([Osmanlı toprak sistemi])
+  MI[Mirî arazi<br/>sahibi devlet]
+  MU[Mülk arazi<br/>sahibi kişi]
+  V[Vakıf arazi<br/>geliri hayır işine]
+  D[Dirlik: has,<br/>zeamet, tımar]
+  DB[Diğer bölümler<br/>tabloda]
+  O[Öşrî<br/>öşür 1/10]
+  H[Haraci<br/>haraç 2/10]
+  T --> MI
+  T --> MU
+  T --> V
+  MI --> D
+  MI --> DB
+  MU --> O
+  MU --> H
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  class T kok
+  class MI,D,DB mavi
+  class MU,O,H yesil
+  class V sari

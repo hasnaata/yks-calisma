@@ -1,0 +1,14 @@
+flowchart TD
+  M([Metinler]) --> ED[Edebî metinler]
+  M --> OG[Öğretici metinler]
+  ED --> OL[Olay çevresinde gelişen]
+  ED --> SI[Coşku ve heyecan<br/>şiir]
+  OL --> AN[Anlatmaya bağlı<br/>roman, hikâye]
+  OL --> GO[Göstermeye bağlı<br/>tiyatro]
+  OG --> OG1[Düşünce ön planda<br/>anı, makale]
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  class M kok
+  class ED,OL,SI,AN,GO yesil
+  class OG,OG1 sari

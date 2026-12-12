@@ -1,0 +1,14 @@
+flowchart TD
+  D([Destan])
+  D --> N[Doğal destan<br/>anonim, sözlü]
+  D --> Y[Yapma destan<br/>şairi belli, yazılı]
+  N --> N1[1. Çekirdek<br/>olay yaşanır]
+  N1 --> N2[2. Yayılma<br/>ozanlar süsler]
+  N2 --> N3[3. Toplama<br/>yazıya geçirilir]
+  Y --> Y1[Yakın dönem olayı<br/>aşama yok]
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  class D kok
+  class N,N1,N2,N3 yesil
+  class Y,Y1 sari

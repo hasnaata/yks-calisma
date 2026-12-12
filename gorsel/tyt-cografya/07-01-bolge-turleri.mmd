@@ -1,0 +1,15 @@
+flowchart TD
+  B([Bölge])
+  B --> S[Şekilsel bölge<br/>ölçülebilir özellik]
+  B --> I[İşlevsel bölge<br/>yönetim merkezi]
+  S --> SD[Doğal<br/>iklim, toprak]
+  S --> SB[Beşerî<br/>nüfus, kültür]
+  I --> IY[Yönetsel<br/>il, ilçe]
+  I --> IP[Planlama<br/>GAP, KOP]
+  I --> IK[Kamu hizmeti<br/>DSİ]
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  class B kok
+  class S,SD,SB yesil
+  class I,IY,IP,IK sari

@@ -1,0 +1,22 @@
+flowchart TD
+  A([Bir eylem])
+  B[Ödeve aykırı<br/>ödevi çiğner]
+  C[Ödeve uygun<br/>eğilim ya da çıkarla]
+  D[Ödevden doğan<br/>yalnızca ödev için]
+  E[Ahlaki değil]
+  F[Ahlaki değeri yok]
+  G[Ahlaki değer taşır]
+  A --> B
+  A --> C
+  A --> D
+  B --> E
+  C --> F
+  D --> G
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef kirmizi fill:#fbe9e7,stroke:#b3261e
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  class A kok
+  class B,E kirmizi
+  class C,F sari
+  class D,G yesil

@@ -1,0 +1,20 @@
+import sys; sys.path.insert(0, "tools")
+from cizim import *
+from harita import *
+
+# Türkiye Selçuklu Devleti: merkezler, savaşlar ve fethedilen liman şehirleri (sınır çizilmez; savaş yerleri yaklaşık)
+fig, ax = sekil(6.5, 4.2)
+harita(ax, 26.5, 41.5, 35.3, 45.6)
+yer(ax, 29.72, 40.43, "İznik 1077", dx=-6, dy=5)
+yer(ax, 32.48, 37.87, "Konya", dx=6, dy=0, renk=KIRMIZI)
+yer(ax, 30.52, 39.78, "Dorileon 1097", dx=-6, dy=-7)
+yer(ax, 30.85, 38.25, "Miryokefalon 1176", dx=-6, dy=-7)
+yer(ax, 30.70, 36.89, "Antalya 1207", dx=-6, dy=-6, renk=MAVI)
+yer(ax, 32.00, 36.54, "Alanya", dx=6, dy=-4, renk=MAVI)
+yer(ax, 35.15, 42.02, "Sinop 1214", dx=6, dy=4, renk=MAVI)
+yer(ax, 34.95, 44.85, "Suğdak", dx=6, dy=0, renk=MAVI)
+yer(ax, 38.60, 40.15, "Kösedağ 1243", dx=0, dy=8)
+yer(ax, 39.30, 39.60, "Yassıçemen 1230", dx=0, dy=-9)
+yazi(ax, 31.5, 43.4, "Karadeniz", egik=True)
+yazi(ax, 29.3, 35.7, "Akdeniz", egik=True)
+kaydet(fig, __file__)

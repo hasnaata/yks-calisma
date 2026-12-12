@@ -1,0 +1,19 @@
+flowchart TD
+  A([Avrupa'da bloklaşma])
+  B[Üçlü İttifak 1882<br/>Almanya, Avusturya-Macaristan, İtalya]
+  C[Üçlü İtilaf<br/>İngiltere, Fransa, Rusya]
+  O[Osmanlı önce<br/>İngiltere'ye başvurur]
+  R[İngiltere: tarafsız kal]
+  D([2 Ağustos 1914<br/>Almanya ile ittifak])
+  A --> B
+  A --> C
+  C --> O --> R --> D
+  B --> D
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef ittifak fill:#fdf3d8,stroke:#8a5a00
+  classDef itilaf fill:#e8f0fc,stroke:#1f5fbf
+  classDef sonuc fill:#e3f4e9,stroke:#1c7c45
+  class A kok
+  class B ittifak
+  class C,O,R itilaf
+  class D sonuc

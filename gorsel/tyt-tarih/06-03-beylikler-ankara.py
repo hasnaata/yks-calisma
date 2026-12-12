@@ -1,0 +1,20 @@
+import sys; sys.path.insert(0, "tools")
+from cizim import *
+from harita import *
+
+# Batı ve Orta Anadolu'daki bazı Türk beyliklerinin merkezleri ve Ankara Savaşı'nın yeri (sınır çizilmez, yalnızca noktalar)
+fig, ax = sekil(6.5, 4.2)
+harita(ax, 25.8, 35.6, 36.4, 42.2)
+yer(ax, 29.06, 40.19, "Osmanlı (Bursa)", dx=0, dy=7)
+yer(ax, 27.88, 39.65, "Karesi", dx=-6, dy=0)
+yer(ax, 27.43, 38.61, "Saruhan", dx=-6, dy=0)
+yer(ax, 28.06, 38.26, "Aydın", dx=6, dy=-4)
+yer(ax, 27.78, 37.31, "Menteşe", dx=6, dy=-4)
+yer(ax, 29.98, 39.42, "Germiyan", dx=6, dy=-2)
+yer(ax, 30.87, 37.87, "Hamit", dx=0, dy=-8)
+yer(ax, 33.2, 37.18, "Karaman", dx=0, dy=7)
+yer(ax, 33.78, 41.38, "Candar", dx=0, dy=-8)
+yer(ax, 32.9, 40.05, "Ankara Savaşı (1402)", dx=0, dy=-8, renk=KIRMIZI)
+yazi(ax, 33.5, 41.95, "Karadeniz", egik=True)
+yazi(ax, 31.0, 36.6, "Akdeniz", egik=True)
+kaydet(fig, __file__)

@@ -1,0 +1,21 @@
+flowchart TD
+  A[Kant: önce bilgi]
+  B[Hegel: önce varlık]
+  C[Comte: pozitivizm<br/>metafiziğe ret]
+  D[Marx: tarihsel<br/>materyalizm]
+  E[Kierkegaard: öznel<br/>gerçeklik]
+  F([20. yüzyıl felsefesi])
+  A -->|Hegel eleştirir| B
+  B -->|ekonomiyle dönüştürür| D
+  C -->|etkiler| D
+  B -->|karşı çıkar| E
+  D --> F
+  E --> F
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  class F kok
+  class A,B mavi
+  class C,D sari
+  class E yesil

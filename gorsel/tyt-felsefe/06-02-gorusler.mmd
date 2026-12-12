@@ -1,0 +1,18 @@
+flowchart TD
+  S([İnsan özgür mü?])
+  D[Determinizm<br/>her şeyin nedeni var]
+  F[Fatalizm<br/>her şey yazgıda]
+  I[İndeterminizm<br/>akılla mutlak seçim]
+  O[Otodeterminizm<br/>özgürlük bireyde]
+  S -->|hayır| D
+  D -->|türü| F
+  S -->|evet| I
+  S -->|kişiliği ölçüsünde| O
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef kirmizi fill:#fbe9e7,stroke:#b3261e
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  class S kok
+  class D,F kirmizi
+  class I yesil
+  class O sari

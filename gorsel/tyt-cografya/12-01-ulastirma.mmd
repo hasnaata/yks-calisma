@@ -1,0 +1,15 @@
+flowchart TD
+  U([Ulaştırma])
+  U --> H[Haberleşme<br/>mesaj iletimi]
+  U --> L[Ulaşım<br/>insan ve mal]
+  L --> K[Kara yolu]
+  L --> D[Deniz yolu]
+  L --> R[Demir yolu]
+  L --> A[Hava yolu]
+  L --> B[Boru hattı]
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  class U kok
+  class H,L mavi
+  class K,D,R,A,B yesil

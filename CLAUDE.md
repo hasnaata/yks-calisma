@@ -94,7 +94,7 @@ Yalnızca metin yetmez: her derste **3–5 görsel** bulunur. Site açık temal�
 - Derse ekleme, kendi paragrafında tek satır: `![Görseli görmeyen için açıklama](gorsel/.../ad.svg "Alt yazı: öğrenci neye bakmalı?")`. Alt yazıda çift tırnak kullanma.
 - **Şemalar sade olur:** en çok 9 kutu, kutu başına en çok 4 kelime, mümkünse yukarıdan aşağı (`flowchart TD`), doğal genişlik 700 pikseli geçmez. Tabloyu şemaya kopyalama; şema yalnızca iskeleti gösterir. Vurgu için `classDef` ile site renkleri kullanılabilir (`#1f5fbf`, `#e8f0fc`, `#e3f4e9/#1c7c45`, `#fdf3d8/#8a5a00`, `#fbe9e7/#b3261e`).
 - **Yalnızca özgür lisanslı görsel** (Wikimedia Commons: kamu malı, CC0, CC BY, CC BY-SA). Google'dan ya da başka siteden görsel alma. `indir` komutu lisansı denetler ve `gorsel/ATIF.md` dosyasına atıf yazar; CC BY ve CC BY-SA görsellerde alt yazının sonuna da `Görsel: Yazar, Lisans.` ekle.
-- Üzerinde Türkçe olmayan etiket bulunan çizimleri kullanma (tek harf ve simge olabilir). Etiketli yapı gerekiyorsa şemayı kendin üret.
+- Üzerinde Türkçe olmayan etiket bulunan çizimleri kullanma (tek harf ve simge olabilir). Etiketli yapı gerekiyorsa şemayı kendin üret. Tarihî belge, eski harita ya da eser fotoğrafı bu kuralın dışındadır (üzerindeki yazı belgenin kendisidir); alt yazıda yazının dili söylenir.
 - Her görseli eklemeden önce **gör**: fotoğraf dosyasını aç; şema için `python3 tools/gorsel.py bak <dosya>` çıktısındaki PNG'ye bak (telefon boyutu). Yazı okunmuyor, taşıyor ya da görsel dersteki bilgiyle çelişiyorsa kullanma.
 - Örnek ders: `dersler/tyt-biyoloji/03-canlilarin-yapisinda-bulunan-organik-bilesikler/01-organik-bilesiklerin-genel-ozellikleri-karbonhidratlar.md`.
 

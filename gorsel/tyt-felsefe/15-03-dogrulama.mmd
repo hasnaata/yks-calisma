@@ -1,0 +1,13 @@
+flowchart TD
+  O([Bir önerme])
+  O --> S{Deney ve gözlemle<br/>doğrulanabilir mi?}
+  S -->|Evet| B[Bilimsel önerme<br/>anlamlı]
+  S -->|Hayır| M[Metafizik önerme<br/>anlamsız]
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef kirmizi fill:#fbe9e7,stroke:#b3261e
+  class O kok
+  class S sari
+  class B yesil
+  class M kirmizi

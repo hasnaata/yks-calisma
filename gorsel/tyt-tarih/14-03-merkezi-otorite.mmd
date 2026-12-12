@@ -1,0 +1,20 @@
+flowchart TD
+  D([Demir yolu])
+  T([Telgraf])
+  A[Asker ve malzeme<br/>hızla taşındı]
+  H[Haber hızla ulaştı]
+  K[Tarım ve ticaret<br/>gelişti]
+  I[İsyanlar çabuk<br/>bastırıldı]
+  M[Merkezî otorite<br/>güçlendi]
+  D --> A
+  D --> K
+  T --> H
+  A --> I
+  H --> I
+  I --> M
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef ara fill:#e8f0fc,stroke:#1f5fbf
+  classDef sonuc fill:#e3f4e9,stroke:#1c7c45
+  class D,T kok
+  class A,H,K,I ara
+  class M sonuc

@@ -1,0 +1,23 @@
+flowchart TD
+  S1{Düşünce kanıtlarla<br/>ispatlanıyor mu?}
+  M[Makale]
+  S2{Güncel ve<br/>günübirlik mi?}
+  F[Fıkra<br/>köşe yazısı]
+  S3{Okurla konuşur<br/>gibi mi?}
+  SO[Sohbet<br/>söyleşi]
+  D[Deneme<br/>kendi kendine]
+  S1 -->|evet| M
+  S1 -->|hayır| S2
+  S2 -->|evet| F
+  S2 -->|hayır| S3
+  S3 -->|evet| SO
+  S3 -->|hayır| D
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  classDef kirmizi fill:#fbe9e7,stroke:#b3261e
+  class S1,S2,S3 mavi
+  class M yesil
+  class F kirmizi
+  class SO sari
+  class D sari

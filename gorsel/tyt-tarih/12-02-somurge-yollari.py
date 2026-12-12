@@ -1,0 +1,23 @@
+import sys; sys.path.insert(0, "tools")
+from cizim import *
+from harita import *
+
+# Coğrafi Keşiflerden sonra okyanus yolları (sınır çizilmez; yalnızca yer ve ok)
+fig, ax = sekil(6.5, 3.9)
+harita(ax, -100, 130, -42, 62)
+yer(ax, -9.1, 38.7, "Lizbon", dx=-5, dy=5)
+yer(ax, -0.1, 51.5, "Londra", dx=5, dy=4)
+yer(ax, 18.4, -33.9, "Ümit Burnu", dx=6, dy=-4)
+yer(ax, 73.8, 15.5, "Hindistan", dx=-5, dy=5)
+yer(ax, 106.8, -6.2, "Cava", dx=-6, dy=-6)
+ok(ax, (-12, 36), (-68, 18), egri=0.25)
+ok(ax, (2, 4), (-36, -8), renk=SARI, egri=-0.2)
+ok(ax, (-12, 34), (14, -32), egri=0.3)
+ok(ax, (22, -35), (70, 13), egri=0.25)
+ok(ax, (78, 9), (104, -5), egri=0.2)
+yazi(ax, -38, 22, "Atlas\nOkyanusu", egik=True, boyut=11)
+yazi(ax, 75, -22, "Hint Okyanusu", egik=True, boyut=11)
+yazi(ax, -80, 40, "Amerika", boyut=11)
+yazi(ax, 22, 8, "Afrika", boyut=11)
+yazi(ax, -16, -14, "köle ticareti", renk=SARI, boyut=10)
+kaydet(fig, __file__)

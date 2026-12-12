@@ -1,0 +1,12 @@
+flowchart TD
+  subgraph B [Bağlam: iletişimin ortamı]
+    G[Gönderici<br/>kaynak] --> I[İleti<br/>kodla kurulur]
+    I --> K[Kanal<br/>araç]
+    K --> A[Alıcı]
+    A -.->|dönüt| G
+  end
+  classDef mavi fill:#e8f0fc,stroke:#1f5fbf
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  class G,A mavi
+  class I,K yesil
+  style B fill:#fdf3d8,stroke:#8a5a00

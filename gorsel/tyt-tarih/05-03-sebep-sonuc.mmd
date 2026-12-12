@@ -1,0 +1,17 @@
+flowchart TD
+  D[Dinî sebep<br/>Kudüs, Papa, Kluni]
+  S[Siyasi sebep<br/>Bizans'ın yardım isteği]
+  E[Ekonomik sebep<br/>İpek ve Baharat yolları]
+  H([Haçlı Seferleri<br/>1096-1204])
+  D --> H
+  S --> H
+  E --> H
+  H --> R[Din adamına<br/>güven azaldı]
+  H --> L[Akdeniz limanları<br/>önem kazandı]
+  H --> K[Doğu'nun buluşları<br/>Avrupa'ya geçti]
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef sebep fill:#fdf3d8,stroke:#8a5a00
+  classDef sonuc fill:#e3f4e9,stroke:#1c7c45
+  class H kok
+  class D,S,E sebep
+  class R,L,K sonuc

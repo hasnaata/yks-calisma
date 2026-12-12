@@ -1,0 +1,14 @@
+flowchart TD
+  F([Fenomen])
+  F --> P1[Tarihle ilgili:<br/>ön yargıları kaldır]
+  F --> P2[Varoluşla ilgili:<br/>var mı şüphesini bırak]
+  F --> P3[İdelerle ilgili:<br/>renk, şekli ayıkla]
+  P1 --> O([Öz])
+  P2 --> O
+  P3 --> O
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef ara fill:#e8f0fc,stroke:#1f5fbf
+  classDef son fill:#e3f4e9,stroke:#1c7c45
+  class F kok
+  class P1,P2,P3 ara
+  class O son

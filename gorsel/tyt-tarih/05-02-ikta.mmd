@@ -1,0 +1,13 @@
+flowchart TD
+  D([Devlet<br/>toprağın sahibi])
+  D -->|toprağın vergi geliri| I[İkta sahibi<br/>asker ya da yönetici]
+  I --> V[Vergiyi toplar,<br/>maaşını alır]
+  I --> A[Atlı asker<br/>yetiştirir]
+  I --> U[Üretimi ve güvenliği<br/>sağlar]
+  A -->|savaşta| D
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  class D kok
+  class I sari
+  class V,A,U yesil

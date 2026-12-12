@@ -7,6 +7,7 @@ Bu dosya, yazılmış deneme sınavlarını denetleyen alt ajanın iş tanımıd
 - Yalnızca sana verilen deneme dosyasını (`denemeler/<ders-id>/NN.md`) ve onun şekillerini (`gorsel/<ders-id>/dNN-*`) değiştir.
 - **Dokunma:** dersler, başka denemeler, `index.md`, `data/mufredat.json`, `log.md`, `tools/`, `assets/`. Git komutu çalıştırma.
 - Değişiklik cerrahidir: yanlış, belirsiz ya da kurala aykırı olanı düzelt; doğru soruyu beğenine göre yeniden yazma.
+- Ara dosya (plan çıktısı, arama sonucu, hesap betiği) gerekiyorsa `mktemp -d` ile kendi klasörünü aç ve yalnızca oraya yaz. Ortak geçici klasöre sabit adlı dosya (`plan.txt`, `ara.txt`) yazma: aynı anda çalışan başka ajanlar aynı adı kullanır ve çıktılar karışır.
 
 ## 1. Kör çözüm (dosyayı açmadan önce)
 

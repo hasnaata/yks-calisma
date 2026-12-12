@@ -1,0 +1,20 @@
+import sys; sys.path.insert(0, "tools")
+from cizim import *
+from harita import *
+
+# XIX. ve XX. yüzyılda Anadolu'ya yapılan göçlerin yönleri (sınır çizilmez; bölge adları ve oklar)
+fig, ax = sekil(6.5, 4.0)
+harita(ax, 19, 47, 35, 47)
+yazi(ax, 34.3, 45.6, "Kırım", boyut=12)
+yazi(ax, 43.6, 43.9, "Kafkasya", boyut=12)
+yazi(ax, 23.2, 43.9, "Balkanlar", boyut=12)
+yazi(ax, 34.0, 38.9, "ANADOLU", boyut=13)
+yazi(ax, 33.5, 43.3, "Karadeniz", egik=True)
+yazi(ax, 25.2, 36.6, "Ege Denizi", egik=True, boyut=10)
+yer(ax, 28.97, 41.01, "İstanbul", dx=4, dy=-6)
+yer(ax, 22.94, 40.64, "Selanik", dx=-5, dy=-5)
+ok(ax, (34.3, 45.0), (35.5, 40.2), renk=KIRMIZI, egri=0.0)
+ok(ax, (43.0, 43.3), (39.0, 39.8), renk=KIRMIZI, egri=-0.15)
+ok(ax, (23.6, 43.3), (30.6, 40.4), renk=MAVI, egri=-0.25)
+ok(ax, (22.94, 40.64), (27.3, 39.4), renk=MAVI, egri=0.25)
+kaydet(fig, __file__)

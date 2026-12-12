@@ -1,0 +1,13 @@
+flowchart TD
+  N[Hızlı nüfus artışı<br/>toprak yetersiz] --> C([Celâli İsyanları])
+  I[İşsizlik] --> C
+  V[Ağır ve keyfi<br/>vergiler] --> C
+  C --> K[Büyük Kaçgun:<br/>köyden kaçış]
+  K --> U[Üretim durur,<br/>fiyatlar yükselir]
+  U --> H[Vergi toplanamaz,<br/>hazine sıkışır]
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  classDef kirmizi fill:#fbe9e7,stroke:#b3261e
+  class C kok
+  class N,I,V sari
+  class K,U,H kirmizi

@@ -92,8 +92,11 @@ function md(kaynak, satirIci = false) {
   let s = kaynak.replace(/\$\$([\s\S]+?)\$\$/g, (_, t) => sakla(t, true))
                 .replace(/\$(?!\s)([^$\n]+?)\$/g, (_, t) => sakla(t.trim(), false));
   s = s.replace(/\*\*([^\p{L}\p{N}\s*]{1,3})\*\*/gu, '<b>$1</b>'); // kalın noktalama işareti: bitti**.**
-  s = s.replace(/([^\n])\n(?=(?:I{1,3}|IV|V)\. \S)/g, '$1  \n'); // I. II. III. yargıları alt alta dursun
-  s = satirIci ? marked.parseInline(s) : marked.parse(s);
+  /* Paragraf içindeki satır sonu korunur (breaks): dizeler, öncüller (I. II. III.), adım adım yazılan satırlar alt alta durur. */
+  s = satirIci ? marked.parseInline(s, { breaks: true }) : marked.parse(s, { breaks: true });
+  const blokMu = (i) => parcalar[+i].blok;   // blok formül zaten kendi satırındadır: çevresindeki satır sonu boşluk bırakmasın
+  s = s.replace(/(?:<br\s*\/?>\s*)+\u0000M(\d+)\u0000/g, (t, i) => blokMu(i) ? `\u0000M${i}\u0000` : t)
+       .replace(/\u0000M(\d+)\u0000(?:\s*<br\s*\/?>)+/g, (t, i) => blokMu(i) ? `\u0000M${i}\u0000` : t);
   /* Noktalama işaretine bitişik kalın (ör. bitti**.**) Markdown kuralına takılır; kalan **…** çiftlerini elle kalın yap. */
   s = s.replace(/\*\*([^*<>\n]{1,80}?)\*\*/g, '<strong>$1</strong>');
   /* Tek başına duran görsel -> <figure>. Başlık (title) alt yazı olur; .svg şemalar yana kayabilir. */

@@ -1,0 +1,13 @@
+flowchart TD
+  D([Devlet<br/>toprağın sahibi])
+  D -->|vergi toplama yetkisi| T[Tımarlı sipahi]
+  R[Köylü reaya<br/>toprağı işler] -->|vergi öder| T
+  T --> C[Cebelü yetiştirir]
+  T --> G[Taşrada düzeni korur]
+  T --> S[Sefere katılır]
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  class D kok
+  class T,C,G,S yesil
+  class R sari

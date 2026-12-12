@@ -1,0 +1,22 @@
+flowchart TD
+  S[Sasani ve İslam<br/>savaşları]
+  T[Taht kavgaları,<br/>tekfurlar]
+  E[Ağır vergiler,<br/>ekonomik çöküntü]
+  A[Dinî ve etnik<br/>ayrımcılık]
+  B([Zayıf ve sevilmeyen<br/>Bizans yönetimi])
+  M[Malazgirt 1071<br/>Bizans yenilir]
+  Y([Türkler Anadolu'ya<br/>kolayca yerleşir])
+  S --> B
+  T --> B
+  E --> B
+  A --> B
+  B --> Y
+  M --> Y
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef kirmizi fill:#fbe9e7,stroke:#b3261e
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  class S,T,E,A kirmizi
+  class B sari
+  class M yesil
+  class Y kok

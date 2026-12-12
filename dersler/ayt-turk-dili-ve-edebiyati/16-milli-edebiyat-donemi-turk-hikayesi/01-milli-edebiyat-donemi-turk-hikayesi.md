@@ -113,7 +113,7 @@ Bu beş yazar romanlarıyla daha çok tanınır; ama dönemin hikâye türünde 
 
 Yakup Kadri'nin iki kitap grubu, Servetifünun'dan Millî Edebiyat'a geçişi tek yazarda gösterir.
 
-### Halide Edip Adıvar (1882–1964)
+### Halide Edip Adıvar (1884–1964)
 
 - **Harap Mabetler**: ölüm, yaşam, inanç, felsefe.
 - **Dağa Çıkan Kurt**: Birinci Dünya Savaşı sonunda işgal edilen ülke, **Yunan işgalinin** yarattığı olaylar, **ateşkes** dönemi.

@@ -1,0 +1,15 @@
+flowchart TD
+  O([Osmanlı ordusu])
+  O --> K[Kara kuvvetleri]
+  O --> D[Deniz kuvvetleri<br/>levent, kaptanıderya]
+  K --> KK[Kapıkulu askerleri<br/>maaşlı, merkezde]
+  K --> E[Eyalet askerleri<br/>tımarlı sipahi, akıncı]
+  K --> Y[Yardımcı kuvvetler<br/>bağlı devletler]
+  KK --> P[Piyade<br/>yeniçeri, topçu]
+  KK --> S[Süvari<br/>Altı Bölük Halkı]
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  classDef yesil fill:#e3f4e9,stroke:#1c7c45
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  class O kok
+  class K,KK,P,S yesil
+  class D,E,Y sari

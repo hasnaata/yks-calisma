@@ -1,0 +1,20 @@
+flowchart TD
+  M[Milliyetçilik]
+  S[Sömürgecilik]
+  A[Silahlanma]
+  B[Bloklaşma]
+  K[Balkan<br/>sorunları]
+  F([Saraybosna suikastı<br/>28 Haziran 1914])
+  W([I. Dünya Savaşı<br/>1914-1918])
+  M --> F
+  S --> F
+  A --> F
+  B --> F
+  K --> F
+  F --> W
+  classDef sari fill:#fdf3d8,stroke:#8a5a00
+  classDef kirmizi fill:#fbe9e7,stroke:#b3261e
+  classDef kok fill:#1f5fbf,stroke:#1f5fbf,color:#ffffff
+  class M,S,A,B,K sari
+  class F kirmizi
+  class W kok
