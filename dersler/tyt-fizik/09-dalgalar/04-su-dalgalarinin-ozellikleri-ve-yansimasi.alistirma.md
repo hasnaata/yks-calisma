@@ -2,7 +2,7 @@
 baslik: Su Dalgalarının Özellikleri ve Yansıması · Alıştırma
 ders: tyt-fizik
 soru: 12
-guncelleme: 2026-12-01
+guncelleme: 2026-12-14
 ---
 # Alıştırma: Su Dalgalarının Özellikleri ve Yansıması
 
@@ -11,7 +11,7 @@ Sorular özgündür ve ÖSYM soru tarzında yazılmıştır. Derse bakmadan çö
 ## Isınma
 
 ### Soru 1 · Kolay
-Bir dalga leğeninin altındaki kağıtta ardışık 5 aydınlık çizginin ilki ile sonuncusu arası 12 cm ölçülüyor.
+Bir dalga leğeninin altındaki kâğıtta ardışık 5 aydınlık çizginin ilki ile sonuncusu arası 12 cm ölçülüyor.
 
 Dalgaların dalga boyu kaç cm'dir?
 
@@ -55,7 +55,7 @@ E) Dairesel dalgalara dönüşerek dağılır.
 ## Orta
 
 ### Soru 4 · Orta
-Bir dalga leğeninde kaynak 4 Hz frekansla titreşirken kağıtta ardışık iki aydınlık çizgi arası 2,5 cm ölçülüyor. Suyun derinliği değiştirilmeden kaynağın frekansı 8 Hz yapılıyor.
+Bir dalga leğeninde kaynak 4 Hz frekansla titreşirken kâğıtta ardışık iki aydınlık çizgi arası 2,5 cm ölçülüyor. Suyun derinliği değiştirilmeden kaynağın frekansı 8 Hz yapılıyor.
 
 Ardışık iki aydınlık çizgi arası kaç cm olur?
 
@@ -83,9 +83,9 @@ E) 18
 **Çözüm:** Dairesel dalgalar düz engelden, kaynağın engele göre simetriği olan O′ noktasından çıkıyormuş gibi yansır. O′ engelin arkasında, engelden 6 cm uzaktadır. O ile O′ arası $6 + 6 = 12$ cm. B, engel ile O′ arasındaki uzaklığı verir; soru O'ya uzaklığı soruyor. A, simetri yerine yarı uzaklık alır.
 
 ### Soru 6 · Orta
-Bir dalga leğeni üstten aydınlatılarak leğenin altındaki kağıtta aydınlık ve karanlık çizgiler gözleniyor.
+Bir dalga leğeni üstten aydınlatılarak leğenin altındaki kâğıtta aydınlık ve karanlık çizgiler gözleniyor.
 
-I. Aydınlık çizgiler, su yüzeyindeki dalga tepelerinin kağıttaki izdüşümüdür.
+I. Aydınlık çizgiler, su yüzeyindeki dalga tepelerinin kâğıttaki izdüşümüdür.
 II. Bir aydınlık çizgi ile yanındaki karanlık çizgi arasındaki uzaklık bir dalga boyudur.
 III. Su dalgaları yalnızca enine dalga özelliği gösterir.
 
@@ -119,7 +119,7 @@ E) 120
 ## ÖSYM tarzı
 
 ### Soru 8 · ÖSYM tarzı
-Bir öğrenci, derinliği her yerde aynı olan bir dalga leğeninde kaynağın frekansını değiştirerek kağıttaki ardışık iki aydınlık çizgi arasını ölçüyor ve sonuçları tabloya yazıyor.
+Bir öğrenci, derinliği her yerde aynı olan bir dalga leğeninde kaynağın frekansını değiştirerek kâğıttaki ardışık iki aydınlık çizgi arasını ölçüyor ve sonuçları tabloya yazıyor.
 
 | Kaynağın frekansı (Hz) | Ardışık iki aydınlık çizgi arası (cm) |
 |---|---|

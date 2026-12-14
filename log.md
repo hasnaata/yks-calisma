@@ -127,3 +127,8 @@ Bugün yeniden yazılan 14 soru yazmamış bir ajanca anahtar görülmeden çöz
 
 ## [2026-12-14] düzeltme | Ders içi tekrarlar: TYT Matematik Küme Problemleri (8.3)
 Dünkü K2, alıştırmadaki Soru 3 ve Soru 8'i tekrar ettiği için yeniden yazıldı (yaz kampı, "en çok biri" toplamından grubun tamamı; cevap 49). Yeni K2 yazmamış bir ajanca anahtar görülmeden çözüldü: uyumlu, not yok. Ders K1, K2, K3 değişiklikleriyle yayımlandı; Matematik'te tekrar çiftleri işi böylece bitti (41 ders, 58 soru).
+
+## [2026-12-14] düzeltme | Ders içi tekrarlar işi bitti: son dört ders, kullanılmayan şekiller
+Not sonrası elle değişen dört dersin dokuz sorusu (Fizik 5.6 K2; Fizik 9.4 K1, K2, Soru 1, 4, 6, 8; Kimya 2.1 K1; Türkçe 6.2 K1) yazmamış ve değiştirmemiş bir ajanca anahtar görülmeden çözüldü: 9/9 uyum; dört ders yayımlandı. Çözücünün Fizik 9.4 Soru 4 ile Soru 8 için notu (ikisi de sabit derinlikte frekans–dalga boyu ilişkisine dayanıyor) değerlendirildi: biri hesap sorusu, öbürü tablo ve üç yargı; sayılar ve istenen farklı, sorular bırakıldı.
+Bugünkü toplam: 141 derste 237 soru (Biyoloji 18 ders 34, Matematik 41 ders 60, Fizik 46 ders 82, Kimya 15 ders 29, Türkçe 21 ders 32); dünkü 32 ders ve 79 soruyla birlikte 173 dersin hepsi tamam. Önceki Matematik girdisindeki "58 soru" 60 olacaktı. Kör çözümlerin hiçbirinde anahtarla uyuşmazlık çıkmadı.
+Yeniden yazılan soruların artık kullanmadığı sekiz şekil silindi (`gorsel/tyt-fizik/08-04-soru12`, `gorsel/tyt-kimya/02-02-soru9-grafik`, `gorsel/tyt-matematik/21-04-soru12`, `22-01-kd1`, `25-08-kd3`, `25-10-kd2`, `25-10-kd3`, `26-01-kd2`; `.py` ve `.svg`). Geçici `ders-ici-tekrarlar` dalı silindi.

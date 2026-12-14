@@ -3,7 +3,7 @@ baslik: Genleşme
 ders: tyt-fizik
 sure: 20 dk
 kaynak: "MEBİ Konu Özeti c210ef1a97"
-guncelleme: 2026-12-01
+guncelleme: 2026-12-14
 ---
 # Genleşme
 
@@ -174,23 +174,23 @@ Kışın bir gölün yüzeyindeki su soğuyup 4 °C'ye inince özkütlesi büyü
 ## Kendini dene
 
 ### Soru 1
-Boyu 4 m olan alüminyum bir telin sıcaklığı 50 °C artırılıyor. Telin boyu kaç mm uzar? ($\lambda_{alüminyum} = 2{,}4 \cdot 10^{-5}$ 1/°C)
+İlk yüzey alanı $500 \text{ cm}^2$ olan ince bir metal levhanın sıcaklığı $50 \text{ °C}$ artırılıyor. Metalin boyca genleşme katsayısı $\lambda = 2 \cdot 10^{-5} \text{ 1/°C}$ olduğuna göre levhanın yüzey alanı kaç $\text{cm}^2$ artar?
 
-A) 0,48
-B) 2,4
-C) 4,8
-D) 9,6
-E) 48
+A) 0,1
+B) 0,5
+C) 1
+D) 1,5
+E) 10
 
 **Cevap:** C
-**Çözüm:** $\Delta L = L_0 \cdot \lambda \cdot \Delta T = 4 \cdot 2{,}4 \cdot 10^{-5} \cdot 50 = 4{,}8 \cdot 10^{-3}$ m $= 4{,}8$ mm. $0{,}48$ ve $48$ birim çevirmede on kat kaymaktır. $2{,}4$, ilk boyu 2 m almak ya da $\Delta T$'yi yarıya indirmektir; $9{,}6$ sonucu gereksiz yere ikiyle çarpmaktır.
+**Çözüm:** Yüzeyce genleşmede katsayı $2\lambda$ alınır: $\Delta S = S_0 \cdot 2\lambda \cdot \Delta T = 500 \cdot 2 \cdot 2 \cdot 10^{-5} \cdot 50 = 1 \text{ cm}^2$. $0{,}5$, yüzeyce genleşme için $2\lambda$ yerine boyca katsayı $\lambda$'yı kullanmak; $1{,}5$, hacimce genleşmedeki $3\lambda$'yı kullanmak; $0{,}1$ ve $10$ ise üs hesabında bir basamak kaymaktır.
 
 ### Soru 2
-Eşit boydaki K ve L metal şeritleri perçinlenmiştir ve $\lambda_K > \lambda_L$'dir. Şerit ilk sıcaklığından daha düşük bir sıcaklığa soğutuluyor. Buna göre,
+Katı, sıvı ve gaz maddelerin genleşmesiyle ilgili,
 
-I. Şerit bükülür ve K bükülmenin iç tarafında kalır.
-II. K şeridi L'den daha çok kısalır.
-III. Şerit ilk sıcaklığına ısıtılırsa yeniden düzleşir.
+I. Aynı koşullarda sıcaklıkları eşit miktarda artırıldığında gazlar sıvılardan, sıvılar da katılardan daha çok genleşir.
+II. Genleşme katsayısı katı ve sıvılar için ayırt edici bir özellikken sabit basınçtaki gazlar için ayırt edici değildir.
+III. Sıcak hava balonunun içindeki hava ısıtıldığında genleşir; özkütlesi dışarıdaki havanınkinden küçük olduğu için balon yükselir.
 
 yargılarından hangileri doğrudur?
 
@@ -201,7 +201,7 @@ D) II ve III
 E) I, II ve III
 
 **Cevap:** E
-**Çözüm:** Soğutmada katsayısı büyük olan K daha çok kısalır (II). Daha kısa kalan K, bükülmenin iç tarafına geçer (I). Şeridin biçimi yalnızca sıcaklığa bağlıdır; ilk sıcaklığa dönünce iki metal yine eşit boyda olur ve şerit düzleşir (III). I'i yanlış sayan, ısıtmadaki "büyük katsayılı dışta" kuralını soğutmaya taşımıştır.
+**Çözüm:** Tanecikler arası çekim zayıfladıkça madde daha kolay genleşir; bu nedenle gaz > sıvı > katı sırası geçerlidir (I doğru). Sabit basınçta bütün gazların genleşme katsayıları neredeyse aynı olduğu için bu katsayı gazlarda ayırt edici değildir (II doğru). Balonun içindeki hava ısınınca genleşir ve özkütlesi dış havanınkinden küçük olur; balon bu yüzden yükselir (III doğru). C'yi seçen, gazlarda da genleşme katsayısının ayırt edici olduğunu sanmıştır.
 
 ### Soru 3
 Kışın hava sıcaklığı uzun süre 0 °C'nin altında kalan bir bölgedeki gölle ilgili,

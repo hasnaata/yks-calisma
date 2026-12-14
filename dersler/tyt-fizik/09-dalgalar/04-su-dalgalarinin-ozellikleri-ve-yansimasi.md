@@ -3,7 +3,7 @@ baslik: Su Dalgalarının Özellikleri ve Yansıması
 ders: tyt-fizik
 sure: 20 dk
 kaynak: "MEBİ Konu Özeti aa01a35c23"
-guncelleme: 2026-12-01
+guncelleme: 2026-12-14
 ---
 # Su Dalgalarının Özellikleri ve Yansıması
 
@@ -51,17 +51,17 @@ Su dalgaları mekanik dalgalardır ve hem enine hem boyuna dalga özelliği gös
 
 ## 2. Aydınlık ve karanlık çizgiler: dalga boyunu okumak
 
-Dalga leğenini üstten bir lambayla aydınlatırsan leğenin altındaki beyaz kağıtta birbirine paralel **aydınlık** ve **karanlık** şeritler görürsün. Neden? Dalga tepesindeki şişkin su, bir büyüteç (ince kenarlı mercek) gibi ışığı bir araya toplar: tepenin altı **aydınlık** olur. Çukurdaki su ise ışığı dağıtır: çukurun altı **karanlık** olur.
+Dalga leğenini üstten bir lambayla aydınlatırsan leğenin altındaki beyaz kâğıtta birbirine paralel **aydınlık** ve **karanlık** şeritler görürsün. Neden? Dalga tepesindeki şişkin su, bir büyüteç (ince kenarlı mercek) gibi ışığı bir araya toplar: tepenin altı **aydınlık** olur. Çukurdaki su ise ışığı dağıtır: çukurun altı **karanlık** olur.
 
-![Üstte yandan görülen dalgalı su yüzeyi: en yüksek noktası T (tepe), en alçak noktası Ç (çukur). Tepelerden aşağı inen kesikli çizgiler alttaki kağıtta açık sarı aydınlık şeritlere, çukurlardan inen çizgiler gri karanlık şeritlere varıyor. Hem iki tepe arasında hem iki aydınlık şerit arasında λ yazan kırmızı ok var.](gorsel/tyt-fizik/09-04-dalga-legeni.svg "Her tepenin altı aydınlık, her çukurun altı karanlıktır. İki aydınlık şerit arası, iki tepe arası kadardır: λ.")
+![Üstte yandan görülen dalgalı su yüzeyi: en yüksek noktası T (tepe), en alçak noktası Ç (çukur). Tepelerden aşağı inen kesikli çizgiler alttaki kâğıtta açık sarı aydınlık şeritlere, çukurlardan inen çizgiler gri karanlık şeritlere varıyor. Hem iki tepe arasında hem iki aydınlık şerit arasında λ yazan kırmızı ok var.](gorsel/tyt-fizik/09-04-dalga-legeni.svg "Her tepenin altı aydınlık, her çukurun altı karanlıktır. İki aydınlık şerit arası, iki tepe arası kadardır: λ.")
 
-Böylece kağıttaki çizgiler, su yüzeyinin bir haritası olur:
+Böylece kâğıttaki çizgiler, su yüzeyinin bir haritası olur:
 
 - Ardışık **iki aydınlık** çizgi arası = ardışık **iki tepe** arası = $\lambda$.
 - Ardışık **iki karanlık** çizgi arası da $\lambda$'dır.
 - Bir aydınlık çizgi ile yanındaki karanlık çizgi arası ise **yarım dalga boyudur**: $\lambda/2$.
 
-**Örnek 1.** Bir dalga leğeninde çubuk saniyede 4 kez titreşiyor. Kağıtta ardışık 6 aydınlık çizginin ilki ile sonuncusu arası 15 cm ölçülüyor. Dalga boyu ve dalgaların hızı nedir?
+**Örnek 1.** Bir dalga leğeninde çubuk saniyede 4 kez titreşiyor. Kâğıtta ardışık 6 aydınlık çizginin ilki ile sonuncusu arası 15 cm ölçülüyor. Dalga boyu ve dalgaların hızı nedir?
 
 **Çözüm.**
 
@@ -179,32 +179,36 @@ Deniz kıyılarına yapılan **dalgakıranlar** bu olayı kullanır: açık deni
 ## Kendini dene
 
 ### Soru 1
-Bir dalga leğeninde kaynak 6 Hz frekansla titreşiyor. Leğenin altındaki kağıtta ardışık iki karanlık çizgi arası 1,5 cm ölçülüyor.
+Derinliği her yerde aynı olan bir dalga leğeninde su dalgaları 5 cm/s hızla ilerlemektedir. Leğenin altındaki kâğıtta bir aydınlık çizgi ile hemen yanındaki karanlık çizgi arasındaki uzaklık 4 cm ölçülüyor.
 
-Dalgaların yayılma hızı kaç cm/s'dir?
+Buna göre dalga kaynağının periyodu kaç saniyedir?
 
-A) 0,25
-B) 4
-C) 4,5
-D) 7,5
-E) 9
+A) 0,4
+B) 0,625
+C) 0,8
+D) 1,25
+E) 1,6
 
 **Cevap:** E
-**Çözüm:** Ardışık iki karanlık çizgi arası dalga boyudur: $\lambda = 1{,}5$ cm. $v = \lambda \cdot f = 1{,}5 \cdot 6 = 9$ cm/s. C, iki karanlık çizgi arasını $2\lambda$ sanıp $\lambda = 0{,}75$ cm alır ($0{,}75 \cdot 6 = 4{,}5$). A, $\lambda$'yı frekansa böler; B, frekansı $\lambda$'ya böler. D, iki sayıyı toplar.
+**Çözüm:** Bir aydınlık çizgi ile yanındaki karanlık çizgi arası yarım dalga boyudur ($\frac{\lambda}{2} = 4$ cm), dolayısıyla $\lambda = 8$ cm'dir. $v = \frac{\lambda}{T}$ bağıntısından $T = \frac{\lambda}{v} = \frac{8}{5} = 1{,}6$ s bulunur. C, aydınlık–karanlık aralığını tam dalga boyu sanmaktır ($\frac{4}{5}$); B, periyot yerine frekansı bulmaktır ($\frac{5}{8}$); D ise $\frac{v}{\lambda/2}$ oranını almaktır.
 
 ### Soru 2
-Bir çukur engelin odak noktasında (F) dairesel su dalgaları üretiliyor.
+Su dalgalarıyla ilgili,
 
-Bu dalgalar engelden yansıdıktan sonra nasıl yayılır?
+I. Aynı derinlikteki bir dalga leğeninde üretilen doğrusal ve dairesel su dalgalarının yayılma hızları eşittir.
+II. Deniz kıyılarına yapılan dalgakıranlar, açık denizden gelen dalgaları yansıtarak limana ulaşan dalga enerjisini azaltır.
+III. Su dalgalarındaki hareket yalnızca yüzeyle sınırlı değildir; suyun en derin tabakalarında da aynı biçimde gözlenir.
 
-A) Dairesel olarak, yine F noktasında toplanır.
-B) Doğrusal dalgalar olarak yayılır.
-C) Dairesel olarak, engelin merkezi M'de toplanır.
-D) Engelin arkasındaki bir noktadan çıkıyormuş gibi dağılır.
-E) Dairesel olarak, engelin arkasındaki F'de toplanır.
+yargılarından hangileri doğrudur?
+
+A) Yalnız I
+B) I ve II
+C) I ve III
+D) II ve III
+E) I, II ve III
 
 **Cevap:** B
-**Çözüm:** Çukur engele doğrusal gelen dalgalar F'de toplanır; dalganın yolu tersine çevrilebildiği için F'den çıkan dairesel dalgalar yansıyınca **doğrusal** olur. C, M'den çıkan dalganın davranışıdır (o dalga M'ye döner). D, tümsek engelin davranışıdır. A ve E, dalgaların bir noktaya döndüğünü sanar.
+**Çözüm:** Su dalgasının hızı derinliğe bağlıdır; dalganın doğrusal ya da dairesel oluşuna bağlı değildir (I doğru). Dalgakıranlar gelen dalgaları yansıtarak limandaki suyun sakin kalmasını sağlar (II doğru). Su dalgalarındaki titreşim yalnızca yüzeyde gerçekleşir, derin tabakalarda gözlenmez (III yanlış). III'ü içeren seçenekler yüzey dalgasının tüm derinlik boyunca sürdüğünü sanır.
 
 ### Soru 3
 Derinliği her yerde aynı olan bir dalga leğeninde doğrusal dalgalar düz bir engelden eğik olarak yansıyor.
@@ -227,7 +231,7 @@ E) II ve III
 ## Özet kartı
 
 - Dalga leğeninde düz çubuk **doğrusal**, noktasal dokunuş **dairesel** dalga üretir; hız vektörü her zaman dalga tepelerine **diktir**.
-- Kağıttaki **aydınlık** çizgiler tepelerin, **karanlık** çizgiler çukurların izdüşümüdür; ardışık iki aydınlık (ya da iki karanlık) çizgi arası $\lambda$, aydınlık ile yanındaki karanlık arası $\lambda/2$.
+- Kâğıttaki **aydınlık** çizgiler tepelerin, **karanlık** çizgiler çukurların izdüşümüdür; ardışık iki aydınlık (ya da iki karanlık) çizgi arası $\lambda$, aydınlık ile yanındaki karanlık arası $\lambda/2$.
 - $v = \lambda \cdot f$; su dalgasının hızı **derinliğe** bağlıdır, frekansa ve genliğe bağlı değildir.
 - Düz engelde **$i = r$**: açı ya tepe ile engel arasından ya da hız vektörü ile normal arasından ölçülür. Dairesel dalga, kaynağın engele göre simetriği O′'den çıkıyormuş gibi yansır.
 - **Çukur engel:** doğrusal → F'de toplanır; F'den → doğrusal; M'den → M'ye döner. **Tümsek engel:** doğrusal → arkadaki F'den çıkıyormuş gibi dağılır.

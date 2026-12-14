@@ -1,7 +1,7 @@
 # İçerik Kataloğu (index.md)
 
 Bu dosyayı `tools/mufredat.py` üretir; elle düzenleme. ✅ = ders ve alıştırma hazır, ⬜ = sırada.
-**Toplam: 740/740 ders hazır.** Son güncelleme: 2026-12-13
+**Toplam: 740/740 ders hazır.** Son güncelleme: 2026-12-14
 
 ## TYT Biyoloji (50/50)
 

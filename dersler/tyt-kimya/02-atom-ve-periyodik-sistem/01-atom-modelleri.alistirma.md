@@ -2,7 +2,7 @@
 baslik: Atom Modelleri · Alıştırma
 ders: tyt-kimya
 soru: 12
-guncelleme: 2026-12-01
+guncelleme: 2026-12-13
 ---
 # Alıştırma: Atom Modelleri
 
@@ -125,21 +125,15 @@ E) I, II ve III
 **Çözüm:** Üst düzeyin enerjisi alt düzeyinkinden fazladır. II ($n = 3 \to 2$) ve III ($n = 4 \to 1$) geçişlerinde elektron aşağı iner; aradaki enerji ışık olarak yayılır (emisyon). I ($n = 1 \to 3$) geçişinde elektron yukarı çıkar; atom enerji **soğurur**, ışık yaymaz. I'i seçenler okun boyuna bakıp yönünü gözden kaçırır; ışık için önemli olan, geçişin uzunluğu değil yönüdür.
 
 ### Soru 9 · ÖSYM tarzı
-Bir öğrenci, Rutherford'un altın levha deneyindeki gözlemleri aşağıdaki tabloda özetlemiştir.
+Bir kimya öğretmeni, Bohr atom modelindeki enerji düzeylerini anlatırken öğrencilerine bir merdiven örneği veriyor: "Merdivenin basamaklarında durabilirsiniz ama iki basamağın arasında havada kalamazsınız."
 
-| Alfa taneciklerinin | Gözlem |
-|---|---|
-| Çok büyük çoğunluğu | Levhadan doğrultusu değişmeden geçti. |
-| Küçük bir kısmı | Levhadan geçerken yolundan saptı. |
-| Çok az bir kısmı | Levhaya çarpıp geldiği yöne geri döndü. |
+Bohr atom modeline ve bu benzetmeye göre,
 
-Yalnızca tablodaki gözlemlere dayanarak,
+I. Elektronlar çekirdekten belirli uzaklıklardaki enerji düzeylerinde bulunabilir, düzeylerin arasındaki bölgelerde bulunamaz.
+II. Temel hâlde bulunan bir atom kararlı değildir ve sürekli ışık yayarak enerjisini düşürür.
+III. Çekirdekten uzaklaştıkça enerji düzeylerinin enerjisi artar.
 
-I. Atomun hacminin büyük bölümü boşluktur.
-II. Bir atomdaki elektron sayısı, proton sayısına eşittir.
-III. Atomun pozitif yüklü kısmı küçük hacimlidir ve kütlesi büyüktür.
-
-sonuçlarından hangilerine ulaşılabilir?
+yargılarından hangileri doğrudur?
 
 A) Yalnız I
 B) Yalnız III
@@ -148,7 +142,7 @@ D) I ve III
 E) I, II ve III
 
 **Cevap:** D
-**Çözüm:** Çoğunun düz geçmesi atomun büyük ölçüde boş olduğunu gösterir (I). Pozitif alfa taneciklerinin geri dönebilmesi, küçük bir hacimde büyük kütle ve pozitif yük bulunmasını gerektirir (III). II, Rutherford modelinde yer alan doğru bir bilgidir ama tablodaki gözlemler elektronlar hakkında bir şey söylemez; alfa taneciklerinin sapması çekirdekle ilgilidir. Bu yüzden C ve E, "doğru bilgi" ile "bu gözlemden çıkan sonuç"u karıştırır.
+**Çözüm:** Bohr modeline göre elektronlar yalnızca belirli enerji düzeylerinde bulunur, ara değerlerde bulunamaz (I doğru) ve çekirdekten uzaklaştıkça düzeyin enerjisi artar (III doğru). Temel hâl ise atomun en düşük enerjili, kararlı durumudur ve atom temel hâlde ışık yaymaz (II yanlış).
 
 ### Soru 10 · ÖSYM tarzı
 Havai fişeklerin farklı renklerde parlaması için içlerine farklı metal tuzları konur: sodyum tuzları sarı, stronsiyum tuzları kırmızı, bakır tuzları yeşil-mavi ışık verir.

@@ -3,7 +3,7 @@ baslik: Noktalama İşaretleri 2
 ders: tyt-turkce
 sure: 20 dk
 kaynak: "MEBİ Konu Özeti e8fb7096e0"
-guncelleme: 2026-11-30
+guncelleme: 2026-12-14
 ---
 # Noktalama İşaretleri 2
 
@@ -183,16 +183,16 @@ Daha az sorulan görevleri:
 ## Kendini dene
 
 ### Soru 1
-Aşağıdaki cümlelerin hangisinde soru işaretinin kullanımı **yanlıştır**?
+Aşağıdaki cümlelerin hangisinde bir bilginin kesin olmadığı, şüpheyle karşılandığı bir noktalama işaretiyle gösterilmiştir?
 
-A) Bu kitabı sen mi aldın, kardeşin mi?
-B) Annem eve geldi mi hemen mutfağa girer?
-C) Yarın sabah kaçta yola çıkıyoruz?
-D) Görevli başını kaldırıp sordu: Adınız?
-E) Bu yaz tatile gidecek misiniz?
+A) Çok hızlı(!) çalışan bu eski bilgisayar dosyayı on dakikada açtı.
+B) Kaledeki eski taş köprünün 1420 (?) yılında yapıldığı sanılıyor.
+C) Yarın sabah derse hangi öğretmenimizin gireceğini bilmiyorum.
+D) — Dünkü maçta hangi takımın kazandığını duydun mu? — ...
+E) Hafta sonundaki dağ yürüyüşüne sen de bizimle gelecek misin?
 
 **Cevap:** B
-**Çözüm:** B'deki "geldi mi" sözü "gelince" anlamındadır; cümle soru sormaz, bir alışkanlığı anlatır. Sonuna nokta konmalıdır. A'da iki soru bir aradadır, işaret en sondadır. C ve E açık soru cümleleridir. D'de "Adınız?" soru eki taşımasa da soru anlamı taşır, soru işareti doğrudur.
+**Çözüm:** Yay ayraç içinde kullanılan soru işareti (?), verilen tarih ya da bilginin kesin olmadığını ve şüpheyle karşılandığını gösterir. A'daki (!) alay ve küçümseme anlamı katar; C'de soru sözcüğü olsa da cümle bilgi verir; D'de üç nokta cevapsız kalan karşılığı gösterir; E ise normal bir soru cümlesidir.
 
 ### Soru 2
 Aşağıdaki cümlelerin hangisinde ayraçla gösterilen yere iki nokta (:) getirilmelidir?
@@ -207,16 +207,18 @@ E) Sınav 09.30 ( ) 11.00 saatleri arasında yapılacak.
 **Çözüm:** C'de ayraçtan sonra "üç meyve ağacı"nın neler olduğu açıklanıyor; açıklamadan önce iki nokta konur. A'ya soru işareti, B'ye ünlem işareti, D'ye tamamlanmamış cümle için üç nokta, E'ye iki saat arasına kısa çizgi gelir.
 
 ### Soru 3
-Aşağıdaki cümlelerin hangisinde kısa çizgi (-) **yanlış** kullanılmıştır?
+İki noktadan (:) sonra yüklemi olan tam bir cümle geliyorsa büyük harfle, özel ad olmayan sözcükler sıralanıyorsa küçük harfle başlanır.
 
-A) Mahalleye iki-üç gün önce yeni bir aile taşındı.
-B) Bulunma hâli eki -de, -da biçimlerinde yazılır.
-C) Toplantı 14.00-16.00 saatleri arasında yapılacak.
-D) Öğretmen tahtaya "gel-" fiil kökünü yazdı.
-E) İzmir-Ankara seferleri yarından itibaren başlıyor.
+Buna göre, aşağıdaki cümlelerin hangisinde iki noktadan sonraki yazım **yanlıştır**?
+
+A) Masanın üstünde üç eşya duruyordu: Defter, silgi ve kalem.
+B) Dedem bize hep şunu öğütlerdi: Söz verdiysen mutlaka tut.
+C) Bu uzun yürüyüşten tek bir şey bekliyordum: sessizlik.
+D) Sonunda gerçeği öğrendim: Kimse bu sırrı başkasına söylememişti.
+E) Annem pazardan iki meyve aldı: şeftali ve kiraz.
 
 **Cevap:** A
-**Çözüm:** A'daki "iki üç" yaklaşık bir sayıdır; sayıların yinelenmesinde araya kısa çizgi konmaz. B'de çizgi başta, ekleri gösteriyor. C'de iki saat arasındaki aralığı, E'de ilişkili iki şehri gösteriyor. D'de çizgi sonda, fiil kökünü gösteriyor. Hepsi doğrudur.
+**Çözüm:** A'da iki noktadan sonra yüklemli bir cümle değil, özel ad olmayan üç sözcük sıralanmıştır; bu nedenle "defter" küçük harfle başlamalıdır. B ve D'de tam cümle geldiği için büyük harf, C ve E'de sözcük ya da söz öbeği geldiği için küçük harf doğru kullanılmıştır.
 
 ## Özet kartı
 

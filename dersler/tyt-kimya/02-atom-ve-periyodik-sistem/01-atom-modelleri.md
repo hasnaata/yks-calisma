@@ -3,7 +3,7 @@ baslik: Atom Modelleri
 ders: tyt-kimya
 sure: 20 dk
 kaynak: MEBİ Konu Özeti 2d5ef731f8
-guncelleme: 2026-12-01
+guncelleme: 2026-12-14
 ---
 # Atom Modelleri
 
@@ -157,44 +157,42 @@ Bugün elektronun yeri değil, bir bölgede **bulunma olasılığı** konuşulur
 ## Kendini dene
 
 ### Soru 1
-Bir atom modelinde pozitif yüklü bir küre içinde negatif yüklü taneciklerin her yere eşit olarak dağıldığı düşünülmektedir.
+Rutherford atom modelinde negatif yüklü elektronların pozitif yüklü çekirdeğin çevresinde dolandığı öne sürülmüştür.
 
-Bu model aşağıdakilerden hangisine aittir?
+Buna göre, Rutherford modelinin **açıklayamadığı** temel soru aşağıdakilerden hangisidir?
 
-A) Demokritos
-B) Dalton
-C) Thomson
-D) Rutherford
-E) Bohr
+A) Atomda pozitif yükün hangi bölgede toplandığı
+B) Atomun hacminin büyük bölümünün neden boş olduğu
+C) Negatif yüklü elektronların pozitif çekirdeğe neden düşmediği
+D) Bir elementin farklı atomlarında pozitif yük miktarının nasıl olduğu
+E) Alfa taneciklerinin çoğunun altın levhadan nasıl geçtiği
 
 **Cevap:** C
-**Çözüm:** Pozitif hamur içinde homojen dağılmış elektronlar Thomson'un üzümlü kek modelidir. Dalton atomu içi dolu ve yüksüz bir küre olarak düşündü; elektron yoktu. Rutherford ve Bohr modellerinde pozitif yük küçük bir çekirdekte toplanmıştır. Demokritos'un düşüncesi deneye dayanmaz ve yüklerden söz etmez.
+**Çözüm:** Zıt yükler birbirini çektiğinden, Rutherford modeli negatif yüklü elektronların pozitif yüklü çekirdeğe neden düşmediğini açıklayamamıştır. A, B, D ve E ise Rutherford'un altın levha deneyi ve gezegen modeliyle ortaya koyduğu ya da açıkladığı noktalardır.
 
 ### Soru 2
-Bohr atom modeline göre bir hidrojen atomundaki elektron L düzeyinden K düzeyine geçiyor.
+Modern atom teorisine göre atomdaki elektronların konumuyla ilgili aşağıdakilerden hangisi doğrudur?
 
-Bu olayla ilgili aşağıdakilerden hangisi doğrudur?
-
-A) Atom ışık yayar.
-B) Atom dışarıdan enerji alır.
-C) Atom temel hâlden uyarılmış hâle geçer.
-D) Elektron çekirdekten uzaklaşır.
-E) Elektronun enerjisi artar.
+A) Kesin yeri belirlenemez, yalnızca bulunma olasılığından söz edilir.
+B) Çekirdeğin çevresinde kesin ve dairesel bir çizgi üzerinde dolanır.
+C) Pozitif yüklü bir kürenin içine her noktada eşit biçimde dağılmıştır.
+D) Çekirdeğin içindeki pozitif yüklü taneciklerle bir arada sabit durur.
+E) Yalnızca tek elektronlu taneciklerde çekirdek çevresinde hareket eder.
 
 **Cevap:** A
-**Çözüm:** L ($n = 2$) düzeyi K ($n = 1$) düzeyinden daha yüksek enerjilidir. Elektron aşağı indiği için enerjisi azalır, atom uyarılmış hâlden temel hâle döner ve aradaki enerjiyi ışık olarak yayar. B, C, D ve E yukarı çıkan (K'den L'ye geçen) elektronu anlatır.
+**Çözüm:** Modern atom teorisinde elektronun kesin yeri değil, belirli bölgelerde bulunma olasılığı (elektron bulutu) esas alınır. B Bohr modelinin, C Thomson modelinin görüşüdür; D ve E ise elektronların davranışıyla çelişen yanlış ifadelerdir.
 
 ### Soru 3
-Rutherford'un altın levha deneyinde alfa taneciklerinin çok küçük bir kısmının geldiği yöne geri dönmesi, aşağıdaki sonuçlardan hangisine götürmüştür?
+Atomla ilgili tarihsel gelişmeler ve modeller hakkında aşağıdaki ifadelerden hangisi **yanlıştır**?
 
-A) Atomun hacminin büyük kısmı boşluktur.
-B) Elektronlar belirli enerji düzeylerinde bulunur.
-C) Atomda negatif yüklü tanecikler vardır.
-D) Pozitif yük ve kütlenin büyük kısmı küçük bir çekirdekte toplanmıştır.
-E) Bir elementin bütün atomları kütlece özdeştir.
+A) Demokritos'un atom fikri deneylere değil düşünceye dayanıyordu.
+B) Bilimsel anlamda ilk atom modelini Dalton ortaya koymuştur.
+C) Bohr, modelini hidrojenin ışık spektrumunu inceleyerek kurmuştur.
+D) Çekirdekteki nötronu altın levha deneyiyle Rutherford bulmuştur.
+E) Her yeni atom modeli, önceki modelin eksiklerini deneylerle düzeltir.
 
 **Cevap:** D
-**Çözüm:** Hızlı ve ağır alfa taneciğini geri çevirebilmek için küçük bir hacimde büyük kütle ve pozitif yük gerekir; bu çekirdektir. A da Rutherford'un bir sonucudur ama çoğu taneciğin **sapmadan geçmesinden** çıkar, geri dönmesinden değil. B Bohr'un, C Thomson'un sonucudur; E Dalton'un yanlış bir görüşüdür.
+**Çözüm:** Rutherford, çekirdekte yüksüz tanecikler olması gerektiğini düşündürmüş ancak nötronu bulmamıştır; nötronu 1932 yılında Chadwick keşfetmiştir. Diğer dört seçenek atom modellerinin tarihsel gelişimiyle ilgili doğru bilgilerdir.
 
 ## Özet kartı
 
