@@ -12,7 +12,7 @@ Yalnızca özgür lisanslı (kamu malı, CC0, CC BY, CC BY-SA) görseller indiri
 import fcntl, hashlib, json, os, re, subprocess, sys, time, pathlib, tempfile, urllib.error, urllib.parse, urllib.request, html
 K = pathlib.Path(__file__).resolve().parent.parent
 API = "https://commons.wikimedia.org/w/api.php"
-UA = {"User-Agent": "study-site-image-fetcher/1.0 (educational, non-commercial)"}
+UA = {"User-Agent": "yks-calisma-gorsel/1.0 (https://hasnaata.github.io/yks-calisma/; educational, non-commercial)"}
 # Wikimedia API sınırı (2026, mediawiki.org/wiki/Wikimedia_APIs/Rate_limits): User-Agent'ında iletişim bilgisi (URL ya da e-posta)
 # olmayan istemci dakikada 10 istek, olan 200 istek yapabilir. Resim dosyaları (thumb/upload) bu sınıra girmez.
 ARALIK = {"api": 0.4 if re.search(r"https?://|@", UA["User-Agent"]) else 6.5, "medya": 0.2}   # iki istek arası en az süre (sn)
@@ -62,8 +62,15 @@ def onbellek(anahtar, deger=None):
     f.parent.mkdir(exist_ok=True); g = f.with_suffix(f".{os.getpid()}"); g.write_text(json.dumps(deger), encoding="utf8"); g.replace(f)
     return deger
 def api(**p):
+    """API yanıtı HTTP 200 ile de hata taşıyabilir (örn. cirrussearch-too-busy-error): geçici hatada bekleyip yeniden dener, hata yanıtını döndürmez."""
     p.update(format="json")
-    return json.loads(istek(API + "?" + urllib.parse.urlencode(p), 30))
+    for deneme in range(20):   # "too busy" yanıtı sık ve kısa sürelidir (ölçüm: isteklerin yarısı): kısa aralıkla, çok kez dene
+        r = json.loads(istek(API + "?" + urllib.parse.urlencode(p), 30))
+        if "error" not in r: return r
+        kod = r["error"].get("code", "")
+        if not re.search(r"busy|ratelimit|maxlag|readonly|internal|timeout", kod): break
+        sira("api", min(2 + deneme, 10))
+    sys.exit(f"Wikimedia API hatası ({kod}: {r['error'].get('info', '')}). Birkaç dakika sonra yeniden dene ya da görseli kendin üret.")
 def temiz(s): return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", "", s or ""))).strip()
 def bilgi(sayfalar):
     for s in sayfalar:
@@ -77,9 +84,11 @@ def ara(sorgu):
     r = onbellek("ara:" + sorgu) or onbellek("ara:" + sorgu, api(generator="search", gsrsearch=sorgu + " filetype:bitmap|drawing", gsrnamespace=6, gsrlimit=25, **ORTAK))
     sayfalar = sorted(r.get("query", {}).get("pages", {}).values(), key=lambda x: x.get("index", 0))
     for s in sayfalar: onbellek("dosya:" + s["title"], s)
+    n = 0
     for b in bilgi(sayfalar):
         if OZGUR.match(b["lisans"]):
-            print(f"{b['ad']}\n   {b['lisans']} · {b['yazar']} · {b['en']}x{b['boy']}\n   {b['aciklama']}")
+            n += 1; print(f"{b['ad']}\n   {b['lisans']} · {b['yazar']} · {b['en']}x{b['boy']}\n   {b['aciklama']}")
+    if not n: print(f"Özgür lisanslı sonuç yok ({len(sayfalar)} dosya bulundu). Başka bir İngilizce sorgu dene.", file=sys.stderr)
 
 def indir(ad, hedef):
     s = onbellek("dosya:" + ad.replace("_", " ")) or next(iter(api(titles=ad, **ORTAK)["query"]["pages"].values()))
