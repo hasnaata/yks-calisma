@@ -3,7 +3,7 @@ baslik: Küme Problemleri
 ders: tyt-matematik
 sure: 20 dk
 kaynak: MEBİ Konu Özeti 828737039b
-guncelleme: 2026-11-18
+guncelleme: 2026-12-14
 ---
 # Küme Problemleri
 
@@ -135,40 +135,40 @@ Aynı tabloda "kız **veya** sabah grubunda olan" kaç kişi? Kızlar (26) ile s
 ## Kendini dene
 
 ### Soru 1
-50 kişilik bir grupta 28 kişi kitap, 19 kişi dergi okuyor; 9 kişi ikisini de okuyor. Bu grupta ne kitap ne dergi okuyan kaç kişi vardır?
+42 kişilik bir grupta 20 kişi sinemaya, 17 kişi tiyatroya gidiyor; 6 kişi ikisine de gidiyor. Bu grupta sinema ve tiyatrodan **yalnız birine** giden kaç kişi vardır?
 
-A) 3
-B) 9
-C) 12
-D) 22
-E) 31
+A) 11
+B) 14
+C) 25
+D) 31
+E) 36
 
 **Cevap:** C
-**Çözüm:** En az birini okuyan: $28 + 19 - 9 = 38$. Hiçbirini okumayan: $50 - 38 = 12$. 3, ortak bölgeyi çıkarmadan $50 - 28 - 19$ işleminden; 22 ve 31 yalnız bir kümeyi toplamdan çıkarmaktan gelir.
+**Çözüm:** Yalnız sinemaya giden $20 - 6 = 14$, yalnız tiyatroya giden $17 - 6 = 11$ kişidir. Yalnız birine gidenler $14 + 11 = 25$ kişidir. 31 en az birine gidenlerdir ($20 + 17 - 6$); 36 en çok birine gidenlerdir ($42 - 6$, hiçbirine gitmeyen 11 kişiyi de katar).
 
 ### Soru 2
-35 kişilik bir sınıfta 14 öğrenci satranç, 17 öğrenci yüzme kursuna gidiyor; 6 öğrenci iki kursa da gidiyor. Bu kurslardan en çok birine giden kaç öğrenci vardır?
+Bir yaz kampında yüzme ve okçuluk etkinliklerinden yalnız yüzmeye katılan 14, yalnız okçuluğa katılan 11 kişi vardır. Bu iki etkinlikten en çok birine katılan 32 kişi olup ikisine de katılanların sayısı, hiçbirine katılmayanların sayısının 2 katından 3 fazladır. Buna göre bu kampta toplam kaç kişi vardır?
 
-A) 6
-B) 10
-C) 19
-D) 25
-E) 29
+A) 34
+B) 39
+C) 42
+D) 46
+E) 49
 
 **Cevap:** E
-**Çözüm:** En çok birine gidenler, iki kursa birden gidenler dışındaki herkestir: $35 - 6 = 29$. Bölgelerle: yalnız satranç $8$, yalnız yüzme $11$, hiçbiri $35 - 25 = 10$; $8 + 11 + 10 = 29$. 19 yalnız birine gidenlerdir; hiçbirine gitmeyen 10 kişiyi unutan 19 bulur.
+**Çözüm:** En çok birine katılanlar yalnız yüzme, yalnız okçuluk ve hiçbirine katılmayanların toplamıdır ($a + c + d = 32$); buradan hiçbirine katılmayanlar $d = 32 - (14 + 11) = 7$ kişidir. İkisine de katılanlar $b = 2 \cdot 7 + 3 = 17$ kişi olduğundan kamptaki toplam kişi sayısı $32 + 17 = 49$ (ya da $14 + 17 + 11 + 7 = 49$) olur. 34, "en çok biri" yerine "en az biri" alınarak $b = 7$ ve $d = 2$ bulunmasından; 39, 32'ye ortak bölge yerine $d = 7$ eklenmesinden; 42, toplam yerine en az birine katılanların ($14 + 17 + 11$) hesaplanmasından; 46 ise $2 \cdot 7 + 3$ işleminde $+3$'ün unutulmasından gelir.
 
 ### Soru 3
-Bir otobüsteki 40 yolcunun her biri ya öğrenci ya yetişkindir. Yolcuların 22'si kadındır. Öğrenci olan erkek yolcu sayısı 8, yetişkin kadın yolcu sayısı 15'tir. Bu otobüste öğrenci veya kadın olan kaç yolcu vardır?
+36 kişilik bir sınıfta 19 öğrenci gözlüklü, 22 öğrenci erkektir. Gözlüklü erkek öğrenci sayısı, gözlüksüz kız öğrenci sayısının 2 katı olduğuna göre bu sınıfta gözlüksüz erkek öğrenci sayısı kaçtır?
 
-A) 10
-B) 15
-C) 22
-D) 30
-E) 37
+A) 5
+B) 9
+C) 10
+D) 12
+E) 17
 
 **Cevap:** D
-**Çözüm:** Erkek yolcu $40 - 22 = 18$; yetişkin erkek $18 - 8 = 10$. Öğrenci veya kadın olmayan tek hücre yetişkin erkeklerdir: $40 - 10 = 30$. Öğrenci kadın $22 - 15 = 7$, öğrenci $8 + 7 = 15$; $15 + 22 = 37$ öğrenci kadınları iki kez sayar.
+**Çözüm:** Tablo kur: kız öğrenci $36 - 22 = 14$, gözlüksüz öğrenci $36 - 19 = 17$'dir. Gözlüksüz kız sayısı $x$ olsun; gözlüklü erkek $2x$, gözlüklü kız $14 - x$ olur. Gözlüklü sütunundan $(14 - x) + 2x = 19$, yani $x = 5$ bulunur. Buradan gözlüklü erkek $2 \cdot 5 = 10$ ve gözlüksüz erkek $22 - 10 = 12$ olur. Kontrol: gözlüksüz sütunu $5 + 12 = 17$. 5 gözlüksüz kız, 9 gözlüklü kız, 10 gözlüklü erkek, 17 toplam gözlüksüz öğrenci sayısıdır.
 
 ## Özet kartı
 
