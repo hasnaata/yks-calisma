@@ -3,7 +3,7 @@ baslik: Maddenin Fiziksel Hâlleri
 ders: tyt-kimya
 sure: 20 dk
 kaynak: MEBİ Konu Özeti dd2019bafb
-guncelleme: 2026-12-01
+guncelleme: 2026-12-13
 ---
 # Maddenin Fiziksel Hâlleri
 
@@ -178,9 +178,11 @@ E) Moleküller arasındaki hidrojen bağı sayısı
 **Çözüm:** Buharlaşma bir hâl değişimidir; moleküller uzaklaşır, hacim artar, yoğunluk azalır ve moleküller arası hidrojen bağları kopar. Molekülün kendisi bozulmadığı için formül $\text{H}_2\text{O}$ olarak kalır.
 
 ### Soru 3
-I. LPG, propan ve bütan gazlarının karışımıdır.
-II. LNG, doğal gazın soğutularak sıvılaştırılmasıyla elde edilir.
-III. Doğal gaz kaçağında gaz, zemine yakın yerlerde birikir.
+Maddenin plazma hâliyle ilgili,
+
+I. Pozitif yüklü iyonlar ve serbest elektronlar içerdiği için elektriği iletir.
+II. Dört fiziksel hâl içinde tanecik enerjisi en yüksek olan hâldir.
+III. Belirli bir hacmi vardır ancak belirli bir şekli yoktur.
 
 yargılarından hangileri doğrudur?
 
@@ -191,7 +193,7 @@ D) I ve III
 E) II ve III
 
 **Cevap:** C
-**Çözüm:** I doğru: LPG propan–bütan karışımıdır. II doğru: doğal gaz 1 atm'de −162 °C'ye soğutulup sıvılaştırılarak LNG elde edilir. III yanlış: doğal gazın çoğu metandır (16 g/mol), havadan (yaklaşık 29 g/mol) hafiftir ve yukarıda birikir. Zemine yakın biriken LPG'dir; D'yi seçen öğrenci ikisini karıştırmıştır.
+**Çözüm:** Plazma, çok yüksek sıcaklıkta oluşan iyonlar ve serbest elektronlar içerdiğinden elektriği iletir (I doğru) ve dört fiziksel hâl içinde en yüksek tanecik enerjisine sahiptir (II doğru). Plazmanın belirli bir şekli de belirli bir hacmi de yoktur; belirli hacmi olup belirli şekli olmayan hâl sıvıdır (III yanlış).
 
 ## Özet kartı
 

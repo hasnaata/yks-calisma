@@ -118,3 +118,6 @@ Matematik'te taramanın aday çiftleri için yeniden yazılan sorular yazmamış
 
 ## [2026-12-14] düzeltme | Ders içi tekrarlar: TYT Fizik (38 ders, 66 soru)
 Fizik'te yeniden yazılan sorular yazmamış bir ajanca anahtar görülmeden çözüldü: 70/70 uyum. 38 dersin 66 sorusu yayımlandı. Çözücünün notlarıyla iki ders bekletildi: Genleşme (5.6) K2'de sıcak hava balonu yargısı daha kesin yazıldı (balondaki havanın kütlesi sabit denmiyor); Su Dalgalarının Özellikleri (9.4) dersinde "kâğıt" yazımı düzeltildi. İkisi ve yazımı bugün biten altı optik dersi (10.5–10.11) kör çözümden sonra yayımlanacak. AYT Matematik Süreklilik (17.4) ders metninde aynı yazım düzeltildi.
+
+## [2026-12-14] düzeltme | Ders içi tekrarlar: TYT Kimya (14 ders, 25 soru) ve TYT Türkçe (20 ders, 30 soru)
+Kimya ve Türkçe'de yeniden yazılan kalan sorular yazmamış bir ajanca anahtar görülmeden çözüldü: 61/61 uyum. Çözücünün notlarıyla iki ders bekletildi: Atom Modelleri (Kimya 2.1) K1'de olumsuz ifade kalın yazıldı; Noktalama İşaretleri 2 (Türkçe 6.2) K1'in E seçeneği, alıştırmadaki Soru 3'ün doğru seçeneğini soru işaretiyle birlikte verdiği için değiştirildi. İkisi kör çözümden sonra yayımlanacak.

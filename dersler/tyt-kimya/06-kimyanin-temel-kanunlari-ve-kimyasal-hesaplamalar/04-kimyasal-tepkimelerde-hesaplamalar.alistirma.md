@@ -2,7 +2,7 @@
 baslik: Kimyasal Tepkimelerde Hesaplamalar · Alıştırma
 ders: tyt-kimya
 soru: 12
-guncelleme: 2026-12-01
+guncelleme: 2026-12-13
 ---
 # Alıştırma: Kimyasal Tepkimelerde Hesaplamalar
 
@@ -211,17 +211,15 @@ E) II ve III
 **Çözüm:** Fe : S = 1 : 1. Deney 1: 0,1 mol Fe, 0,1 mol S; artansız, 0,1 mol FeS $= 8{,}8$ g. Deney 2: 0,2 mol Fe, 0,1 mol S; S sınırlayıcı, 0,1 mol FeS $= 8{,}8$ g, 0,1 mol $= 5{,}6$ g Fe artar (I doğru). Deney 3: 0,1 mol Fe, 0,2 mol S; sınırlayıcı **demirdir**, 3,2 g S artar (II yanlış), yine 8,8 g FeS oluşur. Üç deneyde de 8,8 g FeS oluşur (III doğru). Kütlesi küçük olan maddeyi sınırlayıcı sanan II'yi doğru sayar; oysa karşılaştırma mol ile yapılır.
 
 ### Soru 12 · ÖSYM tarzı
-Bir kireç ocağında 200 kg kireç taşı ($\text{CaCO}_3$) fırında ısıtılıyor:
+Bir gaz tüpünde toplam 0,6 mol etan ($\text{C}_2\text{H}_6$) ve bütan ($\text{C}_4\text{H}_{10}$) karışımı bulunmaktadır. Bu karışım yeterince oksijenle tamamen yakıldığında 2,2 mol $\text{CO}_2$ gazı oluşuyor.
 
-$\text{CaCO}_3 \rightarrow \text{CaO} + \text{CO}_2$
+Buna göre başlangıçtaki karışımda kaç gram etan ($\text{C}_2\text{H}_6$) vardır? (H: 1, C: 12)
 
-Ocaktaki tepkimenin verimi %80 olduğuna göre kaç kg sönmemiş kireç (CaO) elde edilir? (C: 12, O: 16, Ca: 40)
-
-A) 89,6
-B) 112
-C) 140
-D) 160
-E) 200
+A) 3
+B) 6
+C) 9
+D) 15
+E) 29
 
 **Cevap:** A
-**Çözüm:** Kilogramla da aynı oran kurulur: 100 kg $\text{CaCO}_3$'ten 56 kg CaO çıkar (1 : 1 mol, $M_A$ 100 ve 56). 200 kg'dan teorik olarak $2 \cdot 56 = 112$ kg CaO. %80 verimle: $112 \cdot 0{,}8 = 89{,}6$ kg. 112, verimi hesaba katmamaktır. 140, teorik değeri 0,8'e bölmektir ($\frac{112}{0{,}8}$); gerçek verim teorikten büyük olamaz. 160, verimi girenin kütlesine uygulamaktır ($200 \cdot 0{,}8$).
+**Çözüm:** Karışımda $x$ mol $\text{C}_2\text{H}_6$ ve $y$ mol $\text{C}_4\text{H}_{10}$ olsun. 1 mol $\text{C}_2\text{H}_6$ yandığında 2 mol, 1 mol $\text{C}_4\text{H}_{10}$ yandığında 4 mol $\text{CO}_2$ oluşur: $x + y = 0{,}6$ ve $2x + 4y = 2{,}2$. İkinci denklemi 2'ye bölüp ilkini çıkarırsak $y = 0{,}5$ mol bütan ve $x = 0{,}1$ mol etan bulunur. Etanın mol kütlesi $2 \cdot 12 + 6 \cdot 1 = 30$ g/mol olduğundan $m = 0{,}1 \cdot 30 = 3$ g olur. 29 g bütanın kütlesi ($0{,}5 \cdot 58$), 15 g bütan molünü etanın mol kütlesiyle çarpmanın, 9 g karışımı eşit mollü (0,3 mol) sanmanın, 6 g ise etandan oluşan 0,2 mol $\text{CO}_2$'yi etanın molü almanın sonucudur.

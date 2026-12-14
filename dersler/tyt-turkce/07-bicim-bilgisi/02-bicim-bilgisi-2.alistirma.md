@@ -2,7 +2,7 @@
 baslik: Biçim Bilgisi 2 · Alıştırma
 ders: tyt-turkce
 soru: 10
-guncelleme: 2026-11-30
+guncelleme: 2026-12-13
 ---
 # Alıştırma: Biçim Bilgisi 2
 
@@ -121,14 +121,14 @@ E) I, III ve V
 ### Soru 9 · ÖSYM tarzı
 Aşağıdaki cümlelerin hangisinde birleşik fiil **yoktur**?
 
-A) Son anda yarışmaya katılmaktan vazgeçti.
-B) Bu eski saat bugün en az beş bin lira eder.
-C) Gözlüğünü ararken masadaki bardağı devireyazdı.
-D) Kardeşinin hatasını bu sefer de affetti.
-E) Komşusunun gürültüsüne yıllarca göz yumdu.
+A) Yoğun sisten dolayı karşı kıyıdaki feneri göremedi.
+B) Akşam yemeğinden sonra kalan bütün soruları çözmedi.
+C) Arkadaşının bu nazik davranışına çok memnun oldu.
+D) Yarışmanın kurallarını öğrenince katılmaktan vazgeçti.
+E) Kardeşim masadaki eski defterleri hemen toplayıverdi.
 
 **Cevap:** B
-**Çözüm:** B'de "eder" fiili "değerindedir" anlamında asıl eylemdir; "beş bin lira" ile birleşik fiil kurmaz. A'da "vazgeç-" anlamca kaynaşmış, C'de "devir-e-yaz-" yaklaşma bildiren kurallı birleşik fiil, D'de "affet-" (af + et-) yardımcı eylemle kurulmuş, E'de "göz yum-" anlamca kaynaşmış birleşik fiildir.
+**Çözüm:** B'deki "çöz-me-di" basit fiilin olumsuzudur; olumsuzluk ekinden önce "-a / -e" bulunmadığı için yeterlik fiili değildir ve cümlede başka birleşik fiil yoktur. A'daki "gör-e-me-di" yeterlik fiilinin olumsuz biçimidir (kurallı birleşik fiil). C'de "memnun oldu" yardımcı eylemle kurulmuş, D'de "vazgeçti" anlamca kaynaşmış, E'de "topla-y-ı-ver-di" tezlik bildiren kurallı birleşik fiildir.
 
 ### Soru 10 · ÖSYM tarzı
 Geçen yaz ailecek küçük bir sahil kasabasına taşındık. İlk haftalarda yeni evimize bir türlü **alışamadık** (I). Komşularımız eşyaları yerleştirirken bize her konuda **yardım etti** (II). Babam kasabanın kütüphanesine hemen **kaydoldu** (III); annem de sabahları sahilde yürümeye başladı. Bir akşam kıyıda dolaşırken kardeşim ıslak kayaların üzerinde **düşeyazdı** (IV), neyse ki babam onu son anda tuttu. Bu korkuya rağmen akşam yürüyüşlerimizden hiç **vazgeçmedik** (V).

@@ -2,7 +2,7 @@
 baslik: Asitler ve Bazlar - Tuzlar · Alıştırma
 ders: tyt-kimya
 soru: 12
-guncelleme: 2026-12-01
+guncelleme: 2026-12-13
 ---
 # Alıştırma: Asitler ve Bazlar - Tuzlar
 
@@ -206,15 +206,17 @@ E) 19,0
 Tuzun formülünü $\text{MgCl}$ sanan $0{,}1 \cdot 59{,}5 = 5{,}95$ g (B) bulur. Harcanan HCl'nin kütlesini ($0{,}2 \cdot 36{,}5 = 7{,}3$ g) hesaplayan C'yi, 2 katsayısını tuza da uygulayan $0{,}2 \cdot 95 = 19{,}0$ g (E) değerini, mol sayısını ikiye bölen 4,75 g (A) değerini seçer.
 
 ### Soru 12 · ÖSYM tarzı
-Bir öğrenci, evde bulunan bazı maddeleri araştırıp aşağıdaki tabloyu hazırlamıştır.
+Sanayi bölgesindeki bir müzenin bahçesinde açık havada sergilenen mermer heykellerin yüz hatlarının yıllar içinde aşınıp silikleştiği gözleniyor. Bu aşınmanın, bölgede yağan asit yağmurundaki sülfürik asitle gerçekleşen şu tepkimeden kaynaklandığı belirleniyor:
 
-| | Formül | Yaygın adı | Sulu ortamdaki özelliği |
-|---|---|---|---|
-| I | $\text{NH}_4\text{Cl}$ | Nişadır | Asidik |
-| II | $\text{Na}_2\text{CO}_3$ | Kabartma tozu | Bazik |
-| III | $\text{CaO}$ | Kireç taşı | Bazik |
+$$\text{CaCO}_3\text{(k)} + \text{H}_2\text{SO}_4\text{(suda)} \rightarrow \text{CaSO}_4\text{(k)} + \text{H}_2\text{O(s)} + \text{CO}_2\text{(g)}$$
 
-Tablonun hangi satırlarında verilen bilgilerin **tamamı** doğrudur?
+Bu olay ve asit yağmurlarının etkileriyle ilgili,
+
+I. Mermerin asit yağmuruyla aşınması sırasında $\text{CO}_2$ gazı açığa çıkar.
+II. Havada su buharıyla birleşerek asit yağmurunu oluşturan kükürt ve azot oksitleri metal oksit sınıfındadır.
+III. Asit yağmurları toprağın pH değerini yükselterek bitkilerin topraktan besin almasını kolaylaştırır.
+
+yargılarından hangileri doğrudur?
 
 A) Yalnız I
 B) Yalnız II
@@ -223,4 +225,4 @@ D) I ve III
 E) I, II ve III
 
 **Cevap:** A
-**Çözüm:** I. satırın üç bilgisi de doğrudur: nişadır $\text{NH}_4\text{Cl}$'dir ve kuvvetli asit ile zayıf bazdan oluştuğu için asidiktir. II. satırda özellik doğru ($\text{Na}_2\text{CO}_3$ baziktir) ama ad yanlıştır: $\text{Na}_2\text{CO}_3$ çamaşır sodasıdır, kabartma tozu $\text{NaHCO}_3$'tür. III. satırda ad ile formül uyuşmaz: $\text{CaO}$ sönmemiş kireçtir (bir metal oksit); kireç taşı $\text{CaCO}_3$'tür. Satırların yalnızca özellik sütununa bakan E'yi, iki karbonatın adlarını karıştıran C'yi seçer.
+**Çözüm:** Mermerdeki kalsiyum karbonat sülfürik asitle tepkimeye girdiğinde yüzey çözünür ve $\text{CO}_2$ gazı açığa çıkar (I doğru). Asit yağmuruna yol açan kükürt ve azot oksitleri metal oksit değil, **ametal oksitlerdir** (II yanlış). Asit yağmurları toprağın pH değerini yükseltmez, aksine düşürür ve bitkilerin besin almasını zorlaştırır (III yanlış).

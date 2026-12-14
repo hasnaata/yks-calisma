@@ -2,7 +2,7 @@
 baslik: Yazım Kuralları 1 · Alıştırma
 ders: tyt-turkce
 soru: 10
-guncelleme: 2026-12-01
+guncelleme: 2026-12-13
 ---
 # Alıştırma: Yazım Kuralları 1
 
@@ -101,9 +101,9 @@ E) V
 **Çözüm:** "İlçesinde" sözcüğü özel adın parçası değildir; "Maçka ilçesinde" yazılmalıdır. I ve II'de "Geçidi" ve "Vadisi" yerin türünü bildiren ve adın parçası olan sözlerdir, büyük başlar. IV'te "güney" yön bildirdiği için küçük yazılır. V'te yer adıyla kurulan birleşik adda yalnızca özel ad (Rize) büyük yazılır.
 
 ### Soru 8 · ÖSYM tarzı
-(I) İlçemizin kütüphanesi bu yıl mart ayında yeniden açıldı. (II) Açılış töreni saat 10.30'da başladı. (III) Törene ilçeden yaklaşık 350 kişi katıldı. (IV) Okuyuculara ilk hafta üçer kitap ödünç verildi. (V) Okul gruplarına ise 20'şer kişilik tanıtım turları düzenlendi.
+(I) Botanik bahçesi her yıl nisan ayında ziyaretçilere kapılarını açıyor. (II) Bahçeye giriş saat 09.30'da başlıyor ve akşama kadar sürüyor. (III) Geçen yıl bahçeyi 3 bin 400 öğrenci gezdi. (IV) Ziyaretçiler bahçede her salı rehber eşliğinde gezintiye çıkabiliyor. (V) Yeni sera bölümünün açılışı 18 mayıs 2025 pazar günü yapılacak.
 
-Bu parçadaki numaralanmış cümlelerin hangisinde sayıların yazımıyla ilgili bir yanlışlık **vardır**?
+Bu parçadaki numaralanmış cümlelerin hangisinde yazım yanlışı **vardır**?
 
 A) I
 B) II
@@ -112,7 +112,7 @@ D) IV
 E) V
 
 **Cevap:** E
-**Çözüm:** Üleştirme sayıları rakamla yazılmaz: "yirmişer kişilik" olmalıdır. I'de sayı yoktur; belli bir tarih verilmediği için "mart" da doğru olarak küçük yazılmıştır. II'de saat rakamla ve nokta ile yazılmıştır. III'te istatistik bilgi rakamla verilmiştir. IV'te üleştirme sayısı doğru biçimde yazıyla yazılmıştır.
+**Çözüm:** Belli bir tarihi bildiren ay ve gün adları büyük harfle başlar; V. cümlede "18 Mayıs 2025 Pazar günü" yazılmalıdır. I ve IV. cümlelerde belli bir tarih verilmediği için "nisan" ve "salı" doğru olarak küçük yazılmıştır. II'de saat nokta ile doğru yazılmış, III'te ise büyük sayıda "bin" sözcüğü kurala uygun biçimde yazıyla verilmiştir.
 
 ### Soru 9 · ÖSYM tarzı
 Aşağıdaki cümlelerin hangisinde büyük harflerin kullanımıyla ilgili bir yanlışlık **yapılmıştır**?

@@ -2,7 +2,7 @@
 baslik: Homojen-Heterojen Karışımlar (II) · Alıştırma
 ders: tyt-kimya
 soru: 12
-guncelleme: 2026-12-01
+guncelleme: 2026-12-13
 ---
 # Alıştırma: Homojen-Heterojen Karışımlar (II)
 
@@ -201,15 +201,21 @@ E) I, II ve III
 **Çözüm:** Derişimi birim hacimdeki tanecik sayısıyla karşılaştır. K: $\frac{4}{V}$, L: $\frac{4}{2V} = \frac{2}{V}$, M: $\frac{8}{2V} = \frac{4}{V}$. K ile M eşit (I doğru). L, K'nin yarısı kadar derişik, yani seyreltik (II doğru). Kaynama noktası tanecik derişimi arttıkça yükselir; M, L'den derişiktir (III doğru). Yalnızca tanecik sayılarına bakan, M'yi K'den derişik sanır ve I'i yanlış bulur.
 
 ### Soru 12 · ÖSYM tarzı
-İçme suyunda nitrat iyonu için izin verilen en yüksek derişim 50 ppm'dir. Bir köydeki kuyudan alınan 4 kg su örneğinde 0,16 g nitrat iyonu bulunuyor.
+Bir öğrenci laboratuvarda hacimce %40 etil alkol içeren 200 mL sulu çözelti hazırlamak istiyor. Bunun için 80 mL etil alkolü 200 mL'lik balon jojeye aktarıp üzerine başka bir kapta ölçtüğü 120 mL saf suyu ekliyor. Ancak sıvı seviyesinin balon jojedeki 200 mL ölçü çizgisinin biraz altında kaldığını görüyor.
 
-Bu örneğin nitrat derişimi ve içme suyu sınırına göre durumu aşağıdakilerden hangisidir?
+Bu gözlem ve çözelti hazırlama yöntemiyle ilgili,
 
-A) 40 ppm, sınırın altındadır.
-B) 40 ppm, sınırın üstündedir.
-C) 160 ppm, sınırın üstündedir.
-D) 400 ppm, sınırın üstündedir.
-E) 1600 ppm, sınırın üstündedir.
+I. Etil alkol ve su tanecikleri birbirinin arasına yerleşebildiği için çözeltinin hacmi 200 mL'den biraz küçük olmuştur.
+II. İki sıvı karıştırıldığında çözeltinin toplam kütlesi de bileşenlerin kütleleri toplamından küçük olmuştur.
+III. Doğru derişimde çözelti elde etmek için balon jojeye 200 mL çizgisinin üzerinde kalacak şekilde su eklenmelidir.
+
+yargılarından hangileri doğrudur?
+
+A) Yalnız I
+B) Yalnız II
+C) I ve II
+D) I ve III
+E) I, II ve III
 
 **Cevap:** A
-**Çözüm:** $0{,}16$ g $= 160$ mg. $\frac{160\ \text{mg}}{4\ \text{kg}} = 40$ ppm; $40 < 50$ olduğundan sınırın altındadır. B, doğru hesaplayıp karşılaştırmayı ters yapmaktır. 160, miligramı 4 kg'a bölmeyi unutmaktır; 400, gramı miligrama çevirirken 10 kat hata yapmaktır (1600 mg); 1600 ise bu iki hatayı birlikte yapmaktır.
+**Çözüm:** Farklı sıvılar karıştırıldığında tanecikler birbirinin arasına yerleşebildiği için son hacim, bileşenlerin hacimleri toplamından biraz küçük çıkabilir (I doğru). Hacim korunmayabilir ama kütle her zaman korunur ve toplanır (II yanlış). Doğru derişimde 200 mL çözelti hazırlamak için balon jojedeki sıvı tam 200 mL ölçü çizgisine kadar tamamlanmalıdır; çizgiyi aşmak çözeltiyi gereğinden fazla seyreltir (III yanlış).

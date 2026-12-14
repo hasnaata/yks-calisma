@@ -2,7 +2,7 @@
 baslik: Yaygın Günlük Hayat Kimyasalları · Alıştırma
 ders: tyt-kimya
 soru: 12
-guncelleme: 2026-12-01
+guncelleme: 2026-12-13
 ---
 # Alıştırma: Yaygın Günlük Hayat Kimyasalları
 
@@ -187,13 +187,13 @@ E) I, II ve III
 **Çözüm:** Kireç kaymağı kalsiyum hipoklorittir; çamaşır suyundaki $\text{NaClO}$ gibi $\text{ClO}^-$ içerir ve tuz ruhuyla (HCl) klor gazı ($\text{Cl}_2$) verir. Göz yanması ve öksürük bu zehirli gazın etkisidir (I doğru). Kireç kaymağı mikropları öldürmek için kullanılan bir hijyen maddesidir (II doğru). Korunma yolu, maddeleri tek tek ve havalandırılan ortamda kullanmaktır (III doğru). "Klor yalnızca çamaşır suyundan çıkar" diye düşünüp I'i eleyen yanılır.
 
 ### Soru 12 · ÖSYM tarzı
-Bir firma, piknik setlerindeki tek kullanımlık tabak ve çatalları polistirenden üretmektedir.
+Günlük yaşamda pek çok oyuncak, tekstil ürünü ve elektrik kablosunun dış kaplaması çeşitli sentetik polimerlerden üretilmektedir.
 
-Bu ürünlerle ilgili,
+Sentetik polimerlerin bu alanlarda yaygın kullanılması ve etkileriyle ilgili,
 
-I. Polistirenin hafif, ucuz ve kolay şekillendirilebilir olması tercih edilme nedenlerindendir.
-II. Kullanıldıktan sonra doğaya bırakılırlarsa kısa sürede biyolojik olarak parçalanırlar.
-III. Yakılarak imha edilmeleri zehirli dumanlar oluşturabilir.
+I. Çoğunun elektriği iletmemesi (yalıtkan olması), kablo kaplamalarında tercih edilmelerini sağlar.
+II. Üretiminde yalnızca yenilenebilir bitkisel kaynaklar kullanıldığından fosil yakıtlara bağımlılık yoktur.
+III. Bazı polimerler ile onlara katılan plastikleştiriciler ve bisfenol-A gibi maddeler insan sağlığı için risk oluşturabilir.
 
 yargılarından hangileri doğrudur?
 
@@ -204,4 +204,4 @@ D) I ve III
 E) I, II ve III
 
 **Cevap:** D
-**Çözüm:** Polimerler hafif, ucuz ve kolay şekillendirilebilir oldukları için tek kullanımlık eşyada tercih edilir (I doğru). Çoğu polimer doğada biyolojik olarak parçalanmaz ve uzun yıllar çevreyi kirletir (II yanlış). Polimerler yakıldığında zehirli dumanlar çıkar (III doğru). Doğru yol, bu atıkları geri dönüşüme göndermektir.
+**Çözüm:** Polimerlerin çoğu ısı ve elektriği iletmediği (yalıtkan olduğu) için elektrik kablolarının yalıtımında tercih edilir (I doğru). Sentetik polimerlerin üretiminde fosil yakıtlar (petrol) kullanılır; bu durum polimerlerin olumsuz yönlerinden biridir (II yanlış). Oyuncak ve tekstilde kullanılan bazı polimerler ile plastikleştiriciler ve bisfenol-A gibi katkı maddeleri sağlık açısından risk taşıyabilir (III doğru).

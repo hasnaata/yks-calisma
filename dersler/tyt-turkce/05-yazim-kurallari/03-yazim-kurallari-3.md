@@ -3,7 +3,7 @@ baslik: Yazım Kuralları 3
 ders: tyt-turkce
 sure: 25 dk
 kaynak: "MEBİ Konu Özeti 1a5669c1ed"
-guncelleme: 2026-12-01
+guncelleme: 2026-12-13
 ---
 # Yazım Kuralları 3
 
@@ -225,28 +225,28 @@ E) Fabrikanın ürünleri artık yurt içinde satılıyor.
 **Çözüm:** Ara yön bildiren "güneydoğu" bitişik yazılır: "Güneydoğu Anadolu". A'da zaman bildiren "akşamüstü", C'de "ev" sözüyle kurulan "yayınevi", D'de soyut "üstü" ile kurulan "suçüstü" bitişik yazılmıştır, doğrudur. E'de "iç" sözüyle kurulan "yurt içi" ayrı yazılmıştır, doğrudur.
 
 ### Soru 2
-Aşağıdaki cümlelerin hangisinde **kalın** yazılan sözcük ayrı yazılmalıdır?
+Aşağıdaki cümlelerin hangisinde **kalın** yazılan birleşik sözcüğün yazımı **yanlıştır**?
 
-A) Sabah alarmı duymayıp **uyuyakalmışım**.
-B) Ağabeyim bu yıl **yüzbaşı** oldu.
-C) Annem akşam yemeğinde **kadınbudu** köfte yaptı.
-D) Bu **haftasonu** ailece pikniğe gideceğiz.
-E) Babaannem bayramda **sütlaç** pişirdi.
+A) Kardeşim odasındaki **yapboz** parçalarını masaya döktü.
+B) Hasat zamanı tarlaya büyük bir **biçerdöver** girdi.
+C) Fırtınalı günlerde tekneler **dalgakıran** arkasına sığınır.
+D) Yeni gelen antrenör oldukça **çetinceviz** biri çıktı.
+E) Dedem salondaki eski **çekyat** üzerinde dinleniyordu.
 
 **Cevap:** D
-**Çözüm:** Zamanla ilgili birleşik sözcükler ayrı yazılır: "hafta sonu". A'da tasvirî fiil, B'de yönetici anlamındaki "-başı", C'de anlam değişmesine uğramış yiyecek adı, E'de ses düşmesine uğramış (sütlü aş) sözcük bitişik yazılır.
+**Çözüm:** İnsanın bir niteliğini benzetmeyle anlatan "çetin ceviz" gibi birleşik sözcükler ayrı yazılır. A ve E'de emir kipiyle kurulan "yapboz" ve "çekyat", B'de her iki sözcüğü de "-r" ekiyle kalıplaşan "biçerdöver", C'de ise sıfat-fiil eki sonda olup kalıplaşmış ad olan "dalgakıran" kurala uygun biçimde bitişik yazılmıştır.
 
 ### Soru 3
-Aşağıdaki cümlelerin hangisinde birleşik sözcüklerin yazımıyla ilgili bir yanlışlık **yoktur**?
+Aşağıdaki cümlelerin hangisinde "etmek" veya "olmak" yardımcı eylemiyle kurulan birleşik fiilin yazımı **doğrudur**?
 
-A) Kardeşim çalar saati duymayınca okula geç kaldı.
-B) Yeni aldığım tükenmezkalem bir haftada bitti.
-C) Bu konuda hiç bir fikrim olmadığını söyledim.
-D) Annem çarşıdan dolmabiber ve maden suyu aldı.
-E) Toplantıdaki bu sessizlik olağandışı görünüyordu.
+A) Zor günler geçse de biraz daha sabretmek gerekiyor.
+B) Eski mahallesini geçen yıl terketmek zorunda kaldı.
+C) Kardeşimin en sevdiği şapkası tatilde kayıp olmuş.
+D) Belediye, yeni kültür merkezini dün ilanetmiş.
+E) Yönetici, sunulan ilk projeyi hemen ret etti.
 
 **Cevap:** A
-**Çözüm:** "çalar saat" sıfat-fiil başta, arkasında gerçek bir nesne olduğu için ayrı yazılır, doğrudur. B'de "tükenmez kalem", C'de "hiçbir", D'de "dolma biber", E'de "olağan dışı" yazılmalıdır.
+**Çözüm:** "Sabır" sözcüğü "etmek" ile birleşirken "ı" ünlüsü düştüğü için birleşik fiil bitişik yazılır: "sabretmek". B ve D'deki "terk etmek" ile "ilan etmek"te ses olayı olmadığından ayrı yazılmalıdır. C'de ses düşmesi ve yumuşama ile "kaybolmuş", E'de ise ünsüz türemesi ve değişmesiyle "reddetti" biçiminde bitişik yazılmalıdır.
 
 ## Özet kartı
 

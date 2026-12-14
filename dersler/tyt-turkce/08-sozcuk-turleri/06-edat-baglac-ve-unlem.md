@@ -3,7 +3,7 @@ baslik: Edat, Bağlaç ve Ünlem
 ders: tyt-turkce
 sure: 20 dk
 kaynak: "MEBİ Konu Özeti b20130dc83"
-guncelleme: 2026-11-30
+guncelleme: 2026-12-13
 ---
 # Edat, Bağlaç ve Ünlem
 
@@ -225,16 +225,16 @@ Geçen ders (Zarf) fiilleri, sıfatları ve başka zarfları belirten sözcükle
 ## Kendini dene
 
 ### Soru 1
-Aşağıdaki cümlelerin hangisinde "ile" edat olarak kullanılmıştır?
+Aşağıdaki cümlelerin hangisinde bir edat, çekim eki alarak isimleşmiştir?
 
-A) Kalem**le** defteri masaya bıraktı.
-B) Elma **ile** armut aynı tabakta duruyordu.
-C) Pazara annesi**yle** birlikte gitti.
-D) Ankara **ile** İzmir arasında sık sık gidip gelir.
-E) Peynir**le** zeytin kahvaltının vazgeçilmezidir.
+A) Küçük çocuk masaldaki kahraman gibi konuşuyordu.
+B) Öğleden beri kütüphanede proje ödevini yazıyor.
+C) Bu kadarını en yakın arkadaşları da beklemiyordu.
+D) Yağmurdan dolayı açık hava konseri yarına alındı.
+E) Kardeşim annem için bahçeden taze çiçekler topladı.
 
 **Cevap:** C
-**Çözüm:** C'de "ile" yerine "ve" getirilemez ("annesi ve birlikte gitti" bozuk); "annesiyle" birliktelik bildiren bir edat öbeğidir. A'da "kalem ve defter", B'de "elma ve armut", D'de "Ankara ve İzmir", E'de "peynir ve zeytin" denebilir; bu cümlelerde "ile" eş görevli sözcükleri bağlayan bağlaçtır.
+**Çözüm:** C seçeneğindeki "kadar" edatı, iyelik (-ı) ve belirtme hâli (-nı) eklerini alarak "kadarını" biçiminde isimleşmiştir; bu yüzden artık edat değil, isim görevindedir. A'da "gibi", B'de "beri", D'de "dolayı" ve E'de "için" edatları çekim eki almamıştır; önlerindeki sözcüklerle öbek kurarak edat görevini sürdürürler.
 
 ### Soru 2
 Aşağıdaki cümlelerin hangisinde **kalın** yazılan sözcük ünlem **değildir**?

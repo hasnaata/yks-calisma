@@ -3,7 +3,7 @@ baslik: Noktalama İşaretleri 1
 ders: tyt-turkce
 sure: 20 dk
 kaynak: MEBİ Konu Özeti 622de15320
-guncelleme: 2026-11-30
+guncelleme: 2026-12-13
 ---
 # Noktalama İşaretleri 1
 
@@ -263,18 +263,16 @@ E) Bu, en sevdiğim şarkıydı.
 **Çözüm:** Bağlaç olan "de"den sonra virgül konmaz: "Sen de bu işe artık karışma." A'da virgül sıralı cümleleri, C'de hitabı, D'de onay sözünü ayırır. E'de "Bu" zamirdir ve öznedir; arkasına virgül konması doğrudur.
 
 ### Soru 3
-Çantama kitap (I) defter (II) kalem (III) bavuluma gömlek (IV) pantolon (V) çorap koydum.
+Aşağıdaki cümlelerin hangisinde noktalı virgül (;), kendisinden sonra virgülle ayrılmış eş görevli ögeler gelen **özneyi** belirtmek için kullanılmıştır?
 
-Bu cümlede numaralanmış yerlerden hangisine noktalı virgül (;) getirilmelidir?
-
-A) I
-B) II
-C) III
-D) IV
-E) V
+A) Bahçeye gül, karanfil, sümbül; vişne, kiraz, erik diktik.
+B) Sabah erkenden kalktı, yürüdü; kahvaltı edip yola çıktı.
+C) Yeni okul binamız; ferah, sessiz, aydınlık bir yapıdır.
+D) Kışın kayak, buz pateni; yazın yüzme, yelken yapar.
+E) Eve uğradı, çantasını aldı; durağa koştu, otobüse yetişti.
 
 **Cevap:** C
-**Çözüm:** Cümlede iki grup var: çantaya konanlar (kitap, defter, kalem) ve bavula konanlar (gömlek, pantolon, çorap). Grupların içi virgülle ayrılır (I, II, IV, V); iki grubu birbirinden ayıran III numaralı yere noktalı virgül gelir.
+**Çözüm:** C'de "Yeni okul binamız" öznedir; ardından "ferah, sessiz, aydınlık" biçiminde virgülle ayrılmış eş görevli ögeler geldiği için özne noktalı virgülle belirtilmiştir. A ve D'de noktalı virgül virgülle ayrılmış tür ve takımları, B ve E'de ise ögeleri arasında virgül bulunan sıralı cümleleri ayırmak için kullanılmıştır.
 
 ## Özet kartı
 

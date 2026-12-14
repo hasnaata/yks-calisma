@@ -3,7 +3,7 @@ baslik: Zamir
 ders: tyt-turkce
 sure: 20 dk
 kaynak: "MEBİ Konu Özeti f0343b4a88"
-guncelleme: 2026-11-30
+guncelleme: 2026-12-13
 ---
 # Zamir
 
@@ -227,16 +227,18 @@ E) **Ne** renk boya alalım?
 **Çözüm:** D'de "ne" yerine "niçin" konabilir: Bu kadar niçin üzülüyorsun? Sözcük soru zarfıdır. A ve C'de "ne" bir nesnenin yerini tutar (ne okuduğunu, ne koydun): soru zamiri. B'de "ne gün", E'de "ne renk" sözlerinde ardındaki ismi belirtir: soru sıfatı.
 
 ### Soru 3
-Aşağıdaki cümlelerin hangisinde "-ki" ilgi zamiridir?
+Zamirler yapım eki aldıklarında zamirlikten çıkıp başka bir sözcük türüne geçer; bu nedenle türemiş zamir yoktur.
 
-A) **Bahçedeki** güller açmış.
-B) **Akşamki** maçı izledin mi?
-C) **Sokaktaki** çocuklar top oynuyor.
-D) **Duvardaki** saat geri kalıyor.
-E) Senin arabanın rengi açık, **bizimki** koyu.
+Buna göre, aşağıdaki cümlelerin hangisinde **kalın** yazılan sözcük zamir **değildir**?
+
+A) Yarınki toplantıya **onlardan** biri mutlaka katılacak.
+B) Bu konuda **herkesin** fikrini tek tek dinledik.
+C) Kutudaki kitapların **birçoğunu** kütüphaneye bağışladık.
+D) Geziden dönerken **kendime** küçük bir defter aldım.
+E) Sokakta üşüyen **kimsesiz** bir yavru kediye süt verdik.
 
 **Cevap:** E
-**Çözüm:** E'de "-ki" tamlayan ekli "bizim"den sonra gelir ve "bizim arabamız" sözündeki tamlananın yerini tutar: ilgi zamiri. A, C ve D'de "-ki" -de ekinden sonra, B'de zaman bildiren sözcükten sonra gelip sıfat yapmıştır; ardından belirttiği isim (güller, maç, çocuklar, saat) gelir.
+**Çözüm:** "Kimsesiz" sözcüğünde belgisiz zamir olan "kimse"ye "-siz" yapım eki gelmiş, sözcük zamirlikten çıkıp "kedi" ismini niteleyen bir sıfat olmuştur. A'daki "onlardan" (kişi zamiri), B'deki "herkesin" ve C'deki "birçoğunu" (belgisiz zamirler) ile D'deki "kendime" (dönüşlülük zamiri) yalnızca çekim eki aldıkları için zamir görevlerini sürdürür.
 
 ## Özet kartı
 

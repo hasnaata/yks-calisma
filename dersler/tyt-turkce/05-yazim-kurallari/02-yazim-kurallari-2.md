@@ -3,7 +3,7 @@ baslik: Yazım Kuralları 2
 ders: tyt-turkce
 sure: 20 dk
 kaynak: MEBİ Konu Özeti 51c6f9e023
-guncelleme: 2026-11-30
+guncelleme: 2026-12-13
 ---
 # Yazım Kuralları 2
 
@@ -223,16 +223,16 @@ Ama **yedi sözcükte** kalıplaştığı için bitişiktir. Bunları ezberle:
 ## Kendini dene
 
 ### Soru 1
-Aşağıdakilerin hangisinde kısaltmaya getirilen ek doğru yazılmıştır?
+Aşağıdaki cümlelerin hangisinde kısaltmaların yazımıyla ilgili bir yanlışlık **yapılmıştır**?
 
-A) TDK'ya
-B) UNESCO'ye
-C) THY'den
-D) TBMM'nın
-E) kg'den
+A) Yeni yönetmelik T.C. Resmî Gazete'de yayımlandı.
+B) Yeni yapılan spor salonunun tabanı 450 m²ye ulaşıyor.
+C) Eski dergideki yazılar Alm.'dan Türkçeye çevrilmiş.
+D) Programla ilgili başvuru dün RTÜK'e gönderildi.
+E) Kargo paketi 14 No.lu dairenin kapısına bırakılmış.
 
 **Cevap:** C
-**Çözüm:** THY "te-he-ye" diye okunur; son ses "e" olduğu için "THY'den" doğrudur. TDK "ke" ile biter: TDK'ye. UNESCO kelime gibi okunur ("unesko"): UNESCO'ya. TBMM "me" ile biter: TBMM'nin. "kg" kilogram okunur: kg'dan.
+**Çözüm:** Sonunda nokta bulunan kısaltmalara getirilen ekler kesme işaretiyle ayrılmaz; doğrusu "Alm.dan" biçimindedir. A'da "T.C." gelenekleşmiş noktalı kısaltmadır. B'de üs işaretli kısaltmada kesme konmaz ("m²ye"). D'de sert ünsüzle biten kısaltmada yumuşama olmaz ("RTÜK'e"). E'de noktalı "No." kısaltmasına gelen ek kesmesiz ("No.lu") doğru yazılmıştır.
 
 ### Soru 2
 Aşağıdaki cümlelerin hangisinde bir yazım yanlışı **vardır**?
@@ -247,16 +247,18 @@ E) Annem de bahçede çalışıyordu.
 **Çözüm:** Bağlaç olan "de" hiçbir zaman "te" biçimine girmez: doğrusu "gelip de". A ve E'deki "de" bağlaçtır, ayrı yazılmış. B'deki "rafta" ve E'deki "bahçede" hâl ekidir, bitişik yazılmış. D'de "ya da" doğru biçimde ayrıdır.
 
 ### Soru 3
-Aşağıdaki cümlelerin hangisinde "ki"nin yazımı **yanlıştır**?
+Soru eki "mı, mi, mu, mü" soru anlamı taşımadığı durumlarda da kendinden önceki sözcükten ayrı yazılır.
 
-A) Öyle güzel konuştu ki herkes dinledi.
-B) Bilmem ki bu işi kim yapar?
-C) Duydum ki taşınıyormuşsun.
-D) Demek ki sen de biliyordun.
-E) Madem ki geldin, biraz otur.
+Buna göre, aşağıdaki cümlelerin hangisinde bu kurala **uyulmamıştır**?
+
+A) Fırından sıcak mı sıcak bir ekmek kokusu geliyordu.
+B) Babam eve geldi mi hemen çantasını rafa bırakır.
+C) Bu karardan gerçekten vaz mı geçeceksin?
+D) Tatilde güzel mi güzel bir sahil kasabasına gittik.
+E) Yağmur dindimi bütün çocuklar bahçeye koşar.
 
 **Cevap:** E
-**Çözüm:** "Mademki" kalıplaşmış yedi sözcükten biridir ve bitişik yazılır. A'daki pekiştirme "ki"si, B'deki şüphe "ki"si, C ve D'deki bağlaç "ki"si ayrı yazılır; bunlar doğrudur.
+**Çözüm:** E'de zaman ve şart anlamı katan "mi" eki fiile bitişik yazılmıştır; doğrusu "dindi mi" olmalıdır. A ve D'de pekiştirme katan, B'de zaman anlamı taşıyan, C'de ise birleşik fiilin iki sözcüğü arasına giren soru eki kurala uygun biçimde ayrı yazılmıştır.
 
 ## Özet kartı
 

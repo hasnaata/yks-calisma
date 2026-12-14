@@ -2,7 +2,7 @@
 baslik: Atomun Yapısı · Alıştırma
 ders: tyt-kimya
 soru: 12
-guncelleme: 2026-12-01
+guncelleme: 2026-12-13
 ---
 # Alıştırma: Atomun Yapısı
 
@@ -139,17 +139,13 @@ E) I, II ve III
 **Çözüm:** İki tanecikte de $2 + 8 = 10$ elektron vardır. X'te 9 proton, 10 elektron vardır: $e > p$, X anyondur ($\text{X}^{-}$). Y'de 11 proton, 10 elektron vardır: $e < p$, Y katyondur ($\text{Y}^{+}$). I doğru. Elektron sayıları ve dağılımları aynı olduğundan II doğru. III yanlış: X, nötr atomuna bir elektron eklenerek oluşmuştur; elektron başına düşen çekim azalır ve çap **büyür**.
 
 ### Soru 9 · ÖSYM tarzı
-Aşağıdaki grafikte A, B, C ve D atomlarının proton ve nötron sayıları gösterilmiştir.
+Bir kimya dersinde öğrenciler, atom ve iyonlarla ilgili şu genellemeleri yapıyor:
 
-![Yatay eksende proton sayısı, dikey eksende nötron sayısı. A noktası 6 proton 6 nötron, B noktası 6 proton 8 nötron, C noktası 7 proton 7 nötron, D noktası 8 proton 8 nötron.](gorsel/tyt-kimya/02-02-soru9-grafik.svg "Her noktanın proton ve nötron sayısını eksenlerden oku.")
+I. İzoelektronik iki tanecikten en az biri iyon olmak zorundadır.
+II. Proton sayıları aynı olan iki tanecik farklı elementlere ait olamaz.
+III. Nötr bir atom elektron alarak anyona dönüştüğünde, bu tanecikten bir elektron koparmak için gereken enerji azalır.
 
-Buna göre,
-
-I. A ile B izotoptur.
-II. B ile C izobardır.
-III. B ile D izotondur.
-
-yargılarından hangileri doğrudur?
+Bu genellemelerden hangileri doğrudur?
 
 A) Yalnız I
 B) I ve II
@@ -158,7 +154,7 @@ D) II ve III
 E) I, II ve III
 
 **Cevap:** E
-**Çözüm:** A (6 p, 6 n), B (6 p, 8 n), C (7 p, 7 n), D (8 p, 8 n). I: A ile B'nin proton sayıları aynı (6), nötron sayıları farklı; izotoptur. II: B'nin kütle numarası $6 + 8 = 14$, C'ninki $7 + 7 = 14$; proton sayıları farklı, kütle numaraları aynı; izobardır. III: B ile D'nin nötron sayıları aynı (8), proton sayıları farklı; izotondur. Üçü de doğrudur. Grafikte izobarları bulmanın kısa yolu: bir birim sağa, bir birim aşağı giden çizgi üzerindeki noktaların $p + n$ toplamı sabittir.
+**Çözüm:** İki nötr atomun elektron sayıları eşitse proton sayıları da eşittir ve bunlar aynı element olur; bu nedenle izoelektronik iki tanecikten en az biri iyon olmalıdır (I doğru). Elementin kimliğini proton sayısı belirlediğinden proton sayıları eşit tanecikler aynı elemente aittir (II doğru). Anyon oluşurken çekirdeğin çekimi daha fazla elektrona paylaşıldığından elektron başına düşen çekim ve bir elektron koparmak için gereken enerji azalır (III doğru).
 
 ### Soru 10 · ÖSYM tarzı
 Nükleer santrallerde kullanılan **ağır su**, normal sudan farklı olarak $^{1}_{1}\text{H}$ yerine $^{2}_{1}\text{H}$ (döteryum) atomları içerir. Ağır suyun yoğunluğu normal sudan büyüktür ve 1 atm basınçta yaklaşık 101,4 °C'de kaynar; normal su ise 100 °C'de kaynar.

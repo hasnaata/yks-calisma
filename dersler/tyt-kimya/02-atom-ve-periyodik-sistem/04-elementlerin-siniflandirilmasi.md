@@ -3,7 +3,7 @@ baslik: Elementlerin Sınıflandırılması
 ders: tyt-kimya
 sure: 20 dk
 kaynak: MEBİ Konu Özeti f17431a2ae
-guncelleme: 2026-12-01
+guncelleme: 2026-12-13
 ---
 # Elementlerin Sınıflandırılması
 
@@ -188,16 +188,16 @@ E) Toprak metalleri
 **Çözüm:** 2A grubu (2. grup) toprak alkali metallerdir. Alkali metaller 1A, toprak metalleri 3A, halojenler 7A, soy gazlar 8A grubudur. "Alkali" ile "toprak alkali" adları en çok karıştırılan ikilidir.
 
 ### Soru 2
-Oda koşullarında **sıvı** hâlde bulunan **ametal** aşağıdakilerden hangisidir?
+Yarı metallerle ilgili aşağıdaki ifadelerden hangisi **yanlıştır**?
 
-A) Hg
-B) Na
-C) Br
-D) I
-E) Cl
+A) Oda koşullarında tamamı katı hâlde bulunur.
+B) Fiziksel olarak metallere, kimyasal olarak ametallere benzerler.
+C) Bileşiklerinde yalnızca anyon olarak bulunurlar.
+D) Elektriği metallerden az, ametallerden iyi iletirler.
+E) Yüzeyleri parlak ya da mat görünümde olabilir.
 
 **Cevap:** C
-**Çözüm:** Brom ($\text{Br}_2$) oda koşullarında sıvı olan ametaldir. Hg de sıvıdır ama bir metaldir. Na katı bir metal, iyot ($\text{I}_2$) katı bir ametal, klor ($\text{Cl}_2$) gaz hâlinde bir ametaldir.
+**Çözüm:** Yarı metaller bileşiklerinde yalnızca anyon değil, hem **anyon** hem de **katyon** oluşturabilir. Oda koşullarında hepsinin katı olması, parlak ya da mat görünebilmesi, yarı iletkenliği ve fiziksel olarak metallere, kimyasal olarak ametallere benzemesi yarı metallerin doğru özellikleridir.
 
 ### Soru 3
 I. H, 1A grubunda bulunduğu için alkali metaldir.

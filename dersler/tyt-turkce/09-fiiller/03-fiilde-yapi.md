@@ -3,7 +3,7 @@ baslik: Fiilde Yapı
 ders: tyt-turkce
 sure: 25 dk
 kaynak: "MEBİ Konu Özeti 2a0c56846e"
-guncelleme: 2026-11-30
+guncelleme: 2026-12-13
 ---
 # Fiilde Yapı
 
@@ -211,28 +211,28 @@ E) Tatilde ziyaretçi sayısı **çoğaldı**.
 **Çözüm:** "Yıka-n-dı": -n eki "yıka-" fiiline gelmiştir; fiilden türemiş fiildir. Öteki fiillerde yapım eki bir isme gelmiştir: temiz-le, su-sa, güzel-leş, çok-al (çoğal). Hepsi türemiştir ama isimden türemiştir.
 
 ### Soru 2
-Aşağıdaki cümlelerin hangisinde **kalın** yazılan fiil yapı bakımından basittir?
+Aşağıdaki cümlelerin hangisinde "ol-" fiili yardımcı eylem değil, tek başına esas fiil olarak kullanılmıştır?
 
-A) Biz varmadan tren **kalkmıştı**.
-B) Bebek annesini görünce **gülümsedi**.
-C) Kardeşim ağır kutuyu **taşıyabildi**.
-D) Herkes konuşmacıya **kulak verdi**.
-E) Ablam geçen yaz **evlendi**.
+A) Okuldaki şiir dinletisi dün öğleden sonra bahçede oldu.
+B) Yarışmadan sonra bütün ekip bu sonuçtan çok memnun oldu.
+C) Yaptığı aceleci karardan birkaç gün içinde pişman oldu.
+D) Zor günlerinde bütün arkadaşları ona gönülden destek oldu.
+E) Kalabalık tren istasyonunda yolcunun çantası kayboldu.
 
 **Cevap:** A
-**Çözüm:** "Kalk-mış-tı": gövde "kalk-" köktür; -mış ve -tı çekim ekidir. Birleşik zamanlıdır ama yapısı basittir. "Gülümse-" (gül + ümse) ve "evlen-" (ev + len) türemiş; "taşıyabil-" kurallı, "kulak ver-" anlamca kaynaşmış birleşik fiildir.
+**Çözüm:** A'da "ol-" fiili "gerçekleşmek, yapılmak" anlamıyla tek başına esas fiil olarak kullanılmıştır; önünde onunla birleşik fiil kuran bir isim yoktur ("bahçede" yer bildirir) ve fiil basittir. B'de "memnun oldu", C'de "pişman oldu", D'de "destek oldu" ve E'de ses düşmesiyle bitişik yazılan "kayboldu" (kayıp + ol-) yardımcı eylemle kurulmuş birleşik fiillerdir.
 
 ### Soru 3
-Aşağıdaki cümlelerin hangisinde **kalın** yazılan fiil yardımcı eylemle kurulmuş birleşik fiildir?
+Aşağıdaki cümlelerin hangisinde kurallı birleşik fiil cümleye "olasılık" anlamı katmıştır?
 
-A) Adam giden trenin arkasından **bakakaldı**.
-B) Öğretmen bu kez hatamıza **göz yumdu**.
-C) Bu iş için belediyeye **başvurdu**.
-D) Çocuk annesine doğru **koşuverdi**.
-E) Annem sonunda beni **affetti**.
+A) Kardeşim ağır koliyi tek başına üst kata **çıkarabildi**.
+B) Annem gelen konuklar için kahveyi hemen **pişiriverdi**.
+C) Herkes bu beklenmedik haber karşısında **donakaldı**.
+D) Sıcak havada uzun süre ayakta kalınca **bayılayazdı**.
+E) Gece yarısından sonra kıyı şeridinde sis **çökebilir**.
 
 **Cevap:** E
-**Çözüm:** "Affet-" = af + et-; ses türediği için (af → aff) bitişik yazılmıştır ama isim + et- kalıbıyla kurulan birleşik fiildir. "Bakakaldı" ve "koşuverdi" kurallı; "göz yumdu" ve "başvurdu" anlamca kaynaşmış birleşik fiildir.
+**Çözüm:** E'deki "çökebilir" fiilinde -ebil kalıbı bir işi yapmaya gücü yetmeyi değil, sisin çökme ihtimalini (olasılık) anlatır. A'da "çıkarabildi" yeterlik (gücü yetme), B'de "pişiriverdi" tezlik (çabukluk), C'de "donakaldı" sürerlik (sürüp gitme), D'de "bayılayazdı" yaklaşma (az kalsın olma) anlamı katar.
 
 ## Özet kartı
 

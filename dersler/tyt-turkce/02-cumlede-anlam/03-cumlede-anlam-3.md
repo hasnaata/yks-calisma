@@ -3,7 +3,7 @@ baslik: Cümlede Anlam 3
 ders: tyt-turkce
 sure: 22 dk
 kaynak: "MEBİ Konu Özeti 6a5dedb9e1"
-guncelleme: 2026-11-30
+guncelleme: 2026-12-13
 ---
 # Cümlede Anlam 3
 
@@ -236,16 +236,16 @@ E) Hani bu akşam bize yemeğe gelecektin?
 **Çözüm:** C'de otobüsün gecikmesi kesin değildir; "-ebilir" eki olasılık bildirir. A'da konuşanın planı vardır (tasarı). B'de kaçırılan bir fırsata üzülme vardır (hayıflanma). D'de bir iş hafife alınmıştır (küçümseme). E'de bir kişiye kırgınlık dile getirilmiştir (sitem).
 
 ### Soru 2
-Aşağıdaki cümlelerin hangisinde sitem vardır?
+Aşağıdaki cümlelerin hangisinde geçmişe değil, geleceğe yönelik bir **dilek (istek)** anlatılmaktadır?
 
-A) Ne yazık ki bu sokakta akşamları ışık yanmıyor.
-B) Bunca yıllık arkadaşın olarak düğününü başkasından duymam doğru mu?
-C) Bu yazın her zamankinden sıcak geçeceğini düşünüyorum.
-D) Toplantıyı kısa tutmanız herkes için daha iyi olur.
-E) Trafiğin gürültüsü artık hiçbirimizi rahatsız etmiyor.
+A) Keşke dün akşam ona o kadar kırıcı konuşmasaydım.
+B) Keşke hafta sonu hava açsa da sahilde yürüyüşe çıksak.
+C) Keşke geçen yıl açılan yabancı dil kursuna yazılsaydım.
+D) Keşke geçen ay o eski bisikleti elden çıkarmasaydım.
+E) Keşke yaz tatilinde dedemin köyüne daha sık gitseydim.
 
 **Cevap:** B
-**Çözüm:** B'de konuşan, haber vermeyen arkadaşına kırgındır ve bunu öfkelenmeden, soru biçiminde ona söyler: sitem. A'da belli bir kişiye değil, bir duruma şikâyet vardır (yakınma). C tahmin, D öneridir. E'de tekrarlanan olumsuz bir duruma alışılmıştır (kanıksama).
+**Çözüm:** "Keşke" sözcüğü her zaman pişmanlık ya da hayıflanma kurmaz; burada "-sa" kipi gelecekteki bir zaman ("hafta sonu") için kullanıldığından geleceğe yönelik bir dilek bildirir. A ve D'de konuşan geçmişte yaptığı bir işten dolayı pişmanlık duymaktadır. C ve E'de ise geçmişte değerlendirilmemiş bir fırsat için hayıflanma vardır.
 
 ### Soru 3
 I. Bu kadar emeğin karşılığı birkaç teşekkür sözü mü?

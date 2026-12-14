@@ -3,7 +3,7 @@ baslik: Su ve Hayat
 ders: tyt-kimya
 sure: 20 dk
 kaynak: MEBİ Konu Özeti f86701d0a2
-guncelleme: 2026-12-01
+guncelleme: 2026-12-13
 ---
 # Su ve Hayat
 
@@ -143,21 +143,23 @@ Bir çaydanlığın ya da tencerenin dibinde zamanla beyaz, sert bir tabaka biri
 ## Kendini dene
 
 ### Soru 1
-Bir su örneğinin **yumuşak su** olduğu aşağıdaki gözlemlerden hangisiyle anlaşılır?
+Dünya genelinde tatlı su kaynaklarının kullanım alanlarına göre dağılımı, en büyük paydan en küçük paya doğru aşağıdakilerden hangisinde doğru sıralanmıştır?
 
-A) Sabunla çalkalandığında bol köpük oluşması
-B) Isıtıldığında kabın dibinde çok kireç bırakması
-C) Tadının acımsı olması
-D) Sıcak su borularında tortu biriktirmesi
-E) Çamaşır yıkarken sabun tüketimini artırması
+A) Tarım > Sanayi > Evsel kullanım
+B) Sanayi > Tarım > Evsel kullanım
+C) Evsel kullanım > Tarım > Sanayi
+D) Tarım > Evsel kullanım > Sanayi
+E) Sanayi > Evsel kullanım > Tarım
 
 **Cevap:** A
-**Çözüm:** Yumuşak suda $\text{Ca}^{2+}$ ve $\text{Mg}^{2+}$ iyonları yok denecek kadar azdır; sabun bu iyonlarla çökelti oluşturmadığı için kolay ve bol köpürür. B, C, D ve E seçeneklerinin hepsi bu iyonları çok içeren **sert suyun** özellikleridir.
+**Çözüm:** Dünya'daki tatlı suyun yaklaşık %70'i tarımda, %22'si sanayide, %8'i ise evlerde kullanılır. Bu nedenle en büyük pay tarıma, ardından sanayiye, en küçük pay ise evsel kullanıma aittir. Evde günlük harcamayı göz önünde bulundurup evsel kullanımı daha büyük sanmak yaygın bir yanılgıdır.
 
 ### Soru 2
-I. Dünya'daki suyun büyük kısmı tuzlu sudur.
-II. Tatlı suyun büyük kısmı buzullarda ve buz tabakalarında donmuş hâldedir.
-III. Yer altı suları kullanılabilir tatlı su kaynakları arasında yer almaz.
+Suyun canlılar ve sanayi için önemi ile su kaynaklarının korunmasıyla ilgili,
+
+I. Su, polar yapısı sayesinde birçok maddeyi çözerek canlılarda besin ve atık taşınmasını sağlar.
+II. Nüfus artışı, sanayileşme ve bilinçsiz tüketim kullanılabilir su kaynaklarının hızla azalmasına yol açar.
+III. Su, sanayide yalnızca temizlik amacıyla kullanılır; soğutma ya da enerji üretiminde yer almaz.
 
 yargılarından hangileri doğrudur?
 
@@ -168,7 +170,7 @@ D) II ve III
 E) I, II ve III
 
 **Cevap:** C
-**Çözüm:** I doğru: suyun yaklaşık %97'si okyanus, deniz ve tuz göllerindeki tuzlu sudur. II doğru: %3'lük tatlı suyun yaklaşık %69'u buz hâlindedir. III yanlış: nehirler, akarsular ve tatlı su göllerinin yanında **yer altı suları** da kullanılabilir tatlı su kaynağıdır. E'yi seçen öğrenci yer altı sularını kullanılamaz sanmıştır.
+**Çözüm:** Su molekülleri polardır ve iyi bir çözücü olduğundan canlılarda besin, mineral ve atıkların taşınmasını sağlar (I doğru). Sanayileşme, nüfus artışı, kirlenme ve bilinçsiz tüketim su kaynaklarını hızla azaltır (II doğru). Sanayide ise su ham madde, çözücü, soğutma sıvısı, taşıma maddesi ve enerji kaynağı olarak pek çok alanda kullanılır (III yanlış).
 
 ### Soru 3
 Bozuk bir musluktan her saat 0,5 L su damlıyor. Musluk 30 gün boyunca tamir edilmezse kaç litre su boşa gider?

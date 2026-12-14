@@ -3,7 +3,7 @@ baslik: Ayırma ve Saflaştırma Teknikleri
 ders: tyt-kimya
 sure: 25 dk
 kaynak: MEBİ Konu Özeti 2c66556393
-guncelleme: 2026-12-01
+guncelleme: 2026-12-13
 ---
 # Ayırma ve Saflaştırma Teknikleri
 
@@ -218,13 +218,11 @@ E) Süzme
 **Çözüm:** Kolonya homojen sıvı–sıvı karışımdır; bileşenlerin kaynama noktaları farklıdır. Önce alkol, sonra su toplanır. Alkol ile su birbiri içinde çözündüğü için iki katman oluşmaz; ayırma hunisi (B) ve aktarma (C) işe yaramaz. Süzme (E) çözeltiyi ayıramaz.
 
 ### Soru 3
-Tuzlu su basit damıtma ile ayrılıyor.
+Günlük yaşamda ve sanayide kullanılan bazı ayırma uygulamalarıyla ilgili,
 
-Bu işlemle ilgili,
-
-I. Toplama kabında biriken sıvıya destilat denir.
-II. Tuz damıtma balonunda kalır.
-III. Tuz ile su, yoğunluk farkından yararlanılarak ayrılır.
+I. Madencilikte toz hâlindeki bakır cevherinin köpüklü sıvıda yüzdürülerek (flotasyon) ayrılması yoğunluk farkına dayanır.
+II. Böbrek hastalarının kanının diyaliz makinesinde yarı geçirgen zardan geçirilerek temizlenmesi tanecik boyutu farkına dayanır.
+III. Bulanık suya şap katılarak asılı taneciklerin topaklanıp dibe çökmesi (pıhtılaştırma) kaynama noktası farkına dayanır.
 
 yargılarından hangileri doğrudur?
 
@@ -235,7 +233,7 @@ D) II ve III
 E) I, II ve III
 
 **Cevap:** C
-**Çözüm:** Su buharlaşıp soğutucuda yoğunlaşır; toplanan saf suya destilat denir (I doğru). Tuz uçucu değildir, balonda kalır (II doğru). Ayrım yoğunluğa değil, **kaynama noktası farkına** dayanır (III yanlış).
+**Çözüm:** Yüzdürme (flotasyon) değerli mineralin köpükle yüzüp taşın dibe çökmesine, yani yoğunluk farkına dayanır (I doğru). Diyalizde küçük tanecikler yarı geçirgen zardan geçerken büyük tanecikler geçemez; bu yöntem tanecik boyutu farkına dayanır (II doğru). Pıhtılaştırma (koagülasyon) ise kaynama noktası farkına değil, topaklaşan taneciklerin dibe çökmesiyle **yoğunluk farkına** dayanır (III yanlış).
 
 ## Özet kartı
 

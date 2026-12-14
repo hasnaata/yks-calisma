@@ -3,7 +3,7 @@ baslik: Yapıya Dayalı Bozukluklar
 ders: tyt-turkce
 sure: 25 dk
 kaynak: "MEBİ Konu Özeti fbe9576114"
-guncelleme: 2026-11-30
+guncelleme: 2026-12-13
 ---
 # Yapıya Dayalı Bozukluklar
 
@@ -221,16 +221,16 @@ E) Siz bu konuda tamamen haklısınız.
 **Çözüm:** Öznede "ben" ile birlikte başka kişiler de vardır; özne "biz" demektir. Yüklem "katılacağız" olmalıdır. A'da "ben" olan özneye "-k" (biz) eki doğru getirilmiştir. B'de "sen" ve bir kişi "siz" eder; "-sınız" doğrudur. D'de insan bildiren çoğul özneyle tekil yüklem kullanılabilir. E'de "siz" ile "-sınız" uyumludur.
 
 ### Soru 2
-Aşağıdaki cümlelerin hangisinde çatı uyumsuzluğundan kaynaklanan bir anlatım bozukluğu vardır?
+Aşağıdaki cümlelerin hangisinde "-ki" ekinin gereksiz kullanımından kaynaklanan bir anlatım bozukluğu vardır?
 
-A) Kek pişirilip dilimlendi.
-B) Kapıyı kilitleyip anahtarı cebine koydu.
-C) Mektuplar okunup tek tek cevaplandı.
-D) Halıları yıkayıp balkona serildi.
-E) Odayı havalandırıp perdeleri açtık.
+A) Masadaki kitapları düzenli biçimde alt rafa dizdi.
+B) Sokaktaki lambalar akşam olunca kendiliğinden yandı.
+C) Raftaki dosyaları tek tek inceleyip çantasına koydu.
+D) Balkondaki kuruyan çamaşırları akşam içeri topladı.
+E) Parktaki çocukların neşeli sesleri odadan duyuluyordu.
 
 **Cevap:** D
-**Çözüm:** "Halıları yıkayıp" etkendir (nesne "-ı" eki almış), "serildi" ise edilgendir; doğrusu "serdi". A ve C'de iki fiil de edilgendir (pişirilip-dilimlendi, okunup-cevaplandı). B ve E'de iki fiil de etkendir. Çatılar aynı olduğu için bu cümleler sağlamdır.
+**Çözüm:** "-deki/-daki" ekinden sonra bir sıfat-fiil (-an/-en) geliyorsa "-ki" eki gereksizdir; D'de "kuruyan" sıfat-fiili önünde yer alan "balkondaki" sözcüğü "balkonda kuruyan çamaşırları" biçiminde olmalıdır. A, B, C ve E'de "-deki/-daki" ekinden hemen sonra bir isim (kitapları, lambalar, dosyaları, çocukların) geldiği için kullanım doğrudur.
 
 ### Soru 3
 Aşağıdaki cümlelerin hangisinde tamlayan eksikliğinden kaynaklanan bir anlatım bozukluğu vardır?

@@ -2,7 +2,7 @@
 baslik: Yapıya Dayalı Bozukluklar · Alıştırma
 ders: tyt-turkce
 soru: 10
-guncelleme: 2026-12-01
+guncelleme: 2026-12-13
 ---
 # Alıştırma: Yapıya Dayalı Bozukluklar
 
@@ -127,15 +127,15 @@ E) Derneğimize ilgi ve destek veren herkese teşekkür ederiz.
 **Çözüm:** D'de "bu filmi" sözü iki yükleme de aynı ekle uyar (filmi izlemiş, filmi beğenmiş); iki fiil de etkendir ve zamanları uyumludur. A'da "herkes" tekil anlamlı olduğu için yüklem "karşıladı" olmalıdır. B'de "bitirip" etken, "kaldırıldı" edilgendir; çatı uyumsuzluğu vardır. C'de "sağlamak" fiili "-masını" ister: "çalışmasını sağlamak". E'de "veren" sözü "destek"e uyar ama "ilgi"ye uymaz; "ilgi gösteren ve destek veren" denmelidir.
 
 ### Soru 10 · ÖSYM tarzı
-(I) Mahallemizdeki eski kütüphane, geçen yıl kapsamlı bir onarımdan geçti. (II) Binanın çatısı yenilendi, okuma salonları genişletildi. (III) Gençler ve çocuklar bu yeni salonlarda saatlerce vakit geçirmeye başladılar. (IV) Kütüphane görevlisi, okuyucuların sessiz bir ortamda çalışabileceğini sağlamak için bazı kurallar koydu. (V) Ancak o günlerde kütüphanenin en önemli sorunu kitap azlığı, raflardaki eserlerin çoğu da eskiydi.
+(I) İlçedeki genç sporcular, temmuz başında yayladaki kampa katıldı. (II) Kampın ilk günü bütün çadırlar kuruldu, koşu parkuru çizgilerle belirlendi. (III) Sporcular, sabah yürüyüşünden dönünce kahvaltı salonunda uzun süre sohbet ettiler. (IV) Kamp boyunca hiç kimse kuralları aksatmadı, bütün çalışmalara zamanında katıldı. (V) Kampın son günleri oldukça serin, geceleri çadırlarda ince battaniyeyle yatılmıyordu.
 
 Bu parçadaki numaralanmış cümlelerle ilgili aşağıdakilerden hangisi **söylenemez**?
 
-A) I. cümlede anlatım bozukluğu yoktur.
-B) II. cümlede çatı bakımından bir uyumsuzluk yoktur.
-C) III. cümlede tekillik-çoğulluk uyumsuzluğu vardır.
-D) IV. cümlede "sağlamak" fiiline uymayan bir ek kullanılmıştır.
-E) V. cümlede ek-fiil eksikliğinden doğan bir bozukluk vardır.
+A) I. cümlede yapıya dayalı bir anlatım bozukluğu yoktur.
+B) II. cümlede yüklemler arasında çatı uyumsuzluğu yoktur.
+C) III. cümlede özne-yüklem uyumsuzluğu bulunmaktadır.
+D) IV. cümlede ikinci yargıda özne eksikliği vardır.
+E) V. cümlede ek-fiil eksikliğinden doğan bozukluk vardır.
 
 **Cevap:** C
-**Çözüm:** III. cümlenin öznesi "gençler ve çocuklar"dır; insan bildiren çoğul özneyle çoğul yüklem ("başladılar") kullanılabilir. Bu cümlede uyumsuzluk yoktur; C söylenemez. A doğrudur: I. cümle sağlamdır. B doğrudur: II'de iki yüklem de edilgendir (yenilendi, genişletildi). D doğrudur: "sağlamak" fiili "-acağını" değil "-masını" ister; "çalışabilmesini sağlamak" olmalıdır (derste fiilimsi uyuşmazlığı olarak geçer, bazı kaynaklar ek yanlışı der; iki adlandırmada da D doğrudur). E doğrudur: yargı geçmişi anlatır, "kitap azlığıydı" olmalıdır.
+**Çözüm:** III. cümlenin öznesi "sporcular" insan bildiren bir çoğuldur; böyle öznelerle yüklem çoğul ("sohbet ettiler") çekimlenebilir, dolayısıyla özne-yüklem uyumsuzluğu yoktur ve C söylenemez. A doğrudur, I. cümle sağlamdır; B doğrudur, "kuruldu" ve "belirlendi" aynı çatıdadır (edilgen). D doğrudur, "hiç kimse" ikinci olumlu yükleme uymadığı için "herkes" öznesi eksiktir; E doğrudur, geçmiş zaman bağlamında "serindi" biçiminde ek-fiil kullanılmalıdır.

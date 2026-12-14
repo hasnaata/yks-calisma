@@ -3,7 +3,7 @@ baslik: Katılar ve Sıvılar
 ders: tyt-kimya
 sure: 25 dk
 kaynak: MEBİ Konu Özeti b0bf6abb81
-guncelleme: 2026-12-01
+guncelleme: 2026-12-13
 ---
 # Katılar ve Sıvılar
 
@@ -240,22 +240,18 @@ E) II ve III
 **Çözüm:** I doğru: buharlaşma her sıcaklıkta yüzeyden olur (ıslak çamaşır gölgede de kurur). II doğru: kaynamak için buhar basıncının dış basınca ulaşması yeter; dış basınç düşükse bu daha düşük sıcaklıkta olur (dağda su 100 °C'nin altında kaynar). III yanlış: yüzey alanı buharlaşma **hızını** artırır ama kaynama noktasını değiştirmez. D ya da E'yi seçen öğrenci buharlaşma hızını etkileyen etkenle kaynama noktasını etkileyen etkeni karıştırmıştır.
 
 ### Soru 3
-Suyun bazı sıcaklıklardaki buhar basınçları tabloda verilmiştir.
+Yazın aynı gerçek sıcaklıktaki iki günden birinde bağıl nem çok yüksek, diğerinde ise çok düşüktür.
 
-| Sıcaklık (°C) | 10 | 25 | 50 | 70 | 100 |
-|---|---|---|---|---|---|
-| Buhar basıncı (mmHg) | 9,2 | 23,8 | 92,5 | 233,7 | 760,0 |
+Bağıl nemin yüksek olduğu günde havanın olduğundan daha sıcak hissedilmesinin temel nedeni aşağıdakilerden hangisidir?
 
-Dış basıncın 233,7 mmHg olduğu kapalı bir düzenekte saf su ısıtılırsa kaç °C'de kaynar?
-
-A) 10
-B) 25
-C) 50
-D) 70
-E) 100
+A) Suyun normal kaynama noktasının nemli havada çok yükselmesi
+B) Havadaki su buharının sıvılaşırken ortamdan çok ısı alması
+C) Derideki terin yüksek nemde daha hızlı buharlaşması
+D) Terin zor buharlaşması nedeniyle vücudun serinleyememesi
+E) Yüksek nemde havanın sıcaklığının termometrede düşük çıkması
 
 **Cevap:** D
-**Çözüm:** Su, buhar basıncı dış basınca eşit olduğunda kaynar. Tabloda buhar basıncının 233,7 mmHg olduğu sıcaklık 70 °C'dir. E'yi seçen öğrenci kaynama noktasını her koşulda 100 °C sanmıştır; 100 °C yalnızca dış basınç 760 mmHg iken geçerlidir.
+**Çözüm:** Buharlaşma ısı alan (endotermik) bir olaydır; ter buharlaşırken ısıyı deriden alır ve vücudu serinletir. Havadaki bağıl nem yüksekken hava su buharına doygunluğa yakındır, bu yüzden ter zor buharlaşır ve vücut serinleyemediği için hava olduğundan daha sıcak hissedilir. Yoğuşma ısı veren bir olaydır (B yanlış), yüksek nemde buharlaşma hızlanmaz aksine yavaşlar (C yanlış), termometre ise gerçek sıcaklığı ölçer (E yanlış).
 
 ## Özet kartı
 

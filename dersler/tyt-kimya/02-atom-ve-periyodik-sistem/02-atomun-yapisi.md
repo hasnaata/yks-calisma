@@ -3,7 +3,7 @@ baslik: Atomun Yapısı
 ders: tyt-kimya
 sure: 20 dk
 kaynak: MEBİ Konu Özeti 82df427921
-guncelleme: 2026-12-01
+guncelleme: 2026-12-13
 ---
 # Atomun Yapısı
 
@@ -177,18 +177,16 @@ E) $_{12}\text{Mg}$ ile $_{12}\text{Mg}^{2+}$
 **Çözüm:** Kimyasal özelliğin aynı olması için proton ve elektron sayıları eşit olmalı. B'de ikisinde de 17 proton ve 18 elektron vardır; yalnızca nötron sayısı farklıdır (aynı yüklü izotop iyonlar). A ve E'de proton sayısı aynı ama elektron sayısı farklıdır. C izobardır, D izoelektroniktir; ikisinde de proton sayıları farklıdır.
 
 ### Soru 3
-Bir sodyum atomu bir elektron vererek $\text{Na}^{+}$ iyonuna dönüşüyor.
+Nötr $^{39}_{19}\text{K}$ atomuyla ilgili aşağıdaki ifadelerden hangisi **yanlıştır**?
 
-Bu değişimde aşağıdakilerden hangisi **değişmez**?
-
-A) Çap
-B) Elektron sayısı
-C) Nötron sayısı
-D) Kimyasal özellik
-E) Elektron başına düşen çekim
+A) Çekirdek yükü (proton sayısı) 19'dur.
+B) Çekirdekteki nükleon sayısı 39'dur.
+C) Çekirdekteki tanecik sayısı 58'dir.
+D) Çekirdekteki nötron sayısı 20'dir.
+E) Proton sayısı elektron sayısına eşittir.
 
 **Cevap:** C
-**Çözüm:** İyonlaşmada yalnızca elektron sayısı değişir; çekirdekteki proton ve nötron sayısı aynı kalır. Elektron azaldığı için elektron başına düşen çekim artar, çap küçülür, kimyasal özellik değişir.
+**Çözüm:** Çekirdekte yalnızca proton ve nötronlar bulunur; dolayısıyla çekirdekteki tanecik sayısı (nükleon sayısı) $p + n = 39$'dur. 58 sayısı, çekirdeğin dışındaki 19 elektronun da eklenmesiyle elde edilen atomdaki toplam temel tanecik sayısıdır ($19 + 20 + 19 = 58$). Diğer dört seçenek nötr $^{39}_{19}\text{K}$ atomu için doğrudur.
 
 ## Özet kartı
 

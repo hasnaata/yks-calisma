@@ -3,7 +3,7 @@ baslik: Fiilde Kip
 ders: tyt-turkce
 sure: 25 dk
 kaynak: "MEBİ Konu Özeti 8a1eddea26"
-guncelleme: 2026-11-30
+guncelleme: 2026-12-13
 ---
 # Fiilde Kip
 
@@ -242,16 +242,16 @@ E) Hafta sonları kitap okurum.
 **Çözüm:** "Oku-malı-sın": -malı gereklilik kip ekidir. A'daki "bitirsin" emir kipi (3. tekil), C'deki "gelse" dilek-şart kipi, D'deki "uğrayalım" istek kipi, E'deki "okurum" geniş zamandır.
 
 ### Soru 2
-Aşağıdaki cümlelerin hangisinde kip (zaman) kayması vardır?
+Aşağıdaki cümlelerin hangisinde yüklem, geniş zamanın olumsuzuyla çekimlenmiştir?
 
-A) Dün akşam erkenden yattım.
-B) Bu hafta sonu dedemleri ziyaret ediyoruz.
-C) Kardeşim şu an odasında uyuyor.
-D) Su yüz derecede kaynar.
-E) Yarın sabah yola çıkacağız.
+A) Dün akşamki toplantıya ben de katılmadım.
+B) Söz verdiğim bir işi asla yarım bırakmam.
+C) Bu hafta sonu şehir dışına çıkmayacağım.
+D) Kardeşim son günlerde pek kitap okumuyor.
+E) Sınavdan önce geç saatlere kadar kalmamalısın.
 
 **Cevap:** B
-**Çözüm:** B'de fiil şimdiki zaman ekini (-yor) almış ama "bu hafta sonu" sözü işin ileride olacağını gösteriyor: şimdiki zaman, gelecek zaman yerine kullanılmış. A'da geçmiş, C'de şimdiki, E'de gelecek anlamı ekle uyumludur. D'de geniş zaman bir genel doğruyu anlatıyor; bu, geniş zamanın kendi anlamıdır.
+**Çözüm:** B'deki "bırakmam" fiilinin olumlusu "bırakırım"dır; geniş zamanın olumsuzu -maz/-mez ile yapılır ancak 1. tekil kişide "z" sesi düşer (bırak-ma-m). A'da görülen geçmiş zamanın (-ma-dı), C'de gelecek zamanın (-ma-y-acak), D'de şimdiki zamanın (-mu-yor) ve E'de gereklilik kipinin (-ma-malı) olumsuz çekimi kullanılmıştır.
 
 ### Soru 3
 Aşağıdaki cümlelerin hangisinde "-mış" eki kip eki olarak kullanılmıştır?

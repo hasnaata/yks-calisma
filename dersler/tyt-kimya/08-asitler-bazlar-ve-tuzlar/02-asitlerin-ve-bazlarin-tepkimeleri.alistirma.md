@@ -2,7 +2,7 @@
 baslik: Asitlerin ve Bazların Tepkimeleri · Alıştırma
 ders: tyt-kimya
 soru: 12
-guncelleme: 2026-12-01
+guncelleme: 2026-12-13
 ---
 # Alıştırma: Asitlerin ve Bazların Tepkimeleri
 
@@ -157,24 +157,28 @@ E) I, II ve III
 **Çözüm:** Çözelti 0,3 mol NaOH eklendiğinde nötr olmuştur (pH = 7); bu anda $n_{\text{OH}^-} = n_{\text{H}^+}$, yani başlangıçta 0,3 mol HCl vardır (I doğru). 0,2 molde $\text{H}^+$ henüz bitmemiştir, pH 7'nin altındadır (II doğru). 0,3 molden sonra eklenen NaOH tepkimeye girecek HCl bulamaz; oluşan NaCl, HCl'nin tamamı kadar, 0,3 mol kalır (III doğru). III'ü yanlış sanan, eklenen NaOH'un tamamının tuza dönüştüğünü düşünmüştür.
 
 ### Soru 10 · ÖSYM tarzı
-X, Y ve Z metallerinden kesilen eşit parçalar üç farklı çözeltiye ayrı ayrı atılıyor. Gözlemler tabloda verilmiştir.
+Bir kuyumcu atölyesinde gümüş ($\text{Ag}$) ve altın ($\text{Au}$) parçaları üzerinde şu işlemler yapılıyor:
 
-| Metal | HCl çözeltisi | NaOH çözeltisi | Derişik $\text{HNO}_3$ |
-|---|---|---|---|
-| X | $\text{H}_2$ gazı çıkar | $\text{H}_2$ gazı çıkar | Tepkime olur |
-| Y | Tepkime olmaz | Tepkime olmaz | Tepkime olur, kahverengi gaz çıkar |
-| Z | Tepkime olmaz | Tepkime olmaz | Tepkime olmaz |
+- 1. işlem: Gümüş parçası derişik $\text{HNO}_3$ çözeltisine bırakılıyor; tepkime gerçekleşiyor ve kahverengi $\text{NO}_2$ gazı çıkıyor.
+- 2. işlem: Altın parçası derişik $\text{HNO}_3$ çözeltisine bırakılıyor; tepkime gözlenmiyor.
+- 3. işlem: Altın parçası, 3 hacim derişik $\text{HCl}$ ile 1 hacim derişik $\text{HNO}_3$ karıştırılarak hazırlanan kral suyuna bırakılıyor; altının çözündüğü gözleniyor.
 
-Buna göre X, Y ve Z metalleri sırasıyla aşağıdakilerden hangisi olabilir?
+Bu gözlemler ve metallerin sınıflandırılmasıyla ilgili,
 
-A) Zn, Cu, Au
-B) Mg, Cu, Au
-C) Zn, Au, Cu
-D) Al, Mg, Pt
-E) Cu, Zn, Au
+I. Gümüş yarı soy, altın ise soy metaldir.
+II. 1. işlemde $\text{NO}_2$ gazıyla birlikte $\text{H}_2$ gazı da açığa çıkar.
+III. Derişik $\text{HNO}_3$ çözeltisi gümüş bir kapta güvenle saklanabilir.
+
+yargılarından hangileri doğrudur?
+
+A) Yalnız I
+B) Yalnız II
+C) I ve II
+D) I ve III
+E) I, II ve III
 
 **Cevap:** A
-**Çözüm:** X hem asit hem bazla $\text{H}_2$ verdiği için amfoterdir (Zn ya da Al). Y, HCl ile tepkime vermediği hâlde $\text{HNO}_3$ ile tepkimeye giriyor ve $\text{H}_2$ yerine kahverengi $\text{NO}_2$ çıkıyor: yarı soy metal (Cu). Z hiçbiriyle tepkime vermiyor: soy metal (Au, Pt). B'de Mg, NaOH ile tepkime vermez; C'de Au ile Cu yer değiştirmiştir; D'de Mg, HCl ile tepkime verir; E'de Cu, HCl ile $\text{H}_2$ vermez.
+**Çözüm:** Yalnızca oksijenli kuvvetli asitlerle tepkime veren gümüş yarı soy, yalnızca kral suyuyla tepkime veren altın ise soy metaldir (I doğru). Yarı soy metallerin $\text{HNO}_3$ ile tepkimelerinde $\text{H}_2$ gazı çıkmaz; $\text{NO}_2$ ya da $\text{NO}$ gazı oluşur (II yanlış). Gümüş, derişik $\text{HNO}_3$ çözeltisiyle tepkimeye girdiğinden bu asit gümüş kapta saklanamaz (III yanlış).
 
 ### Soru 11 · ÖSYM tarzı
 Bir öğrenci eşit mol sayıda Mg ve Al örnekleri alıyor. Her birini önce yeterli miktarda HCl çözeltisiyle, sonra ayrı örneklerle yeterli miktarda NaOH çözeltisiyle tepkimeye sokmayı deniyor.

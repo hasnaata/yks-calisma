@@ -2,7 +2,7 @@
 baslik: Paragrafta Anlam 2 · Alıştırma
 ders: tyt-turkce
 soru: 10
-guncelleme: 2026-12-01
+guncelleme: 2026-12-13
 ---
 # Alıştırma: Paragrafta Anlam 2
 
@@ -51,14 +51,14 @@ E) Güneşin altın saçları, uyuyan şehrin kirpiklerine dökülüyordu.
 ### Soru 4 · Orta
 Aşağıdaki cümlelerin hangisinde ayraç içinde verilen anlatım özelliği **yanlış** belirlenmiştir?
 
-A) Babam bizi hem korur hem de güvenir. (sağlamlık bozuk)
-B) Yaklaşık olarak on kadar kişi toplantıya gelmedi. (tutarlılık bozuk)
-C) Onu kardeşinden daha çok önemsiyorum. (açıklık bozuk)
-D) Damlaya damlaya göl olur. (özlülük var)
-E) Seherin zümrüt yaprakları, ruhumun mahzun bahçesine ümit serpiyordu. (yalınlık yok)
+A) Görevli, kütüphanede yüksek sesle konuşan ziyaretçilere uyardı. (sağlamlık bozuk)
+B) Genç adamın bıraktığı paketleri masaya yerleştirdi. (duruluk bozuk)
+C) Sabır, insanın kendine açtığı en geniş kapıdır. (özlülük var)
+D) Kitap okumayı hiç sevmem; bütün tatilimi roman okuyarak geçiririm. (tutarlılık bozuk)
+E) Akşamın mor tülleri, yorgun tepelerin omuzlarına usulca örtülüyordu. (yalınlık yok)
 
 **Cevap:** B
-**Çözüm:** B'de "yaklaşık olarak" ile "kadar" aynı anlamı verir; bozulan özellik tutarlılık değil, duruluktur. Cümlede çelişen bir yargı yoktur. A'da "bizi" ile "güvenir" uyuşmaz ("bize" olmalı), sağlamlık doğru belirlenmiştir. C iki anlama gelir (kardeşini önemsediğimden mi, kardeşinin onu önemsediğinden mi?): açıklık. D az sözle çok anlam (sabır ve birikimin değeri) anlatır: özlülük vardır. E süslü, söz sanatlı bir anlatımdır: yalınlık yoktur.
+**Çözüm:** B'de gereksiz sözcük yoktur; ancak "Genç, adamın bıraktığı paketleri..." mi, yoksa "(O,) genç adamın bıraktığı paketleri..." mi kastedildiği belli değildir. Birden fazla anlama gelme duruluğu değil **açıklığı** bozar. A'da "ziyaretçileri uyardı" olması gerekirken yanlış ek kullanıldığı için sağlamlık, D'de iki yargı birbiriyle çeliştiği için tutarlılık bozuktur; C'de az sözle yoğun bir anlam (özlülük), E'de ise süslü bir söyleyiş (yalınlık yok) doğru belirlenmiştir.
 
 ### Soru 5 · Orta
 Aşağıdaki cümlelerin hangisinde aynı sözcüğün gereksiz tekrarı akıcılığı bozmuştur?

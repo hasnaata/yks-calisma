@@ -2,7 +2,7 @@
 baslik: Sözcükte Anlam 3 · Alıştırma
 ders: tyt-turkce
 soru: 10
-guncelleme: 2026-11-30
+guncelleme: 2026-12-13
 ---
 # Alıştırma: Sözcükte Anlam 3
 
@@ -101,9 +101,9 @@ E) V
 **Çözüm:** V. cümlede kasaba konuşmaz, kasabada yaşayanlar konuşur. Yer adı, oradaki insanların yerine benzetme olmadan kullanılmıştır: ad aktarması. I. cümlede sözcükler gerçek anlamındadır; "istasyon" gerçekten bir yerdir. II'de lokomotife insana özgü "çığlık" verilmiştir; III'te tren yılana benzetilmiş ve dumana yazı yazdırılmıştır; IV'te tren bir misafire benzetilmiştir. Bu üçünde benzerlik vardır, yani deyim aktarması ya da benzetmeye dayanan anlatım söz konusudur.
 
 ### Soru 8 · ÖSYM tarzı
-Sabah pazarı her zamanki gibi kalabalıktı. Tezgâhlarda **kırmızı (I)** domatesler sıralanmıştı. Bir köşede yaşlı bir satıcı, **yumuşak (II)** bir sesle müşterilerini çağırıyordu. Yanındaki tezgâhta **sulu (III)** şeftaliler satılıyordu. Satıcının oğlu **ağır (IV)** kasaları tek tek arabaya taşıyordu. Biz de **ekşi (V)** eriklerden bir kilo alıp eve döndük.
+(I) Mahalledeki küçük kütüphaneyi sabahın erken saatlerinde açtık. (II) Rafların arasında dolaşırken içimdeki kaygıyı bir kenara bıraktım, zihnimde yeni bir umut filizlendi. (III) Öğlene doğru birkaç öğrenci gelip cam kenarındaki masalara oturdu. (IV) Eski dergileri sıraya dizerken yıpranmış kapakları özenle yapıştırdık. (V) Akşamüstü ışıkları söndürdük, masaları toplayıp kapıyı kilitledik.
 
-Bu parçadaki numaralanmış sözcüklerden hangisinde duyular arası aktarma vardır?
+Bu parçadaki numaralanmış cümlelerin hangisinde somutlama yapılmıştır?
 
 A) I
 B) II
@@ -112,7 +112,7 @@ D) IV
 E) V
 
 **Cevap:** B
-**Çözüm:** "Yumuşak" dokunma duyusuna aittir; burada kulakla duyulan bir sesi nitelemiştir. Dokunma duyusundan işitme duyusuna aktarma yapılmıştır. "Kırmızı" domates gözle, "sulu" şeftali ağızda ve elde, "ağır" kasa elle kaldırınca, "ekşi" erik tatla algılanır. Bu dört sözcük kendi duyusuna ait varlığı nitelediği için aktarma yoktur.
+**Çözüm:** Somutlama, soyut bir kavramın somut bir varlık ya da eylemle anlatılmasıdır. II. cümlede soyut "kaygı" bir kenara bırakılabilen bir nesne gibi, soyut "umut" ise bitki gibi filizlenen bir varlık olarak anlatılmıştır. I, III, IV ve V. cümlelerde bütün sözcükler gerçek ve somut anlamlarıyla kullanılmıştır; soyut bir kavramın somutlanması söz konusu değildir.
 
 ### Soru 9 · ÖSYM tarzı
 Dedem geçen kış hakkın rahmetine kavuştuğunda bütün köy cenazesine gelmişti. Onun sesi hâlâ kulağımda: sıcak, yavaş ve sakin. Akşamları kapının önüne oturur, rüzgârın dağlardan getirdiği haberleri dinlerdi. Kitapları da çok severdi; özellikle Yaşar Kemal'i elinden düşürmezdi. Ellerini de unutmadım; kuru bir ağaç kabuğu gibi sert ve çatlaktı. Şimdi bahçedeki yaşlı ceviz bile onun yokluğunda boynunu bükmüş duruyor.

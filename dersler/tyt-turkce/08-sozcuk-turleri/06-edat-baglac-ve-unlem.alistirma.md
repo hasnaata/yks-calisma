@@ -2,7 +2,7 @@
 baslik: Edat, Bağlaç ve Ünlem · Alıştırma
 ders: tyt-turkce
 soru: 10
-guncelleme: 2026-11-30
+guncelleme: 2026-12-13
 ---
 # Alıştırma: Edat, Bağlaç ve Ünlem
 
@@ -87,18 +87,18 @@ E) Erken yattı çünkü çok yorgundu.
 ## ÖSYM tarzı
 
 ### Soru 7 · ÖSYM tarzı
-Küçük kasabamızın pazarı her cumartesi kurulur. Sabahın erken saatlerinde tezgâhlar dolar (I) **ve** sokaklar renklenir. Ben en çok köylü kadınların getirdiği peynirleri severim (II) **ama** fiyatları her yıl biraz daha artıyor. Pazarcılar müşterilerine (III) **hem** ürünlerini tattırır hem de kısa sohbetler eder. Geçen hafta annemle birlikte öğlene (IV) **kadar** pazarda dolaştık. Eve dönerken annem gülerek "(V) **Eyvah**, ekmeği unuttuk!" dedi.
+(I) Ustamızın küçük marangoz atölyesi öğleden beri talaş kokuyordu. (II) Masadaki eski rendeyi eline aldı ama tahtayı hemen yontmaya başlamadı. (III) "Arkadaşlar, keskin aletlere yaklaşmayın!" diyerek bizi tezgâhtan uzaklaştırdı. (IV) Eski dolabın kapağını ancak akşam vakti yerine takabildi. (V) Gün sonunda işini bitirdi ve bize sıcak ıhlamur ikram etti.
 
-Bu parçada numaralanmış sözcüklerden hangisi edattır?
+Bu parçadaki numaralanmış cümlelerle ilgili aşağıdakilerden hangisi **söylenemez**?
 
-A) I
-B) II
-C) III
-D) IV
-E) V
+A) I. cümlede ayrılma hâli ekli bir sözcükle öbek kuran edat vardır.
+B) II. cümlede iki yargıyı karşıtlık ilgisiyle bağlayan bağlaç vardır.
+C) III. cümlede isim olan bir sözcük seslenme yoluyla ünlem olmuştur.
+D) IV. cümledeki "ancak" sözcüğü iki yargıyı bağlayan bir bağlaçtır.
+E) V. cümlede iki yargı ekleme anlamı katan bir bağlaçla bağlanmıştır.
 
 **Cevap:** D
-**Çözüm:** IV'teki "kadar", -e ekli "öğlene" sözcüğüyle öbek kurar ve sınır bildirir: edat. I'deki "ve" iki cümleyi ekleme ilgisiyle, II'deki "ama" iki yargıyı karşıtlık ilgisiyle bağlar; ikisi de bağlaçtır. III'teki "hem", "hem de" ile birlikte iki yüklemi bağlayan bağlaçtır. V'teki "eyvah" telaş bildiren bir ünlemdir.
+**Çözüm:** IV. cümlede tek yüklem vardır ve "ancak" yerine "ama" getirilemez; sözcük "en erken, güç bela" anlamıyla fiili belirttiği için bağlaç değil zarftır. I'de "öğleden beri" -den ekli edat öbeğidir, II'de "ama" karşıtlık bağlacıdır. III'te "arkadaşlar" ismi seslenme yoluyla ünlem görevi kazanmıştır, V'te "ve" iki yargıyı ekleme ilgisiyle bağlamıştır.
 
 ### Soru 8 · ÖSYM tarzı
 Aşağıdaki cümlelerin hangisinde edatla kurulan söz öbeği, bir ismi niteleyerek sıfat görevi üstlenmiştir?

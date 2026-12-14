@@ -3,7 +3,7 @@ baslik: Asitlerin ve Bazların Tepkimeleri
 ders: tyt-kimya
 sure: 20 dk
 kaynak: MEBİ Konu Özeti 6ba5d5524d
-guncelleme: 2026-12-01
+guncelleme: 2026-12-13
 ---
 # Asitlerin ve Bazların Tepkimeleri
 
@@ -184,32 +184,36 @@ E) $\text{K}_2\text{SO}_3$
 **Çözüm:** Tuz, bazın katyonu ($\text{K}^+$) ile asidin anyonundan ($\text{SO}_4^{2-}$) oluşur. Yükleri dengelemek için iki $\text{K}^+$ gerekir: $\text{K}_2\text{SO}_4$. $\text{KSO}_4$ ve $\text{K(SO}_4)_2$ yükleri dengelemez; $\text{K}_2\text{S}$ ve $\text{K}_2\text{SO}_3$'te sülfat ($\text{SO}_4^{2-}$) iyonu yoktur.
 
 ### Soru 2
-0,2 mol $\text{H}_2\text{SO}_4$ içeren sulu çözelti ile 0,3 mol NaOH içeren sulu çözelti karıştırılıyor.
+Sulu ortamda gerçekleşen kuvvetli asit – kuvvetli baz nötralleşme tepkimeleriyle ilgili,
 
-Oluşan karışım için aşağıdakilerden hangisi doğrudur?
+I. Net iyon denklemi $\text{H}^+\text{(suda)} + \text{OH}^-\text{(suda)} \rightarrow \text{H}_2\text{O(s)}$ şeklindedir.
+II. Tepkime sonunda elde edilen çözelti, karıştırılan miktarlardan bağımsız olarak her zaman nötrdür.
+III. Tepkime ekzotermiktir; asit ve baz çözeltileri karıştırıldığında ısı açığa çıkar.
 
-A) Karışım nötrdür.
-B) Fenolftalein damlatılırsa pembe renk alır.
-C) 0,4 mol su oluşmuştur.
-D) Karışımda 0,1 mol $\text{H}^+$ iyonu artmıştır.
-E) Karışımda $\text{OH}^-$ iyonu fazlası vardır.
+yargılarından hangileri doğrudur?
+
+A) Yalnız I
+B) Yalnız III
+C) I ve II
+D) I ve III
+E) I, II ve III
 
 **Cevap:** D
-**Çözüm:** $n_{\text{H}^+} = 0{,}2 \cdot 2 = 0{,}4$ mol, $n_{\text{OH}^-} = 0{,}3$ mol. 0,3 mol $\text{OH}^-$ harcanır, 0,3 mol su oluşur (C yanlış), $0{,}4 - 0{,}3 = 0{,}1$ mol $\text{H}^+$ artar. Karışım asidiktir; A, B ve E yanlıştır. A'yı seçen nötralleşmeden sonra çözeltinin hep nötr olduğunu sanmıştır; tesir değerliğini unutup 0,2 ile 0,3'ü karşılaştıran da bazın fazla olduğunu sanıp B ya da E'ye gitmiştir.
+**Çözüm:** Kuvvetli asit ve kuvvetli bazların nötralleşmesinde asıl değişim $\text{H}^+$ ile $\text{OH}^-$ iyonlarının su oluşturmasıdır (I doğru) ve bu tepkimeler ısı açığa çıkararak gerçekleşir (III doğru). Son çözeltinin nötr olması için $n_{\text{H}^+} = n_{\text{OH}^-}$ şartı gerekir; bir iyon artarsa çözelti asidik ya da bazik olur (II yanlış).
 
 ### Soru 3
-Bir X metali HCl çözeltisiyle tepkimeye girerek $\text{H}_2$ gazı oluşturuyor, NaOH çözeltisiyle ise tepkime vermiyor.
+Bir laboratuvarda kuvvetli baz olan $\text{NaOH}$ çözeltisi metal bir kapta saklanacaktır.
 
-X aşağıdakilerden hangisi olabilir?
+Aşağıdaki metallerden hangisinden yapılmış kapta $\text{NaOH}$ çözeltisi **saklanamaz**?
 
-A) Zn
-B) Al
-C) Mg
-D) Cu
-E) Au
+A) Bakır ($\text{Cu}$)
+B) Demir ($\text{Fe}$)
+C) Kurşun ($\text{Pb}$)
+D) Gümüş ($\text{Ag}$)
+E) Altın ($\text{Au}$)
 
 **Cevap:** C
-**Çözüm:** Asitle $\text{H}_2$ verip bazla tepkime vermeyen metal aktif metaldir: Mg. Zn ve Al amfoterdir, NaOH ile de $\text{H}_2$ verir. Cu yarı soy, Au soy metaldir; ikisi de HCl ile tepkime vermez.
+**Çözüm:** Bir çözelti, kendisiyle tepkime vermeyen metalden yapılmış kapta saklanır. Kurşun ($\text{Pb}$) amfoter bir metaldir; kuvvetli baz olan $\text{NaOH}$ çözeltisiyle tepkimeye girerek $\text{H}_2$ gazı çıkarır ve kap aşınır. Demir aktif, bakır ve gümüş yarı soy, altın ise soy metaldir; bu dört metal $\text{NaOH}$ çözeltisiyle tepkime vermez.
 
 ## Özet kartı
 

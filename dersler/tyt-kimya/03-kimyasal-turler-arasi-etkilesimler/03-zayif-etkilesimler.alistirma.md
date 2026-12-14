@@ -2,7 +2,7 @@
 baslik: Zayıf Etkileşimler · Alıştırma
 ders: tyt-kimya
 soru: 12
-guncelleme: 2026-12-01
+guncelleme: 2026-12-13
 ---
 # Alıştırma: Zayıf Etkileşimler
 
@@ -201,18 +201,19 @@ E) 1. tüp: İyon-indüklenmiş dipol; 2. tüp: Hidrojen bağı; 3. tüp: Dipol-
 **Çözüm:** 1. tüp: su polar, $\text{I}_2$ apolar → dipol-indüklenmiş dipol. 2. tüp: etil alkolde O'ya bağlı H vardır; su ile alkol arasında hidrojen bağı oluşur (dipol-dipol de vardır ama hidrojen bağı daha güçlüdür; C bu yüzden yanlış). 3. tüp: NaCl'nin iyonları ile polar su → iyon-dipol. A'da 1. tüp için dipol-dipol yazılmış, ama $\text{I}_2$ apolardır, kalıcı dipolü yoktur; D'de $\text{I}_2$ hidrojen bağı yapamaz; E'de $\text{I}_2$ iyon değildir.
 
 ### Soru 12 · ÖSYM tarzı
-Etil alkol ile dimetil eterin kapalı formülü aynıdır ($\text{C}_2\text{H}_6\text{O}$), ama atomlarının diziliş biçimi farklıdır.
+Üç farklı olay ve 1 mol madde için gereken enerji değerleri aşağıdaki tabloda verilmiştir.
 
-| Madde | Yapı | Elektron sayısı | Kaynama noktası (°C) |
-|---|---|---|---|
-| Etil alkol | $\text{CH}_3 – \text{CH}_2 – \text{OH}$ | 26 | 78 |
-| Dimetil eter | $\text{CH}_3 – \text{O} – \text{CH}_3$ | 26 | −24 |
+| Olay | Değişim | Gereken enerji (kJ/mol) |
+|---|---|---|
+| 1 | $\text{CH}_4(s) \rightarrow \text{CH}_4(g)$ | 8,2 |
+| 2 | $\text{NH}_3(s) \rightarrow \text{NH}_3(g)$ | 23,4 |
+| 3 | $\text{HCl}(g) \rightarrow \text{H}(g) + \text{Cl}(g)$ | 431 |
 
-Buna göre
+Bu tabloya göre
 
-I. Etil alkol molekülleri arasında hidrojen bağı vardır.
-II. Dimetil eter molekülleri arasında hidrojen bağı vardır.
-III. Dimetil eter ile su molekülleri arasında hidrojen bağı oluşamaz.
+I. 1. ve 2. olaylarda zayıf etkileşimler, 3. olayda ise güçlü etkileşim kopmuştur.
+II. 2. olayda amonyak moleküllerinin içindeki N – H kovalent bağları kopmuştur.
+III. 3. olayda HCl molekülleri arasındaki dipol-dipol etkileşimleri kopmuştur.
 
 yargılarından hangileri doğrudur?
 
@@ -223,4 +224,4 @@ D) I ve III
 E) I, II ve III
 
 **Cevap:** A
-**Çözüm:** Etil alkolde O'ya bağlı bir H vardır; molekülleri arasında hidrojen bağı oluşur (I doğru). Dimetil eterde bütün H'ler C'ye bağlıdır; kendi molekülleri arasında hidrojen bağı yoktur (II yanlış). Elektron sayıları eşit olduğu hâlde eterin kaynama noktasının çok düşük olması da bunu gösterir. Su ise O'ya bağlı H'sini eterin O atomuna yöneltebilir; su ile eter arasında hidrojen bağı **oluşur** (III yanlış). D'yi seçen öğrenci, eterin kendi molekülleri arasındaki durumu su ile olan etkileşimine de genellemiştir.
+**Çözüm:** 1 mol madde için 40 kJ'den az enerji gerektiren 1. ve 2. olaylar hâl değişimidir; moleküllerin yapısı korunmuş, yalnızca moleküller arası zayıf etkileşimler kopmuştur. 431 kJ/mol enerji gerektiren 3. olayda ise HCl molekülü atomlarına ayrılmış, yani güçlü etkileşim kopmuştur (I doğru). 2. olayda molekül içi N – H kovalent bağları değil, moleküller arası hidrojen bağları ve Van der Waals kuvvetleri kopar (II yanlış). 3. olayda kopan etkileşim de moleküller arası dipol-dipol değil, molekül içi polar kovalent bağdır (III yanlış).

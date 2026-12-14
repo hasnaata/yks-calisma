@@ -2,7 +2,7 @@
 baslik: İsim · Alıştırma
 ders: tyt-turkce
 soru: 10
-guncelleme: 2026-11-30
+guncelleme: 2026-12-13
 ---
 # Alıştırma: İsim
 
@@ -87,9 +87,9 @@ E) Bahçedeki **çiçekler** kuraklıktan soldu.
 ## ÖSYM tarzı
 
 ### Soru 7 · ÖSYM tarzı
-Köydeki evimize her varışımızda önce mutfaktan yayılan ekmek **kokusu** (I) karşılardı bizi. Avludaki kuyudan gelen zincir **sesi** (II), ninemin su çektiğini haber verirdi. Ocaktan yükselen ince **duman** (III) çatının üstünde dağılır, akşamüstü esen serin **rüzgâr** (IV) onu tarlalara doğru taşırdı. Şehre döndüğümüzde içimde adını koyamadığım bir **özlem** (V) kalırdı ve bu duygu bir sonraki tatile kadar beni bırakmazdı.
+Cumartesi sabahı küçük seramik **atölyesinde** (I) yeni bir kursa başladık. Eğitmenimiz önce raftan aldığı kili geniş bir **masada** (II) uzun uzun yoğurdu. Şekillendirdiğimiz küçük fincanları kuruduktan sonra sıcak **fırından** (III) özenle çıkardık. Ders boyunca **pencereden** (IV) içeri giren serin esinti hepimizi rahatlattı. Eve dönerken bunun bizim için **sıradan** (V) bir hafta sonu olmadığını, yeni bir hobi kazandığımızı fark ettik.
 
-Bu parçada numaralanmış sözcüklerden hangisi somut isim **değildir**?
+Bu parçada numaralanmış sözcüklerden hangisinde "-de / -da" ya da "-den / -dan" eki, hâl eki olarak değil yapım eki görevinde kullanılmıştır?
 
 A) I
 B) II
@@ -98,7 +98,7 @@ D) IV
 E) V
 
 **Cevap:** E
-**Çözüm:** "özlem" bir duygudur; hiçbir duyuyla algılanmaz, soyut isimdir. I'deki koku burunla, II'deki ses kulakla, III'teki duman gözle algılanır. IV'teki rüzgâr görülmez ama tenle hissedilir. Bu dört sözcük somut isimdir; görülmeyen her şeyi soyut saymak bu sorudaki tuzaktır.
+**Çözüm:** V'teki "sıradan" sözcüğü "alelade, alışılmış" anlamıyla yeni bir sözcük (sıfat) türetmiştir; buradaki "-dan" ayrılma hâli eki değil, yapım ekidir. I'deki "atölyesinde" ve II'deki "masada" sözcüklerinde ek "nerede?" sorusuna cevap veren bulunma hâli eki, III'teki "fırından" ve IV'teki "pencereden" sözcüklerinde ise "nereden?" sorusuna cevap veren ayrılma hâli ekidir.
 
 ### Soru 8 · ÖSYM tarzı
 (I) Geçen bahar mahallemizdeki eski parkı birlikte temizlemeye karar verdik. (II) Herkes evinden eldiven, kürek ve çöp torbası getirdi. (III) Sabah dokuzda yirmi kişilik bir ekip, parkın girişinde toplandı. (IV) Öğleye kadar bütün kuru yaprakları ve kırık dalları topladık. (V) Akşam olduğunda banklar ve salıncaklar yeni gibi parlıyordu.

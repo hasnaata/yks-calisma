@@ -3,7 +3,7 @@ baslik: Fiilde Çatı
 ders: tyt-turkce
 sure: 20 dk
 kaynak: "MEBİ Konu Özeti ea5efd8e3d"
-guncelleme: 2026-11-30
+guncelleme: 2026-12-13
 ---
 # Fiilde Çatı
 
@@ -220,16 +220,16 @@ E) Özne işi kendine yapmıştır, dönüşlüdür.
 **Çözüm:** Eki çıkar: "buda-". "Onu budadı" anlamlıdır, kök geçişlidir. Dedem ağaçları kendisi budamamış, bahçıvana yaptırmıştır: ettirgen. A yanlıştır çünkü kök geçişsiz değildir. Özne (dedem) bellidir, işi tek kişi yaptırmıştır ve işten kendisi etkilenmez; bu yüzden C, D ve E de yanlıştır.
 
 ### Soru 3
-Aşağıdaki cümlelerin hangisinin yüklemi işteş çatılıdır?
+Aşağıdaki cümlelerin hangisinde çatı özelliği **aranmaz**?
 
-A) Kardeşim bu yaz bütün gün kütüphanede çalıştı.
-B) Kar yağınca köy yolları iyice zorlaştı.
-C) Misafirler kapının önünde uzun süre vedalaştı.
-D) Tren istasyona tam vaktinde ulaştı.
-E) Ders bitince sınıf birkaç dakikada boşaldı.
+A) Bahçedeki elmalar bu sonbaharda erkenden kızardı.
+B) Çocuklar okuldan çıkar çıkmaz sahile doğru koştu.
+C) Kasabanın sokakları kış akşamları çok sessizdi.
+D) Eski kitapların tamamı üst raftaki kutulara kondu.
+E) Komşumuzun kızı dün akşam bütün odaları temizledi.
 
 **Cevap:** C
-**Çözüm:** "Vedalaş-" işini misafirler karşılıklı yapmıştır: işteş. A'daki "çalıştı" ve D'deki "ulaştı" fiillerinde ş köke aittir ve özne tektir. B'deki "zorlaştı" -laş yapım ekiyle kurulmuş bir oluş fiilidir. E'deki "boşaldı" da bir oluş bildirir; hiçbiri işteş değildir.
+**Çözüm:** Çatı özelliği yalnızca yüklemi fiil olan cümlelerde aranır; C seçeneğinin yüklemi olan "sessizdi" (sessiz + idi) ek-fiil almış isim soylu bir sözcüktür, bu yüzden cümlede çatı aranmaz. A'da "kızardı", B'de "koştu", D'de "kondu" ve E'de "temizledi" çekimli fiillerdir; bu dört cümlenin yükleminde çatı özelliği aranır.
 
 ## Özet kartı
 

@@ -3,7 +3,7 @@ baslik: Homojen-Heterojen Karışımlar (II)
 ders: tyt-kimya
 sure: 25 dk
 kaynak: MEBİ Konu Özeti 58d86e1408
-guncelleme: 2026-12-01
+guncelleme: 2026-12-13
 ---
 # Homojen-Heterojen Karışımlar (II)
 
@@ -216,32 +216,34 @@ Yollara tuz serpmek buzlanmayı önler; çünkü tuzlu suyun donma noktası 0 °
 ## Kendini dene
 
 ### Soru 1
-200 g suda 50 g tuz tamamen çözülüyor.
+Kütlece %15'lik 300 g tuzlu su çözeltisinden çökme olmadan kaç gram su buharlaştırılırsa çözelti kütlece %25'lik olur?
 
-Oluşan çözelti kütlece yüzde kaçlıktır?
-
-A) 20
-B) 25
-C) 50
-D) 75
-E) 80
+A) 120
+B) 135
+C) 180
+D) 200
+E) 255
 
 **Cevap:** A
-**Çözüm:** Çözelti kütlesi $200 + 50 = 250$ g; $\frac{50}{250} \cdot 100 = \%20$. 25, paydaya yalnızca suyu yazmaktır ($\frac{50}{200}$). 80, suyun kütlece yüzdesidir.
+**Çözüm:** Su buharlaştırıldığında çözünen tuzun kütlesi değişmez: $300 \cdot \frac{15}{100} = 45$ g. Son çözeltide $m_1 \cdot Y_1 = m_2 \cdot Y_2$ bağlantısından $300 \cdot 15 = m_2 \cdot 25 \Rightarrow m_2 = 180$ g bulunur. Buharlaştırılan su $300 - 180 = 120$ g'dır. 180 son çözelti kütlesi, 135 son çözeltideki su kütlesi, 255 başlangıçtaki su kütlesi, 200 ise orantıyı ters kurmanın ($300 \cdot \frac{25}{15} - 300$) sonucudur.
 
 ### Soru 2
-Kütlece %30'luk 100 g şekerli su ile kütlece %50'lik 100 g şekerli su karıştırılıyor.
+İyonik bileşiklerin sulu çözeltileri ile metallerin elektrik iletkenliği karşılaştırıldığında,
 
-Son çözelti kütlece yüzde kaçlıktır?
+I. İyonik bileşik çözeltilerinde elektrik akımını serbest hareket eden iyonlar taşır.
+II. Sıcaklık artırıldığında iyonik çözeltilerin elektrik iletkenliği artar, metallerinki azalır.
+III. Saf su, içerdiği bol iyon nedeniyle deniz suyundan daha iyi elektrik iletir.
 
-A) 20
-B) 30
-C) 40
-D) 50
-E) 80
+yargılarından hangileri doğrudur?
+
+A) Yalnız I
+B) Yalnız II
+C) I ve II
+D) II ve III
+E) I, II ve III
 
 **Cevap:** C
-**Çözüm:** Kütleler eşit, ortalama alınabilir: $\frac{30 + 50}{2} = 40$. Kontrol: çözünen $30 + 50 = 80$ g, çözelti 200 g, $\frac{80}{200} \cdot 100 = 40$. 80, yüzdeleri toplamaktır; son yüzde iki yüzdenin arasında olmak zorundadır.
+**Çözüm:** İyonik bileşiklerin sulu çözeltilerinde akımı serbest hareket eden iyonlar taşır ve sıcaklık arttıkça iletkenlik artar; metallerde ise akımı serbest elektronlar taşır ve sıcaklık arttıkça iletkenlik azalır (I ve II doğru). Saf su elektriği çok az iletir; deniz suyu içerdiği bol çözünmüş iyon nedeniyle çok daha iyi iletkendir (III yanlış).
 
 ### Soru 3
 Kışın buzlanan yollara tuz serpilmesinin nedeni aşağıdakilerden hangisidir?

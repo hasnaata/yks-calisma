@@ -3,7 +3,7 @@ baslik: Asitler ve Bazlar - Tuzlar
 ders: tyt-kimya
 sure: 20 dk
 kaynak: MEBİ Konu Özeti fa9775a4a7
-guncelleme: 2026-12-01
+guncelleme: 2026-12-13
 ---
 # Asitler ve Bazlar - Tuzlar
 
@@ -165,18 +165,16 @@ Kireç taşı ısıtılınca **sönmemiş kireç** ($\text{CaO}$) ve $\text{CO}_
 ## Kendini dene
 
 ### Soru 1
-Farklı bölgelerden toplanan yağmur suyu örneklerinin pH değerleri aşağıda verilmiştir.
+Günlük hayatta karşılaşılan bazı asit ve baz içerikli maddelerle ilgili aşağıdaki ifadelerden hangisi **yanlıştır**?
 
-Bunlardan hangisi asit yağmuruna aittir?
-
-A) 4,8
-B) 5,6
-C) 6,2
-D) 7,0
-E) 7,4
+A) Gazlı içeceklerde çözünmüş $\text{CO}_2$ bazik ortam oluşturduğu için diş minesini korur.
+B) Maden suyu içerdiği minerallerle kemik gelişimine ve sindirime yardımcı olur.
+C) Yeşil yapraklı sebzelerde bulunan folik asit kırmızı kan hücresi üretiminde görev alır.
+D) Sodyum hidroksit (sud kostik) nem çeken ve cildi yakabilen kuvvetli bir bazdır.
+E) Maden suyunun aşırı tüketimi tansiyon ve böbrek sorunlarına yol açabilir.
 
 **Cevap:** A
-**Çözüm:** Asit yağmuru, pH değeri 5,6'dan küçük olan yağıştır; yalnızca 4,8 bu koşulu sağlar. 5,6 normal yağmurun değeridir; sınırın kendisi asit yağmuru sayılmaz. 6,2 de hafif asidik olsa da sınırın üstündedir.
+**Çözüm:** Gazlı içeceklerde çözünmüş $\text{CO}_2$ suyla karbonik asit oluşturur, yani ortam bazik değil asidiktir; aşırı tüketimi diş çürüğüne ve diş eti hastalıklarına yol açar. Maden suyunun faydaları ve fazlasının zararları, folik asidin kan hücresi üretimindeki rolü ve $\text{NaOH}$'un yakıcı, nem çekici kuvvetli bir baz olması doğru bilgilerdir.
 
 ### Soru 2
 Nitrik asit ($\text{HNO}_3$) ile potasyum hidroksit ($\text{KOH}$) çözeltileri karıştırıldığında oluşan tuz hangisidir?
@@ -191,16 +189,18 @@ E) $\text{NO}_2$
 **Çözüm:** Tuz, asidin anyonu ($\text{NO}_3^-$) ile bazın katyonunun ($\text{K}^+$) birleşmesinden oluşur: $\text{HNO}_3 + \text{KOH} \rightarrow \text{KNO}_3 + \text{H}_2\text{O}$. Su da oluşur ama tuz değildir. $\text{K}_2\text{O}$ bir metal oksittir, $\text{NO}_2$ bir gazdır; ikisi de bu tepkimede oluşmaz.
 
 ### Soru 3
-Aşağıdakilerden hangisi tuzların genel özelliklerinden biri **değildir**?
+Günlük hayatta ve sanayide yaygın olarak kullanılan bazı tuzların kullanım alanları aşağıda eşleştirilmiştir.
 
-A) İyonik bileşiklerdir.
-B) Oda koşullarında katıdır.
-C) Erime noktaları yüksektir.
-D) Katı hâlde elektriği iletir.
-E) Sulu çözeltileri elektriği iletir.
+Bu eşleştirmelerden hangisi **yanlıştır**?
+
+A) Yemek tuzu – Yiyecekleri tatlandırma ve salamura yapımı
+B) Kireç taşı – Çimento, cam ve seramik üretimi
+C) Çamaşır sodası – Çamaşır temizliği, sabun ve cam üretimi
+D) Nişadır – İçme sularının sertliğini giderme ve salamura
+E) Kabartma tozu – Hamur kabartma ve temizlik malzemesi
 
 **Cevap:** D
-**Çözüm:** Katı tuzda iyonlar örgüde sabittir, hareket edemez; bu yüzden katı tuz elektriği iletmez. Erimiş tuz ve tuzun sulu çözeltisi ise iyonlar serbest kaldığı için iletir. A, B, C ve E tuzların bilinen özellikleridir.
+**Çözüm:** Nişadır ($\text{NH}_4\text{Cl}$) asidik bir tuzdur; gübre, kuru pil, metalurji, ilaç ve kozmetik gibi alanlarda kullanılır. Sert suyu yumuşatma ve salamura yapımı yemek tuzunun ($\text{NaCl}$) kullanım alanlarıdır. Diğer dört tuzun kullanım alanları doğru eşleştirilmiştir.
 
 ## Özet kartı
 

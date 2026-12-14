@@ -3,7 +3,7 @@ baslik: Yaygın Günlük Hayat Kimyasalları
 ders: tyt-kimya
 sure: 20 dk
 kaynak: MEBİ Konu Özeti f4e4f9e481
-guncelleme: 2026-12-01
+guncelleme: 2026-12-13
 ---
 # Yaygın Günlük Hayat Kimyasalları
 
@@ -186,16 +186,16 @@ E) PVC
 **Çözüm:** Kevlar çok sağlam ve ısıya dayanıklıdır; koruyucu giysi, ip ve balata yapımında kullanılır. Polistiren tek kullanımlık çatal–tabakta, teflon yapışmaz tavada, PET içecek şişesinde, PVC pencere doğraması ve su borusunda kullanılır.
 
 ### Soru 2
-Polistiren, monomeri stiren ($\text{C}_8\text{H}_8$) olan bir polimerdir. Mol kütlesi $1{,}04 \cdot 10^5$ g/mol olan bir polistiren zincirinde kaç stiren monomeri vardır? (C: 12, H: 1; zincir uçlarını ihmal et.)
+Kişisel temizlik ürünlerinin fayda ve zararlarıyla ilgili aşağıdaki ifadelerden hangisi **yanlıştır**?
 
-A) 500
-B) 1000
-C) 4000
-D) 8000
-E) 10400
+A) Diş macunu, ağızdaki besin artıklarının asitliğini nötralleştirir.
+B) Diş macununun fazla kullanılması diş minesini daha çok güçlendirir.
+C) Şampuanın gereğinden fazla kullanılması saç dökülmesine yol açabilir.
+D) Az miktarda florürlü diş macunu diş çürüğüne karşı koruma sağlar.
+E) Katı sabun doğada biyolojik olarak parçalanır ve toprağı kirletmez.
 
 **Cevap:** B
-**Çözüm:** $M_{\text{C}_8\text{H}_8} = 8 \cdot 12 + 8 \cdot 1 = 104$ g/mol. $n = \dfrac{1{,}04 \cdot 10^5}{104} = 1000$. Yalnızca CH birimini (13 g/mol) alan 8000 bulur; mol kütlesini 10'a bölen 10400 bulur.
+**Çözüm:** Diş macununun gereğinden fazla kullanılması diş minesini güçlendirmez, aksine **aşındırır**; uzun süre aşırı florürlü macun kullanımı diş rengini de bozabilir. Diş macununun ağızdaki asitliği nötralleştirmesi, az miktarda florürün çürüğü önlemesi, fazla şampuanın saç dökülmesine yol açabilmesi ve katı sabunun biyolojik olarak parçalanması doğru bilgilerdir.
 
 ### Soru 3
 Sabunlarla ilgili,

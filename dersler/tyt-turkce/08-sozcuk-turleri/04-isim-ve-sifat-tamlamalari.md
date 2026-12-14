@@ -3,7 +3,7 @@ baslik: İsim ve Sıfat Tamlamaları
 ders: tyt-turkce
 sure: 25 dk
 kaynak: "MEBİ Konu Özeti 1863a56680"
-guncelleme: 2026-12-01
+guncelleme: 2026-12-13
 ---
 # İsim ve Sıfat Tamlamaları
 
@@ -245,16 +245,16 @@ E) Tamlayan ile tamlananın yeri değişmiştir.
 **Çözüm:** "Ağacın dalları" belirtili tamlamasının arasına "kuru" sıfatı girmiştir. Tamlayan -ın aldığı için belirtisiz değildir (A). Tamlayan "ağacın" cümlede vardır (B). Üç sözcük var ama "kuru" sıfattır, iç içe ikinci bir isim tamlaması yoktur (C). Tamlayan önde, tamlanan arkadadır; sıra bozulmamıştır (E).
 
 ### Soru 3
-Aşağıdaki cümlelerin hangisinde zincirleme isim tamlaması vardır?
+Aşağıdaki cümlelerin hangisinde ayrılma hâli eki (-dan/-den), isim tamlamasında ilgi ekinin yerine kullanılmıştır?
 
-A) Okulun kütüphanesi bugün kapalı.
-B) Okul kütüphanesi bugün kapalı.
-C) Okulun yeni kütüphanesi bugün kapalı.
-D) Okulun bahçesi ve kütüphanesi bugün kapalı.
-E) Okul kütüphanesinin kapısı bugün kapalı.
+A) Okuldan çıkınca doğruca kütüphaneye uğradı.
+B) Şiddetli rüzgârdan bütün pencereler sarsıldı.
+C) Pencereden sızan serin hava odayı ferahlattı.
+D) Toplantıdan sonra bütün dosyaları masaya dizdi.
+E) Raftaki kitaplardan birkaçını tatilde okudum.
 
 **Cevap:** E
-**Çözüm:** "Okul kütüphanesinin kapısı" tamlamasında tamlayan "okul kütüphanesi" kendi içinde belirtisiz bir isim tamlamasıdır: zincirleme. A belirtili, B belirtisiz tamlamadır. C'de araya "yeni" sıfatı girmiştir; isimler iç içe değildir. D'de tek tamlayan iki tamlanana bağlanmıştır; bu da zincirleme değildir.
+**Çözüm:** E seçeneğindeki "kitaplardan birkaçını" öbeği "kitapların birkaçını" anlamındadır; burada ayrılma hâli eki (-dan), belirtili isim tamlamasında ilgi ekinin (-ın) yerine geçmiştir ve "birkaçı" iyelik ekli tamlanandır. A ve C'de "-dan/-den" yer, B'de sebep bildiren ayrılma hâli eki görevindedir. D'de ise "sonra" edatıyla birlikte zaman öbeği kurmuştur; hiçbirinde bir isim tamlamasının tamlayanı değildir.
 
 ## Özet kartı
 

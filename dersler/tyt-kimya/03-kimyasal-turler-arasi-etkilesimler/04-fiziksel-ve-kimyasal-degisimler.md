@@ -3,7 +3,7 @@ baslik: Fiziksel ve Kimyasal Değişimler
 ders: tyt-kimya
 sure: 20 dk
 kaynak: MEBİ Konu Özeti 53d5c1dc72
-guncelleme: 2026-12-01
+guncelleme: 2026-12-13
 ---
 # Fiziksel ve Kimyasal Değişimler
 
@@ -160,23 +160,30 @@ Yanan bir mum, iki değişimi aynı anda gösterir:
 ## Kendini dene
 
 ### Soru 1
-Aşağıdakilerden hangisi fiziksel değişimdir?
+Bir öğrenci, günlük hayattan gözlediği olayları yorumlarken "Bir olayda ışık yayılması ya da gaz çıkışı görülmesi, o olayın kesinlikle kimyasal değişim olduğunu kanıtlar." diyor.
 
-A) Demirin paslanması
-B) Gökkuşağı oluşumu
-C) Asit ile bazın nötralleşmesi
-D) Hamurun mayalanması
-E) Besinlerin solunumla yıkılması
+Aşağıdaki olaylardan hangisi bu öğrencinin yargısının **yanlış** olduğunu tek başına gösterir?
+
+A) Ocak ateşinde doğal gazın yanarak ışık vermesi
+B) Bir ampulden elektrik akımı geçtiğinde ışık yayması
+C) Suyun elektrolizinde hidrojen ve oksijen gazı çıkması
+D) Çinko metalinin asitte çözünürken gaz çıkarması
+E) Sodyum metalinin suyla tepkimesinde gaz çıkması
 
 **Cevap:** B
-**Çözüm:** Gökkuşağı, güneş ışığının su damlacıklarında kırılıp renklerine ayrılmasıyla oluşur; ne su ne ışık yeni bir maddeye dönüşür, bu yüzden fizikseldir. Paslanmada demir oksitlenir, nötralleşmede tuz ve su oluşur, mayalanmada gaz ve yeni maddeler çıkar, solunumda besinler karbon dioksit ve suya dönüşür: dördünde de yeni madde oluştuğu için kimyasaldır.
+**Çözüm:** Bir ampulden akım geçtiğinde tel ısınarak ışık yayar ama yeni bir madde oluşmaz; bu olay fizikseldir ve tek başına ışık yayılmasının kimyasal değişim kanıtı olmadığını gösterir. Doğal gazın yanması, suyun elektrolizi, çinkonun asitte çözünmesi ve sodyumun suyla tepkimesi ise yeni maddelerin oluştuğu kimyasal değişimlerdir.
 
 ### Soru 2
-Suyun elektrolizi ile ilgili,
+Yanan bir mum gözlenirken iki farklı olay gerçekleşir:
 
-I. Yeni maddeler oluşur.
-II. Su moleküllerindeki O–H kovalent bağları kopar.
-III. Toplam atom sayısı azalır.
+- 1. olay: Mumun bir kısmı ısıyla eriyip kenardan aşağı akar ve soğuyunca yeniden katılaşır.
+- 2. olay: Fitildeki mum buharı havadaki oksijenle yanarak karbon dioksit ve su buharına dönüşür.
+
+Bu iki olayla ilgili,
+
+I. 1. olayda maddenin kimlik özelliği korunur.
+II. 2. olayda hem güçlü hem de zayıf etkileşimler kopar ve oluşur.
+III. İki olayda da yeni maddeler oluşur.
 
 yargılarından hangileri doğrudur?
 
@@ -187,7 +194,7 @@ D) II ve III
 E) I, II ve III
 
 **Cevap:** C
-**Çözüm:** Elektrolizde su, hidrojen ve oksijen gazlarına ayrışır: $2\,\text{H}_2\text{O} \rightarrow 2\,\text{H}_2 + \text{O}_2$. I doğrudur, H₂ ve O₂ yeni maddelerdir. II doğrudur, bu maddelerin oluşması için molekül içindeki O–H bağlarının kopması gerekir. III yanlıştır: solda 4 H ve 2 O, sağda yine 4 H ve 2 O vardır; kimyasal değişimde atom sayısı korunur. III'ü seçen, molekül sayısı ile atom sayısını karıştırır (burada molekül sayısı 2'den 3'e çıkar).
+**Çözüm:** 1. olay erime ve donmadır; fiziksel değişim olduğu için maddenin kimlik özelliği korunur ve yeni madde oluşmaz (I doğru, III yanlış). 2. olay yanmadır; kimyasal değişimde yeni maddeler oluşurken hem güçlü hem de zayıf etkileşimler kopar ve oluşur (II doğru).
 
 ### Soru 3
 Aşağıdaki olay–değişim türü eşleştirmelerinden hangisi **yanlıştır**?

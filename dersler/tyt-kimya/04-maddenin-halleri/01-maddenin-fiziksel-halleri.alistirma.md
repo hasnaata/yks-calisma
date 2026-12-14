@@ -2,7 +2,7 @@
 baslik: Maddenin Fiziksel Hâlleri · Alıştırma
 ders: tyt-kimya
 soru: 12
-guncelleme: 2026-12-01
+guncelleme: 2026-12-13
 ---
 # Alıştırma: Maddenin Fiziksel Hâlleri
 
@@ -129,26 +129,24 @@ E) I, II ve III
 **Çözüm:** Resimlerden hâlleri belirle: K'de tanecikler sık ama düzensiz → **sıvı**; L'de sık ve düzenli → **katı**; M'de seyrek → **gaz**. I doğru: belirli şekli olan tek hâl katıdır. II doğru: tanecikleri arasında büyük boşluk olan gaz sıkıştırılabilir, sıvı ve katı sıkıştırılamaz. III yanlış: sıvı tanecikleri titreşimin yanında öteleme hareketi de yapar; yalnızca titreşim katının özelliğidir. E'yi seçen öğrenci K'yi düzenli sanıp katı saymıştır.
 
 ### Soru 9 · ÖSYM tarzı
-Bir hava ayrıştırma tesisinde sıvılaştırılmış hava, 1 atm basınçta yavaş yavaş ısıtılarak bileşenlerine ayrılmaktadır. Havadaki üç bileşenin 1 atm'deki kaynama noktaları tabloda verilmiştir.
+Kış sabahı soğuk bir pencere camında havadaki su buharının doğrudan buz kristallerine dönüştüğü görülüyor. Bir bardak suya atılan buz parçası ise suyun yüzeyinde yüzüyor.
 
-| Madde | Kaynama noktası (°C) |
-|---|---|
-| Azot ($\text{N}_2$) | −196 |
-| Argon (Ar) | −186 |
-| Oksijen ($\text{O}_2$) | −183 |
+Bu iki gözlemle ilgili,
 
-Başlangıçta −200 °C'de olan sıvı hava ısıtılarak sıcaklığı −190 °C'ye getiriliyor.
+I. Pencere camında gerçekleşen hâl değişimi kırağılaşmadır ve bu olay dışarıya ısı vererek gerçekleşir.
+II. Bütün saf maddelerin katı hâli, tıpkı buz gibi kendi sıvısında yüzer.
+III. Buzdaki su moleküllerinin hidrojen bağlarıyla oluşturduğu boşluklu düzen, buzun yoğunluğunu sıvı sudan küçük yapar.
 
-Bu sıcaklıkta kapta **sıvı** hâlde bulunan madde ya da maddeler hangileridir? (Her bileşenin kendi kaynama noktasında ayrıldığı varsayılacaktır.)
+yargılarından hangileri doğrudur?
 
-A) Yalnız $\text{N}_2$
-B) Yalnız $\text{O}_2$
-C) $\text{N}_2$ ve Ar
-D) Ar ve $\text{O}_2$
-E) $\text{N}_2$, Ar ve $\text{O}_2$
+A) Yalnız I
+B) Yalnız II
+C) I ve II
+D) I ve III
+E) I, II ve III
 
 **Cevap:** D
-**Çözüm:** Bir madde, sıcaklık kaynama noktasının altındaysa sıvıdır. −190 °C, azotun kaynama noktasından (−196 °C) yüksektir: azot kaynamış ve gaz olarak ayrılmıştır. −190 °C, argonun (−186 °C) ve oksijenin (−183 °C) kaynama noktalarından düşüktür: ikisi de hâlâ sıvıdır. C'yi seçen öğrenci eksi sayıları karşılaştırırken "−196 büyük sayı" diye düşünüp sırayı ters kurmuştur. B, argonu unutmaktır.
+**Çözüm:** Gaz hâlindeki su buharının doğrudan katı hâle geçmesi kırağılaşmadır ve tanecikler yaklaşırken dışarıya ısı verilir (I doğru). Buzdaki $\text{H}_2\text{O}$ molekülleri hidrojen bağlarıyla boşluklu bir yapı kurduğu için buzun yoğunluğu sıvı sudan küçüktür ve buz suda yüzer (III doğru). Ancak bu durum bütün maddeler için geçerli değildir; çoğu maddenin katısı kendi sıvısından yoğundur ve batar, su ile bizmut istisnadır (II yanlış).
 
 ### Soru 10 · ÖSYM tarzı
 Bir deodorant kutusunun etiketinde "Basınçlı kap. Isıya maruz bırakmayınız." yazmaktadır. Kutudaki itici gaz, valfe basıldığında içerikteki maddeyi dışarı püskürtmektedir.

@@ -3,7 +3,7 @@ baslik: Paragrafta Anlam 2
 ders: tyt-turkce
 sure: 20 dk
 kaynak: "MEBİ Konu Özeti 7a0b72f15d"
-guncelleme: 2026-12-12
+guncelleme: 2026-12-13
 ---
 # Paragrafta Anlam 2
 
@@ -184,19 +184,19 @@ E) Kardeşim bisikletinin zincirini kendisi taktı.
 **Çözüm:** C'de "büyük bir olasılıkla" ile "belki" aynı anlamı verir; biri atılınca anlam değişmez: duruluk bozuktur. A'da "bir oturuşta" okumanın tek seferde olduğunu bildirir, gereksiz değildir. B, D ve E'de her sözcük cümleye yeni bir bilgi katar.
 
 ### Soru 2
-I. Komşumuz bahçesindeki ağaçları her gün sular ve özenle bakar.
-II. Hiç çalışmadığım için sınavdan yüksek not aldım.
+I. Güneş doğunca kasabanın sokakları yavaş yavaş hareketlendi.
+II. Rüzgâr, sonbaharın sararan defterinden her gün birkaç yaprak koparıp kaldırımlara diziyordu.
 
-Bu cümlelerle ilgili aşağıdakilerden hangisi doğrudur?
+Bu iki cümleyle ilgili aşağıdakilerden hangisi doğrudur?
 
-A) I. cümlede tutarlılık, II. cümlede sağlamlık bozulmuştur.
-B) İkisinde de sağlamlık bozulmuştur.
-C) İkisinde de tutarlılık bozulmuştur.
-D) I. cümlede sağlamlık, II. cümlede tutarlılık bozulmuştur.
-E) I. cümlede duruluk, II. cümlede açıklık bozulmuştur.
+A) I. cümle süslü, II. cümle yalın bir anlatımla kurulmuştur.
+B) İkisinde de klişe ifadeler kullanıldığı için özgünlük yoktur.
+C) İkisi de süssüz ve söz sanatsız olduğundan yalındır.
+D) I. cümlede yalınlık, II. cümlede özgünlük öne çıkmaktadır.
+E) I. cümlede sağlamlık, II. cümlede tutarlılık bozulmuştur.
 
 **Cevap:** D
-**Çözüm:** I. cümlede "ağaçları" nesnesi "sular" ile uyumludur ama "bakar" fiili "ağaçlara" ister; ek uyumsuzluğu bir dil bilgisi yanlışıdır: sağlamlık. II. cümle kurala uygundur ama "hiç çalışmamak" yüksek notun nedeni olamaz; mantık çelişkisi vardır: tutarlılık. A bu ikisini ters eşleştirir. I. cümlede gereksiz sözcük, II. cümlede iki anlama gelme yoktur; E yanlıştır.
+**Çözüm:** I. cümlede söz sanatına ya da ağır sözcüklere başvurulmadan durum sade biçimde anlatılmıştır: yalınlık. II. cümlede ise herkesin kullandığı klişeler yerine yeni ve başkasına benzemeyen bir imge ("sonbaharın sararan defterinden yaprak koparıp dizmek") kurulmuştur: özgünlük. A bu durumu tersine çevirir; II. cümle söz sanatlı olduğu için C yanlıştır; iki cümlede de dil bilgisi ya da mantık hatası bulunmadığından E elenir.
 
 ### Soru 3
 Sana bir şey söyleyeyim mi? Ben bu şehri en çok sabahın altısında seviyorum. Sokaklar boş, fırının önünde iki kişi var, o kadar. Belki saçma gelecek ama o saatte şehir sanki benimmiş gibi geliyor. Sen hiç denedin mi?

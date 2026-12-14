@@ -3,7 +3,7 @@ baslik: Ek-Fiil
 ders: tyt-turkce
 sure: 25 dk
 kaynak: "MEBİ Konu Özeti c928399298"
-guncelleme: 2026-11-30
+guncelleme: 2026-12-13
 ---
 # Ek-Fiil
 
@@ -159,28 +159,28 @@ E) Ertesi gün yola **çıkacaktı**.
 **Çözüm:** "Söyle-di": tek kip eki (-di) doğrudan fiil gövdesine gelmiş, basit zamandır. Ötekilerde ilk kip ekinin (-yor, -ır, -miş, -acak) arkasına ek-fiil (-idi) gelmiş; hepsi hikâye birleşik zamanıdır.
 
 ### Soru 2
-Aşağıdaki cümlelerin hangisinde ek-fiil, isim soylu bir sözcüğü yüklem yapmıştır?
+Aşağıdaki cümlelerin hangisinde ek-fiil ötekilerden farklı bir görevde kullanılmıştır?
 
-A) Yarın erkenden yola çıkacağız.
-B) O gün hepimiz çok mutluyduk.
-C) Mektubu dün akşam gönderdim.
-D) Kapıyı yavaşça açıp içeri girdi.
-E) Herkes sessizce sırasını bekledi.
+A) Kardeşim o saatte odasında ders çalışıyordu.
+B) Eski evin arkasında geniş bir bahçe vardı.
+C) Komşularımız haftaya yeni eve taşınacakmış.
+D) Dedem gençliğinde her sabah sahilde yürürdü.
+E) Yağmur dinecek diye durakta uzun süre beklemiştim.
 
 **Cevap:** B
-**Çözüm:** "Mutlu-y-du-k": "mutlu" bir sıfattır; -du (ek-fiil) onu yüklem yapmıştır. Öteki cümlelerin yüklemleri (çıkacağız, gönderdim, girdi, bekledi) fiildir ve tek kip eki taşır; ek-fiil yoktur.
+**Çözüm:** B seçeneğindeki "var" isim soylu bir sözcüktür ("mevcut"); ek-fiil (-dı) onu yüklem yapmıştır. A'da "çalışıyordu" (şimdiki zamanın hikâyesi), C'de "taşınacakmış" (gelecek zamanın rivayeti), D'de "yürürdü" (geniş zamanın hikâyesi) ve E'de "beklemiştim" (öğrenilen geçmiş zamanın hikâyesi) fiillerinde ise ek-fiil, basit zamanlı fiilleri birleşik zamanlı yapmıştır.
 
 ### Soru 3
-Aşağıdakilerin hangisinde **kalın** yazılan sözcük şart birleşik zamanıyla çekimlenmiştir?
+Aşağıdaki cümlelerin hangisinde isim soylu yüklemde ek-fiilin geniş zaman eki (-dir) düşmüştür?
 
-A) Biraz **dinlensen** iyi olur.
-B) Keşke o da bizimle **gelse**.
-C) Hava **soğuksa** kalın giyin.
-D) Ödevini **bitirdiysen** çıkabilirsin.
-E) Erken **yatsan** yorulmazsın.
+A) Sınav soruları düşündüğümüz kadar zor değildi.
+B) Bu mahallenin sokakları geceleri oldukça sessizdir.
+C) Geçen yaz tatilde küçük bir sahil kasabasındaydık.
+D) Bu bölgenin havası ilkbaharda genellikle serin.
+E) Eski komşumuz uzun süredir başka bir şehirdeymiş.
 
 **Cevap:** D
-**Çözüm:** "Bitir-di-yse-n": önce görülen geçmiş zaman eki (-di), sonra ek-fiilin şart eki (-se) gelmiş; görülen geçmiş zamanın şartıdır. A, B ve E'de -se doğrudan fiil gövdesine gelmiş dilek-şart kipidir (basit zaman). C'de -se ek-fiildir ama "soğuk" bir isimdir; fiil olmadığı için birleşik zaman olamaz.
+**Çözüm:** D'deki "serin" sözcüğü "serindir" anlamında isim soylu yüklemdir; ek-fiilin geniş zaman eki (-dir) yazılmadan düşmüştür. B'de ek-fiilin geniş zamanı (-dir) "sessizdir" sözcüğünde açıkça yer alır. A ve C'de ek-fiilin görülen geçmiş zamanı (-di/-dı), E'de ise duyulan geçmiş zamanı (-miş) kullanılmıştır.
 
 ## Özet kartı
 

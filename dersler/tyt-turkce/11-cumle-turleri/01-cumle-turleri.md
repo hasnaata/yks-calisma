@@ -3,7 +3,7 @@ baslik: Cümle Türleri
 ders: tyt-turkce
 sure: 25 dk
 kaynak: "MEBİ Konu Özeti 337dd73b0b"
-guncelleme: 2026-11-30
+guncelleme: 2026-12-13
 ---
 # Cümle Türleri
 
@@ -270,16 +270,16 @@ E) İç içe birleşik cümle
 **Çözüm:** Tırnak içindeki söz olduğu gibi aktarılmış ve "dedi" yüklemine bağlanmış: iç içe birleşik cümle. Cümlede fiilimsi, şart eki ya da "ki" bağlacı yoktur; bu yüzden B, C, D yanlıştır. Alıntı ikinci bir yargı olduğu için cümle basit de değildir.
 
 ### Soru 2
-Aşağıdaki cümlelerin hangisi biçimce olumlu, anlamca olumsuzdur?
+Aşağıdaki cümlelerin hangisi yapısına göre bağlı cümledir?
 
-A) Bu işi tek başıma yapamam.
-B) Ne yağmur yağdı ne kar.
-C) Onu tanımıyor değilim.
-D) Bugün okula gitmedim.
-E) Dolapta hiç süt yok.
+A) Kırtasiyeden iki defter ve yeni bir silgi aldım.
+B) Hava birden soğudu ama yürüyüşe yine de çıktık.
+C) Akşam çay ya da ıhlamur içmek için salona geçtik.
+D) Hem annesi hem babası törende en önde oturuyordu.
+E) Sabah erkenden kalktık, kahvaltıyı bahçede yaptık.
 
 **Cevap:** B
-**Çözüm:** "Ne ... ne" bağlacı yüklemi eksiz bırakır (yağdı: biçimce olumlu) ama anlam olumsuzdur (yağmur da kar da yağmadı). A, D ve E hem biçimce hem anlamca olumsuzdur. C'de "-me" ile "değil" birbirini götürür: biçimce olumsuz, anlamca olumludur.
+**Çözüm:** Bağlı cümlede en az iki temel yargı bir bağlaçla bağlanır; B'de "soğudu" ve "çıktık" yüklemleri "ama" bağlacıyla birbirine bağlanmıştır. A, C ve D'de bağlaçlar (ve, ya da, hem... hem) iki yüklemi değil eş görevli sözcükleri bağladığı için bu cümleler tek yüklemlidir (A ve D basit, C girişik birleşik). E'de iki yüklem vardır ancak aralarında bağlaç değil virgül bulunduğu için sıralı cümledir.
 
 ### Soru 3
 Aşağıdaki cümlelerin hangisi devrik cümledir?

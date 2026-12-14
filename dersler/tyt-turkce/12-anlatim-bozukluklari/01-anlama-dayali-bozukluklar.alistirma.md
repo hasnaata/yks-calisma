@@ -2,7 +2,7 @@
 baslik: Anlama Dayalı Bozukluklar · Alıştırma
 ders: tyt-turkce
 soru: 10
-guncelleme: 2026-12-01
+guncelleme: 2026-12-13
 ---
 # Alıştırma: Anlama Dayalı Bozukluklar
 
@@ -87,7 +87,7 @@ E) Yorgunluk, sürücünün dikkatinin dağılmasına yol açmış olabilir.
 ## ÖSYM tarzı
 
 ### Soru 7 · ÖSYM tarzı
-(I) Mahallemizdeki eski fırın, geçen ay yeniden açıldı. (II) Fırının yeni sahibi, ekmeği eskisi gibi odun ateşinde pişirmeye karar vermiş. (III) Sabahın erken saatlerinde fırının önünde uzun bir kuyruk oluşuyor. (IV) Komşularımız, sıcak ekmeğin kokusunun bütün sokağa yayıldığını söylüyor. (V) Fırıncı, her gün yaklaşık beş yüz kadar ekmek sattığını anlatıyor.
+(I) Sonbaharın ilk haftasında kasabanın çevresindeki orman sapsarı yapraklarla kaplandı. (II) Sabah yürüyüşüne çıkan komşularımız patika boyunca ağır ağır ilerliyordu. (III) Tepedeki seyir noktasına varınca masmavi gölü uzun süre izlediler. (IV) Dönüş yolunda bahçeden topladıkları taze cevizleri sepetlere özenle yerleştirdiler. (V) Akşam olunca ödünç aldıkları dürbünü bekçiye geri iade edip evlerine döndüler.
 
 Bu parçadaki numaralanmış cümlelerin hangisinde gereksiz sözcük kullanılmıştır?
 
@@ -98,7 +98,7 @@ D) IV
 E) V
 
 **Cevap:** E
-**Çözüm:** V. cümlede "yaklaşık" ile "kadar" aynı anlamı (tahmini sayı) bildirir; biri silinince anlam daralmaz. I'deki "yeniden" (fırın daha önce de açıktı), II'deki "eskisi gibi", III'teki "sabahın erken saatlerinde", IV'teki "bütün sokağa" cümleye yeni bilgi katar; silinirlerse anlam eksilir.
+**Çözüm:** V. cümledeki "iade etmek" fiili zaten "geri vermek" anlamını taşır; bu yüzden "geri" sözcüğü gereksizdir ve çıkarıldığında anlam daralmaz. I'deki "sapsarı" ile III'teki "masmavi" pekiştirme, II'deki "ağır ağır" ikilemedir; bunlar anlatımı güçlendirir, gereksiz sözcük sayılmaz. IV'teki "taze" ve "özenle" sözcükleri de cümleye yeni bilgi katar.
 
 ### Soru 8 · ÖSYM tarzı
 Aşağıdaki cümlelerin hangisinde sıralama yanlışlığından kaynaklanan bir anlatım bozukluğu vardır?
@@ -127,15 +127,15 @@ E) V
 **Çözüm:** II. cümlede değerli eserlerin bulunması ile onları dikkatle incelemek arasında zıtlık yoktur; tersine, ikinci yargı birinciden beklenen bir sonuçtur. "Ama" yerine "ve" gelmelidir. V'te yorgunluk ile keyif arasında gerçek bir zıtlık vardır; "fakat" doğru kullanılmıştır. III'teki "ve" iki sıfatı doğru bağlar. I ve IV'te anlamca yanlış kullanılmış bir bağlaç yoktur.
 
 ### Soru 10 · ÖSYM tarzı
-(I) Kuşkusuz, bu yılki bilim şenliğine katılan öğrenci sayısı geçen yıldan fazla olsa gerek. (II) Şenlikte öğrenciler, kendi hazırladıkları deneyleri ziyaretçilere tanıttı. (III) Bazı deneyler o kadar ilgi gördü ki önlerinde uzun kuyruklar oluştu. (IV) Bu etkinlik, öğrencilerin bilim dersini daha çok sevmesine yol açtı. (V) Okul müdürü, şenliğin önümüzdeki yıllarda da düzenleneceğini söyledi.
+(I) İlçedeki genç fotoğrafçılar, geçen ay kültür merkezinde ilk sergilerini açtı. (II) İlk günün sonucunda bütün katılımcılara birer teşekkür belgesi verildi. (III) Ziyaretçiler, salondaki fotoğrafları büyük bir ilgiyle inceledi ve sanatçılarla sohbet etti. (IV) Söyleşide konuşan eğitmen, erken yaşta sanat eğitiminin önemini vurgularken "Ağaç yaşken bükülür." sözünü kullandı. (V) Sergi, hafta boyunca her yaştan ziyaretçinin büyük ilgisiyle karşılandı.
 
 Bu parçadaki numaralanmış cümlelerle ilgili aşağıdakilerden hangisi **söylenemez**?
 
-A) I. cümlede kesinlik ve olasılık bildiren sözler bir arada kullanılmıştır.
-B) II. cümlede anlam belirsizliğine yol açan bir söz yoktur.
-C) III. cümle anlatım bakımından kusursuzdur.
-D) IV. cümlede gereksiz sözcük kullanımından doğan bir bozukluk vardır.
-E) V. cümlede anlama dayalı bir anlatım bozukluğu yoktur.
+A) I. cümlede anlama dayalı bir anlatım bozukluğu yoktur.
+B) II. cümlede bir sözcük yakın anlamlı başka sözcüğün yerine kullanılmıştır.
+C) III. cümlede bağlaç, iki yargı arasındaki ilişkiye uygun kullanılmıştır.
+D) IV. cümlede atasözünün kullanımıyla ilgili bir yanlışlık yoktur.
+E) V. cümlede sözcükler anlamlarına ve yerlerine uygun kullanılmıştır.
 
 **Cevap:** D
-**Çözüm:** IV. cümledeki bozukluk gereksiz sözcükten değil, sözcüğün yanlış anlamda kullanılmasından kaynaklanır: dersi daha çok sevmek iyi bir sonuçtur, "yol açtı" yerine "sağladı" gelmelidir. Bu cümlede silinebilecek bir söz yoktur; bu yüzden D, "yol açtı" sözü nasıl değerlendirilirse değerlendirilsin söylenemez. A doğrudur: "kuşkusuz" kesinlik, "olsa gerek" olasılık bildirir. B doğrudur: "kendi hazırladıkları" sözü deneylerin kimin olduğunu açıkça gösterir. C ve E de doğrudur; III ve V'te bozukluk yoktur.
+**Çözüm:** IV. cümlede atasözünün kalıbı bozulmuştur; atasözünün doğru biçimi "Ağaç yaşken eğilir." şeklindedir ve kalıplaşmış sözlerde eş ya da yakın anlamlı sözcük değişikliği yapılamaz. II. cümlede zaman bildiren "sonunda" yerine "sonucunda" kullanılmıştır (B doğru). III'teki "ve" uyumlu iki yargıyı doğru bağlar (C doğru); I ve V. cümlelerde ise anlama dayalı bir bozukluk yoktur (A ve E doğru).

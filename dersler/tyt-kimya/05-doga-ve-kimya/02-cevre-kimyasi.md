@@ -3,7 +3,7 @@ baslik: Çevre Kimyası
 ders: tyt-kimya
 sure: 20 dk
 kaynak: MEBİ Konu Özeti e5a20a8cb1
-guncelleme: 2026-12-12
+guncelleme: 2026-12-13
 ---
 # Çevre Kimyası
 
@@ -188,18 +188,16 @@ E) I, II ve III
 **Çözüm:** Ozon tabakası UV ışınlarının bir kısmını tutar; incelince yere daha çok UV ulaşır (I doğru). CFC'ler ozon tabakasını incelten başlıca kirleticilerdendir (II doğru). $\text{CO}_2$ ise sera etkisinin, yani küresel ısınmanın başlıca sorumlusudur; ozon tabakasıyla ilgisi yoktur (III yanlış). C, D ve E'yi seçen öğrenci sera etkisi ile ozon tabakası sorununu karıştırmıştır.
 
 ### Soru 3
-Fosfatlı deterjan içeren atık sular bir göle karışmaya başlıyor.
+Su ve toprak kirliliğine yol açan kirleticilerle ilgili aşağıdaki ifadelerden hangisi **yanlıştır**?
 
-Bu gölde gerçekleşmesi beklenen olayların sırası aşağıdakilerden hangisinde doğru verilmiştir?
-
-A) Çözünmüş oksijen artar → su yosunları azalır → balıklar çoğalır
-B) Çözünmüş oksijen azalır → su yosunları çoğalır → balıklar ölür
-C) Su yosunları azalır → çözünmüş oksijen azalır → balıklar ölür
-D) Su yosunları aşırı çoğalır → çözünmüş oksijen azalır → balıklar ölür
-E) Su yosunları aşırı çoğalır → çözünmüş oksijen artar → balıklar çoğalır
+A) Plastik atıklar doğada çok uzun süre bozunmadan kalarak su canlılarına zarar verir.
+B) Lavaboya dökülen atık kızartma yağları suyun oksijenini tüketerek canlı ölümüne yol açar.
+C) Ağır metaller topraktan bitkilere geçerek besin zinciri yoluyla diğer canlılara ulaşır.
+D) Organik sıvılar suda hemen zararsız maddelere dönüştüğü için çevre kirliliği oluşturmaz.
+E) Fabrika atıklarının arıtılmadan çevreye bırakılması insan ve çevre sağlığını tehdit eder.
 
 **Cevap:** D
-**Çözüm:** Fosfat su yosunlarının besinidir; önce yosunlar aşırı çoğalır, sonra sudaki canlıların oksijen bulması zorlaşır ve canlılar ölür. B'de sonuç doğru ama sıra ters: oksijen azalması yosun artışının **sonucudur**. C, fosfatın yosunları azalttığını varsayar. A ve E, fosfatın göle yararlı olduğunu düşünmekten gelir.
+**Çözüm:** Petrol, aseton, benzen, karbon tetraklorür ve atık kızartma yağı gibi organik sıvılar başlıca su ve toprak kirleticilerindendir; suda hemen zararsız maddelere dönüşmezler. Plastiklerin doğada uzun süre bozunmadan kalması, atık yağların suyun oksijenini tüketmesi, ağır metallerin besin zincirine geçmesi ve arıtılmamış fabrika atıklarının zararları doğru bilgilerdir.
 
 ## Özet kartı
 

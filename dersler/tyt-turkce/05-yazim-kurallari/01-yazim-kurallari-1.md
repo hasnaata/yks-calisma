@@ -3,7 +3,7 @@ baslik: Yazım Kuralları 1
 ders: tyt-turkce
 sure: 20 dk
 kaynak: "MEBİ Konu Özeti 665883121d"
-guncelleme: 2026-11-30
+guncelleme: 2026-12-13
 ---
 # Yazım Kuralları 1
 
@@ -197,26 +197,26 @@ Geçen ders (Ses Bilgisi 2) ünsüzlerle ilgili ses olaylarını gördün.
 ### Soru 1
 Aşağıdaki cümlelerin hangisinde büyük harflerin kullanımıyla ilgili bir yanlışlık **yapılmıştır**?
 
-A) Selma Hanım bugün okula gelmedi.
-B) Komşumuzun Pamuk adlı kedisi kayboldu.
-C) Sınavlar bu yıl haziranda bitiyor.
-D) Ağabeyim Kayseri İlinde çalışıyor.
-E) Dedem İngiliz anahtarını bulamadı.
+A) Kardeşim bu yaz *Suç ve Ceza* romanını bitirdi.
+B) Toplantıya Prof. Dr. Cemil Kaya da katıldı.
+C) Yarın akşam İstanbul'da Boğaz'a karşı yemek yiyeceğiz.
+D) Bayramda elini öpmek için Ayşe Teyzeme uğradık.
+E) Komşumuzun köpeği Karabaş bahçede uyuyordu.
 
 **Cevap:** D
-**Çözüm:** "İli" sözcüğü özel adın parçası değildir; "Kayseri ilinde" yazılmalıdır. A'da "Hanım" saygı sözüdür, büyük başlar. B'de hayvana verilen özel ad büyük başlar. C'de belli bir tarih yoktur, "haziranda" küçük yazılır. E'de birleşik adda yalnızca özel ad (İngiliz) büyük yazılmıştır.
+**Çözüm:** Gerçek akrabalık bildiren sözcükler büyük harfle başlamaz; "Ayşe teyzeme" yazılmalıdır. A'da eser adının sözcükleri büyük, içindeki "ve" bağlacı küçük yazılmıştır. B'de unvan ve kişi adı, C'de kısaltılmış yer adı (İstanbul Boğazı), E'de hayvana verilen özel ad doğru olarak büyük harfle başlamıştır.
 
 ### Soru 2
-Aşağıdakilerin hangisinde sayının yazımı **doğrudur**?
+Aşağıdaki cümlelerin hangisinde sayıların yazımı **doğrudur**?
 
-A) Bu romanı 3.'üncü kez okuyorum.
-B) Ürünlerde % 30 indirim var.
-C) Perdenin boyu 2,75 metre geldi.
-D) Çocuklara 3'er kalem verildi.
-E) Kitap ikiyüz sayfadan oluşuyor.
+A) Öğretmen elmanın 1/2'ini küçük kardeşe verdi.
+B) Dedemler akşamları kahvede altmış altı oynar.
+C) Tarlanın 2/3'ü bu yıl buğday ekimi için ayrıldı.
+D) Müze 2.024 yılında yeni binasına taşınarak açıldı.
+E) Okul kütüphanesinde toplam 4 500 kitap bulunuyor.
 
 **Cevap:** C
-**Çözüm:** Kesirler virgülle ayrılır: 2,75 doğrudur. A'da hem nokta hem ek kullanılmış; "3'üncü" ya da "3." olmalıdır. B'de yüzde işaretiyle sayı arasında boşluk bırakılmaz: %30. D'de üleştirme sayısı yazıyla yazılır: üçer. E'de sayı sözcükleri ayrı yazılır: iki yüz.
+**Çözüm:** Kesirlere gelen ekler paydaya (son okunan sayıya) göre yazılır: "iki bölü üç" → "2/3'ü" doğrudur. A'da "bir bölü iki" okunuşuna göre "1/2'sini" yazılmalıdır. B'de sayıdan oluşan iskambil oyunu adı bitişik yazılır ("altmışaltı"). D'de yıl sayılarında araya nokta konmaz ("2024"). E'de dört basamaklı sayılar boşlukla değil noktayla ayrılır ("4.500").
 
 ### Soru 3
 Aşağıdaki cümlelerin hangisinde **kalın** yazılan sözcük küçük harfle başlamalıdır?

@@ -3,7 +3,7 @@ baslik: Sözcükte Anlam 4
 ders: tyt-turkce
 sure: 20 dk
 kaynak: MEBİ Konu Özeti 18039b45a0
-guncelleme: 2026-11-30
+guncelleme: 2026-12-13
 ---
 # Sözcükte Anlam 4
 
@@ -190,18 +190,16 @@ E) Su testisi su yolunda kırılır.
 **Çözüm:** "Hangi dağda kurt öldü?" cümle biçimindedir ama öğüt vermez; beklenmedik bir iyilik ya da ziyaret karşısında söylenen bir deyimdir. Öteki dört söz herkese ve her zamana geçerli bir öğüt ya da yargı bildirir; hepsi atasözüdür.
 
 ### Soru 3
-"Bütün hafta hiç çalışmadı, sınav sabahı da **ipe un serdi**: başının ağrıdığını söyledi."
+Aşağıdaki atasözlerinden hangisi yalnızca **gerçek anlamıyla** kullanılmıştır?
 
-Bu cümlede **kalın** yazılan deyim hangi anlamda kullanılmıştır?
-
-A) Çok telaşlandı.
-B) Bahane uydurdu.
-C) Sözünü tuttu.
-D) Yardım istedi.
-E) Abartarak anlattı.
+A) Sakla samanı, gelir zamanı.
+B) Çok gezen çok bilir.
+C) Ağaç yaşken eğilir.
+D) Denize düşen yılana sarılır.
+E) Ateş düştüğü yeri yakar.
 
 **Cevap:** B
-**Çözüm:** "İpe un sermek", bir işi yapmamak için türlü bahaneler bulmaktır; baş ağrısı da sınava girmemek için bulunan bir bahanedir. A "etekleri tutuşmak", E "pireyi deve yapmak" deyimlerinin anlamıdır. C ve D cümledeki durumla ilgisizdir.
+**Çözüm:** "Çok gezen çok bilir." atasözünde bütün sözcükler kendi gerçek anlamındadır; çok yer dolaşan kişinin çok şey öğreneceğini doğrudan söyler. A'da saman değersiz sanılan şeyleri, C'de ağaç küçük yaştaki çocuğu, D'de yılan çaresiz kalınan tehlikeli yolu, E'de ateş ise büyük bir acıyı mecaz yoluyla anlatır.
 
 ## Özet kartı
 
