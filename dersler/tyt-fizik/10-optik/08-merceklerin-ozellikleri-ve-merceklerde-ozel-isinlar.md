@@ -3,7 +3,7 @@ baslik: Merceklerin Özellikleri ve Merceklerde Özel Işınlar
 ders: tyt-fizik
 sure: 20 dk
 kaynak: "MEBİ Konu Özeti 59260e38a7"
-guncelleme: 2026-12-01
+guncelleme: 2026-12-14
 ---
 # Merceklerin Özellikleri ve Merceklerde Özel Işınlar
 
@@ -196,32 +196,36 @@ E) Uzantısı geldiği taraftaki 2F'den geçecek şekilde ilerler.
 **Çözüm:** Paralel gelen ışın F'den geçer; ışık tersinir yol izlediği için F'den gelen ışın da paralel çıkar. A, paralel gelen ışının kuralıdır. B, 2F'den gelen ışının kuralıdır. D yalnızca O'ya gelen ışın için doğrudur. E, kalın kenarlı mercek kurallarıyla karıştırır.
 
 ### Soru 2
-Odak uzaklığı 12 cm olan ince kenarlı bir merceğin asal ekseni üzerinde, mercekten 24 cm uzaktaki bir noktadan merceğe ışın gönderiliyor.
+Havadaki kalın kenarlı bir merceğin önünde, asal eksen üzerindeki bir noktadan merceğe eğik bir ışın gönderiliyor.
 
-Kırılan ışın, asal ekseni merceğin öbür tarafında mercekten kaç cm uzakta keser?
+Kırılan ışının uzantısı asal ekseni nerede keser?
 
-A) 6
-B) 12
-C) 18
-D) 24
-E) 36
+A) Öbür tarafta F ile 2F arasında
+B) Öbür taraftaki F noktasında
+C) Geldiği tarafta F ile 2F arasında
+D) Geldiği tarafta F ile O arasında
+E) Geldiği taraftaki 2F noktasında
 
 **Cevap:** D
-**Çözüm:** $2f = 2 \cdot 12 = 24$ cm olduğundan ışın 2F'den gelmektedir. 2F'den gelen ışın öbür taraftaki 2F'den geçer: 24 cm. B, ışının F'den geçtiğini sanır (o, paralel gelen ışındır). C, 2F'nin dışından gelen ışının kuralını (F ile 2F arası) uygular; oysa ışın tam 2F'den gelmektedir. A ve E'nin dayanağı yoktur.
+**Çözüm:** Kalın kenarlı mercek ışığı dağıtır; merceğin önünde asal ekseni keserek gelen her eğik ışın, kırıldıktan sonra eksenden uzaklaşır ve geriye doğru uzantısı asal ekseni geldiği tarafta F ile O arasında keser. A ve B, ışını öbür tarafta topladığı için ince kenarlı mercek kurallarıyla karıştırır. C, uzantının odak noktasının dışında kaldığını sanır; oysa paralel gelen ışının uzantısı bile F'den geçer, eksenden gelen ışınınki F'den daha yakında (F ile O arasında) keser. E ise öbür taraftaki 2F'ye yönelerek gelen ışının kuralıdır.
 
 ### Soru 3
-Havada bulunan ince kenarlı bir cam mercek, kırılma indisi camınkinden küçük olan suyun içine konuyor.
+Merceklerin özellikleri ve odak uzaklığıyla ilgili,
 
-Merceğin odak uzaklığı ve davranışı için ne söylenebilir?
+I. Hava ortamındaki ince bir merceğin iki tarafında, optik merkeze eşit uzaklıkta birer odak noktası vardır.
+II. Bir merceğin odak uzaklığı, gönderilen ışığın şiddetine ve cismin merceğe uzaklığına bağlı değildir.
+III. Suyun içindeki küresel bir hava kabarcığı, ortası kenarlarından kalın olduğu için ışığı toplar.
 
-A) Odak uzaklığı azalır, ışığı yine toplar.
-B) Odak uzaklığı değişmez.
-C) Odak uzaklığı artar, ışığı yine toplar.
-D) Odak uzaklığı artar, ışığı dağıtmaya başlar.
-E) Işık mercekte hiç kırılmaz.
+yargılarından hangileri doğrudur?
+
+A) Yalnız I
+B) Yalnız II
+C) I ve II
+D) I ve III
+E) I, II ve III
 
 **Cevap:** C
-**Çözüm:** Cam ile su arasındaki kırılma indisi farkı, cam ile hava arasındakinden küçüktür. Fark azalınca kırılma azalır ve $f$ büyür. Su yine camdan az kırıcı olduğu için mercek ışığı toplamaya devam eder. A, etkiyi ters çevirir. B, aynayla karıştırır. D, yalnızca sıvı camdan **daha** kırıcı olsaydı doğru olurdu; E ise iki indis eşit olsaydı.
+**Çözüm:** Küresel aynaların tek odağı varken ince bir merceğin iki tarafında, optik merkeze eşit uzaklıkta birer odak noktası bulunur (I doğru). Odak uzaklığı eğrilik yarıçapına, indis farkına ve ışığın rengine bağlıdır; ışığın parlaklığına ya da cismin uzaklığına bağlı değildir (II doğru). Hava kabarcığı ince kenarlı mercek biçiminde olsa da havanın kırılma indisi suyun kırılma indisinden küçük olduğundan davranışı tersine döner ve ışığı dağıtır (III yanlış). D ve E, hava kabarcığının yalnızca biçimine bakarak ortam etkisini gözden kaçırır; A ise II'deki bağımsızlığı atlar.
 
 ## Özet kartı
 

@@ -2,7 +2,7 @@
 baslik: Küresel Aynalarda Görüntü Oluşumu · Alıştırma
 ders: tyt-fizik
 soru: 12
-guncelleme: 2026-12-01
+guncelleme: 2026-12-14
 ---
 # Alıştırma: Küresel Aynalarda Görüntü Oluşumu
 
@@ -151,15 +151,15 @@ E) II ve III
 **Çözüm:** Çukur aynada düz ve büyük görüntü yalnızca cisim F ile ayna arasındayken oluşur (I doğru). Bu durumda yansıyan ışınlar birbirinden ayrılır, uzantıları aynanın arkasında kesişir; görüntü sanaldır (II doğru). Sanal görüntü perdeye düşürülemez (III yanlış). D ve E, görüntüyü gerçek sayar; A ve B, doğru yargılardan birini atlar. Unutma: çukur aynadaki gerçek görüntü hep terstir; düz gördüğün görüntü sanaldır.
 
 ### Soru 10 · ÖSYM tarzı
-Görüşü kapalı bir virajın köşesine, sürücülerin karşıdan gelen araçları görebilmesi için tümsek bir kavşak aynası yerleştirilmiştir.
+Karanlık bir odada, bir çukur aynanın önüne konulan kırmızı ışıklı bir cismin net görüntüsü, aynanın önündeki bir perde üzerinde elde ediliyor.
 
-Bu aynayla ilgili,
+Cismin ve aynanın konumları değiştirilmeden ayrı ayrı yapılan,
 
-I. Araçların görüntüleri aynanın önünde oluşur.
-II. Araçların görüntüleri sanal, düz ve araçlardan küçüktür.
-III. Aynı boydaki bir düzlem aynaya göre daha geniş bir bölgeyi gösterir.
+I. aynanın yerine eğrilik yarıçapı daha büyük bir çukur ayna koymak,
+II. aynanın dış kenarlarını siyah bir şeritle kapatıp yansıtıcı yüzeyi küçültmek,
+III. cismin yaydığı ışığın rengini kırmızıdan maviye çevirmek
 
-yargılarından hangileri doğrudur?
+işlemlerinden hangileri tek başına yapıldığında görüntünün aynaya uzaklığı **değişmez**?
 
 A) Yalnız I
 B) Yalnız II
@@ -168,7 +168,7 @@ D) II ve III
 E) I, II ve III
 
 **Cevap:** D
-**Çözüm:** Tümsek aynada yansıyan ışınlar ayrılır, uzantıları aynanın arkasında kesişir; görüntüler aynanın arkasında oluşur (I yanlış). Bu görüntüler sanal, düz ve cisimlerden küçüktür (II doğru). Tümsek ayna gelen ışınları geniş bir açıdan toplayıp göze gönderdiği için aynı boydaki düzlem aynadan daha geniş bir alanı gösterir; kavşaklarda bu yüzden kullanılır (III doğru). C ve E, görüntünün aynanın önünde olduğunu sanır. B, görüş alanı üstünlüğünü atlar.
+**Çözüm:** Çukur aynanın odak uzaklığı $f = \frac{r}{2}$ olduğundan eğrilik yarıçapı büyütülürse odak uzaklığı artar ve görüntünün aynaya uzaklığı değişir (I olmaz). Aynanın dış kenarlarını kapatıp yansıtıcı yüzeyi küçültmek odak uzaklığını değiştirmez; görüntü aynı yerde oluşur, yalnızca daha sönük görünür (II olur). Yansımada odak uzaklığı ışığın rengine bağlı olmadığı için kırmızı yerine mavi ışık kullanmak görüntünün yerini değiştirmez (III olur). B ve C, ışığın renginin aynanın odak uzaklığını değiştirdiğini sanır; E ise eğrilik yarıçapının odak uzaklığına etkisini gözden kaçırır.
 
 ### Soru 11 · ÖSYM tarzı
 Bir çukur aynanın önüne, boyları eşit X ve Y cisimleri şekildeki gibi konmuştur. Ardışık noktalar arasındaki uzaklıklar $d$'dir.

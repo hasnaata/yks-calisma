@@ -3,7 +3,7 @@ baslik: Işık Prizmaları
 ders: tyt-fizik
 sure: 20 dk
 kaynak: "MEBİ Konu Özeti 3ddaeaab6b"
-guncelleme: 2026-12-01
+guncelleme: 2026-12-14
 ---
 # Işık Prizmaları
 
@@ -146,32 +146,36 @@ Tam yansımalı prizmalar ışığın yolunu kayıpsız değiştirmek gereken he
 ## Kendini dene
 
 ### Soru 1
-Havadaki bir cam prizmaya beyaz ışık gönderiliyor ve ışık renklerine ayrılıyor.
+Kırılma indisi $n_p$ olan saydam bir üçgen prizma, kırılma indisi prizmanınkinden büyük ($n_o > n_p$) saydam bir sıvının içine konuyor.
 
-Prizmadan çıkarken **en az** sapan renk hangisidir?
+Prizmanın birinci yüzünden içeri girip ikinci yüzünden tekrar sıvıya çıkan tek renkli bir ışın için aşağıdakilerden hangisi doğrudur?
 
-A) Kırmızı
-B) Sarı
-C) Yeşil
-D) Mavi
-E) Mor
+A) Prizmanın tepesine doğru sapar.
+B) Prizmanın tabanına doğru sapar.
+C) Doğrultusunu değiştirmeden çıkar.
+D) Prizmadan geçerken renklerine ayrılır.
+E) Prizma içinde sürati sıvıdakinden küçüktür.
 
 **Cevap:** A
-**Çözüm:** Camın kırılma indisi dalga boyu büyük olan ışık için küçüktür. Dalga boyu en büyük olan kırmızı ışık en az kırılır ve en az sapar. E, en çok sapan renktir; soru en azı soruyor. B, C ve D ara renklerdir; sapmaları kırmızı ile mor arasındadır.
+**Çözüm:** Prizma kendisinden daha kırıcı bir sıvının içindeyken ışın birinci yüzde cam içine girerken normalden uzaklaşır, ikinci yüzde sıvıya çıkarken normale yaklaşır; iki kırılmanın sonunda prizmanın tepesine doğru sapar. B, prizmanın kendisinden az kırıcı ortamda (örneğin havada) olduğu durumdur. C yalnızca $n_o = n_p$ iken, D ise beyaz gibi karışık ışıkta gerçekleşir. E yanlıştır: $n_p < n_o$ olduğundan ışık prizmanın içinde sıvıdakinden daha hızlıdır.
 
 ### Soru 2
-Camdan yapılmış, ikizkenar dik üçgen biçimli bir prizmanın hipotenüs yüzüne tek renkli bir ışın dik olarak gönderiliyor. Cam ile hava arasındaki sınır açısı $42°$'dir.
+Optik aletlerde düz ayna yerine tam yansımalı prizma kullanılması ve periskobun çalışma biçimiyle ilgili,
 
-Bu ışın için aşağıdakilerden hangisi doğrudur?
+I. Tam yansımalı prizma, düz aynadaki metal kaplamanın aksine ışığın tamamına yakınını döndürdüğü için daha parlak görüntü verir.
+II. Periskopta ışığı iki kez $90°$ saptıran iki tam yansımalı prizma kullanıldığı için gözlemci cismi ters (baş aşağı) görür.
+III. Prizmada yansıma cam ile hava arasındaki yüzeyde gerçekleştiğinden düz aynadaki gibi zamanla kararabilecek bir metal kaplama yoktur.
 
-A) Hipotenüs yüzünde normale yaklaşarak kırılır.
-B) Bir dik kenar yüzünden normalden uzaklaşarak havaya çıkar.
-C) Bir dik kenarda tam yansır ve $90°$ saparak çıkar.
-D) İki dik kenarda tam yansır ve gelen ışına paralel, ters yönde çıkar.
-E) Prizmadan doğrultusunu değiştirmeden geçer.
+yargılarından hangileri doğrudur?
+
+A) Yalnız I
+B) Yalnız II
+C) I ve II
+D) I ve III
+E) I, II ve III
 
 **Cevap:** D
-**Çözüm:** Işın hipotenüse dik geldiği için kırılmadan girer (A yanlış). Birinci dik kenara $45°$ ile gelir; $45° > 42°$ olduğundan tam yansır (B yanlış). Yansıyan ışın ikinci dik kenara da $45°$ ile gelir ve yine tam yansır. İki yansımadan sonra hipotenüsten dik çıkar ve toplamda $180°$ dönmüş olur. C, yalnızca dik kenara dik giren ışın için geçerlidir. E, tam yansımayı hiç hesaba katmaz.
+**Çözüm:** Tam yansımalı prizmada ışığın tamamına yakını yansır, düz aynadaki metal kaplama ise ışığın bir kısmını soğurur; bu yüzden prizma daha parlak ve net görüntü verir (I doğru). Prizmada yansıma cam–hava ara yüzeyinde olduğundan zamanla kararacak ya da çizilecek bir metal kaplama bulunmaz (III doğru). Periskopta ışık iki prizmada iki kez $90°$ saptığı için cismin üstünden gelen ışın göze yine üstten ulaşır ve görüntü **düz** kalır (II yanlış). C ve E, periskopta görüntünün ters döndüğünü sanır; A ise kaplama avantajını gözden kaçırır.
 
 ### Soru 3
 Havadaki bir cam prizmadan geçen ışığın sapma açısı ile ilgili,

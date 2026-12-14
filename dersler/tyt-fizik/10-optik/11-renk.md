@@ -3,7 +3,7 @@ baslik: Renk
 ders: tyt-fizik
 sure: 20 dk
 kaynak: "MEBİ Konu Özeti 496defd693"
-guncelleme: 2026-12-01
+guncelleme: 2026-12-14
 ---
 # Renk
 
@@ -207,11 +207,11 @@ E) Siyah
 **Çözüm:** Beyaz kâğıt üzerine düşen bütün renkleri yansıtır. Magenta ışık kırmızı ve maviden oluşur; kâğıt ikisini de yansıtır, gözüne kırmızı + mavi = magenta gelir. A, kâğıdın rengini ışıktan bağımsız sanır. B ve D, magentanın bileşenlerinden yalnız birini alır. E, beyaz cismi siyah cisimle karıştırır.
 
 ### Soru 2
-Renklerle ilgili,
+Renk ve görme olaylarıyla ilgili,
 
-I. Işıkta ara renk olan sarı, boyada ana renktir.
-II. Mavi ışık ile sarı ışık birbirinin tamamlayıcısıdır.
-III. Magenta boya ile cyan boyanın karışımı yeşil görünür.
+I. Bir telefon ekranında cyan görünen bir bölgede yeşil ve mavi ışık kaynakları birlikte yanarken kırmızı sönüktür.
+II. Beyaz ışık altında siyah görünen bir tişört, güneş ışığındaki bütün renkleri soğurduğu için beyaz tişörte göre daha çok ısınır.
+III. Kırmızı bir cismin üzerine düşen kırmızı ışığın şiddeti iki katına çıkarılırsa cismin görünen rengi beyaza döner.
 
 yargılarından hangileri doğrudur?
 
@@ -222,21 +222,21 @@ D) II ve III
 E) I, II ve III
 
 **Cevap:** B
-**Çözüm:** I doğru: ışığın ara renkleri (cyan, magenta, sarı) boyanın ana renkleridir. II doğru: sarı ışık kırmızı + yeşildir; maviyle üç ana renk tamamlanır ve beyaz oluşur. III yanlış: magenta boya yeşili, cyan boya kırmızıyı soğurur; ikisinin de yansıttığı renk mavidir, karışım **mavi** görünür. C ve E, cyan + sarı boya karışımını (yeşil) magenta + cyan ile karıştırır.
+**Çözüm:** Ekran pikselleri kırmızı, yeşil ve mavi ışık kaynaklarından oluşur; yeşil ile mavinin karışımı cyan olduğundan cyan görünen bölgede bu iki kaynak yanar, kırmızı sönük kalır (I doğru). Siyah tişört üzerine düşen bütün renkleri soğurarak ışığın enerjisinin tamamını aldığı için beyaz tişörte göre daha çok ısınır (II doğru). Işığın şiddeti artırıldığında cisim yalnızca daha parlak görünür, rengi değişmez (III yanlış). C ve E, ışık şiddetinin cismin rengini değiştirdiğini sanır; A ise siyah yüzeyin enerji soğurmasını gözden kaçırır.
 
 ### Soru 3
-Beyaz ışık önce kırmızı bir filtreden, sonra cyan bir filtreden geçirilerek beyaz bir perdeye düşürülüyor.
+Beyaz bir kartonun yüzeyi, eşit oranda magenta ve cyan boya karıştırılarak boyanıyor. Boyanan karton kuruduktan sonra karanlık bir odada yalnız sarı ışıkla aydınlatılıyor.
 
-Perdede ne gözlenir?
+Buna göre karton hangi renkte görünür?
 
-A) Perde beyaz aydınlanır.
-B) Perde kırmızı aydınlanır.
-C) Perde mavi aydınlanır.
-D) Perde yeşil aydınlanır.
-E) Perdeye ışık ulaşmaz, perde karanlık kalır.
+A) Beyaz
+B) Mavi
+C) Sarı
+D) Yeşil
+E) Siyah
 
 **Cevap:** E
-**Çözüm:** Kırmızı filtreden yalnız kırmızı ışık geçer. Cyan filtre yeşil ve maviyi geçirir, kırmızıyı soğurur. İki filtrenin ortak geçirdiği renk olmadığı için perdeye ışık ulaşmaz. B, ikinci filtreyi yok sayar. C ve D, cyan filtrenin bileşenlerini kırmızı ışıktan "üretilebilir" sanır; filtre yalnız ışık soğurur, yeni renk üretmez. A, filtre renklerini ışık gibi toplar (kırmızı + cyan = beyaz).
+**Çözüm:** Magenta boya yeşili, cyan boya kırmızıyı soğurduğundan bu iki boyanın karışımı yalnızca maviyi yansıtır (beyaz ışıkta mavi görünür). Sarı ışık kırmızı ve yeşilden oluşur, içinde mavi yoktur; bu nedenle karton üzerine düşen ışığın tamamını soğurur ve siyah görünür. A, mavi ve sarı ışıkların tamamlayıcı olup beyaz vermesini cisim–ışık etkileşimiyle karıştırır. B, kartonun beyaz ışıktaki renginin her ışıkta korunduğunu sanır; D ise magenta + cyan karışımını cyan + sarı (yeşil) ile karıştırır.
 
 ## Özet kartı
 

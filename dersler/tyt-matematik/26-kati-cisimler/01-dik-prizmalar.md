@@ -3,7 +3,7 @@ baslik: Dik Prizmalar
 ders: tyt-matematik
 sure: 25 dk
 kaynak: MEBİ Konu Özeti 2aa5a0f3d5
-guncelleme: 2026-11-18
+guncelleme: 2026-12-14
 ---
 # Dik Prizmalar
 
@@ -174,18 +174,16 @@ E) 26
 **Çözüm:** Taban $n$ kenarlı ise ayrıt sayısı $3n$: $3n = 24$, $n = 8$. Yüz sayısı $n + 2 = 10$. $8$, iki tabanı unutmaktır; $16$ köşe sayısıdır; $12$ ise ayrıt sayısının yarısıdır.
 
 ### Soru 2
-![Ayrıtları 3, 4 ve 12 olan dikdörtgenler prizması. Kırmızı cisim köşegeni soru işaretiyle gösterilmiş.](gorsel/tyt-matematik/26-01-kd2.svg "Kırmızı çizgi alt ön sol köşeden üst arka sağ köşeye gidiyor.")
+Taban ayrıtları 20 cm ve 30 cm olan dikdörtgenler prizması biçimindeki boş bir kaba 6 litre su konduğunda su kaptan taşmıyor. Buna göre kaptaki suyun yüksekliği kaç cm'dir?
 
-Şekildeki dikdörtgenler prizmasının ayrıtları 3, 4 ve 12 birimdir. Kırmızı çizilen cisim köşegeninin uzunluğu kaç birimdir?
-
-A) 5
-B) 12
-C) 13
-D) 19
-E) 169
+A) 1
+B) 5
+C) 10
+D) 20
+E) 60
 
 **Cevap:** C
-**Çözüm:** $d^2 = 3^2 + 4^2 + 12^2 = 9 + 16 + 144 = 169$, $d = 13$. $5$ taban köşegenidir ($\sqrt{9 + 16}$); $19$ uzunlukların toplamı; $169$ karekökü almamaktır.
+**Çözüm:** $6 \text{ L} = 6000$ cm³ ve taban alanı $20 \cdot 30 = 600$ cm²'dir. $V = \text{Taban alanı} \cdot h$ bağıntısından $h = \dfrac{6000}{600} = 10$ cm bulunur. $1$, $1 \text{ L} = 100$ cm³ sanmaktır; $5$, iki taban alanına bölmektir; $20$, taban alanının yarısını ($300$) almaktır; $60$ ise taban alanı yerine taban çevresine ($100$) bölmektir.
 
 ### Soru 3
 Taban ayrıtı 5 cm, yüksekliği 8 cm olan kare dik prizmanın toplam alanı kaç cm²'dir?

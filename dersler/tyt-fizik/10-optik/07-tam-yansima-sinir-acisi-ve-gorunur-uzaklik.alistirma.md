@@ -2,7 +2,7 @@
 baslik: Tam Yansıma, Sınır Açısı ve Görünür Uzaklık · Alıştırma
 ders: tyt-fizik
 soru: 12
-guncelleme: 2026-12-01
+guncelleme: 2026-12-14
 ---
 # Alıştırma: Tam Yansıma, Sınır Açısı ve Görünür Uzaklık
 
@@ -187,15 +187,21 @@ E) P
 **Çözüm:** Işın merkeze doğru geldiği için eğri yüze dik girer, kırılmaz. O'da camdan havaya gitmek ister; gelme açısı ($50°$) sınır açısından ($42°$) büyük olduğundan **tam yansır**. Yansıyan ışın normalin öbür yanında yine $50°$ yapar ve merkezden çıkan bir yarıçap boyunca ilerler. Eğri yüze dik geldiği için oradan da kırılmadan çıkar: yol P'dir. N, eğri yüzde kırılma olduğunu sanır. K, gelme açısı sınır açısından küçük olsaydı izlenecek yoldur. L, gelme açısı sınır açısına eşit olsaydı izlenirdi. M, kırılmayı tümüyle yok sayar.
 
 ### Soru 12 · ÖSYM tarzı
-Bir göl kıyısında, su yüzeyinin $0{,}9$ m üstünde duran bir kuş ile su yüzeyinin $1{,}2$ m altında yüzen bir balık aynı düşey doğru üzerindedir. Balık kuşa tam yukarıya, dik doğrultuda bakıyor.
+İnternet verisi taşımada ve tıpta kullanılan endoskoplarda yer alan optik lifler, içine gönderilen ışığı lif duvarlarından art arda tam yansıtarak uzak mesafelere taşır.
 
-Balık kuşu kendisinden kaç m uzakta görür?
+Hava ortamında bulunan cam bir optik lifte gerçekleşen tam yansımayla ilgili,
 
-A) 1,8
-B) 2,1
-C) 2,4
-D) 2,5
-E) 2,8
+I. Aynı lifte mor ışığın sınır açısı, kırmızı ışığın sınır açısından küçüktür.
+II. Lif duvarındaki tam yansımada yansıma kanunu geçerlidir ve ışığın tamamı geri döner.
+III. Life gönderilen ışığın şiddeti artırılırsa lifle hava arasındaki sınır açısı küçülür.
+
+yargılarından hangileri doğrudur?
+
+A) Yalnız I
+B) Yalnız II
+C) I ve II
+D) II ve III
+E) I, II ve III
 
 **Cevap:** C
-**Çözüm:** Balık kendisinin yüzeye uzaklığını gerçek değeriyle ($1{,}2$ m) algılar; kırılma yalnızca kuşun yüzeye uzaklığını değiştirir. Gözlemci suda, cisim havada: kuş yüzeyden $0{,}9 \cdot \frac{4}{3} = 1{,}2$ m yukarıda görünür. Balığa uzaklık $1{,}2 + 1{,}2 = 2{,}4$ m. A, kuşun balığı gördüğü uzaklıktır ($0{,}9 + 1{,}2 \cdot \frac{3}{4} = 1{,}8$ m). B, kırılmayı yok sayan gerçek uzaklıktır. E, balığın kendi derinliğini de $\frac{4}{3}$ ile çarpar ($2{,}1 \cdot \frac{4}{3} = 2{,}8$). D, $\frac{4}{3}$ ile yanlış uzaklığı çarpar ($1{,}2 \cdot \frac{4}{3} + 0{,}9 = 2{,}5$).
+**Çözüm:** Camın kırılma indisi mor ışık için kırmızı ışıktan büyük olduğundan $\sin \theta_s = \frac{1}{n}$ bağıntısına göre mor ışığın sınır açısı daha küçüktür (I doğru). Tam yansımada yansıma kanunu geçerlidir ve ayna yüzeyindeki soğurmadan farklı olarak ışığın tamamı geri döner (II doğru). Sınır açısı yalnızca ortamların indislerine ve ışığın rengine bağlıdır; ışığın şiddeti sınır açısını değiştirmez (III yanlış). D ve E, parlak ışığın sınır açısını değiştirdiğini sanır; B ise renk ile sınır açısı arasındaki ters ilişkiyi gözden kaçırır.

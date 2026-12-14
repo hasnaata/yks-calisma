@@ -121,3 +121,6 @@ Fizik'te yeniden yazılan sorular yazmamış bir ajanca anahtar görülmeden ç�
 
 ## [2026-12-14] düzeltme | Ders içi tekrarlar: TYT Kimya (14 ders, 25 soru) ve TYT Türkçe (20 ders, 30 soru)
 Kimya ve Türkçe'de yeniden yazılan kalan sorular yazmamış bir ajanca anahtar görülmeden çözüldü: 61/61 uyum. Çözücünün notlarıyla iki ders bekletildi: Atom Modelleri (Kimya 2.1) K1'de olumsuz ifade kalın yazıldı; Noktalama İşaretleri 2 (Türkçe 6.2) K1'in E seçeneği, alıştırmadaki Soru 3'ün doğru seçeneğini soru işaretiyle birlikte verdiği için değiştirildi. İkisi kör çözümden sonra yayımlanacak.
+
+## [2026-12-14] düzeltme | Ders içi tekrarlar: altı optik dersi (TYT Fizik 10.5–10.11, 12 soru) ve TYT Matematik 26.1, 26.4 (2 soru)
+Bugün yeniden yazılan 14 soru yazmamış bir ajanca anahtar görülmeden çözüldü: 14/14 uyum, not yok. Fizik'te tekrar çiftleri için yazım böylece bitti (46 dersin 44'ü yayında; 5.6 ve 9.4 son kör çözümü bekliyor).

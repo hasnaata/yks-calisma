@@ -3,7 +3,7 @@ baslik: Küresel Aynalarda Görüntü Oluşumu
 ders: tyt-fizik
 sure: 20 dk
 kaynak: "MEBİ Konu Özeti c5f7dbf683"
-guncelleme: 2026-12-01
+guncelleme: 2026-12-14
 ---
 # Küresel Aynalarda Görüntü Oluşumu
 
@@ -211,18 +211,18 @@ E) II ve III
 **Çözüm:** Düzlem aynada görüntü düzdür ama cisimle aynı boydadır, büyük değildir (I olmaz). Çukur aynada cisim F ile ayna arasına konursa görüntü sanal, düz ve cisimden büyüktür (II olur). Tümsek aynada görüntü düzdür ama her zaman cisimden küçüktür (III olmaz). D, düzlem aynadaki "düz" görüntüyü büyük sanır. E ve C, tümsek aynanın görüntüyü büyüttüğünü sanır.
 
 ### Soru 3
-Odak uzaklığı $12$ cm olan bir çukur aynanın önüne, aynadan $24$ cm uzağa bir cisim konuyor.
+Bir çukur aynanın odak noktası (F) ile tepe noktası (T) arasında bulunan bir cisim, asal eksen boyunca aynaya doğru bir miktar yaklaştırılıyor.
 
-Cismin görüntüsünün aynaya uzaklığı kaç cm'dir?
+Bu sırada cismin görüntüsünün aynaya uzaklığı ve boyu için ne söylenebilir?
 
-A) 6
-B) 12
-C) 18
-D) 24
-E) 36
+A) Aynadan uzaklaşır ve büyür.
+B) Aynadan uzaklaşır ve küçülür.
+C) Aynaya yaklaşır ve büyür.
+D) Aynaya yaklaşır ve küçülür.
+E) Aynaya yaklaşır, boyu değişmez.
 
 **Cevap:** D
-**Çözüm:** $24$ cm $= 2f$; cisim tam merkezdedir (M). Cismin ucundan paralel gelen ışın F'den geçer, F'den geçen ışın paralel yansır; bu iki ışın yine M'nin bulunduğu düşey doğru üzerinde, eksenin altında kesişir. Görüntü M'de, aynadan $24$ cm uzakta, gerçek, ters ve cisimle aynı boydadır. B, görüntünün F'de oluştuğunu sanır; bu yalnızca sonsuzdaki cisim için doğrudur. E, $3f$ yazar. C, $1{,}5f$ yazar; bu cismin $3f$'de olduğu durumdur.
+**Çözüm:** Cisim F ile T arasındayken oluşan görüntü aynanın arkasında, sanal, düz ve cisimden büyüktür. Cisim bu aralıkta aynaya doğru yaklaştırıldıkça sanal görüntü de aynaya yaklaşır ve boyu küçülerek cismin boyuna doğru iner. A, cismin sonsuzdan F'ye yaklaşırken gerçek görüntünün uzaklaşıp büyümesi kuralını yanlış bölgeye uygular. C, tümsek aynadaki gibi cisim yaklaştıkça görüntünün büyüdüğünü sanır; E ise görüntüyü düzlem aynadaki gibi sabit boylu kabul eder.
 
 ## Özet kartı
 

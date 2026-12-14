@@ -3,7 +3,7 @@ baslik: Düzgün Dört Yüzlü
 ders: tyt-matematik
 sure: 20 dk
 kaynak: MEBİ Konu Özeti 0e0c5c451f
-guncelleme: 2026-11-18
+guncelleme: 2026-12-14
 ---
 # Düzgün Dört Yüzlü
 
@@ -174,16 +174,16 @@ E) $18\sqrt{2}$
 **Çözüm:** $[TD]$ ve $[CD]$, $TAB$ ve $CAB$ yüzlerinin yükseklikleridir: ikisi de $3\sqrt{3}$. $T$'den tabana inen dikmenin ayağı $H$, $[CD]$ kenarortayının üzerindedir; yani $[TH]$, $TDC$ üçgeninin $[DC]$ tabanına ait yüksekliğidir: $|TH| = 2\sqrt{6}$. Alan $= \dfrac{3\sqrt{3} \cdot 2\sqrt{6}}{2} = 3\sqrt{18} = 9\sqrt{2}$. $9\sqrt{3}$ bir yüzün alanıdır; $18\sqrt{2}$ dört yüzlünün hacmidir; $6\sqrt{2}$, tabanı $|CH| = 2\sqrt{3}$ almaktır; $3\sqrt{6}$ ise tabanı $|AD| = 3$ almaktır.
 
 ### Soru 3
-Bir düzgün dört yüzlünün bütün ayrıtlarının uzunlukları toplamı $24$ cm'dir. Bu dört yüzlünün yüzey alanı kaç cm²'dir?
+Bir ayrıtı $2$ cm olan bir küpün dört köşesi yüz köşegenleriyle birleştirilerek bir düzgün dört yüzlü oluşturuluyor. Bu düzgün dört yüzlünün yüzey alanı kaç cm²'dir?
 
 A) $2\sqrt{3}$
 B) $4\sqrt{3}$
-C) $8\sqrt{3}$
-D) $16\sqrt{3}$
-E) $36\sqrt{3}$
+C) $6\sqrt{3}$
+D) $8\sqrt{3}$
+E) $12\sqrt{3}$
 
 **Cevap:** D
-**Çözüm:** $6a = 24 \Rightarrow a = 4$. $A = a^2\sqrt{3} = 16\sqrt{3}$. $4\sqrt{3}$, yalnız bir yüzün alanıdır (ya da 12 ayrıt sayıp $a = 2$ almaktır); $36\sqrt{3}$, 4 ayrıt sayıp $a = 6$ almaktır; $8\sqrt{3}$ iki yüzün, $2\sqrt{3}$ ise yarım yüzün alanıdır.
+**Çözüm:** Dört yüzlünün her ayrıtı küpün bir yüz köşegenidir, yani $a = 2\sqrt{2}$ cm'dir. Düzgün dört yüzlünün yüzey alanı $A = a^2\sqrt{3} = (2\sqrt{2})^2\sqrt{3} = 8\sqrt{3}$ cm² bulunur. $4\sqrt{3}$, dört yüzlünün ayrıtını küpün ayrıtı ($2$) sanmaktır; $2\sqrt{3}$ yalnız bir yüzün, $6\sqrt{3}$ üç yüzün, $12\sqrt{3}$ ise ayrıtı cisim köşegeni ($2\sqrt{3}$) sanmanın ya da altı yüz saymanın sonucudur.
 
 ## Özet kartı
 

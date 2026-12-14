@@ -3,7 +3,7 @@ baslik: Tam Yansıma, Sınır Açısı ve Görünür Uzaklık
 ders: tyt-fizik
 sure: 20 dk
 kaynak: "MEBİ Konu Özeti 2b19e80ff2"
-guncelleme: 2026-12-01
+guncelleme: 2026-12-14
 ---
 # Tam Yansıma, Sınır Açısı ve Görünür Uzaklık
 
@@ -206,18 +206,16 @@ E) Tamamı suya geri yansır.
 **Çözüm:** Işın çok kırıcı ortamdan (su) az kırıcı ortama (hava) gidiyor ve gelme açısı ($60°$) sınır açısından ($49°$) büyük. Bu iki koşul birlikte tam yansıma demektir; ışın $60°$ yansıma açısıyla suya döner. C, gelme açısı sınır açısından küçük olsaydı doğru olurdu. D, gelme açısı tam $49°$ olsaydı doğru olurdu. A, havadan suya geçişi anlatır. B yalnızca dik gelen ışın için geçerlidir.
 
 ### Soru 2
-Derinliği $60$ cm olan su dolu bir akvaryumun dibindeki bir taşa tam yukarıdan bakılıyor.
-
-Taş, su yüzeyinden kaç cm derinde görünür? ($n_{su} = \frac{4}{3}$, $n_{hava} = 1$)
+Kırılma indisi $2{,}0$ olan saydam K ortamından kırılma indisi $1{,}6$ olan saydam L ortamına geçen tek renkli bir ışık için sınır açısı kaç derecedir? ($\sin 30° = 0{,}5$; $\sin 37° = 0{,}6$; $\sin 53° = 0{,}8$)
 
 A) 30
-B) 40
-C) 45
+B) 37
+C) 53
 D) 60
-E) 80
+E) 90
 
 **Cevap:** C
-**Çözüm:** Gözlemci havada, cisim suda: $h' = 60 \cdot \frac{1}{4/3} = 60 \cdot \frac{3}{4} = 45$ cm. Taş daha sığda görünür. E, kesri ters kurup $60 \cdot \frac{4}{3}$ hesaplar; bu sudan havadaki cisme bakış içindir. D, kırılmayı yok sayar. B, suyun indisi yerine camın indisini ($1{,}5$) kullanıp $60 \cdot \frac{2}{3}$ hesaplar. A, derinliği yarıya indirir; görünür derinlik gerçeğin yarısı değil, $\frac{3}{4}$'üdür.
+**Çözüm:** Sınır açısı $\sin \theta_s = \frac{n_{az}}{n_{çok}} = \frac{1{,}6}{2{,}0} = 0{,}8$ bağıntısıyla bulunur; sinüsü $0{,}8$ olan açı $53°$'dir. A, L ortamını hava sanıp $\frac{1}{2{,}0} = 0{,}5$ üzerinden $30°$ bulur. B, $53°$'nin tümlerini alır ya da $\sin 37°$ ile $\sin 53°$'ü karıştırır. E ise sınır açısını, kırılma açısı olan $90°$ ile karıştırır.
 
 ### Soru 3
 Aynı renkteki ışık için havaya göre sınır açısı camda $42°$, elmasta $24°$'dir.

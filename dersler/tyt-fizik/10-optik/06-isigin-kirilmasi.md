@@ -3,7 +3,7 @@ baslik: Işığın Kırılması
 ders: tyt-fizik
 sure: 20 dk
 kaynak: "MEBİ Konu Özeti 70f4a49deb"
-guncelleme: 2026-12-01
+guncelleme: 2026-12-14
 ---
 # Işığın Kırılması
 
@@ -191,27 +191,25 @@ E) Elmastan cama
 **Çözüm:** Sığ bölgeye geçen su dalgası yavaşlar ve dalga boyu kısalır. Işıkta bunun karşılığı, ışığın yavaşladığı geçiştir: az kırıcı ortamdan çok kırıcı ortama. Seçeneklerde yalnızca havadan suya geçişte indis büyür ($1 \to \frac{4}{3}$). A, B, D ve E'de ışık indisi daha küçük ortama geçer ve hızlanır; bu, sığdan derine geçen su dalgasına benzer.
 
 ### Soru 2
-Havadan kırılma indisi $\frac{4}{3}$ olan suya gelen bir ışığın gelme açısı $53°$'dir.
+Işık, mutlak kırılma indisi $1{,}6$ olan X ortamından mutlak kırılma indisi $2{,}0$ olan Y ortamına geçiyor.
 
-Işığın kırılma açısı kaç derecedir? ($\sin 37° = 0{,}6$; $\sin 53° = 0{,}8$)
+Buna göre Y ortamının X ortamına göre bağıl kırılma indisi kaçtır?
 
-A) 30
-B) 37
-C) 45
-D) 53
-E) 60
+A) $0{,}8$
+B) $1{,}25$
+C) $2{,}0$
+D) $3{,}2$
+E) $3{,}6$
 
 **Cevap:** B
-**Çözüm:** Snell yasası: $1 \cdot \sin 53° = \frac{4}{3} \cdot \sin r$, yani $0{,}8 = \frac{4}{3} \sin r$ ve $\sin r = 0{,}6$. Buradan $r = 37°$. D, ışığın kırılmadan geçtiğini sanır. E, ışığın normalden uzaklaştığını sanır; oysa suya giren ışık normale yaklaşır, $r$ gelme açısından küçük olmalıdır.
+**Çözüm:** İkinci ortamın birinci ortama göre bağıl kırılma indisi $n_{Y,X} = \frac{n_Y}{n_X}$'dir. Buradan $n_{Y,X} = \frac{2{,}0}{1{,}6} = 1{,}25$ bulunur. A, oranı ters kurarak $\frac{n_X}{n_Y} = 0{,}8$ yazar. C, yalnızca Y'nin mutlak indisini alır; D indisleri çarpar ($3{,}2$), E ise toplar ($3{,}6$).
 
 ### Soru 3
-Bir ışık ışını K ortamından L ortamına geçerken normale yaklaşarak kırılıyor.
+Işığın kırılması ve kırılma indisiyle ilgili,
 
-Buna göre,
-
-I. L'nin kırılma indisi K'ninkinden büyüktür.
-II. Işığın L'deki sürati K'dekinden büyüktür.
-III. Işığın L'deki dalga boyu K'dekinden küçüktür.
+I. Bir maddenin kırılma indisi, üzerine gönderilen ışığın gelme açısına ve ışığın şiddetine bağlı değildir.
+II. Özkütlesi sudan küçük olan bir saydam sıvının kırılma indisi de mutlaka sudan küçüktür.
+III. Işık kırılmada tersinir yol izler; bir ortamdan öbürüne hangi yolu izleyerek geçmişse ters yönde de aynı yolu izler.
 
 yargılarından hangileri doğrudur?
 
@@ -222,7 +220,7 @@ D) I ve III
 E) I, II ve III
 
 **Cevap:** D
-**Çözüm:** Normale yaklaşma, ışığın L'de normalle daha küçük açı yaptığı anlamına gelir; $n \cdot \sin(\text{açı})$ sabit olduğundan $n_L > n_K$ (I doğru). İndis büyükse sürat küçüktür, $v = \frac{c}{n}$ (II yanlış). Frekans değişmez, sürat azalır; $\lambda = \frac{v}{f}$ olduğundan dalga boyu kısalır (III doğru). C ve E, indisi büyük ortamda ışığın hızlandığını sanır.
+**Çözüm:** Kırılma indisi maddenin cinsine ve ışığın rengine bağlıdır; gelme açısına ya da ışığın şiddetine bağlı değildir (I doğru). Optikte "çok yoğun ortam" özkütlesi değil kırılma indisi büyük ortam demektir; örneğin zeytinyağı suda yüzmesine karşın kırılma indisi sudan büyüktür (II yanlış). Kırılmada ışık tersinir yol izler; ikinci ortamdan aynı açıyla geri gönderilen ışın birinci ortama eski geliş doğrultusundan çıkar (III doğru). C ve E, optik yoğunluğu özkütleyle karıştırır; A ise ışığın tersinirliğini gözden kaçırır.
 
 ## Özet kartı
 
