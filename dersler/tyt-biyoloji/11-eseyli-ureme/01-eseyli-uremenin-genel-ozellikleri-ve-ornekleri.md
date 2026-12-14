@@ -3,7 +3,7 @@ baslik: Eşeyli Üremenin Genel Özellikleri ve Örnekleri
 ders: tyt-biyoloji
 sure: 15 dk
 kaynak: MEBİ Konu Özeti 225a221a17
-guncelleme: 2026-11-17
+guncelleme: 2026-12-13
 ---
 # Eşeyli Üremenin Genel Özellikleri ve Örnekleri
 
@@ -128,16 +128,16 @@ E) 156
 **Çözüm:** Gametler mayozla oluşur ve haploittir: $78 / 2 = 39$.
 
 ### Soru 2
-Aşağıdakilerden hangisi eşeyli üremede kalıtsal çeşitliliğe katkı **sağlamaz**?
+Erkek ve dişi üreme organlarını aynı vücutta taşıyan bir canlının kendi kendini dölleyerek yeni bireyler oluşturmasıyla ilgili aşağıdaki ifadelerden hangisi doğrudur?
 
-A) Krossing over
-B) Homolog kromozomların rastgele ayrılması
-C) Gametlerin şansa bağlı birleşmesi
-D) Zigotun mitozla bölünmesi
-E) Farklı iki atanın genlerinin birleşmesi
+A) Tek bir ata birey görev aldığı için eşeysiz üreme sayılır.
+B) Oluşan bütün yavrular ana bireyin birebir kalıtsal kopyasıdır.
+C) Bu süreçte yalnızca mitoz bölünme görülür, mayoz gerçekleşmez.
+D) Gamet oluşumu ve döllenme içerdiği için eşeyli üremedir.
+E) Oluşan zigotun kromozom sayısı ana bireyin yarısı kadardır.
 
 **Cevap:** D
-**Çözüm:** Mitoz kalıtsal olarak aynı hücreler oluşturur; zigotun gelişimini sağlar ama çeşitlilik oluşturmaz. Diğer seçenekler çeşitlilik kaynaklarıdır.
+**Çözüm:** Bir üreme olayının eşeyli sayılması için iki ayrı ata şart değildir; gametlerin mayozla oluşup döllenmeyle birleşmesi o olayı eşeyli üreme yapar (A ve C yanlıştır). Mayoz ve döllenme gerçekleştiği için oluşan yavrular ana bireyin birebir kopyası olmak zorunda değildir (B yanlıştır). Döllenme sonucunda iki haploit gamet birleştiğinden zigotun kromozom sayısı ana bireyle aynı ($2n$) olur (E yanlıştır).
 
 ### Soru 3
 Aşağıdaki canlılardan hangisinde eşeyli üreme **görülmez**?

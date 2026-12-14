@@ -3,7 +3,7 @@ baslik: Erozyon, Doğal Hayat Alanlarının Tahribi ve Orman Yangınları, Biyol
 ders: tyt-biyoloji
 sure: 15 dk
 kaynak: MEBİ Konu Özeti d33548b0fb
-guncelleme: 2026-11-17
+guncelleme: 2026-12-13
 ---
 # Erozyon, Doğal Hayat Alanlarının Tahribi ve Orman Yangınları, Biyolojik Çeşitliliğin Azalması
 
@@ -127,16 +127,16 @@ Türkiye, dünyanın başka hiçbir yerinde bulunmayan **endemik** bitki türler
 ## Kendini dene
 
 ### Soru 1
-Aşağıdakilerden hangisi erozyon riskini artırır?
+Ekosistemlerin bozulması ve doğanın kendini yenileme gücüyle ilgili aşağıdaki ifadelerden hangisi doğrudur?
 
-A) Eğimli arazilerin teraslanması
-B) Çıplak arazilerin ağaçlandırılması
-C) Bitki örtüsünün tahrip edilmesi
-D) Toprağın eğime dik sürülmesi
-E) Ormanların korunması
+A) Doğal afetler sonrası ekosistemler hiçbir zaman yeniden dengelenemez.
+B) İnsanın kaynakları yoğun tüketmesi doğanın yenilenme gücünü artırır.
+C) Ekosistemler doğal etkenlere karşı zamanla kendini yenileyebilir.
+D) Yaban hayatının tahrip edilmesi insan yaşamını doğrudan etkilemez.
+E) Av–avcı ilişkilerindeki dalgalanmalar tüm ekosistemleri kalıcı bozar.
 
 **Cevap:** C
-**Çözüm:** Bitki kökleri toprağı tutar. Bitki örtüsü yok olduğunda toprak su ve rüzgârla kolayca taşınır. Diğer seçenekler erozyonu önleyen uygulamalardır.
+**Çözüm:** Ekosistemler doğal afetler, av–avcı ilişkileri ve iklim dalgalanmaları gibi doğal etkenlerin oluşturduğu dengesizlikleri zamanla dengeleyerek kendini yenileyebilir (A ve E yanlıştır). Ancak insanın doğal kaynakları tükenmez sanarak bilinçsizce kullanması doğanın bu yenilenme gücünü azaltır (B yanlıştır). Ayrıca insan biyoçeşitliliğin bir parçası olduğundan yaban hayatının ve türlerin tahribi insanı da doğrudan etkiler (D yanlıştır).
 
 ### Soru 2
 Verimli üst toprak katmanını erozyonla kaybeden arazilerde aşağıdakilerden hangisi başlar?
@@ -151,16 +151,16 @@ E) Sera etkisi
 **Çözüm:** Verimli katmanı yitiren toprak suyu tutamaz, bitki yetiştiremez ve zamanla çölleşir.
 
 ### Soru 3
-Aşağıdakilerden hangisi orman yangınlarının insan kaynaklı nedenlerinden biridir?
+Biyolojik çeşitlilik ve yaban hayatıyla ilgili aşağıdaki ifadelerden hangisi doğrudur?
 
-A) Yıldırım düşmesi
-B) Anız yakılması
-C) Yanardağ patlaması
-D) Aşırı sıcaklık
-E) Kum fırtınası
+A) Biyolojik çeşitlilik yalnızca omurgalı hayvan türlerinin sayısını gösterir.
+B) Canlıların genetik çeşitliliğiyle birlikte ekosistem çeşitliliğini kapsar.
+C) Yaban hayatı yalnızca insan eliyle kurulmuş tarım alanlarından oluşur.
+D) Endemik türler yeryüzünün bütün kıtalarında yaygın biçimde görülebilir.
+E) Biyoçeşitliliğin azalması insanın temiz su ve gıdaya erişimini etkilemez.
 
 **Cevap:** B
-**Çözüm:** Ormana yakın tarlalarda anız yakılması insan kaynaklı bir yangın nedenidir. Yıldırım, yanardağ patlaması ve yüksek sıcaklık doğal nedenlerdir; kum fırtınası yangın nedeni değildir.
+**Çözüm:** Biyolojik çeşitlilik yalnızca hayvan türlerinin sayısını değil, yeryüzündeki bütün canlıların genetik çeşitliliğini ve yaşadıkları ekosistemlerin çeşitliliğini birlikte kapsar (A yanlıştır). Yaban hayatı doğal yaşam alanlarındaki bitki ve hayvan topluluklarıdır (C yanlıştır), endemik türler ise dünyanın yalnızca belirli bir bölgesinde bulunur (D yanlıştır). Biyoçeşitliliğin azalması insanın temiz su, temiz hava ve sağlıklı gıdaya erişimini de doğrudan zorlaştırır (E yanlıştır).
 
 ## Özet kartı
 

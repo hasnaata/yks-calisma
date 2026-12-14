@@ -3,7 +3,7 @@ baslik: Genetik Varyasyonların Kaynakları ve Biyolojik Çeşitlilik
 ders: tyt-biyoloji
 sure: 15 dk
 kaynak: MEBİ Konu Özeti ac2592db80
-guncelleme: 2026-11-17
+guncelleme: 2026-12-13
 ---
 # Genetik Varyasyonların Kaynakları ve Biyolojik Çeşitlilik
 
@@ -118,28 +118,28 @@ Bir ekosistemde yaşayan canlıların **çeşitliliği ve sayısı** biyolojik �
 ## Kendini dene
 
 ### Soru 1
-Aşağıdakilerden hangisi tür içi genetik varyasyonun kaynaklarından biri **değildir**?
+Eşeyli üreyen bir popülasyonda tür içi genetik varyasyonu oluşturan kaynaklar incelendiğinde, var olan alelleri yeniden bir araya getirmekle kalmayıp **yeni bir alelin** ortaya çıkmasını sağlayabilen tek kaynak aşağıdakilerden hangisidir?
 
 A) Krossing over
-B) Mutasyon
-C) Rastgele döllenme
-D) Mitoz bölünme
-E) Homolog kromozomların bağımsız dağılımı
+B) Rastgele döllenme
+C) Bağımsız dağılım
+D) Mutasyon
+E) Modifikasyon
 
 **Cevap:** D
-**Çözüm:** Mitoz, ana hücreyle aynı kalıtsal yapıda hücreler oluşturur; çeşitlilik sağlamaz. Diğer dört seçenek varyasyonun kaynaklarıdır.
+**Çözüm:** Krossing over, homolog kromozomların bağımsız dağılımı ve rastgele döllenme popülasyonda zaten var olan alellerden yeni gen kombinasyonları oluşturur (A, B ve C yanlıştır). Genin nükleotit dizilimini değiştirerek yeni bir alel ortaya çıkarabilen tek kaynak mutasyondur. Modifikasyon ise genin yapısını değil işleyişini değiştirdiği için yeni alel oluşturmaz (E yanlıştır).
 
 ### Soru 2
-Eşeyli üreyen bir canlının deri hücresinde meydana gelen bir mutasyon için aşağıdakilerden hangisi söylenebilir?
+Biyolojik çeşitlilik ve genetik çeşitlilikle ilgili aşağıdaki ifadelerden hangisi doğrudur?
 
-A) Yalnızca mutasyonun gerçekleştiği bireyi etkiler.
-B) Canlının bütün yavrularına aktarılır.
-C) Yavruların yalnızca yarısına aktarılır.
-D) Türün bütün bireylerinde görülür.
-E) Yalnızca erkek yavrulara aktarılır.
+A) Genetik çeşitlilik, biyolojik çeşitliliğin temelini oluşturur.
+B) Biyolojik çeşitlilik yalnızca omurgalı hayvan türlerini kapsar.
+C) Farklı iklimlerdeki tilkilerin kürk farkı yalnızca modifikasyondur.
+D) İnsan nüfusu arttıkça biyolojik çeşitliliğin korunma gereği azalır.
+E) Genetik çeşitliliği düşük olan popülasyonlar değişen ortama kolay uyar.
 
 **Cevap:** A
-**Çözüm:** Vücut hücrelerindeki mutasyonlar gametlere geçmediğinden kalıtsal değildir; yalnızca o bireyi etkiler. Yavrulara aktarılabilen mutasyonlar üreme hücrelerinde ya da üreme ana hücrelerinde gerçekleşenlerdir.
+**Çözüm:** Tür içinde ve türler arasında ortaya çıkan kalıtsal farklılıklar genetik çeşitliliği oluşturur ve genetik çeşitlilik biyolojik çeşitliliğin temelidir. Biyolojik çeşitlilik yalnızca hayvanları değil bitki ve mikroorganizmaları da kapsar (B yanlıştır). Artan insan nüfusunun besin, ilaç ve ham madde ihtiyaçları için biyolojik çeşitliliğin korunması zorunludur (D yanlıştır).
 
 ### Soru 3
 Aşağıdakilerden hangisi mutajen olarak kabul **edilmez**?

@@ -3,7 +3,7 @@ baslik: Mayozun Genel Özellikleri ve Evreleri
 ders: tyt-biyoloji
 sure: 25 dk
 kaynak: MEBİ Konu Özeti b882896bf2
-guncelleme: 2026-11-17
+guncelleme: 2026-12-13
 ---
 # Mayozun Genel Özellikleri ve Evreleri
 
@@ -173,16 +173,16 @@ E) Anafaz II
 **Çözüm:** Anafaz I'de homolog kromozomlar, anafaz II'de kardeş kromatitler ayrılır.
 
 ### Soru 3
-Aşağıdakilerden hangisi mayozda görülüp mitozda **görülmez**?
+Mayozda gerçekleşen krossing over olayıyla ilgili aşağıdaki ifadelerden hangisi doğrudur?
 
-A) DNA'nın eşlenmesi
-B) İğ ipliklerinin oluşması
-C) Homolog kromozomların sinapsis yapması
-D) Çekirdek zarının kaybolması
-E) Sitoplazmanın bölünmesi
+A) Aynı kromozomun iki kardeş kromatiti arasında parça değişimidir.
+B) Gerçekleşmediği bir mayozda hiçbir kalıtsal çeşitlilik oluşmaz.
+C) Homolog kromozomların kardeş olmayan kromatitleri arasında olur.
+D) Aynı kromozomdaki iki gen yaklaştıkça gerçekleşme olasılığı artar.
+E) Her mayoz bölünmede istisnasız olarak mutlaka gerçekleşmektedir.
 
 **Cevap:** C
-**Çözüm:** Sinapsis, tetrat ve krossing over yalnızca mayozun profaz I evresinde görülür. Diğer olaylar iki bölünmede de ortaktır.
+**Çözüm:** Krossing over, homolog kromozomların kardeş olmayan kromatitleri arasında gerçekleşen parça (gen) değişimidir; kardeş kromatitler zaten birbirinin kopyası olduğundan aralarındaki değişim çeşitlilik sağlamaz (A yanlıştır). Krossing over her mayozda gerçekleşmek zorunda değildir ve gerçekleşmediğinde de homolog kromozomların rastgele dağılımı kalıtsal çeşitlilik oluşturur (B ve E yanlıştır). Ayrıca aynı kromozom üzerindeki iki gen birbirinden uzaklaştıkça aralarında krossing over olasılığı artar (D yanlıştır).
 
 ## Özet kartı
 

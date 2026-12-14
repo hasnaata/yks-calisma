@@ -3,7 +3,7 @@ baslik: Ekosistemde Madde ve Enerji Akışı
 ders: tyt-biyoloji
 sure: 25 dk
 kaynak: MEBİ Konu Özeti 18e48d60ea
-guncelleme: 2026-11-17
+guncelleme: 2026-12-13
 ---
 # Ekosistemde Madde ve Enerji Akışı
 
@@ -162,16 +162,18 @@ E) Beşinci
 **Çözüm:** Buğday birinci (üretici), fare ikinci (birincil tüketici), yılan üçüncü (ikincil tüketici), kartal dördüncü trofik düzeydedir.
 
 ### Soru 3
-Besin piramidinde üreticilerden son tüketiciye doğru gidildikçe aşağıdakilerden hangisi **artar**?
+Bir ekosistemdeki besin ağında yer alan bir tilki, hem doğrudan böğürtlen meyvelerini yemekte hem de otlarla beslenen tavşanları avlamaktadır.
 
-A) Biyolojik birikim
-B) Toplam biyokütle
-C) Birey sayısı
-D) Aktarılan enerji
-E) Üreme hızı
+Bu durumla ilgili aşağıdaki yargılardan hangisine ulaşılır?
+
+A) Aynı canlı türü besin ağında farklı trofik düzeylerde yer alabilir.
+B) Tilki bu ekosistemde yalnızca birinci trofik düzeyde bulunmaktadır.
+C) Besin ağlarında her tüketici türü tek bir besin kaynağına bağlıdır.
+D) Tilki tavşanla beslendiğinde doğrudan üretici basamağına geçmektedir.
+E) Besin ağındaki enerji akışı tüketiciden üreticiye doğru tersine döner.
 
 **Cevap:** A
-**Çözüm:** Parçalanamayan maddeler her basamakta daha yoğun birikir. Biyokütle, birey sayısı, aktarılan enerji ve üreme hızı yukarı doğru azalır.
+**Çözüm:** Doğada farklı besin zincirlerinin kesişmesiyle oluşan besin ağlarında bir canlı birden fazla türle beslenebilir ve buna bağlı olarak farklı trofik düzeylerde yer alabilir. Tilki böğürtlen yediğinde ikinci trofik düzeyde (birincil tüketici), tavşan yediğinde ise üçüncü trofik düzeyde (ikincil tüketici) bulunur. Birinci trofik düzey yalnızca üreticilere aittir (B ve D yanlıştır) ve enerji akışı daima üreticiden tüketiciye doğru tek yönlüdür (E yanlıştır).
 
 ## Özet kartı
 

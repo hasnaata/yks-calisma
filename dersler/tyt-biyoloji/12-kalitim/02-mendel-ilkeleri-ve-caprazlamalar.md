@@ -3,7 +3,7 @@ baslik: Mendel İlkeleri ve Çaprazlamalar
 ders: tyt-biyoloji
 sure: 25 dk
 kaynak: MEBİ Konu Özeti 3b0d17daba
-guncelleme: 2026-12-12
+guncelleme: 2026-12-13
 ---
 # Mendel İlkeleri ve Çaprazlamalar
 
@@ -190,16 +190,16 @@ E) Üç farklı genotip görülür.
 **Çözüm:** AA yalnızca A, aa yalnızca a gameti verir. Yavruların tamamı Aa genotipli ve baskın fenotiplidir (benzerlik ilkesi).
 
 ### Soru 2
-Aa × Aa çaprazlamasından homozigot çekinik bir yavru oluşma olasılığı kaçtır?
+Mendel'in kalıtım deneylerinde özellikle bezelye bitkisini seçmesinin sağladığı kolaylıklar arasında aşağıdakilerden hangisi **yer almaz**?
 
-A) $\frac{1}{8}$
-B) $\frac{1}{4}$
-C) $\frac{1}{2}$
-D) $\frac{2}{3}$
-E) $\frac{3}{4}$
+A) Kısa sürede üreyip her kuşakta çok sayıda yavru vermesi
+B) Yalnızca eşeysiz vejetatif yöntemlerle çoğaltılabilmesi
+C) Kendi kendini dölleyebildiği için arı döl elde edilmesinin kolay olması
+D) Yapay çapraz döllenmeye uygun çiçek yapısına sahip olması
+E) Gözle kolayca ayırt edilebilen zıt karakterler taşıması
 
 **Cevap:** B
-**Çözüm:** Her ebeveyn a gametini $\frac{1}{2}$ olasılıkla verir: $\frac{1}{2} \cdot \frac{1}{2} = \frac{1}{4}$. Punnett karesindeki dört kutudan yalnızca biri aa'dır.
+**Çözüm:** Mendel kalıtım yasalarını bezelyeleri eşeyli olarak (kendileştirme ve çapraz döllenmeyle) çaprazlayarak ortaya koymuştur; dolayısıyla yalnızca eşeysiz çoğaltılabilme bezelyenin seçilme nedeni değildir. Bezelye hızlı üremesi, çok yavru vermesi, kendi kendini dölleyerek arı döl oluşturabilmesi, yapay döllenmeye uygun olması ve belirgin zıt karakterler taşıması nedeniyle seçilmiştir (A, C, D ve E doğrudur).
 
 ### Soru 3
 Genleri bağımsız olan AaBb genotipli iki bireyin çaprazlanmasından oluşabilecek fenotip ve genotip çeşidi sayıları sırasıyla aşağıdakilerin hangisinde verilmiştir?

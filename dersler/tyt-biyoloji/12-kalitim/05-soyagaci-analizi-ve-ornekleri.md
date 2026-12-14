@@ -3,7 +3,7 @@ baslik: Soyağacı Analizi ve Örnekleri
 ders: tyt-biyoloji
 sure: 25 dk
 kaynak: MEBİ Konu Özeti 3c8b563fa0
-guncelleme: 2026-11-17
+guncelleme: 2026-12-13
 ---
 # Soyağacı Analizi ve Örnekleri
 
@@ -178,18 +178,16 @@ Bireyin genotipi kesinse (örneğin babası hasta olan sağlıklı birey kesin A
 ## Kendini dene
 
 ### Soru 1
-Bir soyağacında özelliği göstermeyen bir anne ile babanın, özelliği gösteren bir kız çocuğu vardır.
+Otozomal çekinik bir hastalığın izlendiği soyağaçlarında, mutasyon olmadığı varsayıldığında aşağıdaki bireylerden hangisinin genotipi **kesin olarak bilinemez**?
 
-Bu özelliğin kalıtımı aşağıdakilerden hangisidir?
-
-A) Otozomal baskın
-B) X'e bağlı baskın
-C) X'e bağlı çekinik
-D) Otozomal çekinik
-E) Y'ye bağlı
+A) Hastalığı fenotipinde gösteren bir erkek birey
+B) Hasta bir çocuğu bulunan sağlıklı bir anne
+C) Annesi hasta olan sağlıklı bir kız çocuğu
+D) Taşıyıcı anne babanın sağlıklı bir çocuğu
+E) Babası hasta olan sağlıklı bir erkek çocuğu
 
 **Cevap:** D
-**Çözüm:** Sağlıklı anne babadan hasta çocuk doğduğuna göre özellik çekiniktir. X'e bağlı çekinik olsaydı hasta kızın ($X^aX^a$) babası $X^aY$, yani hasta olurdu. Baba sağlıklı olduğundan özellik otozomal çekiniktir.
+**Çözüm:** Otozomal çekinik bir hastalıkta taşıyıcı anne babanın ($Aa \times Aa$) sağlıklı fenotipli bir çocuğu $AA$ ya da $Aa$ genotipli olabilir; dolayısıyla genotipi kesin olarak bilinemez. Hastalığı gösteren birey kesinlikle $aa$ (A), hasta çocuğu ya da hasta anne babası bulunan sağlıklı bireyler ise bir çekinik alel taşıdıkları için kesinlikle $Aa$ genotiplidir (B, C ve E).
 
 ### Soru 2
 X kromozomuna bağlı çekinik bir özelliğin soyağacında, mutasyon olmadığına göre aşağıdakilerden hangisi **görülemez**?

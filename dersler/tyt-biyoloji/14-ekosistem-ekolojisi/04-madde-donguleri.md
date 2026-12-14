@@ -3,7 +3,7 @@ baslik: Madde Döngüleri
 ders: tyt-biyoloji
 sure: 25 dk
 kaynak: MEBİ Konu Özeti 1ccd8d74ee
-guncelleme: 2026-11-17
+guncelleme: 2026-12-13
 ---
 # Madde Döngüleri
 
@@ -151,28 +151,28 @@ E) Ayrıştırıcı bakteri
 **Çözüm:** Rhizobium cinsi bakteriler baklagil köklerindeki yumrularda yaşar ve biyotik azot fiksasyonu yapar. Nitrit ve nitrat bakterileri nitrifikasyonda görev alır.
 
 ### Soru 2
-Aşağıdaki olaylardan hangisi atmosferdeki karbondioksit miktarını **azaltır**?
+Su döngüsünde canlıların ve fiziksel etkenlerin rolüyle ilgili aşağıdaki ifadelerden hangisi doğrudur?
 
-A) Hücresel solunum
-B) Fosil yakıtların yanması
-C) Ölü kalıntıların ayrıştırılması
-D) Orman yangınları
-E) Fotosentez
+A) Bitkiler terleme yoluyla atmosferdeki su buharını doğrudan azaltır.
+B) Hayvanların hücresel solunumu su döngüsüne hiçbir katkı sağlamaz.
+C) Suyun toprakta tutulmasında bitki köklerinin herhangi bir etkisi yoktur.
+D) Su döngüsü yalnızca yeryüzündeki canlıların ürettiği enerjiyle yürür.
+E) Döngüyü güneş enerjisi ve yer çekimi yürütür, terleme buhar verir.
 
 **Cevap:** E
-**Çözüm:** Fotosentezde $\text{CO}_2$ kullanılarak organik madde üretilir. Solunum, yanma ve ayrıştırma atmosfere $\text{CO}_2$ verir.
+**Çözüm:** Su döngüsünü yürüten temel etkenler güneş enerjisi ve yer çekimidir; bitkiler terlemeyle, diğer canlılar da solunumla atmosfere su buharı vererek döngüye katılır (A, B ve D yanlıştır). Ayrıca bitki kökleri suyun toprakta tutulmasında en büyük etkendir (C yanlıştır).
 
 ### Soru 3
-Topraktaki nitratın serbest azota dönüştürülerek atmosfere verilmesi olayı aşağıdakilerden hangisidir?
+Azot döngüsünde ölü bitki ve hayvan kalıntılarındaki azotlu organik bileşikleri parçalayarak amonyağa ($\text{NH}_3$) dönüştüren canlı grubu aşağıdakilerden hangisidir?
 
-A) Denitrifikasyon
-B) Nitrifikasyon
-C) Azot fiksasyonu
-D) Ayrıştırma
-E) Yoğuşma
+A) Ayrıştırıcı bakteri ve mantarlar
+B) Yalnızca baklagil bitkilerinin kökleri
+C) Nitrat oluşturan kemosentetik bakteriler
+D) Oksijensiz solunum yapan denitrifikasyon bakterileri
+E) Atmosferdeki serbest azotu bağlayan siyanobakteriler
 
 **Cevap:** A
-**Çözüm:** Denitrifikasyon bakterileri nitratı $\text{N}_2$'ye çevirir; toprağın verimi azalır, atmosferin azotu artar. Nitrifikasyon tam tersine nitrat oluşturur.
+**Çözüm:** Ölü bitki ve hayvan kalıntıları ile atıklardaki azotlu organik bileşikleri parçalayıp amonyağa ($\text{NH}_3$) dönüştüren canlılar ayrıştırıcı bakteri ve mantarlardır. Nitrat bakterileri amonyaktan oluşan nitriti nitrata çevirir (C yanlıştır), denitrifikasyon bakterileri nitratı serbest azota dönüştürür (D yanlıştır), siyanobakteriler ise atmosferdeki serbest azotu bağlar (E yanlıştır).
 
 ## Özet kartı
 

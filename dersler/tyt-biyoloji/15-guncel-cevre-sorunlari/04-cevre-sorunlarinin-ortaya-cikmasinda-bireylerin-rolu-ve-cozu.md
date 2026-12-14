@@ -3,7 +3,7 @@ baslik: Çevre Sorunlarının Ortaya Çıkmasında Bireylerin Rolü ve Çözüm 
 ders: tyt-biyoloji
 sure: 15 dk
 kaynak: MEBİ Konu Özeti 281270c28f
-guncelleme: 2026-11-17
+guncelleme: 2026-12-13
 ---
 # Çevre Sorunlarının Ortaya Çıkmasında Bireylerin Rolü ve Çözüm Önerileri
 
@@ -123,40 +123,44 @@ Yani dolaylı su tüketimi, doğrudan tüketimin yaklaşık **25 katıdır**.
 ## Kendini dene
 
 ### Soru 1
-Bir bireyin etkinlikleri sonucu atmosfere salınan karbondioksit miktarının tamamı aşağıdakilerden hangisiyle ifade edilir?
+Karbon ayak izinin hesaplanmasıyla ilgili aşağıdakilerden hangisi doğrudur?
 
-A) Ekolojik ayak izi
-B) Karbon ayak izi
-C) Su ayak izi
-D) Biyolojik birikim
-E) Sera etkisi
+A) Yalnızca evsel elektrik tüketimine göre günlük olarak hesaplanır.
+B) Genellikle bir yıllık süre için kütle cinsinden belirlenir.
+C) Bireyin tükettiği ürünlerdeki buharlaşan suyu da kapsayarak ölçülür.
+D) Yalnızca ulaşım araçlarının egzoz gazlarına göre hacimle ifade edilir.
+E) Atıkların giderilmesi için gereken verimli toprak alanıyla belirlenir.
 
 **Cevap:** B
-**Çözüm:** Karbon ayak izi, bireyin doğrudan ve dolaylı olarak atmosfere saldığı karbondioksit miktarıdır; ton ya da kg ile ifade edilir.
+**Çözüm:** Karbon ayak izi genellikle bir yıllık süre için hesaplanır ve ton, kg ya da g gibi kütle birimleriyle ifade edilir. Verimli toprak alanı ekolojik ayak izinin, buharlaşan suyu da kapsayan hacim ölçüsü ise su ayak izinin özelliğidir; ayrıca karbon ayak izi yalnızca elektrik tüketimi ya da egzoz gazıyla sınırlı değildir.
 
 ### Soru 2
-Aşağıdaki davranışlardan hangisi ekolojik ayak izini küçültür?
+Bir ülkede kişi başına düşen ekolojik ayak izinin yıllar içinde sürekli büyüdüğü saptanmıştır.
 
-A) Kısa mesafelere özel araçla gitmek
-B) Tek kullanımlık ürünleri tercih etmek
-C) Kullanılmayan odaların ışığını açık bırakmak
-D) İhtiyaçtan fazla gıda satın almak
-E) Yenilenebilir enerji kaynaklarını kullanmak
+Bu durumla ilgili aşağıdakilerden hangisi söylenebilir?
+
+A) Ülkede yenilenebilir enerji kaynaklarının payı fosil yakıtları geçmiştir.
+B) Bireylerin su, elektrik ve gıda israfı belirgin biçimde azalmıştır.
+C) Atıkların etkisiz hâle getirilmesi için gereken verimli alan daralmıştır.
+D) Kullanılan kaynakların tamamı doğa tarafından kısa sürede yenilenmektedir.
+E) Doğanın kendini yenileme kapasitesinin aşılma riski artmıştır.
 
 **Cevap:** E
-**Çözüm:** Yenilenebilir enerji, fosil yakıt tüketimini ve atık miktarını azaltır. Diğer seçenekler enerji ve kaynak israfıdır; ayak izini büyütür.
+**Çözüm:** Ekolojik ayak izinin büyümesi, tüketilen kaynakları yenilemek ve atıkları etkisiz hâle getirmek için gereken alanın artması anlamına gelir; bu da doğanın kendini yenileme kapasitesinin aşılma riskini yükseltir. Yenilenebilir enerjiye yönelmek ve israfı azaltmak ayak izini büyütmez, küçültür.
 
 ### Soru 3
-Su ayak izinin bileşenlerinden hangisi su üzerindeki kirliliği ifade eder?
+Hava, su ve toprak kirliliği gibi güncel çevre sorunlarına karşı ülkelerin yalnızca kendi sınırları içinde önlem alması yeterli olmamaktadır.
 
-A) Gri
-B) Mavi
-C) Yeşil
-D) Sarı
-E) Kırmızı
+Bu durumun temel nedeni aşağıdakilerden hangisidir?
+
+A) Çevre kirliliğinin sınır tanımadan diğer bölgeleri de etkilemesi
+B) Çevre sorunlarının her ülkede tamamen farklı nedenlerden kaynaklanması
+C) Uluslararası anlaşmaların yalnızca su kirliliğini kapsaması
+D) Bireysel davranışların çevre sorunları üzerinde etkisinin bulunmaması
+E) Doğal kaynakların ülkeler arasında eşit biçimde dağılmış olması
 
 **Cevap:** A
-**Çözüm:** Su ayak izinin üç bileşeni vardır: yeşil ve mavi su tüketimini, gri su ise kirliliği anlatır.
+**Çözüm:** Çevre kirliliği ülke sınırlarını aşarak başka bölgeleri de etkilediği için ülkeler hem kendi önlemlerini alır hem de uluslararası iş birliği yapar. Çevre kirliliğinin temel nedenleri dünyada ve Türkiye'de benzerdir; ayrıca bireylerin tüketim alışkanlıkları bu sorunlarda doğrudan etkilidir.
 
 ## Özet kartı
 

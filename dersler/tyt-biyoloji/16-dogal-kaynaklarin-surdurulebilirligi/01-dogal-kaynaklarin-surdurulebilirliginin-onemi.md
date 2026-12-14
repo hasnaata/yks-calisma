@@ -3,7 +3,7 @@ baslik: Doğal Kaynakların Sürdürülebilirliğinin Önemi
 ders: tyt-biyoloji
 sure: 15 dk
 kaynak: MEBİ Konu Özeti 264d24520e
-guncelleme: 2026-11-17
+guncelleme: 2026-12-13
 ---
 # Doğal Kaynakların Sürdürülebilirliğinin Önemi
 
@@ -131,40 +131,40 @@ Ayrıca çevreyi kirleten ürünlerin üretimi yasalarla denetlenir, çevre dost
 ## Kendini dene
 
 ### Soru 1
-Aşağıdakilerden hangisi yenilenebilir bir enerji kaynağıdır?
+Ekosistemde su, hava ve toprak gibi cansız doğal kaynakların kirlenmesi ya da azalması aşağıdakilerden hangisine yol açar?
 
-A) Kömür
-B) Petrol
-C) Doğal gaz
-D) Güneş
-E) Linyit
+A) Yalnızca üretici canlıların etkilenip tüketicilerin korunmasına
+B) Yalnızca tek yıllık bitki türlerinin yayılışının sınırlanmasına
+C) Ekosistemdeki canlı doğal kaynakların kendini daha hızlı yenilemesine
+D) Ekosistemdeki bütün canlıların olumsuz etkilenmesine
+E) Besin ağındaki enerji aktarımının kesintisiz artmasına
 
 **Cevap:** D
-**Çözüm:** Güneş enerjisi tükenmeyen, temiz bir kaynaktır. Kömür, linyit, petrol ve doğal gaz fosil yakıttır; yenilenemez.
+**Çözüm:** Su, hava ve toprak gibi cansız doğal kaynaklar tüm canlıların yaşamı için zorunlu çevresel etmenlerdir; bu kaynaklar bozulduğunda ya da azaldığında ekosistemdeki bütün canlılar olumsuz etkilenir. Bu durum yenilenme mekanizmasını hızlandırmaz, aksine engeller ve enerji akışını da bozar.
 
 ### Soru 2
-Tahrip edilen bir doğal ormanın yerine tek tür ağaç dikilmesinin **olumsuz** sonucu aşağıdakilerden hangisidir?
+Kâğıt gibi doğada parçalanabilen bazı atıkların da geri dönüşüm kapsamında toplanmasının temel amacı aşağıdakilerden hangisidir?
 
-A) Erozyonun tümüyle durması
-B) Doğal ormandaki komünitelerin yok olması
-C) Atmosferdeki oksijenin azalması
-D) Topraktaki su miktarının artması
-E) Bölgedeki tür sayısının artması
+A) Doğadaki madde döngülerinin tamamen durmasını sağlamak
+B) Ham madde ihtiyacını azaltarak yeni ürün elde etmek
+C) Yenilenebilir enerji kaynaklarının kullanımını sınırlandırmak
+D) Atıkların ayrıştırıcılar tarafından parçalanmasını hızlandırmak
+E) Bölgedeki tarım arazilerinin alanını doğrudan genişletmek
 
 **Cevap:** B
-**Çözüm:** Doğal ormanda farklı bitki türlerine bağlı yaşayan pek çok canlı vardır. Tek tür ağaçla kurulan alanda bu komüniteler oluşamaz; tür çeşitliliği düşük kalır.
+**Çözüm:** Geri dönüşüme yalnızca doğada parçalanmayan maddeler değil, kâğıt gibi parçalanabilen maddeler de gönderilir; amaç bu atıklardan yeni ürün elde ederek ham madde ihtiyacını ve kaynak tüketimini azaltmaktır. Geri dönüşüm madde döngülerini durdurmaz ya da ayrışmayı hızlandırma amacı taşımaz.
 
 ### Soru 3
-Doğal kaynakların ihtiyaçtan fazla tüketilmesine ne ad verilir?
+Bilinçsiz tüketimin önüne geçilerek doğal kaynakların korunmasında en başta gelen önlem aşağıdakilerden hangisidir?
 
-A) İsraf
-B) Islah
-C) Geri dönüşüm
-D) Sürdürülebilirlik
-E) Kültüre alma
+A) Bireylere yönelik eğitim ve bilinçlendirme yapmak
+B) Doğal kaynakların tamamının kullanımını durdurmak
+C) Enerji üretiminde yalnızca fosil yakıtlara yönelmek
+D) Tarım için doğal yaşam alanlarını daraltmaya devam etmek
+E) Kullanılabilir durumdaki atıkları doğaya bırakmak
 
 **Cevap:** A
-**Çözüm:** Kaynakların hiç bitmeyecekmiş gibi ya da ihtiyaçtan fazla tüketilmesi israftır. Önlenmesinde en etkili yol eğitim ve bilinçlendirmedir.
+**Çözüm:** Bilinçsiz tüketimi ve kaynak kaybını önlemenin en başta gelen yolu eğitim ve bilinçlendirmedir. Sürdürülebilirlik kaynakları hiç kullanmamak anlamına gelmez; fosil yakıtlara yönelmek, habitatları daraltmak ve atıkları doğaya bırakmak ise kaynakların korunmasına zarar verir.
 
 ## Özet kartı
 

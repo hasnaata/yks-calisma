@@ -2,7 +2,7 @@
 baslik: Madde Döngüleri · Alıştırma
 ders: tyt-biyoloji
 soru: 10
-guncelleme: 2026-11-16
+guncelleme: 2026-12-13
 ---
 # Alıştırma: Madde Döngüleri
 
@@ -73,16 +73,16 @@ E) Yıldırım ve şimşek gibi olaylarla gerçekleşir.
 **Çözüm:** Denitrifikasyon bakterileri nitratı serbest azota çevirip atmosfere verir; toprağın azotlu bileşikleri azalır. A nitrifikasyonu, B biyotik fiksasyonu, E abiyotik fiksasyonu anlatır.
 
 ### Soru 6 · Orta
-Aşağıdakilerden hangisi karbon döngüsünde atmosfere karbondioksit verilmesini sağlayan olaylardan biri **değildir**?
+Karbon döngüsü sırasında karbonun izlediği yollarla ilgili aşağıdaki ifadelerden hangisi doğrudur?
 
-A) Bitki köklerinin solunum yapması
-B) Fitoplanktonların fotosentez yapması
-C) Ayrıştırıcıların ölü kalıntıları parçalaması
-D) Petrol ve doğal gazın yakılması
-E) Hayvanların hücresel solunum yapması
+A) Hayvanlar atmosferdeki karbondioksiti doğrudan besine dönüştürür.
+B) Parçalanmadan kalan organik kalıntılar uzun sürede fosil yakıt olur.
+C) Ayrıştırıcıların etkinliği atmosferdeki karbondioksiti sürekli azaltır.
+D) Karbon, canlıların yapısına yalnızca hücresel solunum yoluyla katılır.
+E) Fosil yakıtların yanması atmosferdeki karbonu yer altına geri hapseder.
 
 **Cevap:** B
-**Çözüm:** Fitoplanktonlar suda çözünmüş karbondioksiti fotosentezde kullanır; ortama karbondioksit vermez, ortamdan alır. Solunum, ayrıştırma ve yanma karbondioksit açığa çıkarır.
+**Çözüm:** Ölü bitki ve hayvan kalıntılarından ayrıştırıcılarca parçalanmadan kalanlar uzun süreçlerde kömür, petrol ve doğal gaz gibi fosil yakıtlara dönüşür; bu yakıtlar yakıldığında karbon yeniden $\text{CO}_2$ olarak atmosfere döner (E yanlıştır). Karbonun cansız ortamdan canlı yapısına girişi hayvanlar ya da solunumla değil, ototrofların fotosentez ve kemosenteziyle gerçekleşir (A ve D yanlıştır). Ayrıştırıcılar ise organik atıkları parçalarken atmosfere $\text{CO}_2$ verir (C yanlıştır).
 
 ## ÖSYM tarzı
 

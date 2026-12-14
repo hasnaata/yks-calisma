@@ -3,7 +3,7 @@ baslik: Eş Baskınlık, Çok Alellilik, Kan Gruplarının Kalıtımı
 ders: tyt-biyoloji
 sure: 25 dk
 kaynak: MEBİ Konu Özeti 2c32ff5fe5
-guncelleme: 2026-12-12
+guncelleme: 2026-12-13
 ---
 # Eş Baskınlık, Çok Alellilik, Kan Gruplarının Kalıtımı
 
@@ -172,16 +172,18 @@ E) $1$
 **Çözüm:** AB × AB → 1 AA : 2 AB : 1 BB. AB olasılığı $\frac{2}{4} = \frac{1}{2}$'dir. A ve B olasılıkları $\frac{1}{4}$'er, O olasılığı sıfırdır.
 
 ### Soru 2
-İnsanda ABO kan grubu sistemindeki genotip ve fenotip çeşidi sayıları sırasıyla aşağıdakilerin hangisinde verilmiştir?
+Bir popülasyonda bir karakter beş farklı alel tarafından kontrol edilmektedir.
 
-A) 3 – 4
-B) 6 – 4
-C) 4 – 6
-D) 6 – 3
-E) 9 – 4
+Bu karakter bakımından aynı türe ait **diploit bir bireyin** vücut hücresinde ve bu bireyin oluşturduğu **bir gamette** bulunabilecek **en fazla** alel çeşidi sayıları sırasıyla aşağıdakilerin hangisinde verilmiştir?
+
+A) 1 – 1
+B) 2 – 1
+C) 2 – 2
+D) 5 – 1
+E) 5 – 2
 
 **Cevap:** B
-**Çözüm:** Üç alel için genotip çeşidi $\frac{3 \cdot 4}{2} = 6$'dır: AA, AO, BB, BO, AB, OO. Fenotipler A, B, AB ve O olmak üzere dörttür.
+**Çözüm:** Çok alellilik popülasyon düzeyinde bir kavramdır; bir karakterin popülasyonda kaç farklı aleli olursa olsun diploit bir birey homolog kromozom çiftinde bu alellerden en fazla ikisini taşıyabilir (D ve E yanlıştır). Mayozla oluşan haploit bir gamet ise her karakter için yalnızca bir alel taşır (C yanlıştır). Dolayısıyla en fazla alel çeşidi sayıları sırasıyla 2 ve 1'dir.
 
 ### Soru 3
 Rh− kan gruplu bir anne ile homozigot Rh+ kan gruplu bir babanın çocukları için aşağıdakilerden hangisi doğrudur?

@@ -3,7 +3,7 @@ baslik: Ekolojik Kavramlar, Ekosistemin Canlı ve Cansız Bileşenleri
 ders: tyt-biyoloji
 sure: 20 dk
 kaynak: MEBİ Konu Özeti 40e433c64c
-guncelleme: 2026-12-12
+guncelleme: 2026-12-13
 ---
 # Ekolojik Kavramlar, Ekosistemin Canlı ve Cansız Bileşenleri
 
@@ -125,40 +125,40 @@ Ayrıştırıcılar da besinini hazır alır, yani heterotrofturlar; ancak ekosi
 ## Kendini dene
 
 ### Soru 1
-Aşağıdakilerden hangisi bir popülasyon örneğidir?
+Büyük iklim kuşaklarında kendine özgü bitki ve hayvan topluluklarını barındıran biyomlarla ilgili aşağıdaki ifadelerden hangisi doğrudur?
 
-A) Bir ormandaki kuşlar
-B) Bir çayırdaki otçul hayvanlar
-C) Beynam Ormanı'ndaki karaçamlar
-D) Bir akvaryumdaki bütün canlılar
-E) Bir göldeki su bitkileri
+A) Biyomların sınırları yalnızca küçük bir akvaryum kadardır.
+B) Bir biyomun coğrafi alanı büyüdükçe tür çeşitliliği kesinlikle artar.
+C) Tundra, çöl ve tropikal yağmur ormanı gibi geniş ekosistemlerdir.
+D) Biyomlar yalnızca cansız etmenlerden oluşur, canlıları kapsamaz.
+E) Tüm biyomlarda aynı iklim koşulları ve aynı bitki türleri görülür.
 
 **Cevap:** C
-**Çözüm:** Popülasyon aynı türün belirli bir alandaki bireyleridir. Karaçam tek türdür. Kuşlar, otçullar ve su bitkileri birden çok tür içerir; akvaryumdaki bütün canlılar komünitedir.
+**Çözüm:** Biyomlar, büyük iklim kuşaklarında kendine özgü bitki ve hayvan topluluklarını barındıran tundra, çöl ve tropikal yağmur ormanı gibi geniş ekosistemlerdir. Bir biyomun yüzölçümünün geniş olması tür çeşitliliğinin mutlaka fazla olacağı anlamına gelmez; örneğin çöl biyomu çok geniştir ancak tür çeşitliliği azdır (B yanlıştır). Biyomlar hem canlı hem cansız bileşenleri kapsar ve her biyomun iklimi ile canlı topluluğu kendine özgüdür (D ve E yanlıştır).
 
 ### Soru 2
-Aşağıdakilerden hangisi ekosistemin biyotik bileşenlerinden biridir?
+Bir bölgede bitki türlerinin dağılımı ve toprağın verimliliği incelenirken aşağıdaki ifadelerden hangisi doğrudur?
 
-A) Işık
-B) Ayrıştırıcılar
-C) Sıcaklık
-D) Mineraller
-E) İklim
+A) Toprağın hava ve su tutma kapasitesi bitki dağılımını etkilemez.
+B) Organik atıkların parçalanmasıyla oluşan humus verimi artırır.
+C) Asit yağmurları ve kimyasal atıklar toprağın pH dengesini iyileştirir.
+D) Sıcaklık değişimleri canlılardaki enzimlerin çalışmasını etkilemez.
+E) Yağış miktarı bölgedeki bitki örtüsünün oluşumunda rol oynamaz.
 
 **Cevap:** B
-**Çözüm:** Biyotik bileşenler canlılardır: üreticiler, tüketiciler ve ayrıştırıcılar. Işık, sıcaklık, mineraller ve iklim abiyotik faktörlerdir.
+**Çözüm:** Toprakta organik atıkların parçalanmasıyla oluşan humus, toprağın verimini belirgin biçimde artırır. Toprağın mineral miktarı ile hava ve su tutma kapasitesi bitki dağılımını, yağış miktarı ise bitki örtüsünü doğrudan etkiler (A ve E yanlıştır). Asit yağmurları ve kimyasal atıklar toprağın pH dengesini bozar; sıcaklık değişimleri de enzim etkinliğini etkiler (C ve D yanlıştır).
 
 ### Soru 3
-İki komünitenin kesiştiği geçiş bölgesine verilen ad aşağıdakilerden hangisidir?
+Bir ekosistemde madde döngüsünün sürdürülmesinde görev alan ayrıştırıcılar (saprotroflar) için aşağıdakilerden hangisi doğrudur?
 
-A) Biyom
-B) Habitat
-C) Biyosfer
-D) Ekolojik niş
-E) Ekoton
+A) İnorganik maddelerden fotosentezle organik besin sentezlerler.
+B) Yalnızca çok hücreli bitkilerden ve omurgasız hayvanlardan oluşurlar.
+C) Ölü organik kalıntıları doğrudan güneş enerjisi kullanarak parçalarlar.
+D) Besinlerini kendileri ürettikleri için ototrof canlılar arasında yer alırlar.
+E) Hücre dışı enzimlerle organik atıkları inorganik maddelere dönüştürürler.
 
 **Cevap:** E
-**Çözüm:** Ekoton, iki komünite arasındaki geçiş bölgesidir; tür sayısı fazla, türlerin birey sayısı azdır. Biyom geniş coğrafi alan, habitat yaşam alanı, niş ise canlının işlevidir.
+**Çözüm:** Ayrıştırıcılar (bazı bakteri ve mantarlar) besinlerini dışarıdan hazır alan heterotrof canlılardır; hücre dışına salgıladıkları enzimlerle ölü kalıntıları ve organik atıkları inorganik maddelere dönüştürerek madde döngüsünü sağlarlar. Ototrof olmadıkları için inorganik maddeden fotosentezle besin üretmezler (A ve D yanlıştır). Bitkiler ve hayvanlar ayrıştırıcı gruba girmez (B yanlıştır).
 
 ## Özet kartı
 

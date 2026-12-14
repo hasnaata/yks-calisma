@@ -3,7 +3,7 @@ baslik: Canlılardaki Beslenme Şekilleri
 ders: tyt-biyoloji
 sure: 20 dk
 kaynak: MEBİ Konu Özeti f913f3d80b
-guncelleme: 2026-11-17
+guncelleme: 2026-12-13
 ---
 # Canlılardaki Beslenme Şekilleri
 
@@ -125,16 +125,16 @@ Böcekçil bitkiler de bu gruba girer: fotosentez yaparlar, azot ihtiyaçların�
 ## Kendini dene
 
 ### Soru 1
-Aşağıdaki canlılardan hangisi ototroftur?
+Sucul ekosistemlerde akıntıyla sürüklenerek yaşayan fitoplankton ve zooplanktonlarla ilgili aşağıdaki ifadelerden hangisi doğrudur?
 
-A) Küf mantarı
-B) Amip
-C) Paramesyum
-D) Siyanobakteri
-E) Tam parazit bitki
+A) Her iki grup da fotosentez yaparak inorganikten besin üretir.
+B) Fitoplanktonlar tüketici, zooplanktonlar sucul üreticilerdir.
+C) Her iki grup da organik besinini dış ortamdan hazır olarak alır.
+D) Fitoplanktonlar üretici, zooplanktonlar ise tüketicidir.
+E) İkisi de ölü organik atıkları parçalayan ayrıştırıcılardır.
 
 **Cevap:** D
-**Çözüm:** Siyanobakteriler fotosentez yapan üreticilerdir. Küf mantarı ayrıştırıcı, amip ve paramesyum tüketici protistlerdir; tam parazit bitki fotosentez yapamaz ve heterotroftur.
+**Çözüm:** Plankton adı suda akıntıyla sürüklenen canlıların ortak adıdır ancak beslenme biçimleri farklıdır: fitoplanktonlar fotosentez yapan temel sucul üreticiler, zooplanktonlar ise fitoplanktonlarla beslenen tüketicilerdir. Bu nedenle ikisini de üretici, ikisini de tüketici ya da ayrıştırıcı sayan A, C ve E seçenekleri yanlıştır.
 
 ### Soru 2
 Hem üretici hem de tüketici canlıları yiyerek beslenen hayvanlara ne ad verilir?
@@ -149,16 +149,16 @@ E) Ototrof
 **Çözüm:** Hem etçil hem otçul beslenenlere omnivor denir (insan, ayı, fare). Herbivor yalnız üreticilerle, karnivor yalnız tüketicilerle beslenir.
 
 ### Soru 3
-Bir ekosistemde ayrıştırıcı canlıların sayısı azalırsa aşağıdakilerden hangisinin **artması** beklenir?
+Böcekçil bitkilerin yapraklarıyla yakaladıkları böcekleri sindirmesinin temel amacı aşağıdakilerden hangisidir?
 
-A) Madde döngülerinin hızı
-B) Topraktaki inorganik madde miktarı
-C) Ortamda biriken organik atık miktarı
-D) Üretici canlıların sayısı
-E) Tüketici canlıların sayısı
+A) Kloroplastları olmadığı için gerekli tüm glikozu böceklerden almak
+B) Fotosentez için gerekli karbondioksiti yalnızca böceklerden sağlamak
+C) Azot gereksinimlerinin bir bölümünü bu böceklerden karşılamak
+D) Kemosentez tepkimelerinde kullanılacak inorganik enerjiyi elde etmek
+E) Topraktaki ölü organik atıkları ayrıştırarak madde döngüsüne katılmak
 
 **Cevap:** C
-**Çözüm:** Ayrıştırıcılar organik atıkları inorganik maddeye çevirir. Azalırlarsa organik atık birikir, inorganik madde azalır, döngüler yavaşlar ve buna bağlı olarak üretici ile tüketici sayısı da düşer.
+**Çözüm:** Böcekçil bitkiler hem ototrof hem heterotrof beslenen canlılardandır; kendi kloroplastlarıyla fotosentez yaparak organik besinlerini üretir, azot ihtiyaçlarının bir bölümünü ise yakalayıp sindirdikleri böceklerden karşılarlar. Kloroplastsız olmadıkları için glikoz ihtiyacını yalnızca böceklerden almazlar (A yanlıştır) ve kemosentez yapmazlar (D yanlıştır).
 
 ## Özet kartı
 

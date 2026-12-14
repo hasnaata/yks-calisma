@@ -2,7 +2,7 @@
 baslik: Genetik Varyasyonların Kaynakları ve Biyolojik Çeşitlilik · Alıştırma
 ders: tyt-biyoloji
 soru: 10
-guncelleme: 2026-12-12
+guncelleme: 2026-12-13
 ---
 # Alıştırma: Genetik Varyasyonların Kaynakları ve Biyolojik Çeşitlilik
 
@@ -105,16 +105,24 @@ E) I, II ve III
 **Çözüm:** Krossing over mayozda görülür; rastgele döllenme eşeyli üremeye özgüdür. Prokaryotlarda mayoz ve döllenme gerçekleşmez. Eşeysiz çoğalan bir popülasyonda kalıtsal çeşitliliğin kaynağı mutasyondur.
 
 ### Soru 8 · ÖSYM tarzı
-Aşağıdaki olaylardan hangisi bir türde kalıtsal çeşitliliğe yol **açmaz**?
+Yaz aylarında güneş ışığına uzun süre maruz kalan bir bireyin derisinin bronzlaşması ve düzenli spor yapan bir bireyin kas kütlesinin artması modifikasyon örnekleridir.
 
-A) Yumurta ana hücresinde bir genin nükleotit diziliminin değişmesi
-B) Mayozda homolog kromozomlar arasında parça değişimi olması
-C) Farklı genotipteki gametlerin rastgele birleşmesi
-D) Anne ve babadan gelen kromozomların gametlere bağımsız dağılması
-E) Güneşte uzun süre kalan bir insanın derisinin bronzlaşması
+Modifikasyonları, üreme hücrelerinde görülen mutasyonlardan ayıran özelliklerle ilgili,
+
+I. Genin nükleotit dizilimini değil, yalnızca işleyişini değiştirmesi
+II. Sıcaklık, ışık ya da besin gibi çevre etkenleriyle ortaya çıkması
+III. Oluşan fenotip değişikliğinin yavrulara kalıtsal olarak aktarılmaması
+
+ifadelerinden hangileri doğrudur?
+
+A) Yalnız I
+B) Yalnız II
+C) I ve II
+D) II ve III
+E) I, II ve III
 
 **Cevap:** E
-**Çözüm:** Bronzlaşma bir modifikasyondur: çevre genin işleyişini etkiler, yapısını değiştirmez; yavrulara aktarılmaz. Diğer seçenekler sırasıyla üreme ana hücresi mutasyonu, krossing over, rastgele döllenme ve bağımsız dağılımdır.
+**Çözüm:** Modifikasyonlar sıcaklık, ışık ve besin gibi çevre koşullarının etkisiyle genin yapısını (nükleotit dizilimini) değiştirmeden yalnızca işleyişini değiştiren olaylardır (I ve II doğrudur). Genin yapısı değişmediği için bronzlaşma ve kas gelişimi gibi modifikasyonlar gelecek kuşaklara kalıtsal olarak aktarılmaz; buna karşılık üreme hücrelerindeki mutasyonlar genin yapısını kalıcı olarak değiştirip yavrulara geçebilir (III doğrudur).
 
 ### Soru 9 · ÖSYM tarzı
 Bireylerinin kalıtsal yapısı birbirine çok benzeyen bir popülasyonla ilgili,

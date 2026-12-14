@@ -3,7 +3,7 @@ baslik: Su Kirliliği, Toprak Kirliliği, Radyoaktif Kirlilik, Ses Kirliliği
 ders: tyt-biyoloji
 sure: 20 dk
 kaynak: MEBİ Konu Özeti 663bba95e6
-guncelleme: 2026-11-17
+guncelleme: 2026-12-13
 ---
 # Su Kirliliği, Toprak Kirliliği, Radyoaktif Kirlilik, Ses Kirliliği
 
@@ -136,16 +136,16 @@ Bazı radyoaktif maddelerin atom çekirdekleri parçalanırken çevreye **alfa, 
 ## Kendini dene
 
 ### Soru 1
-Ötrofikasyonu başlatan olay aşağıdakilerden hangisidir?
+Tarım ilaçları, ağır metaller ve sanayi atıkları nedeniyle kirlenen bir toprağın ekosistem üzerindeki etkileriyle ilgili aşağıdakilerden hangisi **yanlıştır**?
 
-A) Sudaki çözünmüş oksijenin azalması
-B) Sudaki azot ve fosfor miktarının artması
-C) Ayrıştırıcı bakterilerin çoğalması
-D) Balıkların toplu olarak ölmesi
-E) Suyun dip kısımlarına ışığın ulaşamaması
+A) Topraktaki zararlı maddeler bitkilere ve besin zinciriyle insana geçer.
+B) Kirlilik yalnızca toprakta kalır, yer altı sularına asla ulaşmaz.
+C) Toprağın yapısı bozulduğu için bitki gelişimi olumsuz etkilenir.
+D) Toprak içinde yaşayan pek çok canlı türü zarar görerek azalabilir.
+E) Ağır metaller ve zehirli atıklar insanda kanser riskini artırabilir.
 
 **Cevap:** B
-**Çözüm:** Gübre ve atıklarla suya karışan azot ve fosfor alglerin aşırı çoğalmasına yol açar. Diğer seçenekler bu olayın sonraki basamaklarıdır.
+**Çözüm:** Hava, su ve toprak kirliliği birbirinden bağımsız değildir; toprağa karışan zararlı maddeler sızma yoluyla yer altı sularına da geçerek su kirliliğine yol açar. Ayrıca topraktaki kirleticiler bitkilere ve besin zinciriyle insana ulaşır, toprak canlılarını öldürür ve ağır metallerle zehirli atıklar kanser riskini artırır (A, C, D ve E doğrudur).
 
 ### Soru 2
 MEB kaynaklarına göre radyasyondan en fazla etkilenen organ aşağıdakilerden hangisidir?

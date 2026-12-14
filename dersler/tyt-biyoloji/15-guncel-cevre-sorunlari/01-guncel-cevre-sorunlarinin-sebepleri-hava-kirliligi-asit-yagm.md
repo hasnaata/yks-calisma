@@ -3,7 +3,7 @@ baslik: Güncel Çevre Sorunlarının Sebepleri, Hava Kirliliği, Asit Yağmurla
 ders: tyt-biyoloji
 sure: 20 dk
 kaynak: MEBİ Konu Özeti 345733ab10
-guncelleme: 2026-11-17
+guncelleme: 2026-12-13
 ---
 # Güncel Çevre Sorunlarının Sebepleri, Hava Kirliliği, Asit Yağmurları, Küresel İklim Değişikliği
 
@@ -119,16 +119,16 @@ $$\text{fosil yakıt kullanımı} \rightarrow \text{sera gazı birikimi} \righta
 ## Kendini dene
 
 ### Soru 1
-Aşağıdakilerden hangisi yapay (insan kaynaklı) hava kirleticilerinden biridir?
+Hava kirliliğinin canlılar ve ekosistemler üzerindeki etkileriyle ilgili aşağıdaki ifadelerden hangisi doğrudur?
 
-A) Volkan patlamaları
-B) Kum fırtınaları
-C) Egzoz gazları
-D) Okyanuslardan atmosfere karışan su buharı
-E) Yıldırım kaynaklı orman yangınları
+A) Etkileri yalnızca atmosferle sınırlı kalır, toprağa ve suya geçmez.
+B) Yalnızca insan sağlığını bozar, bitki ve hayvanları hiç etkilemez.
+C) Solunum hastalıklarına, toprak ve suların kirlenmesine yol açar.
+D) Yer altı sularının pH değerini ve yapısını hiçbir biçimde değiştirmez.
+E) Ozon tabakasının kalınlaşarak zararlı ışınları tutmasını güçlendirir.
 
 **Cevap:** C
-**Çözüm:** Motorlu taşıtlardan çıkan egzoz gazları insan etkinliğinin ürünüdür. Diğerleri doğal kirleticilerdir.
+**Çözüm:** Hava kirliliği insanlarda kronik bronşit, nefes darlığı ve üst solunum yolu enfeksiyonlarına yol açar; ayrıca yalnızca atmosferde kalmayıp toprağın, yüzey sularının ve yer altı sularının kirlenmesine de neden olur (A ve D yanlıştır). Bu kirlilik bitki, hayvan ve cansız çevreyi birlikte etkiler (B yanlıştır) ve ozon tabakasının kalınlaşmasına değil incelmesine yol açar (E yanlıştır).
 
 ### Soru 2
 Asit yağmurlarının oluşumunda aşağıdaki asitlerden hangisi etkilidir?
@@ -143,16 +143,16 @@ E) Yağ asidi
 **Çözüm:** Kükürt dioksit ve azot dioksit atmosferde su buharıyla tepkimeye girerek sülfürik asit ve nitrik asit oluşturur.
 
 ### Soru 3
-Aşağıdakilerden hangisi küresel iklim değişikliğinin sonuçlarından biridir?
+Küresel ısınma ve buna bağlı gelişen küresel iklim değişikliğiyle ilgili aşağıdaki ifadelerden hangisi doğrudur?
 
-A) Deniz seviyesinin yükselmesi
-B) Buzul alanlarının genişlemesi
-C) Karasal alanların artması
-D) Tür çeşitliliğinin artması
-E) Çölleşmenin durması
+A) Farklı bölgelerde kuraklığa ya da aşırı yağış ve sellere yol açabilir.
+B) Yeryüzünün tamamında yalnızca yağışları artırıp kuraklığı sona erdirir.
+C) Yalnızca kutup bölgelerini etkiler, diğer iklim kuşaklarını değiştirmez.
+D) Sadece karasal ekosistemleri etkiler, okyanus sıcaklıklarını değiştirmez.
+E) Doğal sera etkisinin tamamen ortadan kalkması sonucunda ortaya çıkmıştır.
 
 **Cevap:** A
-**Çözüm:** Sıcaklık artışı buzulları eritir, deniz seviyesi yükselir, kıyılar su altında kalır ve karasal alan azalır. Kuraklık çölleşmeyi artırır; tür çeşitliliği azalır.
+**Çözüm:** Küresel ısınma dünyanın her yerinde tek tip bir sonuca yol açmaz; bazı bölgelerde şiddetli kuraklık ve çölleşme görülürken başka bölgelerde aşırı yağış, sel ve toprak kaymaları yaşanabilir (B ve C yanlıştır). Bu süreç atmosferle birlikte okyanus sıcaklıklarını da artırır (D yanlıştır) ve doğal sera etkisinin yok olmasından değil güçlenmesinden kaynaklanır (E yanlıştır).
 
 ## Özet kartı
 

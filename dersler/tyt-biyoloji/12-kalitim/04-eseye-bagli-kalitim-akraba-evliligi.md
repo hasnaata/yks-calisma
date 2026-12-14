@@ -3,7 +3,7 @@ baslik: Eşeye Bağlı Kalıtım, Akraba Evliliği
 ders: tyt-biyoloji
 sure: 25 dk
 kaynak: MEBİ Konu Özeti ec1023e80d
-guncelleme: 2026-12-12
+guncelleme: 2026-12-13
 ---
 # Eşeye Bağlı Kalıtım, Akraba Evliliği
 
@@ -195,16 +195,18 @@ E) $1$
 **Çözüm:** $X^RX^R \times X^rY$ çaprazlamasında erkek çocuklar X kromozomunu yalnızca anneden alır; anne yalnızca $X^R$ verir. Erkeklerin tamamı $X^RY$ (sağlıklı), kızların tamamı $X^RX^r$ (taşıyıcı) olur.
 
 ### Soru 3
-Kısmi renk körlüğü bakımından taşıyıcı bir anne ile sağlıklı bir babanın renk körü bir erkek çocuğunun olma olasılığı kaçtır?
+Kısmi renk körlüğü ve hemofili gibi X kromozomuna bağlı çekinik kalıtsal hastalıklar, insan toplumlarında erkeklerde kadınlara göre daha sık görülmektedir.
 
-A) $0$
-B) $\frac{1}{8}$
-C) $\frac{1}{4}$
-D) $\frac{1}{2}$
-E) $\frac{3}{4}$
+Bu durumun temel nedeni aşağıdakilerden hangisidir?
+
+A) Erkeklerde Y kromozomunun bu hastalıkların baskın alelini taşıması
+B) Kadınların eşey kromozomu olarak yalnızca anneden X alabilmeleri
+C) Erkeklerde tek X olduğundan bir çekinik alelin yeterli olması
+D) Kadınların bu hastalıklar yönünden taşıyıcı özellik gösterememesi
+E) Bu hastalık alellerinin yalnızca babadan erkek çocuğa aktarılması
 
 **Cevap:** C
-**Çözüm:** $X^RX^r \times X^RY$ → $X^RX^R$, $X^RX^r$, $X^RY$, $X^rY$; her biri $\frac{1}{4}$. Renk körü erkek yalnızca $X^rY$ kutusudur: $\frac{1}{4}$. Soru "erkek çocuklarının renk körü olma olasılığı" olsaydı cevap $\frac{1}{2}$ olurdu.
+**Çözüm:** Erkek bireylerde tek bir X kromozomu ($XY$) bulunduğu için tek bir çekinik alel hastalığın ortaya çıkmasına yeterlidir; kadınlarda ($XX$) ise hastalığın görülmesi için iki X kromozomunda da çekinik alel bulunması gerekir. Bu nedenle erkeklerde taşıyıcılık olmaz ve hastalık erkeklerde daha sık görülür (D yanlıştır). Ayrıca baba oğluna X değil Y kromozomu verir (E yanlıştır) ve Y kromozomunda bu genlerin aleli yoktur (A yanlıştır).
 
 ## Özet kartı
 

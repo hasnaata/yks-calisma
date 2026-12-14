@@ -3,7 +3,7 @@ baslik: Eşeysiz Üremenin Genel Özellikleri ve Çeşitleri
 ders: tyt-biyoloji
 sure: 25 dk
 kaynak: MEBİ Konu Özeti f07d91443e
-guncelleme: 2026-11-17
+guncelleme: 2026-12-13
 ---
 # Eşeysiz Üremenin Genel Özellikleri ve Çeşitleri
 
@@ -158,30 +158,28 @@ Gelişmiş bitkilerin kök, gövde, dal ya da yaprak gibi kısımlarından ana b
 ## Kendini dene
 
 ### Soru 1
-Aşağıdaki canlılardan hangisi tomurcuklanarak çoğalabilir?
+Üretimi zor ya da soyu tehlike altında olan bitkileri çoğaltmak için uygulanan doku kültürü yönteminde, steril besi ortamına konulan meristem hücrelerinin mitozla bölünmesi sonucu oluşan düzensiz hücre kümesine ne ad verilir?
 
-A) Amip
-B) Planarya
-C) Hidra
-D) Eğrelti otu
-E) Çilek
+A) Rizom
+B) Stolon
+C) Kallus
+D) Tomurcuk
+E) Yumru
 
 **Cevap:** C
-**Çözüm:** Hidra, bira mayası ve mercan tomurcuklanır. Amip bölünerek, planarya rejenerasyonla, eğrelti otu sporla, çilek sürünücü gövdeyle çoğalır.
+**Çözüm:** Doku kültürü yönteminde steril besi ortamındaki meristem hücrelerinin mitozla bölünmesiyle oluşan düzensiz hücre kümesine kallus denir; kallus hormonlu ortamda farklılaşarak yeni bitkicikleri oluşturur. Rizom, stolon ve yumru gövde bitkilerin doğal vejetatif üreme yapılarıdır (A, B ve E yanlıştır). Tomurcuk ise tomurcuklanma sırasında ana canlıda oluşan çıkıntıdır (D yanlıştır).
 
 ### Soru 2
-Bal arılarında erkek arılar spermlerini mitozla üretir.
+Eşeysiz üreme çeşitlerinden biri olan sporla üremede görev alan sporlarla ilgili aşağıdaki ifadelerden hangisi doğrudur?
 
-Bunun nedeni aşağıdakilerden hangisidir?
-
-A) Erkek arıların haploit olması
-B) Erkek arıların kısır olması
-C) Spermlerin döllenmeye katılmaması
-D) Erkek arıların polenle beslenmesi
-E) Kraliçe arının diploit olması
+A) Döllenme olmadan uygun ortamda mitozla gelişip yeni birey oluşturur.
+B) Yeni birey oluşturabilmeleri için iki sporun mutlaka döllenmesi gerekir.
+C) Çevre koşullarına çok duyarlıdır ve dış etkilere karşı örtüsü yoktur.
+D) Bütün canlılarda yalnızca diploit (2n) kromozom takımına sahiptir.
+E) Sadece çok hücreli bitkilerde görülür, tek hücrelilerde rastlanmaz.
 
 **Cevap:** A
-**Çözüm:** Erkek arı döllenmemiş yumurtadan gelişir ve $n$ kromozomludur. Kromozom sayısını yarıya indiremeyeceği için gametlerini mitozla üretir.
+**Çözüm:** Sporlar sert bir örtüyle çevrili, olumsuz koşullara dayanıklı ve haploit ($n$) üreme hücreleridir; uygun ortam bulduklarında döllenme olmadan mitozla gelişerek yeni birey oluştururlar. Sporla üremede döllenme görülmez (B yanlıştır), sporlar diploit değil haploittir (D yanlıştır) ve plazmodyum gibi tek hücreli canlılarda da sporla üreme görülür (E yanlıştır).
 
 ### Soru 3
 Aşağıdakilerden hangisi vejetatif üremenin tarımda tercih edilme nedenlerinden biri **değildir**?

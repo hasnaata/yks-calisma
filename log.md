@@ -109,3 +109,6 @@ Her derse 3–5 görsel eklendi: toplam 237 (Pele şemaları, Wikimedia Commons'
 ## [2026-12-13] düzeltme | Ders içi tekrarlar: 79 soru yeniden yazıldı (ilk bölüm); Türkçe denemelerinde üç parça
 Eski derslerde aynı dersin başka bir sorusunu tekrar eden sorular (12 Aralık taramasının aday çiftleri) yeniden yazılıyor. Bu yayında kör çözümü biten bölüm var: TYT Biyoloji'de 28 ders (konu 1–8), TYT Kimya'da 4 ders (konu 1) ve TYT Türkçe denemelerinde konusu iki denemede geçen üç soru (01 S21, 02 S10, 05 S17; yeni konular başka hiçbir deneme sorusunda geçmiyor). 79 sorunun hepsi, yazmamış bir ajanca anahtar görülmeden çözüldü: 79/79 uyum. Kör çözenin sınırda bulduğu üç benzerlik (biyoloji 7.6 K1, 8.1 K1, 8.3 K1; sorulan bilgi farklı) olduğu gibi bırakıldı.
 Kalan yeniden yazımlar (Biyoloji konu 9–17, Kimya konu 2–9, Türkçe dersleri, Fizik, Matematik) `ders-ici-tekrarlar` dalında duruyor; kör çözümleri bitmediği için yayımlanmadı. Fizik'te ve Matematik'te birkaç dersin yazımı da yarım.
+
+## [2026-12-14] düzeltme | Ders içi tekrarlar: TYT Biyoloji tamamlandı (kalan 34 soru)
+`ders-ici-tekrarlar` dalında bekleyen Biyoloji yeniden yazımları (konu 9–17, 18 ders, 34 soru) yazmamış bir ajanca anahtar görülmeden çözüldü: 34/34 uyum, değişiklik yok. Böylece Biyoloji'de taramanın 99 aday çiftinden 98'i giderildi (biri tekrar sayılmadı).

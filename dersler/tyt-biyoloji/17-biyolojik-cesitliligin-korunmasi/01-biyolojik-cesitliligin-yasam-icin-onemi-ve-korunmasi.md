@@ -3,7 +3,7 @@ baslik: Biyolojik Çeşitliliğin Yaşam İçin Önemi ve Korunması
 ders: tyt-biyoloji
 sure: 20 dk
 kaynak: MEBİ Konu Özeti 53296ab219
-guncelleme: 2026-11-17
+guncelleme: 2026-12-13
 ---
 # Biyolojik Çeşitliliğin Yaşam İçin Önemi ve Korunması
 
@@ -142,40 +142,40 @@ Türkiye Tohum Gen Bankası 2010'da kurulmuştur; yaklaşık 250 bin tohum örne
 ## Kendini dene
 
 ### Soru 1
-Yalnızca belirli bir bölgede yaşayan ve dünyanın başka hiçbir yerinde bulunmayan türlere ne ad verilir?
+Türkiye'nin orman, step, sulak alan ve deniz gibi farklı ekosistemleri bir arada barındırmasında temel etken aşağıdakilerden hangisidir?
 
-A) Yayılmacı tür
-B) Endemik tür
-C) Kültür türü
-D) Göçmen tür
-E) Evcil tür
+A) Ülkenin yalnızca kutup ikliminin etkisi altında bulunması
+B) Coğrafi konumu, iklim çeşitliliği ve yeryüzü şekilleri
+C) Yıl boyunca bütün bölgelerde aynı sıcaklık değerlerinin görülmesi
+D) Tüm tarım arazilerinin tek bir bitki türüne ayrılmış olması
+E) Kıyılarda yaşayan canlı türlerinin tamamının göçmen olması
 
 **Cevap:** B
-**Çözüm:** Yayılış alanı belirli bir bölgeyle sınırlı olan türler endemiktir. Van Gölü inci kefali Türkiye'ye özgü bir örnektir.
+**Çözüm:** Türkiye; coğrafi konumu, iklim çeşitliliği ve yeryüzü şekilleri sayesinde orman, dağ, step, sulak alan, kıyı ve deniz ekosistemlerini bir arada barındırır. Tek tip iklim ya da tek bir bitki türüne ayrılmış alanlar ekosistem çeşitliliğini artırmaz, aksine azaltır.
 
 ### Soru 2
-Yeryüzünde biyolojik çeşitliliğin en yüksek olduğu bölgeler aşağıdakilerden hangisidir?
+Bir canlı türünü doğal yaşam alanı dışında saklamak yerine kendi habitatında korumanın temel üstünlüğü aşağıdakilerden hangisidir?
 
-A) Kutup bölgeleri
-B) Çöller
-C) Tundralar
-D) Yüksek dağ zirveleri
-E) Tropikal yağmur ormanları
+A) Tür doğada tamamen yok olsa bile kalıtsal materyalinin elde kalması
+B) Bölgedeki cansız etmenlerin insan eliyle tamamen yenilenebilmesi
+C) Canlının kalıtsal yapısının kısa sürede istenen yönde değiştirilmesi
+D) Türün dünyadaki bütün iklim kuşaklarına hızla yayılmasını sağlaması
+E) Ekosistemin türler arası ilişkilerle birlikte korunması
 
 **Cevap:** E
-**Çözüm:** Biyolojik çeşitlilik ekvatordan kutuplara doğru azalır. Ekvator çevresindeki tropikal yağmur ormanları çeşitliliğin en yüksek olduğu alanlardır.
+**Çözüm:** Canlıların kendi habitatında korunması, yalnızca tek bir türü değil yaşam alanını ve o türün diğer türlerle ilişkilerini kapsayarak ekosistemi bütün olarak korur. Tür doğada yok olsa bile kalıtsal materyalin elde kalması habitat dışında yapılan korumanın üstünlüğüdür; habitatta koruma türün kalıtsal yapısını değiştirmez.
 
 ### Soru 3
-Aşağıdakilerden hangisi gen bankalarında saklanan örneklerden biri **değildir**?
+Bir ekosistemde bir türün soyu tükendiğinde onun yerini dolduracak başka bir tür bulunmazsa aşağıdakilerden hangisi gerçekleşir?
 
-A) Bitki tohumu
-B) Sperm
-C) Fosil yakıt
-D) Hayvan embriyosu
-E) Yumurta
+A) Ekosistemin sunduğu ham madde çeşitliliği artar.
+B) Ortamdaki diğer bütün canlılar aynı anda yok olur.
+C) Söz konusu ekosistemin çevre dengesi bozulur.
+D) Canlıların cansız etmenlere bağımlılığı sona erer.
+E) Besin zincirindeki enerji aktarımı kesintisiz artar.
 
 **Cevap:** C
-**Çözüm:** Gen bankalarında canlılara ait kalıtsal materyal taşıyan örnekler saklanır: tohum, sperm, yumurta, embriyo, kök hücre. Fosil yakıt canlı örneği değildir.
+**Çözüm:** Soyu tükenen bir türün ekosistemdeki görevini üstlenecek başka bir tür yoksa besin ağı ve ekolojik ilişkiler aksayarak çevre dengesi bozulur. Bir türün yok olması tüm canlıları aynı anda ortadan kaldırmaz; ancak doğal kaynak çeşitliliğini azaltır ve cansız etmenlere bağımlılığı ortadan kaldırmaz.
 
 ## Özet kartı
 
