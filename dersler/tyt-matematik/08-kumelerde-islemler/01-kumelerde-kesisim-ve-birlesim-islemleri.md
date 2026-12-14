@@ -3,7 +3,7 @@ baslik: Kümelerde Kesişim ve Birleşim İşlemleri
 ders: tyt-matematik
 sure: 20 dk
 kaynak: MEBİ Konu Özeti b96c4ae392
-guncelleme: 2026-11-18
+guncelleme: 2026-12-13
 ---
 # Kümelerde Kesişim ve Birleşim İşlemleri
 
@@ -148,28 +148,28 @@ E) 10
 **Çözüm:** $A \cap B = \{2, 4\}$, $s(A \cap B) = 2$. $A \cup B = \{1, 2, 3, 4, 6, 8\}$, $s(A \cup B) = 6$. Fark $6 - 2 = 4$. Ortak elemanları iki kez yazan $s(A \cup B) = 8$ alır ve 6 bulur.
 
 ### Soru 2
-$s(A) = 8$, $s(B) = 13$ ve $s(A \cup B) = 17$ olduğuna göre $s(A \cap B)$ kaçtır?
+Ayrık iki küme olan $A$ ve $B$ için $s(A \cup B) = 24$ ve $s(A) = 3 \cdot s(B)$ olduğuna göre $s(B)$ kaçtır?
 
-A) 4
-B) 5
-C) 9
-D) 13
-E) 21
+A) 6
+B) 8
+C) 12
+D) 18
+E) 24
 
 **Cevap:** A
-**Çözüm:** $s(A \cup B) = s(A) + s(B) - s(A \cap B)$ bağıntısından $17 = 8 + 13 - s(A \cap B)$, yani $s(A \cap B) = 21 - 17 = 4$. 9, $17 - 8$ farkıdır ve yalnız $B$'deki eleman sayısını verir; 21 ise ortak elemanı çıkarmadan yapılan toplamdır.
+**Çözüm:** $A$ ve $B$ ayrık kümeler olduğundan $A \cap B = \emptyset$, yani $s(A \cup B) = s(A) + s(B)$ olur. $3 \cdot s(B) + s(B) = 4 \cdot s(B) = 24$, buradan $s(B) = 6$ bulunur ($s(A) = 18$). $s(B)$'yi eklemeyi unutup $3 \cdot s(B) = 24$ yazan 8, iki kümeyi eşit sanan 12, $s(B)$ yerine $s(A)$'yı işaretleyen 18 bulur.
 
 ### Soru 3
-$A \subset B$, $s(B) = 10$ ve $s(A \cap B) = 6$ olduğuna göre $s(A \cup B)$ kaçtır?
+$s(A \cap B) = 5$, $s(A \cap C) = 7$ ve $s(A \cap B \cap C) = 2$ olduğuna göre $s(A \cap (B \cup C))$ kaçtır?
 
-A) 4
-B) 6
+A) 7
+B) 8
 C) 10
-D) 16
-E) 22
+D) 12
+E) 14
 
 **Cevap:** C
-**Çözüm:** $A \subset B$ olduğundan $A \cap B = A$, yani $s(A) = 6$; ve $A \cup B = B$, yani $s(A \cup B) = s(B) = 10$. Bağıntıyla kontrol: $6 + 10 - 6 = 10$. 16, ortak elemanları çıkarmadan toplamaktır.
+**Çözüm:** Dağılma özelliğiyle $A \cap (B \cup C) = (A \cap B) \cup (A \cap C)$ yazılır. Bu iki kümenin kesişimi $(A \cap B) \cap (A \cap C) = A \cap B \cap C$'dir. Birleşimin eleman sayısından $s(A \cap (B \cup C)) = 5 + 7 - 2 = 10$ bulunur. Ortak 2 elemanı iki kez çıkaran $(5 - 2) + (7 - 2) = 8$, hiç çıkarmadan toplayan $5 + 7 = 12$, çıkarmak yerine ekleyen $5 + 7 + 2 = 14$ bulur.
 
 ## Özet kartı
 

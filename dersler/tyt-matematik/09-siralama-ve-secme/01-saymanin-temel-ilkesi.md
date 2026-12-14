@@ -3,7 +3,7 @@ baslik: Saymanın Temel İlkesi
 ders: tyt-matematik
 sure: 25 dk
 kaynak: MEBİ Konu Özeti 4748fa90fd
-guncelleme: 2026-11-18
+guncelleme: 2026-12-13
 ---
 # Saymanın Temel İlkesi
 
@@ -160,16 +160,16 @@ E) 729
 **Çözüm:** Kutuları misafirlere aç. 1. misafir 6 odadan birine, 2. misafir kalan 5 odadan birine, 3. misafir kalan 4 odadan birine: $6 \cdot 5 \cdot 4 = 120$. 216, aynı odaya birden fazla misafir koymaktır ($6^3$); 729 üssü ters yazmaktır ($3^6$); 18 ise $6 \cdot 3$'tür.
 
 ### Soru 3
-$\{0, 1, 2, 3, 4\}$ kümesinin rakamları kullanılarak rakamları birbirinden farklı üç basamaklı kaç doğal sayı yazılabilir?
+$\{1, 2, 3, 4, 5\}$ kümesinin rakamları kullanılarak, rakamları birbirinden farklı ve 300'den büyük üç basamaklı kaç doğal sayı yazılabilir?
 
-A) 36
-B) 48
+A) 24
+B) 36
 C) 60
-D) 64
-E) 100
+D) 75
+E) 125
 
 **Cevap:** B
-**Çözüm:** Kısıtlı basamaktan başla: yüzlere $0$ gelemez, 4 seçenek. Onlara kalan 4 rakam ($0$ dahil), birlere kalan 3 rakam: $4 \cdot 4 \cdot 3 = 48$. 60, $0$'ın yüzlere gelemeyeceğini unutmaktır ($5 \cdot 4 \cdot 3$); 100, rakamların tekrar edebileceğini sanmaktır ($4 \cdot 5 \cdot 5$).
+**Çözüm:** Kısıtlı basamak yüzler basamağıdır: 300'den büyük olması için yüzlere $3$, $4$ ya da $5$ gelebilir ($312 > 300$ olduğundan $3$ de dahildir), yani 3 seçenek. Onlar basamağına kalan 4 rakamdan biri, birler basamağına kalan 3 rakamdan biri yazılır: $3 \cdot 4 \cdot 3 = 36$. Yüzler basamağına 3'ü almayan $2 \cdot 4 \cdot 3 = 24$, 300'den büyük şartını unutan $5 \cdot 4 \cdot 3 = 60$, rakamların tekrar edebileceğini sanan $3 \cdot 5 \cdot 5 = 75$ bulur.
 
 ## Özet kartı
 

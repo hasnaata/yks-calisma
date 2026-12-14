@@ -3,7 +3,7 @@ baslik: Ardışık Sayılar
 ders: tyt-matematik
 sure: 20 dk
 kaynak: MEBİ Konu Özeti 6b6a0b7f99
-guncelleme: 2026-11-18
+guncelleme: 2026-12-13
 ---
 # Ardışık Sayılar
 
@@ -157,16 +157,16 @@ E) 441
 **Çözüm:** Ardışık çift sayılar, $2n = 40$ olduğundan $n = 20$ terim. Toplam $n(n + 1) = 20 \cdot 21 = 420$. Kontrol: $\frac{2 + 40}{2} \cdot 20 = 420$. Tek sayı formülünü ($n^2$) kullanan 400, $\frac{n(n + 1)}{2}$ kullanan 210 bulur.
 
 ### Soru 3
-Ardışık beş tek sayının toplamı 135'tir. Bu sayıların en küçüğü kaçtır?
+$(-7) + (-6) + (-5) + \dots + 10 + 11$ toplamı kaçtır?
 
-A) 21
-B) 23
-C) 25
-D) 27
-E) 29
+A) 36
+B) 38
+C) 45
+D) 66
+E) 76
 
 **Cevap:** B
-**Çözüm:** Ortanca terim $135 : 5 = 27$. Tek sayılar 2'şer artar: $23, 25, 27, 29, 31$. En küçüğü 23. Sayıları 1'er artıran $25, 26, 27, 28, 29$ yazar ve 25 bulur; 27 ise ortanca terimdir.
+**Çözüm:** $-7$'den $+7$'ye kadar olan zıt işaretli terimler birbirini götürür; geriye $8 + 9 + 10 + 11 = 38$ kalır. Formülle kontrol: terim sayısı $11 - (-7) + 1 = 19$, toplam $\frac{-7 + 11}{2} \cdot 19 = 2 \cdot 19 = 38$. Terim sayısında $+1$'i unutan 36, $+7$'yi de toplama katan 45, yalnızca pozitifleri toplayan 66, formülde $2$'ye bölmeyi unutan 76 bulur.
 
 ## Özet kartı
 

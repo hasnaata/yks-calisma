@@ -3,7 +3,7 @@ baslik: Olasılık Kavramı İle İlgili Uygulamalar
 ders: tyt-matematik
 sure: 25 dk
 kaynak: MEBİ Konu Özeti 44b292d4db
-guncelleme: 2026-11-18
+guncelleme: 2026-12-13
 ---
 # Olasılık Kavramı İle İlgili Uygulamalar
 
@@ -156,30 +156,30 @@ E) $\dfrac{1}{6}$
 **Çözüm:** $s(E) = 36$. Toplamı 10 olanlar: $(4,6), (5,5), (6,4)$, yani 3 çıktı. $P = \dfrac{3}{36} = \dfrac{1}{12}$. $(4,6)$ ile $(6,4)$'ü tek sayan $\dfrac{2}{36} = \dfrac{1}{18}$, $(5,5)$'i iki kez sayan $\dfrac{4}{36} = \dfrac{1}{9}$, 11 toplamı eş olası sayan $\dfrac{1}{11}$ bulur.
 
 ### Soru 2
-1'den 20'ye kadar numaralanmış 20 karttan biri rastgele çekiliyor. Çekilen kartın numarasının 4'e veya 5'e bölünme olasılığı kaçtır?
+İki zar birlikte atılıyor. Üst yüze gelen sayılardan en az birinin 3'ten küçük olma olasılığı kaçtır?
 
-A) $\dfrac{1}{4}$
-B) $\dfrac{7}{20}$
-C) $\dfrac{2}{5}$
-D) $\dfrac{9}{20}$
-E) $\dfrac{1}{2}$
+A) $\dfrac{1}{9}$
+B) $\dfrac{4}{9}$
+C) $\dfrac{5}{9}$
+D) $\dfrac{2}{3}$
+E) $\dfrac{3}{4}$
 
 **Cevap:** C
-**Çözüm:** 4'e bölünen: 4, 8, 12, 16, 20 (5 kart). 5'e bölünen: 5, 10, 15, 20 (4 kart). İkisine birden bölünen: 20 (1 kart). $P = \dfrac{5 + 4 - 1}{20} = \dfrac{8}{20} = \dfrac{2}{5}$. Ortak kartı çıkarmayan $\dfrac{9}{20}$, iki kez çıkaran $\dfrac{7}{20}$ bulur.
+**Çözüm:** $s(E) = 36$. Tümleyen: hiçbirinin 3'ten küçük olmaması, yani iki zarın da $3, 4, 5, 6$'dan biri gelmesi. Bu durum $4 \cdot 4 = 16$ çıktı verir: $P(\text{tümleyen}) = \dfrac{16}{36} = \dfrac{4}{9}$. İstenen olasılık $1 - \dfrac{4}{9} = \dfrac{5}{9}$. $\dfrac{4}{9}$ tümleyenin kendisidir; $\dfrac{2}{3} = \dfrac{2}{6} + \dfrac{2}{6}$ ikisinin de 3'ten küçük olduğu 4 durumu iki kez saymaktır; $\dfrac{3}{4}$ ise 3'ü de dahil etmektir; $\dfrac{1}{9}$ ikisinin birden 3'ten küçük olmasıdır.
 
 ### Soru 3
-Bir torbada yalnızca mavi ve beyaz bilyeler vardır. Torbadan rastgele çekilen bir bilyenin mavi olma olasılığı $\dfrac{3}{8}$'dir. Torbaya 4 mavi bilye eklenirse mavi bilye çekme olasılığı $\dfrac{1}{2}$ oluyor.
+Bir kutuda yalnızca kırmızı, mavi ve sarı kalemler vardır. Kutudan rastgele çekilen bir kalemin kırmızı olma olasılığı $\dfrac{1}{4}$, mavi olma olasılığı $\dfrac{2}{5}$'tir. Kutuda 14 sarı kalem vardır.
 
-Buna göre torbada kaç beyaz bilye vardır?
+Buna göre kutuda toplam kaç kalem vardır?
 
-A) 4
-B) 6
-C) 8
-D) 10
-E) 16
+A) 20
+B) 26
+C) 35
+D) 40
+E) 56
 
 **Cevap:** D
-**Çözüm:** Toplam $8k$ olsun; mavi $3k$, beyaz $5k$. Ekleme sonrası $\dfrac{3k + 4}{8k + 4} = \dfrac{1}{2}$, $\;6k + 8 = 8k + 4$, $\;k = 2$. Mavi 6, beyaz 10, toplam 16. Kontrol: $\dfrac{10}{20} = \dfrac{1}{2}$. 6 mavi sayısı, 16 başlangıçtaki toplamdır.
+**Çözüm:** Üç renk ayrık ve tüm örnek uzayı kapladığından olasılıkları toplamı 1'dir. $P(\text{sarı}) = 1 - \dfrac{1}{4} - \dfrac{2}{5} = 1 - \dfrac{13}{20} = \dfrac{7}{20}$. Toplam $n$ ise $\dfrac{14}{n} = \dfrac{7}{20}$, yani $n = 40$ olur. Kontrol: 10 kırmızı, 16 mavi, 14 sarı; toplam 40. 20 ortak paydayı toplam sanmaktır; 26 sarı dışındaki kalem sayısıdır; 35 ve 56 ise 14'ü yanlış olasılığa bölmekten gelir.
 
 ## Özet kartı
 

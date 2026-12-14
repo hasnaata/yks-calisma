@@ -2,7 +2,7 @@
 baslik: Üçgende Kenarortay · Alıştırma
 ders: tyt-matematik
 soru: 12
-guncelleme: 2026-11-17
+guncelleme: 2026-12-13
 ---
 # Alıştırma: Üçgende Kenarortay
 
@@ -165,15 +165,15 @@ E) 12
 **Çözüm:** $[AD]$ ve $[BE]$ kenarortay olduğu için $G$ ağırlık merkezidir. $[BE]$ hipotenüse ait kenarortaydır: $|BE| = \dfrac{24}{2} = 12$. $|GE| = \dfrac{1}{3} \cdot 12 = 4$. $8$, $|BG|$'dir; $6$, $G$'yi orta nokta sanmaktır; $12$ ise $|BE|$'nin tamamıdır.
 
 ### Soru 12 · ÖSYM tarzı
-Üçgen biçimli bir parkın her köşesinden karşı kenarın orta noktasına düz bir yürüyüş yolu yapılmıştır. $A$ köşesinden çıkan yol $24$ m, $B$'den çıkan $18$ m, $C$'den çıkan $30$ m'dir. Üç yol, parkın içindeki bir çeşmede kesişiyor.
+İkizkenar üçgen biçimli bir duvar süsünün kenar uzunlukları $15$ cm, $15$ cm ve $18$ cm'dir. Süs, kenarortaylarının kesiştiği ağırlık merkezi $G$ noktasından bir çiviye asılıyor.
 
-Bir çocuk $A$ köşesinden yol üzerinden çeşmeye, oradan $C$'den çıkan yol üzerinden $[AB]$ kenarının orta noktasına yürüyor. Çocuk toplam kaç metre yürümüştür?
+Buna göre $G$ noktasının, iki eşit kenarın birleştiği tepe köşesine uzaklığı kaç cm'dir?
 
-A) 18
-B) 22
-C) 26
-D) 27
-E) 36
+A) 4
+B) 6
+C) 8
+D) 10
+E) 12
 
 **Cevap:** C
-**Çözüm:** Yollar kenarortaydır, çeşme ağırlık merkezidir. $A$'dan çeşmeye: $\dfrac{2}{3} \cdot 24 = 16$ m. $C$'den çıkan yol $[AB]$'nin orta noktasında biter; çeşmeden o noktaya kısa parça: $\dfrac{1}{3} \cdot 30 = 10$ m. Toplam $16 + 10 = 26$ m. $36$, çeşmeden $C$ köşesine giden uzun parçayı ($20$) almaktır; $22$, $B$'den çıkan yolun kısa parçasını ($6$) kullanmaktır; $27$ ise çeşmeyi yolların orta noktası sanmaktır ($12 + 15$).
+**Çözüm:** İkizkenar üçgende tepe köşesinden $18$ cm'lik tabana çizilen kenarortay aynı zamanda yüksekliktir ve tabanı $9$ cm, $9$ cm ikiye böler. Pisagor'dan bu kenarortayın uzunluğu $\sqrt{15^2 - 9^2} = \sqrt{144} = 12$ cm bulunur. Ağırlık merkezi $G$, kenarortayı köşeden itibaren $2 : 1$ böldüğünden tepe köşesine uzaklık $\dfrac{2}{3} \cdot 12 = 8$ cm'dir. $4$, tabana olan uzaklıktır ($\frac{1}{3} \cdot 12$); $6$, $G$'yi orta nokta sanmaktır; $10$, kenarortay yerine yan kenarın $\frac{2}{3}$'ünü almaktır ($\frac{2}{3} \cdot 15$); $12$ ise kenarortayın tamamıdır.

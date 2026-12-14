@@ -3,7 +3,7 @@ baslik: Üçgenin Alanıyla İlgili Uygulamalar
 ders: tyt-matematik
 sure: 25 dk
 kaynak: MEBİ Konu Özeti dd9cd726d3
-guncelleme: 2026-11-18
+guncelleme: 2026-12-13
 ---
 # Üçgenin Alanıyla İlgili Uygulamalar
 
@@ -192,28 +192,28 @@ $[DE] \parallel [BC]$ ise iki oran da $k$ olur ve bu formül 4. kuraldaki $k^2$'
 ## Kendini dene
 
 ### Soru 1
-$ABC$ üçgeninde $D \in [AB]$, $E \in [AC]$ ve $[DE] \parallel [BC]$'dir. $|AD| = 2$ cm, $|DB| = 4$ cm ve $A(ADE) = 4$ cm² ise $DBCE$ yamuğunun alanı kaç cm²'dir?
+Tabanı ortak olan $ABC$ ve $DBC$ üçgenlerinde $[BC]$ ortak tabandır. $A$ köşesinin $BC$ doğrusuna uzaklığı $12$ cm, $D$ köşesinin $BC$ doğrusuna uzaklığı $18$ cm'dir. $A(ABC) = 24$ cm² olduğuna göre $A(DBC)$ kaç cm²'dir?
 
-A) 8
-B) 12
-C) 16
-D) 32
-E) 36
+A) $16$
+B) $18$
+C) $30$
+D) $36$
+E) $54$
 
 **Cevap:** D
-**Çözüm:** $k = \dfrac{|AD|}{|AB|} = \dfrac{2}{6} = \dfrac{1}{3}$, alan oranı $\dfrac{1}{9}$. $A(ABC) = 4 \cdot 9 = 36$, yamuk $36 - 4 = 32$. $36$, çıkarmayı unutmaktır; $8$, karesini almadan ($A(ABC) = 12$) bulunur; $16$ ve $12$ ise $k$'yi $\dfrac{|AD|}{|DB|} = \dfrac{1}{2}$ alıp $A(ABC) = 16$ bulmaktan gelir.
+**Çözüm:** Ortak tabana sahip üçgenlerin alanları yükseklikleriyle doğru orantılıdır: $\dfrac{A(DBC)}{A(ABC)} = \dfrac{18}{12} = \dfrac{3}{2}$. Buradan $A(DBC) = 24 \cdot \dfrac{3}{2} = 36$ cm² bulunur. A, oranı ters kurmaktır ($24 \cdot \frac{12}{18}$); B, sonucu gereksiz yere ikiye bölmektir; C, yükseklik farkını ($18 - 12 = 6$) alana eklemektir; E ise benzer üçgen sanıp oranın karesini almaktır ($24 \cdot \frac{9}{4}$).
 
 ### Soru 2
-$ABC$ üçgeninin ağırlık merkezi $G$'dir. $AG$ doğrusu $[BC]$'yi $D$ noktasında kesiyor. $A(ABC) = 60$ birimkare ise $A(GBD)$ kaç birimkaredir?
+$ABC$ üçgeninde $D \in [AB]$ ve $E \in [AC]$'dir. $|AD| = 2$ cm, $|DB| = 3$ cm, $|AE| = 3$ cm ve $|EC| = 5$ cm'dir. $A(ABC) = 40$ cm² olduğuna göre $A(ADE)$ kaç cm²'dir?
 
-A) 10
-B) 12
-C) 15
-D) 20
-E) 30
+A) $6$
+B) $15$
+C) $16$
+D) $24$
+E) $34$
 
 **Cevap:** A
-**Çözüm:** $G$'den geçtiği için $[AD]$ kenarortaydır; $D$, $[BC]$'nin orta noktası. Üç kenarortay üçgeni altı eşit parçaya ayırır ve $GBD$ bunlardan biridir: $\dfrac{60}{6} = 10$. $20$, $A(GBC)$'dir (iki parça); $30$, $A(ABD)$'dir (üç parça).
+**Çözüm:** $ADE$ ve $ABC$ üçgenlerinin $\widehat{A}$ açısı ortaktır. $|AB| = 2 + 3 = 5$ cm ve $|AC| = 3 + 5 = 8$ cm olduğundan $\dfrac{A(ADE)}{A(ABC)} = \dfrac{|AD| \cdot |AE|}{|AB| \cdot |AC|} = \dfrac{2 \cdot 3}{5 \cdot 8} = \dfrac{6}{40}$ olur. Buradan $A(ADE) = 40 \cdot \dfrac{6}{40} = 6$ cm² bulunur. B, yalnızca $[AC]$ kenarındaki $\frac{3}{8}$ oranını kullanmaktır; C, paydada $|AB| \cdot |AC|$ yerine $|DB| \cdot |EC| = 3 \cdot 5$ yazmak (veya yalnızca $\frac{2}{5}$ oranını kullanmak) sonucudur; D, $\frac{|DB|}{|AB|} = \frac{3}{5}$ oranıyla çarpmaktır; E ise $A(DBCE) = 40 - 6 = 34$ değeridir.
 
 ### Soru 3
 $ABC$ üçgeninde $|AB| = 10$ cm, $|AC| = 4$ cm ve $m(\widehat{A}) = 135^\circ$'dir. $A(ABC)$ kaç cm²'dir?

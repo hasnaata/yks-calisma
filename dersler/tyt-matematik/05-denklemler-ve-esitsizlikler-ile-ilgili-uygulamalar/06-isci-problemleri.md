@@ -3,7 +3,7 @@ baslik: İşçi Problemleri
 ders: tyt-matematik
 sure: 20 dk
 kaynak: MEBİ Konu Özeti f28501b49a
-guncelleme: 2026-11-18
+guncelleme: 2026-12-13
 ---
 # İşçi Problemleri
 
@@ -126,46 +126,46 @@ $$\frac{1}{6} - \frac{1}{9} = \frac{3}{18} - \frac{2}{18} = \frac{1}{18} \quad\R
 ## Kendini dene
 
 ### Soru 1
-Deniz bir işi 10 günde, Ece aynı işi 15 günde bitirebiliyor.
+Bir terzi bir siparişin $\frac{2}{5}$'ini 6 günde dikiyor.
 
-Buna göre ikisi birlikte bu işi kaç günde bitirir?
+Aynı hızla çalışarak kalan siparişi kaç günde tamamlar?
 
-A) 6
-B) 8
-C) 12,5
+A) 9
+B) 10
+C) 12
 D) 15
-E) 25
+E) 18
 
 **Cevap:** A
-**Çözüm:** İşe $\text{EKOK}(10, 15) = 30$ birim de. Deniz günde 3, Ece günde 2 birim yapar; birlikte günde 5 birim. $30 \div 5 = 6$ gün. 12,5 sürelerin ortalaması, 25 toplamıdır; ikisi de 10'dan büyük olduğu için hemen elenir.
+**Çözüm:** Siparişin $\frac{2}{5}$'i 6 günde bittiğine göre $\frac{1}{5}$'i $6 \div 2 = 3$ günde biter. Kalan kısım $1 - \frac{2}{5} = \frac{3}{5}$ olduğundan $3 \cdot 3 = 9$ günde tamamlanır. 15 işin tamamının süresidir ($5 \cdot 3$); 10, $6 \div \frac{3}{5}$ yazmaktan; 18 ise 6'yı doğrudan kalan pay olan 3 ile çarpmaktan gelir.
 
 ### Soru 2
-Aynı güçteki 10 işçi bir işi 6 günde bitiriyor.
+Mert bir işi tek başına 12 günde, Selin aynı işi tek başına 18 günde bitirebiliyor.
 
-Bu işin 4 günde bitmesi için aynı güçte kaç işçi çalışmalıdır?
+İkisi birlikte 4 gün çalıştıktan sonra işin kaçta kaçı **kalır**?
 
-A) 8
-B) 12
-C) 15
-D) 18
-E) 24
+A) $\frac{2}{9}$
+B) $\frac{1}{3}$
+C) $\frac{4}{9}$
+D) $\frac{5}{9}$
+E) $\frac{2}{3}$
 
 **Cevap:** C
-**Çözüm:** İş $10 \cdot 6 = 60$ işçi-gün. 4 günde bitmesi için $60 \div 4 = 15$ işçi gerekir. Süre kısaldığına göre işçi sayısı artmalıdır; 10'dan az olan 8 bu yüzden elenir.
+**Çözüm:** İşe $\text{EKOK}(12, 18) = 36$ birim de. Mert günde 3, Selin günde 2 birim yapar; birlikte günde 5 birim. 4 günde $4 \cdot 5 = 20$ birim yapılır, geriye $36 - 20 = 16$ birim kalır: $\frac{16}{36} = \frac{4}{9}$. $\frac{5}{9}$ kalan değil yapılan kısımdır; $\frac{2}{9}$ yalnızca Selin'in, $\frac{1}{3}$ yalnızca Mert'in 4 günde yaptığı kısımdır.
 
 ### Soru 3
-Bir musluk boş bir depoyu 4 saatte dolduruyor. Deponun dibindeki musluk ise dolu depoyu 12 saatte boşaltıyor.
+Aynı güçteki 6 işçi bir işi 12 günde bitirmek üzere çalışmaya başlıyor. 2 gün çalıştıktan sonra kalan işin 4 günde bitirilmesi isteniyor.
 
-Depo boşken iki musluk birlikte açılırsa depo kaç saatte dolar?
+Bunun için bu işçilere aynı güçte kaç işçi **daha** katılmalıdır?
 
-A) 3
-B) 6
-C) 8
-D) 12
-E) 16
+A) 6
+B) 9
+C) 12
+D) 15
+E) 18
 
 **Cevap:** B
-**Çözüm:** Saatte net dolan kısım $\frac{1}{4} - \frac{1}{12} = \frac{3}{12} - \frac{1}{12} = \frac{2}{12} = \frac{1}{6}$; depo 6 saatte dolar. Hızları toplayan $\frac{1}{4} + \frac{1}{12} = \frac{1}{3}$ ile 3 saat; süreleri çıkaran $12 - 4 = 8$ saat bulur.
+**Çözüm:** İşin tamamı $6 \cdot 12 = 72$ işçi-gündür. İlk 2 günde $6 \cdot 2 = 12$ işçi-gün yapılır, geriye $60$ işçi-gün kalır. Bunun 4 günde bitmesi için $60 \div 4 = 15$ işçi gerekir. Zaten 6 işçi çalıştığından $15 - 6 = 9$ işçi daha katılmalıdır. 15 toplam işçi sayısıdır; ilk 2 günü düşmeyen $\frac{72}{4} - 6 = 12$, hem ilk 2 günü düşmeyip hem mevcut 6 işçiyi çıkarmayan 18 bulur.
 
 ## Özet kartı
 

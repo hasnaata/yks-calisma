@@ -2,7 +2,7 @@
 baslik: 30°, 45° ve 60°'nin Trigonometrik Oranları · Alıştırma
 ders: tyt-matematik
 soru: 12
-guncelleme: 2026-11-18
+guncelleme: 2026-12-13
 ---
 # Alıştırma: 30°, 45° ve 60°'nin Trigonometrik Oranları
 
@@ -165,15 +165,26 @@ E) $3\sqrt{3}$
 **Çözüm:** $m(\widehat{EAB}) = 60^\circ$ ve $|AE| = 6$. $E$'nin $[AB]$'ye uzaklığı: $6 \cdot \sin 60^\circ = 6 \cdot \frac{\sqrt{3}}{2} = 3\sqrt{3}$. Karenin yüksekliği $6$ olduğu için $E$'nin $[DC]$'ye uzaklığı $6 - 3\sqrt{3}$ ($\approx 0{,}80$). E, $E$'nin $[AB]$'ye uzaklığıdır; C, $\sin 60^\circ$ yerine $\sin 30^\circ$ kullanıp $6 - 3$ hesaplamaktır.
 
 ### Soru 12 · ÖSYM tarzı
-![Yere dik bir direk. Güneş ışınları önce yerle 60 derece, sonra 30 derece açı yapıyor. Birinci gölge 4 m (mavi), gölgenin uzayan kısmı soru işareti (kırmızı).](gorsel/tyt-matematik/21-04-soru12.svg "Direk yere diktir. Gölge, direğin dibinden ışının yere değdiği noktaya kadardır.")
+Bir dağ yürüyüşü parkuru ardışık üç düz ve eğimli etaptan oluşmaktadır:
 
-Yere dik bir direğin gölgesinin boyu, güneş ışınları yerle $60^\circ$'lik açı yaparken $4$ metredir. Akşamüstü ışınlar yerle $30^\circ$'lik açı yaptığında aynı direğin gölgesi kaç metre uzamış olur?
+- $1.$ etap yatayla $30^\circ$'lik açı yaparak $240$ metre,
+- $2.$ etap yatayla $45^\circ$'lik açı yaparak $160\sqrt{2}$ metre,
+- $3.$ etap yatayla $60^\circ$'lik açı yaparak $120\sqrt{3}$ metre
 
-A) $2\sqrt{3}$
-B) $4$
-C) $4\sqrt{3}$
-D) $8$
-E) $12$
+yukarı doğru çıkmaktadır.
+
+Buna göre parkurun bitiş noktası, başlangıç noktasından kaç metre yüksektir?
+
+A) $260$
+B) $380$
+C) $400$
+D) $460$
+E) $640$
 
 **Cevap:** D
-**Çözüm:** Direğin boyu: $4 \cdot \tan 60^\circ = 4\sqrt{3}$ m. Işınlar $30^\circ$ iken gölge $g$ olsun: $\tan 30^\circ = \frac{4\sqrt{3}}{g}$, yani $g = 4\sqrt{3} \cdot \sqrt{3} = 12$ m. Uzama $12 - 4 = 8$ m. E, yeni gölgenin tamamıdır; C, direğin boyudur.
+**Çözüm:** Her etapta yürüyüş uzunluğu hipotenüs, kazanılan yükseklik ise yatayla yapılan açının karşısındaki dik kenardır:
+- $1.$ etap: $240 \cdot \sin 30^\circ = 240 \cdot \frac{1}{2} = 120$ m.
+- $2.$ etap: $160\sqrt{2} \cdot \sin 45^\circ = 160\sqrt{2} \cdot \frac{\sqrt{2}}{2} = 160$ m.
+- $3.$ etap: $120\sqrt{3} \cdot \sin 60^\circ = 120\sqrt{3} \cdot \frac{\sqrt{3}}{2} = 180$ m.
+
+Toplam yükseklik $120 + 160 + 180 = 460$ m olur. C, $3.$ etapta $\sin 60^\circ$ yerine $\frac{\sqrt{3}}{3}$ ($\tan 30^\circ$) kullanmaktır ($120 + 160 + 120$); E, $3.$ etapta $\sin 60^\circ$ yerine $\tan 60^\circ = \sqrt{3}$ kullanmaktır ($120 + 160 + 360$); B, $2.$ etapta $160\sqrt{2}$'nin yarısını $80$ almaktır; A ise kökleri yok sayıp her etabın yarısını toplamaktır.

@@ -3,7 +3,7 @@ baslik: Üçgenlerin Benzerliği İle İlgili Uygulamalar
 ders: tyt-matematik
 sure: 20 dk
 kaynak: MEBİ Konu Özeti 21788ad791
-guncelleme: 2026-11-18
+guncelleme: 2026-12-13
 ---
 # Üçgenlerin Benzerliği İle İlgili Uygulamalar
 
@@ -140,40 +140,42 @@ Direkler arasındaki uzaklık sonucu **değiştirmez**; soruda verilse de çoğu
 ## Kendini dene
 
 ### Soru 1
-$6$ m yüksekliğindeki bir sokak lambasının dibinden $7$ m uzakta, $1{,}8$ m boyundaki bir kişi duruyor. Bu kişinin lamba ışığıyla oluşan gölgesi kaç metredir?
+Güneşli bir öğleden sonra düz bir zeminde dik duran $1{,}5$ m boyundaki bir kişinin gölgesi $2{,}5$ m ölçülüyor. Aynı anda ve aynı yerde dik duran bir ağacın gölgesi $10$ m ölçüldüğüne göre ağacın boyu kaç metredir?
 
-A) 2,1
-B) 3
-C) 4,2
-D) 7
-E) 10
+A) 4
+B) 6
+C) 9
+D) 11
+E) 15
 
 **Cevap:** B
-**Çözüm:** Gölge $x$ ise $\dfrac{1{,}8}{6} = \dfrac{x}{x + 7} \Rightarrow 6x = 1{,}8x + 12{,}6 \Rightarrow 4{,}2x = 12{,}6 \Rightarrow x = 3$. $2{,}1$, paydaya $x + 7$ yerine $7$ yazmaktır ($\frac{1{,}8 \cdot 7}{6}$); $10$ ise gölgenin ucunun direğe uzaklığıdır ($3 + 7$).
+**Çözüm:** Güneş ışınları paralel olduğundan kişi ile gölgesinin ve ağaç ile gölgesinin oluşturduğu dik üçgenler benzerdir: $\dfrac{1{,}5}{H} = \dfrac{2{,}5}{10} = \dfrac{1}{4} \Rightarrow H = 4 \cdot 1{,}5 = 6$ m. $4$, yalnızca gölgelerin oranını bulup $1{,}5$ ile çarpmayı unutmaktan; $9$, oran yerine fark kurmaktan ($10 - 1$); $15$ ise $2{,}5$'e bölmeyi unutmaktan gelir.
 
 ### Soru 2
-Aralarında $5$ m bulunan $2$ m ve $3$ m yüksekliğindeki iki dik direğin her birinin tepesinden öbürünün dibine birer ip geriliyor. İplerin kesiştiği nokta yerden kaç metre yüksektedir?
+Düz bir zeminde dik bir duvara yaslanan $10$ m uzunluğundaki bir merdivenin alt ucu duvardan $6$ m uzaktadır. Merdiven üzerinde, alt uçtan merdiven boyunca $2{,}5$ m ilerideki bir noktadan zemine indirilen dikmenin uzunluğu kaç metredir?
 
-A) 1,2
-B) 1,5
-C) 2,5
-D) 3
-E) 5
+A) 2
+B) 2,5
+C) 4
+D) 6
+E) 8
 
 **Cevap:** A
-**Çözüm:** $h = \dfrac{2 \cdot 3}{2 + 3} = \dfrac{6}{5} = 1{,}2$. Kontrol: $\dfrac{1}{1{,}2} = \dfrac{5}{6} = \dfrac{1}{2} + \dfrac{1}{3}$. $2{,}5$ ortalamadır; kısa direkten (2 m) büyük olduğu için olamaz. $5$ m uzaklık sonucu etkilemez.
+**Çözüm:** Merdivenin duvara değdiği yüksekliği Pisagor'la bul: $\sqrt{10^2 - 6^2} = \sqrt{64} = 8$ m. Merdivenin alt ucu ortak köşedir; indirilen dikme duvara paralel olduğundan oluşan dik üçgenler benzerdir: $\dfrac{h}{8} = \dfrac{2{,}5}{10} = \dfrac{1}{4} \Rightarrow h = 2$ m. $2{,}5$ merdiven üzerindeki uzaklıktır; $4$ desteği ortada sanmaktır; $6$ ise uzaklığı üst uçtan almaktır ($\frac{7{,}5}{10} \cdot 8$).
 
 ### Soru 3
-Yerdeki $P$ noktasından başlayan düz bir rampa, $40$ cm yüksekliğindeki bir kutunun üst köşesine değiyor. Bu köşenin $P$'ye yatay uzaklığı $1{,}2$ m'dir. Rampa üzerinde, $P$'ye yatay uzaklığı $3$ m olan noktanın yerden yüksekliği kaç cm'dir?
+Göz hizası yerden $1{,}5$ m yükseklikte olan bir öğrenci, kendisinden $5$ m uzaktaki $2{,}5$ m yüksekliğindeki bir duvarın tam üstünden baktığında, kendisinden $25$ m uzaktaki bir ağacın tepesini aynı doğrultuda görüyor. Öğrenci, duvar ve ağaç düz bir zeminde ve aynı doğrultudadır.
 
-A) 60
-B) 80
-C) 100
-D) 120
-E) 180
+Buna göre ağacın boyu kaç metredir?
+
+A) 5
+B) 5,5
+C) 6,5
+D) 10
+E) 12,5
 
 **Cevap:** C
-**Çözüm:** İki dik üçgen $P$ köşesini paylaşır: $\dfrac{40}{y} = \dfrac{1{,}2}{3} \Rightarrow y = \dfrac{40 \cdot 3}{1{,}2} = 100$ cm. $60$, uzaklığı kutudan ölçmektir ($\frac{40 \cdot 1{,}8}{1{,}2}$); $120$ ise $40$'ı $3$ ile çarpıp $1{,}2$'ye bölmeyi unutmaktır.
+**Çözüm:** Göz hizasından yatay bir doğru çizildiğinde bu doğrunun üstünde duvar $2{,}5 - 1{,}5 = 1$ m, ağaç ise $H - 1{,}5$ m kalır. Göz ortak köşedir: $\dfrac{1}{H - 1{,}5} = \dfrac{5}{25} = \dfrac{1}{5} \Rightarrow H - 1{,}5 = 5 \Rightarrow H = 6{,}5$ m. $5$, göz yüksekliğini sonda eklemeyi unutmaktan; $5{,}5$, yatay uzaklığı duvarla ağaç arası ($20$ m) almaktan; $12{,}5$ ise göz yüksekliğini hiç düşmeden $\frac{2{,}5 \cdot 25}{5}$ hesaplamaktan gelir.
 
 ## Özet kartı
 

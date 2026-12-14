@@ -3,7 +3,7 @@ baslik: Karışım Problemleri
 ders: tyt-matematik
 sure: 20 dk
 kaynak: MEBİ Konu Özeti d329034d67
-guncelleme: 2026-11-18
+guncelleme: 2026-12-13
 ---
 # Karışım Problemleri
 
@@ -121,32 +121,32 @@ Kütle yine 500 g oldu ama tuz 100'den 80'e düştü; yüzde bu yüzden değişt
 ## Kendini dene
 
 ### Soru 1
-250 g tuzlu suyun 50 g'ı tuzdur.
+15 g tuz ile 60 g su karıştırılarak bir tuzlu su hazırlanıyor.
 
 Bu karışımın tuz yüzdesi kaçtır?
 
 A) 15
 B) 20
 C) 25
-D) 40
-E) 50
+D) 75
+E) 80
 
 **Cevap:** B
-**Çözüm:** $\frac{50}{250} \cdot 100 = 20$. Tuzu suya ($200$ g) bölen $\frac{50}{200}$ ile 25 bulur; 50 ise yüzde değil, tuzun gram cinsinden miktarıdır.
+**Çözüm:** Karışımın tamamı $15 + 60 = 75$ g'dır. Tuz yüzdesi $\frac{15}{75} \cdot 100 = 20$ olur. Tuzu doğrudan suya bölen $\frac{15}{60} \cdot 100 = 25$ bulur; 15 tuzun, 75 ise karışımın gram cinsinden kütlesidir; 80 suyun yüzdesidir.
 
 ### Soru 2
-%30'luk 400 g şekerli sudan bir miktar su buharlaştırılarak karışım %40'lık yapılıyor.
+%20'lik 150 g şekerli suya 50 g şeker ve 50 g su ekleniyor.
 
-Kaç gram su buharlaştırılmıştır?
+Oluşan yeni karışımın şeker yüzdesi kaçtır?
 
-A) 50
-B) 80
-C) 100
-D) 120
-E) 300
+A) 15
+B) 20
+C) 32
+D) 35
+E) 40
 
 **Cevap:** C
-**Çözüm:** Şeker $400 \cdot 0{,}3 = 120$ g ve değişmez. Yeni karışım $M$ ise $\frac{120}{M} = 0{,}4$, $M = 300$ g. Buharlaşan su $400 - 300 = 100$ g. 300 yeni karışımın kütlesidir, buharlaşan su değil; 120 ise şeker miktarıdır.
+**Çözüm:** Başlangıçtaki şeker $150 \cdot 0{,}2 = 30$ g'dır. Eklemeden sonra şeker $30 + 50 = 80$ g, karışım $150 + 50 + 50 = 250$ g olur: $\frac{80}{250} \cdot 100 = 32$. Eşit miktarda şeker ve su eklendi diye yüzdenin değişmeyeceğini sanan 20 (oysa eklenen kısım %50 şekerlidir), %20 ile %50'nin ortalamasını alan 35, eklenen 50 g suyu toplam karışıma katmayı unutan $\frac{80}{200} \cdot 100 = 40$, eklenen şekeri unutan $\frac{30}{200} \cdot 100 = 15$ bulur.
 
 ### Soru 3
 %15'lik 300 g tuzlu suya %35'lik tuzlu sudan bir miktar eklenerek %20'lik karışım elde ediliyor.

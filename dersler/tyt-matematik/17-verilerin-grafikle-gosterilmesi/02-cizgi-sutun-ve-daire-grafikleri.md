@@ -3,7 +3,7 @@ baslik: Çizgi, Sütun ve Daire Grafikleri
 ders: tyt-matematik
 sure: 20 dk
 kaynak: MEBİ Konu Özeti cafaa7832b
-guncelleme: 2026-11-18
+guncelleme: 2026-12-13
 ---
 # Çizgi, Sütun ve Daire Grafikleri
 
@@ -168,18 +168,18 @@ E) $216^\circ, 72^\circ, 108^\circ, 36^\circ$
 **Çözüm:** Bir öğrenci $360^\circ : 36 = 10^\circ$'dir. Açılar $180^\circ$, $60^\circ$, $90^\circ$, $30^\circ$; toplam $360^\circ$. A sayıları açı sanmak, B daireyi $180^\circ$ almak, D yeşil ile elayı karıştırmak, E öğrencileri 30 kişi sayıp 12 ile çarpmaktır (toplamı $432^\circ$ olur).
 
 ### Soru 3
-Bir okulun A sınıfında 30, B sınıfında 20 öğrenci vardır. Her sınıfta gözlük takan öğrenciler ayrı birer daire grafiğinde gösterilmiştir. Gözlüklülerin dilimi A sınıfının grafiğinde $72^\circ$, B sınıfının grafiğinde $108^\circ$'dir.
+Bir ailenin aylık bütçesi daire grafiğiyle gösterilmiştir. Giderlerin %30'u kiraya, %25'i mutfağa, %10'u ulaşıma, kalanı ise diğer giderlere ayrılmıştır.
 
-Buna göre gözlük takan öğrenci sayıları için aşağıdakilerden hangisi doğrudur?
+Buna göre **diğer giderler** diliminin merkez açısı kaç derecedir?
 
-A) A sınıfında 2 kişi fazladır.
-B) B sınıfında 2 kişi fazladır.
-C) B sınıfında 36 kişi fazladır.
-D) İki sınıfta eşittir.
-E) B sınıfında 1 kişi fazladır.
+A) 35
+B) 63
+C) 108
+D) 126
+E) 234
 
 **Cevap:** D
-**Çözüm:** A sınıfı: $\frac{72}{360} \cdot 30 = \frac{1}{5} \cdot 30 = 6$. B sınıfı: $\frac{108}{360} \cdot 20 = \frac{3}{10} \cdot 20 = 6$. İkisi de 6, eşit. B'nin açısı büyük diye B'de daha fazla gözlüklü olduğunu düşünmek tipik hatadır; $36$, açı farkını kişi sanmaktır.
+**Çözüm:** Diğer giderlerin payı $\%100 - \%30 - \%25 - \%10 = \%35$'tir. $\%1 = 3{,}6^\circ$ olduğundan merkez açı $35 \cdot 3{,}6^\circ = 126^\circ$ olur (kontrol: $\frac{35}{100} \cdot 360^\circ = 126^\circ$). 35 yüzdeyi doğrudan derece sanmaktan, 63 daireyi $180^\circ$ almaktan, 108 kira diliminin (%30) açısını hesaplamaktan, 234 ise verilen üç giderin toplam açısını (%65) bulmaktan gelir.
 
 ## Özet kartı
 

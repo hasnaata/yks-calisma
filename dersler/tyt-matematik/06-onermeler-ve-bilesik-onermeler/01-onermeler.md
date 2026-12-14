@@ -3,7 +3,7 @@ baslik: Önermeler
 ders: tyt-matematik
 sure: 20 dk
 kaynak: MEBİ Konu Özeti 417f2eca34
-guncelleme: 2026-11-18
+guncelleme: 2026-12-13
 ---
 # Önermeler
 
@@ -149,16 +149,18 @@ E) Bir yılda 12 ay vardır.
 **Çözüm:** A, B ve E doğru; D yanlış, ama dördü de kesin hüküm bildirir, yani önermedir. "Bu film çok sıkıcıdır." ifadesinin doğruluğu izleyene göre değişir; önerme değildir.
 
 ### Soru 2
-Birbirinden bağımsız 5 önermenin doğruluk tablosunda kaç satır vardır?
+Birbirinden bağımsız $n$ önermenin doğruluk tablosundaki satır sayısı ile birbirinden bağımsız $n + 1$ önermenin doğruluk tablosundaki satır sayısının toplamı 96'dır.
 
-A) 10
-B) 16
-C) 25
-D) 32
-E) 64
+Buna göre $n$ kaçtır?
+
+A) 2
+B) 3
+C) 4
+D) 5
+E) 6
 
 **Cevap:** D
-**Çözüm:** Her önerme 1 ya da 0 olabilir: $2 \cdot 2 \cdot 2 \cdot 2 \cdot 2 = 2^5 = 32$. $2 \cdot 5 = 10$ ya da $5^2 = 25$ işlemleri yanlıştır; 16 dört, 64 altı önermenin satır sayısıdır.
+**Çözüm:** Satır sayıları $2^n$ ve $2^{n + 1}$'dir. $2^n + 2^{n + 1} = 2^n + 2 \cdot 2^n = 3 \cdot 2^n = 96$, buradan $2^n = 32 = 2^5$, yani $n = 5$ olur. Kontrol: $32 + 64 = 96$. 6, $n$ yerine $n + 1$'in değeridir; 4 ise $2^n = 16$ ($16 + 32 = 48$) verir.
 
 ### Soru 3
 $p$: "$3 \cdot 4 - 5 > 8$" önermesi için aşağıdakilerden hangisi doğrudur?

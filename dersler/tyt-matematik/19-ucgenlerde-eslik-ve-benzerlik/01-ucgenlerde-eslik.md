@@ -3,7 +3,7 @@ baslik: Üçgenlerde Eşlik
 ders: tyt-matematik
 sure: 20 dk
 kaynak: MEBİ Konu Özeti cde084b5ab
-guncelleme: 2026-11-18
+guncelleme: 2026-12-13
 ---
 # Üçgenlerde Eşlik
 
@@ -153,16 +153,16 @@ E) 24
 **Çözüm:** Eşleme harf sırasından: $A \leftrightarrow P$, $B \leftrightarrow R$, $C \leftrightarrow S$. $[RS]$'nin karşılığı $[BC]$'dir: $|RS| = 9$. $7$, $[PR]$'nin karşılığıdır; $24$ ise çevredir.
 
 ### Soru 2
-$ABC$ ve $DEF$ üçgenleri için aşağıdaki bilgilerden hangisi, iki üçgenin eş olduğunu **kesin olarak göstermez**?
+$\triangle ABC \cong \triangle EFD$'dir. $|AB| = 3x - 5$, $|EF| = x + 5$, $|BC| = 12$ ve $|ED| = 7$ birim olduğuna göre $ABC$ üçgeninin çevresi kaç birimdir?
 
-A) $|AB| = |DE|$, $|BC| = |EF|$, $|AC| = |DF|$
-B) $|AB| = |DE|$, $m(\widehat{B}) = m(\widehat{E})$, $|BC| = |EF|$
-C) $m(\widehat{A}) = m(\widehat{D})$, $|AB| = |DE|$, $m(\widehat{B}) = m(\widehat{E})$
-D) $m(\widehat{A}) = m(\widehat{D})$, $m(\widehat{B}) = m(\widehat{E})$, $|BC| = |EF|$
-E) $|AB| = |DE|$, $|AC| = |DF|$, $m(\widehat{B}) = m(\widehat{E})$
+A) 19
+B) 22
+C) 24
+D) 28
+E) 29
 
 **Cevap:** E
-**Çözüm:** A) K.K.K. B) K.A.K.: $\widehat{B}$, $[AB]$ ile $[BC]$'nin arasında. C) A.K.A.: $[AB]$, $\widehat{A}$ ile $\widehat{B}$'nin arasında. D) İki açı eşitse üçüncü açılar da eşit; $[BC]$, $\widehat{B}$ ile $\widehat{C}$'nin arasında, yani A.K.A. E) $\widehat{B}$, $[AB]$ ile $[AC]$'nin arasında değil (K.K.A.); iki farklı üçgen çizilebilir.
+**Çözüm:** Harf sırasından $A \leftrightarrow E$, $B \leftrightarrow F$, $C \leftrightarrow D$ eşlemesi çıkar. Buradan $|AB| = |EF|$ olur: $3x - 5 = x + 5 \Rightarrow 2x = 10 \Rightarrow x = 5$, yani $|AB| = 10$ birim. Ayrıca $|AC| = |ED| = 7$ ve $|BC| = 12$ birimdir ($7 + 10 > 12$, üçgen kurulur). Çevre $10 + 12 + 7 = 29$ birimdir. 28, harf sırasını alfabetik sanıp $|AB| = |ED| = 7$ eşlemekten ($x = 4$, $|EF| = 9 \Rightarrow 7 + 9 + 12$); 24, $|AB|$ yerine $x = 5$'i toplamaktan; 22, $|AC|$'yi unutmaktan; 19 ise yalnızca verilen sayıları ($12 + 7$) toplamaktan gelir.
 
 ### Soru 3
 $ABCD$ dörtgeninde $|AB| = |AD|$ ve $|CB| = |CD|$'dir. $m(\widehat{BAD}) = 84^\circ$ ve $m(\widehat{ABC}) = 110^\circ$ ise $m(\widehat{BCD})$ kaç derecedir?

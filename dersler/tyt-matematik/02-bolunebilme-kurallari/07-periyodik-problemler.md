@@ -3,7 +3,7 @@ baslik: Periyodik Problemler
 ders: tyt-matematik
 sure: 20 dk
 kaynak: MEBİ Konu Özeti 3e385c2ca5
-guncelleme: 2026-11-18
+guncelleme: 2026-12-13
 ---
 # Periyodik Problemler
 
@@ -123,28 +123,28 @@ Gün sorularından farkına dikkat et: orada başlangıçtan atılan **adımı**
 ## Kendini dene
 
 ### Soru 1
-Bugün perşembe. 150 gün sonra hangi gün olur?
+Şu an nisan ayındayız. 55 ay sonra hangi ayda oluruz?
 
-A) Cuma
-B) Cumartesi
-C) Pazar
-D) Pazartesi
-E) Salı
+A) Eylül
+B) Ekim
+C) Kasım
+D) Aralık
+E) Ocak
 
 **Cevap:** C
-**Çözüm:** $150 = 7 \cdot 21 + 3$. 21 tam haftadan sonra yine perşembe; 3 gün ileri: cuma, cumartesi, pazar. Cevap pazar.
+**Çözüm:** Yılın ayları 12 ayda bir tekrar eder. $55 = 12 \cdot 4 + 7$; 4 tam yıl sonra yine nisan, ardından 7 ay ileri gidilir: mayıs, haziran, temmuz, ağustos, eylül, ekim, kasım. Cevap kasım. Nisanı 1. ay sayıp 6 ay ilerleyen ekimi, 7 ay geri giden eylülü işaretler.
 
 ### Soru 2
-Bir bitki 5 günde bir sulanıyor. İlk kez salı günü sulandığına göre 8. kez hangi gün sulanır?
+2025 yılının 15 Ekim günü çarşambadır. 2026 ve 2027 yıllarının her biri 365 gün (artık yıl değil) olduğuna göre, 2027 yılının 15 Ekim günü haftanın hangi günüdür?
 
-A) Pazartesi
-B) Salı
-C) Perşembe
-D) Cuma
-E) Pazar
+A) Perşembe
+B) Cuma
+C) Cumartesi
+D) Pazar
+E) Pazartesi
 
 **Cevap:** B
-**Çözüm:** 8 sulama arasında 7 aralık var: $7 \cdot 5 = 35$ gün. $35 = 7 \cdot 5 + 0$; kalan 0, yani yine salı. $8 \cdot 5 = 40$ alan, $40 = 7 \cdot 5 + 5$ bulur ve salıdan 5 gün sonrasını, pazarı işaretler.
+**Çözüm:** $365 = 7 \cdot 52 + 1$ olduğundan artık yıl olmayan her yıl aynı tarih haftanın 1 gün ilerisine kayar. 2025'ten 2027'ye 2 tam yıl geçer: $2 \cdot 365 = 730 = 7 \cdot 104 + 2$, yani çarşambadan 2 gün sonra cuma olur. Yalnızca 1 yıl sayan perşembeyi, 2025–2027 arasını 3 yıl sayan cumartesiyi, 2 gün geri giden pazartesiyi işaretler.
 
 ### Soru 3
 Bir kolyede boncuklar kırmızı, mavi, mavi, sarı, yeşil sırasıyla dizilmiş ve bu beşli baştan tekrar ediyor. İlk 63 boncuktan kaç tanesi mavidir?

@@ -2,7 +2,7 @@
 baslik: Fonksiyon Grafikleri · Alıştırma
 ders: tyt-matematik
 soru: 12
-guncelleme: 2026-11-18
+guncelleme: 2026-12-13
 ---
 # Alıştırma: Fonksiyon Grafikleri
 
@@ -151,20 +151,21 @@ E) 9
 **Çözüm:** $f$ alçalan doğru, $x = 4$'te sıfır: $x \le 4$ için $f(x) \ge 0$, $x > 4$ için $f(x) < 0$. $g$ yükselen doğru, $x = 2$'de sıfır: $x \ge 2$ için $g(x) \ge 0$, $x < 2$ için $g(x) < 0$. Çarpım $\ge 0$ için ikisi aynı işaretli ya da biri sıfır olmalı. İkisi birden $\ge 0$: $2 \le x \le 4$. İkisi birden negatif: $x > 4$ ve $x < 2$ aynı anda olamaz. Tam sayılar $2, 3, 4$; toplam $9$. Eşitliği unutan yalnızca $3$'ü bulur.
 
 ### Soru 10 · ÖSYM tarzı
-$f\colon [-4, 5] \to \mathbb{R}$ fonksiyonunun grafiği aşağıda verilmiştir.
+Bir grafik uygulamasında gerçek sayılar kümesinde tanımlı iki fonksiyonun grafikleri çiziliyor:
 
-![Kırık çizgi grafiği: (−4, 0) dolu noktasından (−2, 3)'e çıkar, (0, 1)'e iner, (2, 4)'e çıkar, (5, 1) dolu noktasına iner.](gorsel/tyt-matematik/11-08-soru7.svg "y = k yatay doğrusunu aşağıdan yukarı kaydır ve her yükseklikte kesişimleri say.")
+- $f$ fonksiyonunun grafiği $y$ eksenine göre simetriktir ve $(3, -4)$ noktasından geçmektedir.
+- $g$ fonksiyonunun grafiği orijine göre simetriktir ve $(2, 5)$ noktasından geçmektedir.
 
-$f(x) = k$ denkleminin tam olarak üç farklı gerçek kökü olduğuna göre $k$'nin alabileceği değerlerin toplamı kaçtır?
+Buna göre $2 \cdot f(-3) + g(-2)$ işleminin sonucu kaçtır?
 
-A) 4
-B) 5
-C) 6
-D) 7
-E) 8
+A) $-13$
+B) $-9$
+C) $-3$
+D) $3$
+E) $13$
 
 **Cevap:** A
-**Çözüm:** $y = k$ doğrusunu aşağıdan yukarı kaydır. $0 \le k < 1$: yalnız ilk parça, 1 kök. $k = 1$: ilk parça, $(0, 1)$ köşesi (iki parçanın ortak noktası, tek kök) ve $(5, 1)$ ucu: 3 kök. $1 < k < 3$: dört parça, 4 kök. $k = 3$: $(-2, 3)$ köşesi tek kök, artı iki kök daha: 3 kök. $3 < k < 4$: 2 kök. $k = 4$: 1 kök. Üç kök veren değerler $1$ ve $3$; toplam $4$. $1 + 2 + 3 = 6$ yazan, $k = 2$'nin 4 kök verdiğini gözden kaçırır.
+**Çözüm:** $(3, -4)$ noktası $f$'nin grafiğinde olduğundan $f(3) = -4$'tür; grafiği $y$ eksenine göre simetrik (çift fonksiyon) olduğu için $(-3, -4)$ noktası da grafiktedir: $f(-3) = -4$. $(2, 5)$ noktası $g$'nin grafiğinde olduğundan $g(2) = 5$'tir; grafiği orijine göre simetrik (tek fonksiyon) olduğu için $(-2, -5)$ noktası grafiktedir: $g(-2) = -5$. İşlem: $2 \cdot (-4) + (-5) = -13$. $-9$, $2$ katsayısını unutmaktan; $-3$, $g$'yi de çift sanmaktan; $3$, $f$'yi de tek sanmaktan; $13$ ise iki simetri kuralını birbiriyle karıştırmaktan gelir.
 
 ### Soru 11 · ÖSYM tarzı
 Bir çizim programı, girilen fonksiyonun grafiğini çizer ve grafiğin $x$ ekseninin **altında** kalan kısmını kırmızıya boyar. Programa $f(x) = |x - 2| - 3$ fonksiyonu giriliyor.

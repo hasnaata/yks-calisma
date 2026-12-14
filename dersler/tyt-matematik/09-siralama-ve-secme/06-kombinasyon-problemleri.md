@@ -3,7 +3,7 @@ baslik: Kombinasyon Problemleri
 ders: tyt-matematik
 sure: 25 dk
 kaynak: MEBİ Konu Özeti 4019557f82
-guncelleme: 2026-11-18
+guncelleme: 2026-12-13
 ---
 # Kombinasyon Problemleri
 
@@ -132,40 +132,40 @@ $$40 \cdot 6 = 240$$
 ## Kendini dene
 
 ### Soru 1
-6 kız ve 4 erkek öğrenci arasından tam olarak 2 kızın bulunduğu 3 kişilik bir grup kaç farklı şekilde seçilebilir?
+6 kişilik bir gruptan 2 kişi seçilecektir. Aşağıdaki durumların hangisinde seçim sayısı **diğerlerinden farklıdır**?
 
-A) 19
-B) 20
-C) 60
-D) 80
-E) 120
+A) 2 kişilik bir temizlik ekibi oluşturmak
+B) Gruptaki herkesin birbiriyle birer kez tokalaşması
+C) Bir başkan ve bir başkan yardımcısı belirlemek
+D) 6 elemanlı bir kümenin 2 elemanlı alt kümelerini seçmek
+E) Geziye gidecek 2 kişilik bir ikili belirlemek
 
 **Cevap:** C
-**Çözüm:** 2 kız $\binom{6}{2} = 15$ ve 1 erkek $\binom{4}{1} = 4$ şekilde seçilir; ikisi birlikte istendiği için çarpılır: $15 \cdot 4 = 60$. $19$ toplamak, $80$ "en az 2 kız" saymak ($60 + 20$), $120$ kızları sıralamaktır ($P(6, 2) \cdot 4$).
+**Çözüm:** Başkan ve başkan yardımcısı farklı görevler olduğu için sıra önemlidir: $P(6, 2) = 6 \cdot 5 = 30$. Diğer dört durumda iki kişinin yer değiştirmesi sonucu değiştirmez, yani hepsi sırasız seçimdir: $\binom{6}{2} = 15$.
 
 ### Soru 2
-Aralarında Ali ve Banu'nun da bulunduğu 7 kişiden 3 kişilik bir ekip seçilecektir. Ali ile Banu aynı ekipte **bulunmayacaksa** kaç farklı ekip seçilebilir?
+Aralarında ikiz kardeşler Derya ve Selin'in de bulunduğu 8 kişilik bir gruptan 3 kişilik bir takım seçilecektir. İkizler ya ikisi birlikte takımda bulunacak ya da ikisi de takımda bulunmayacaktır. Buna göre kaç farklı takım seçilebilir?
 
-A) 5
-B) 10
+A) 6
+B) 15
 C) 20
-D) 30
-E) 35
+D) 26
+E) 56
 
 **Cevap:** D
-**Çözüm:** Tüm ekipler $\binom{7}{3} = 35$. Ali ile Banu birlikteyse üçüncü kişi kalan 5 kişiden seçilir: $\binom{5}{1} = 5$. $35 - 5 = 30$. $10$ ikisinin de olmadığı ekipler ($\binom{5}{3}$), $20$ yalnızca birinin olduğu ekiplerdir ($2 \cdot \binom{5}{2}$); bu ikisinin toplamı da 30 eder.
+**Çözüm:** İki ayrık durum vardır. İkizlerin ikisi de takımda: kalan 6 kişiden 1 kişi daha seçilir, $\binom{6}{1} = 6$. İkizlerin ikisi de takımda değil: kalan 6 kişiden 3 kişi seçilir, $\binom{6}{3} = 20$. Durumlar "ya da" ile bağlı olduğundan toplanır: $6 + 20 = 26$. $6$ ve $20$ durumlardan yalnızca birini saymaktır; $56 = \binom{8}{3}$ koşulu yok saymaktır.
 
 ### Soru 3
-3 kadın ve 4 erkekten oluşan bir gruptan en az 1 kadının bulunduğu 3 kişilik bir kurul kaç farklı şekilde seçilebilir?
+4 farklı matematik ve 3 farklı fizik kitabı arasından 2 matematik ve 1 fizik kitabı seçilip bir rafa yan yana dizilecektir. Seçilen iki matematik kitabı **yan yana** olmak üzere kaç farklı diziliş yapılabilir?
 
-A) 4
-B) 18
-C) 31
-D) 35
-E) 45
+A) 18
+B) 36
+C) 72
+D) 108
+E) 144
 
 **Cevap:** C
-**Çözüm:** Tümü $\binom{7}{3} = 35$; hiç kadın olmayan kurullar yalnızca erkeklerden: $\binom{4}{3} = 4$. $35 - 4 = 31$. $45$, "önce 1 kadın seç, sonra 6 kişiden 2 kişi" yöntemiyle aynı kurulları birden çok kez saymaktır ($3 \cdot 15$). $18$ yalnızca tam 1 kadınlı kurullardır.
+**Çözüm:** Önce seç: $\binom{4}{2} \cdot \binom{3}{1} = 6 \cdot 3 = 18$. Sonra diz: iki matematik kitabını tek paket sayarsak paket ile fizik kitabı $2! = 2$ şekilde, iki matematik kitabı da kendi aralarında $2! = 2$ şekilde dizilir; yani $2! \cdot 2! = 4$ diziliş. Toplam $18 \cdot 4 = 72$. $18$ dizmeyi unutmak, $36$ iki matematik kitabının kendi arasında yer değiştirmesini unutmak, $108 = 18 \cdot 3!$ yan yana şartını unutmak, $144$ ise seçerken de sıralayıp ($P(4, 2)$) iki kez saymaktır.
 
 ## Özet kartı
 

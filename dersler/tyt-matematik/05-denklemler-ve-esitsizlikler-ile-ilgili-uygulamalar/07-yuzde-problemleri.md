@@ -3,7 +3,7 @@ baslik: Yüzde Problemleri
 ders: tyt-matematik
 sure: 20 dk
 kaynak: MEBİ Konu Özeti 94e996a2a3
-guncelleme: 2026-11-18
+guncelleme: 2026-12-13
 ---
 # Yüzde Problemleri
 
@@ -164,18 +164,18 @@ E) 204
 **Çözüm:** $240 \cdot \frac{15}{100} = 36$. Zihinden: %10'u 24, %5'i 12, toplam 36. 24 yalnızca %10'dur; 204, 240'tan 36 çıkarılınca kalan miktardır; 16 ise $240 \div 15$ işleminin sonucudur.
 
 ### Soru 2
-Fiyatı 400 TL olan bir ürüne önce %30 zam yapılıyor, sonra ürünün yeni fiyatı üzerinden %30 indirim yapılıyor.
+Bir spor kulübünün üye sayısı bir yıl içinde 120'den 150'ye çıkmıştır.
 
-Buna göre ürünün son fiyatı kaç TL'dir?
+Buna göre kulübün üye sayısı yüzde kaç artmıştır?
 
-A) 280
-B) 364
-C) 388
-D) 400
-E) 520
+A) 20
+B) 25
+C) 30
+D) 80
+E) 125
 
 **Cevap:** B
-**Çözüm:** $400 \cdot 1{,}3 \cdot 0{,}7 = 400 \cdot 0{,}91 = 364$ TL. Zam ve indirimi birbirini götürür sanan 400'ü, yalnızca zammı uygulayan 520'yi, yalnızca indirimi uygulayan 280'i bulur.
+**Çözüm:** Artış $150 - 120 = 30$ kişidir. Yüzde değişim her zaman eski değere göre hesaplanır: $\frac{30}{120} \cdot 100 = \frac{1}{4} \cdot 100 = 25$. Değişimi yeni değere bölen $\frac{30}{150} \cdot 100 = 20$ bulur; 30 doğrudan kişi artışıdır; 125 ise yeni üye sayısının eski üye sayısının yüzde kaçı olduğudur ($\frac{150}{120} \cdot 100$).
 
 ### Soru 3
 Bir sınıftaki öğrencilerin %45'i kızdır. Bu sınıfta erkek öğrenci sayısı kız öğrenci sayısından 6 fazladır.

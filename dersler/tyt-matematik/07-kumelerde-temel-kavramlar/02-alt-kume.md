@@ -3,7 +3,7 @@ baslik: Alt Küme
 ders: tyt-matematik
 sure: 20 dk
 kaynak: MEBİ Konu Özeti 0e9a9d8a87
-guncelleme: 2026-11-18
+guncelleme: 2026-12-13
 ---
 # Alt Küme
 
@@ -168,16 +168,18 @@ E) 16
 **Çözüm:** $4$'ün durumu belli (var). Serbest kalan $2$, $6$, $8$ için ikişer seçenek: $2^3 = 8$. 16 bütün alt kümelerin sayısıdır; bunların yarısında $4$ bulunur, yarısında bulunmaz.
 
 ### Soru 2
-$A = \{1, \{2\}, 3\}$ olduğuna göre aşağıdakilerden hangisi doğrudur?
+Bir kümenin alt küme sayısı ile öz alt küme sayısının toplamı 127'dir.
 
-A) $2 \in A$
-B) $\{2\} \subseteq A$
-C) $\{1, 3\} \in A$
-D) $\{\{2\}, 3\} \subseteq A$
-E) $\{3\} \in A$
+Buna göre bu kümenin eleman sayısı kaçtır?
+
+A) 3
+B) 4
+C) 5
+D) 6
+E) 7
 
 **Cevap:** D
-**Çözüm:** $A$'nın elemanları $1$, $\{2\}$ ve $3$. D'deki kümenin elemanları $\{2\}$ ve $3$; ikisi de $A$'nın elemanı, bu yüzden alt kümedir. A ve B yanlış, çünkü $2$ tek başına $A$'da yok. C ve E yanlış, çünkü $\{1, 3\}$ ve $\{3\}$ listede eleman olarak yazılı değil; bunlar $A$'nın alt kümesidir, elemanı değil.
+**Çözüm:** Eleman sayısı $n$ olsun. Alt küme sayısı $2^n$, öz alt küme sayısı $2^n - 1$'dir. Toplam $2^n + (2^n - 1) = 2 \cdot 2^n - 1 = 127$, buradan $2 \cdot 2^n = 128$, $2^n = 64 = 2^6$, yani $n = 6$ bulunur. Kontrol: $64 + 63 = 127$. $2$'ye bölmeyi unutup $2^n = 128$ yazan 7, $2^n = 32$ alan 5 bulur.
 
 ### Soru 3
 $A = \{a, b, c, d, e\}$ kümesinin alt kümelerinden kaç tanesinde $a$ veya $b$ bulunur?

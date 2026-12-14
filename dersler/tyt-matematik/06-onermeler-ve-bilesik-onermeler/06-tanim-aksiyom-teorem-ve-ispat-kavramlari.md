@@ -3,7 +3,7 @@ baslik: Tanım, Aksiyom, Teorem ve İspat Kavramları
 ders: tyt-matematik
 sure: 20 dk
 kaynak: MEBİ Konu Özeti f65ea46531
-guncelleme: 2026-11-18
+guncelleme: 2026-12-13
 ---
 # Tanım, Aksiyom, Teorem ve İspat Kavramları
 
@@ -164,16 +164,18 @@ Teorem: "$n^2$ tek ise $n$ tektir." Doğrudan ispatı zordur. Ama $p \Rightarrow
 ## Kendini dene
 
 ### Soru 1
-Aşağıdakilerden hangisi tanımsız bir terimdir?
+$a$ ve $b$ tam sayılar olmak üzere, "$a \cdot b$ tek ise $a$ tektir." teoremi **karşıt tersle ispat** yöntemiyle gösterilecektir.
 
-A) Açı
-B) Işın
-C) Düzlem
-D) Üçgen
-E) Doğru parçası
+Buna göre aşağıdaki önermelerden hangisini ispatlamak yeterlidir?
+
+A) $a$ tek ise $a \cdot b$ tektir.
+B) $a \cdot b$ çift ise $a$ çifttir.
+C) $a$ çift ise $a \cdot b$ çifttir.
+D) $a$ çift ise $a \cdot b$ tektir.
+E) $a \cdot b$ tek ise $a$ çifttir.
 
 **Cevap:** C
-**Çözüm:** Tanımsız terimler nokta, doğru ve düzlemdir. Açı iki ışınla, ışın bir doğru ve bir noktayla, üçgen doğru parçalarıyla, doğru parçası da iki nokta ile tanımlanır; hepsi tanımlı terimdir.
+**Çözüm:** $p \Rightarrow q$ önermesinin karşıt tersi $q' \Rightarrow p'$ biçimindedir. Burada $p$: "$a \cdot b$ tektir", $q$: "$a$ tektir" olduğundan karşıt ters "$a$ çift ise $a \cdot b$ çifttir." olur ve asıl teoreme denktir. A karşıtı, B ise tersidir; ikisi de yanlıştır ($a = 3$, $b = 2$ karşı örnektir). D ve E de yanlıştır.
 
 ### Soru 2
 "Bir tam sayı 4'e bölünüyorsa çifttir." teoremi veriliyor.

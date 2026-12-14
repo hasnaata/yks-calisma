@@ -3,7 +3,7 @@ baslik: Kesir Problemleri
 ders: tyt-matematik
 sure: 20 dk
 kaynak: MEBİ Konu Özeti d33a576a81
-guncelleme: 2026-11-18
+guncelleme: 2026-12-13
 ---
 # Kesir Problemleri
 
@@ -160,18 +160,18 @@ E) 900
 **Çözüm:** Paraya $15x$ de. Ayakkabı $6x$, kalan $9x$. Tişört kalanın $\frac{1}{3}$'ü: $3x$; kalan $6x = 240$, $x = 40$. Para $15x = 600$ TL. Kısa yol: kalan oran $\frac{3}{5} \cdot \frac{2}{3} = \frac{2}{5}$, $\frac{2}{5}$'i $240$ ise tamamı $600$. 900, iki kesri de bütünden çıkarıp $1 - \frac{2}{5} - \frac{1}{3} = \frac{4}{15}$ yazmaktan gelir.
 
 ### Soru 3
-Bir telin bir ucundan $\frac{1}{4}$'ü kesildiğinde telin orta noktası $9$ cm yer değiştiriyor.
+İki rafta toplam $96$ kitap vardır. Birinci raftaki kitapların $\frac{1}{4}$'ü ikinci rafa alınınca iki raftaki kitap sayıları eşit oluyor.
 
-Buna göre telin ilk boyu kaç cm'dir?
+Buna göre başlangıçta birinci rafta kaç kitap vardı?
 
-A) 36
-B) 54
-C) 72
-D) 96
-E) 144
+A) 48
+B) 60
+C) 64
+D) 72
+E) 80
 
 **Cevap:** C
-**Çözüm:** Tel $x$ cm ise kesilen $\frac{x}{4}$; orta nokta bunun yarısı kadar kayar: $\frac{x}{8} = 9$, $x = 72$ cm. Kaymayı kesilen parçaya eşit sanan $\frac{x}{4} = 9$ ile 36 bulur.
+**Çözüm:** Birinci rafta başlangıçta $4x$ kitap olsun. $\frac{1}{4}$'ü ($x$ kitap) alınınca birinci rafta $3x$ kitap kalır. İki raf eşitlendiğine göre ikinci rafta da $3x$ kitap olur. Toplam $3x + 3x = 6x = 96$, yani $x = 16$ ve başlangıçta birinci rafta $4x = 64$ kitap vardı. Kontrol: 64 ve 32 kitaptan 16'sı taşınınca iki rafta da 48'er kitap olur. 48 son durumdaki kitap sayısıdır; 48'e kendi $\frac{1}{4}$'ünü ekleyen 60, 96'nın $\frac{3}{4}$'ünü doğrudan alan 72 bulur.
 
 ## Özet kartı
 

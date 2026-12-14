@@ -3,7 +3,7 @@ baslik: Hareket Problemleri
 ders: tyt-matematik
 sure: 25 dk
 kaynak: MEBİ Konu Özeti a5770ab95d
-guncelleme: 2026-11-18
+guncelleme: 2026-12-13
 ---
 # Hareket Problemleri
 
@@ -165,18 +165,18 @@ E) 400
 **Çözüm:** Aynı yön: yetişme süresi $\frac{40}{100 - 80} = 2$ saat. Arkadaki $100 \cdot 2 = 200$ km gider. 160 km öndekinin aldığı yoldur ($80 \cdot 2$); $200 = 40 + 160$ ile kontrol edilir.
 
 ### Soru 3
-Bir araç bir yolu saatte 40 km hızla gidip aynı yoldan saatte 60 km hızla geri dönüyor.
+Bir araç önce saatte 40 km hızla 3 saat, ardından saatte 120 km hızla 2 saat yol alıyor.
 
-Bu aracın gidiş dönüşteki ortalama hızı saatte kaç km'dir?
+Bu aracın 5 saatlik yolculuktaki ortalama hızı saatte kaç km'dir?
 
-A) 24
-B) 45
-C) 48
-D) 50
-E) 100
+A) 60
+B) 72
+C) 80
+D) 88
+E) 120
 
-**Cevap:** C
-**Çözüm:** $V_{ort} = \frac{2 \cdot 40 \cdot 60}{40 + 60} = \frac{4800}{100} = 48$. Kontrol için yolu 120 km al: gidiş 3, dönüş 2 saat; $240 \div 5 = 48$. 50 hızların aritmetik ortalamasıdır, yanlıştır.
+**Cevap:** B
+**Çözüm:** Toplam yol $40 \cdot 3 + 120 \cdot 2 = 120 + 240 = 360$ km, toplam zaman $3 + 2 = 5$ saattir. Ortalama hız $\frac{360}{5} = 72$ km/sa olur. İki bölümde alınan yollar eşit olmadığı için $\frac{2 \cdot 40 \cdot 120}{40 + 120} = 60$ formülü burada geçerli değildir; 80 hızların aritmetik ortalamasıdır; 88 ise süreleri ters hızlarla çarpmaktan ($\frac{40 \cdot 2 + 120 \cdot 3}{5}$) gelir.
 
 ## Özet kartı
 

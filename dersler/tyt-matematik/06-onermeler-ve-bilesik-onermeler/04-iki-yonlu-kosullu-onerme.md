@@ -3,7 +3,7 @@ baslik: İki Yönlü Koşullu Önerme
 ders: tyt-matematik
 sure: 20 dk
 kaynak: MEBİ Konu Özeti 01686bd48b
-guncelleme: 2026-11-18
+guncelleme: 2026-12-13
 ---
 # İki Yönlü Koşullu Önerme
 
@@ -146,16 +146,16 @@ $q \equiv 0$ ise "ve" bağlacı yüzünden sonuç 0. $q \equiv 1$ ise $p \Leftri
 ## Kendini dene
 
 ### Soru 1
-$p \equiv 1$, $q \equiv 0$ ve $r \equiv 0$ olduğuna göre aşağıdaki önermelerden hangisinin doğruluk değeri 1'dir?
+$(p \Leftrightarrow 1) \wedge (q \Leftrightarrow 0)$ önermesi aşağıdakilerden hangisine denktir?
 
-A) $p \Leftrightarrow q$
-B) $q \Leftrightarrow r$
-C) $p \Leftrightarrow r$
-D) $p' \Leftrightarrow r'$
-E) $(p \Leftrightarrow q) \Leftrightarrow p$
+A) $p \wedge q$
+B) $p \wedge q'$
+C) $p' \wedge q$
+D) $p' \wedge q'$
+E) $0$
 
 **Cevap:** B
-**Çözüm:** Aynı değerdeki çifti ara. B) $q \Leftrightarrow r \equiv 0 \Leftrightarrow 0 \equiv 1$. Diğerleri: A) $1 \Leftrightarrow 0 \equiv 0$; C) $1 \Leftrightarrow 0 \equiv 0$; D) $0 \Leftrightarrow 1 \equiv 0$; E) önce $p \Leftrightarrow q \equiv 0$, sonra $0 \Leftrightarrow 1 \equiv 0$. B'yi "ikisi de 0, sonuç 0" diye eleyen, $\Leftrightarrow$ bağlacını "ve" gibi okumuştur.
+**Çözüm:** $p \Leftrightarrow 1 \equiv p$ ve $q \Leftrightarrow 0 \equiv q'$ olduğundan ifade $p \wedge q'$ olur. C seçeneği $1$ ile $0$ kurallarını ters kullanmaktan, A seçeneği $q \Leftrightarrow 0$'ı $q$ sanmaktan, E seçeneği ise $q \Leftrightarrow 0$'ı $q \wedge 0 \equiv 0$ gibi okuyup tüm ifadeyi $0$ yapmaktan gelir.
 
 ### Soru 2
 $(p \Leftrightarrow q)'$ önermesi aşağıdakilerden hangisine denktir?

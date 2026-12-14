@@ -2,7 +2,7 @@
 baslik: Üçgenlerin Benzerliği İle İlgili Uygulamalar · Alıştırma
 ders: tyt-matematik
 soru: 12
-guncelleme: 2026-11-18
+guncelleme: 2026-12-13
 ---
 # Alıştırma: Üçgenlerin Benzerliği İle İlgili Uygulamalar
 
@@ -111,18 +111,18 @@ E) 1,8
 ## ÖSYM tarzı
 
 ### Soru 8 · ÖSYM tarzı
-Bir bahçede, aralarında $16$ m bulunan iki dik direkten kısa olanı $4$ m'dir. Her direğin tepesinden öbür direğin dibine birer ip gerildiğinde ipler, yerden $3$ m yükseklikte kesişiyor.
+Düz bir yolda, aralarında $12$ m uzaklık bulunan $6$ m ve $3$ m yüksekliğinde iki sokak lambası vardır. $1{,}5$ m boyundaki bir öğrenci bu iki lambanın arasında, lambalarla aynı doğrultuda durmaktadır. Öğrencinin iki lamba ışığıyla oluşan gölgelerinin uzunlukları birbirine eşittir.
 
-Buna göre uzun direk kaç metredir?
+Buna göre öğrenci, $6$ m yüksekliğindeki lambadan kaç metre uzaktadır?
 
-A) 6
-B) 7
-C) 8
-D) 10
-E) 12
+A) 3
+B) 4
+C) 6
+D) 8
+E) 9
 
 **Cevap:** E
-**Çözüm:** $\dfrac{1}{h} = \dfrac{1}{a} + \dfrac{1}{b} \Rightarrow \dfrac{1}{3} = \dfrac{1}{4} + \dfrac{1}{b} \Rightarrow \dfrac{1}{b} = \dfrac{4 - 3}{12} = \dfrac{1}{12} \Rightarrow b = 12$. Kontrol: $\dfrac{4 \cdot 12}{4 + 12} = \dfrac{48}{16} = 3$. $16$ m uzaklık kullanılmaz. $7$, kesişme yüksekliğini boyların farkı sanmaktır ($b - 4 = 3$); $6$ ise kesişmenin uzun direğin yarısında olduğunu varsaymaktır.
+**Çözüm:** Öğrencinin $6$ m'lik lambaya uzaklığı $d$, $3$ m'lik lambaya uzaklığı $12 - d$ ve ortak gölge boyu $s$ olsun. Birinci lambada $\dfrac{1{,}5}{6} = \dfrac{s}{s + d} \Rightarrow 4s = s + d \Rightarrow d = 3s$. İkinci lambada $\dfrac{1{,}5}{3} = \dfrac{s}{s + 12 - d} \Rightarrow 2s = s + 12 - d \Rightarrow 12 - d = s$. İkisini topla: $12 = 4s \Rightarrow s = 3$ m ve $d = 3 \cdot 3 = 9$ m. $3$, gölge boyu (ve kısa lambaya uzaklık); $6$, iki lambanın tam ortası; $8$ ise uzaklıkları $(H - h)$ yerine doğrudan lamba boylarıyla ($6 : 3$) orantılamaktan ($12 \cdot \frac{2}{3}$) gelir.
 
 ### Soru 9 · ÖSYM tarzı
 ![Solda yerde bir lamba. Lambadan 2 m uzakta 1,8 m boyunda dik duran bir kişi, lambadan 6 m uzakta dik bir duvar. Lambadan çıkan kesikli ışın kişinin başının üstünden geçip duvara çarpıyor; duvardaki gölgenin yüksekliği soru işareti.](gorsel/tyt-matematik/19-04-soru9.svg "Lamba yerdedir. Kişi ve duvar zemine diktir.")

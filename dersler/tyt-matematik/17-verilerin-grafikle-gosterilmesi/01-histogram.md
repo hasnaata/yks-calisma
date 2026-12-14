@@ -3,7 +3,7 @@ baslik: Histogram
 ders: tyt-matematik
 sure: 20 dk
 kaynak: MEBİ Konu Özeti 0e38692b7d
-guncelleme: 2026-11-18
+guncelleme: 2026-12-13
 ---
 # Histogram
 
@@ -141,20 +141,18 @@ E) 9
 **Çözüm:** $\frac{30}{5} = 6$, bölüm tam çıktı. 6'dan büyük en küçük doğal sayı **7**'dir. 6 alınırsa gruplar en küçük veriden itibaren yalnızca 30 sayı kapsar, açıklık 30 olduğu için 31 farklı değer gerekir ve en büyük veri dışarıda kalır.
 
 ### Soru 2
-12 öğrencinin bir haftada çözdüğü test sayıları şöyledir:
+Tam sayılardan oluşan bir veri grubu 4 grupla histogramda gösterildiğinde grup genişliği 6 olmuştur.
 
-$$14,\ 9,\ 22,\ 17,\ 11,\ 25,\ 30,\ 19,\ 12,\ 27,\ 8,\ 21$$
+Bu veri grubunun açıklığının alabileceği **en büyük** tam sayı değeri kaçtır?
 
-Bu veriler 3 grupla histogramda gösterilirse ikinci grubun sütun yüksekliği kaç olur?
-
-A) 3
-B) 4
-C) 5
-D) 6
-E) 7
+A) 20
+B) 23
+C) 24
+D) 25
+E) 28
 
 **Cevap:** B
-**Çözüm:** Sıralı: $8, 9, 11, 12, 14, 17, 19, 21, 22, 25, 27, 30$. Açıklık $30 - 8 = 22$; $\frac{22}{3} \approx 7{,}33$, genişlik 8. Gruplar: 8–15, 16–23, 24–31. İkinci grupta $17, 19, 21, 22$: **4** öğrenci. Genişliği 7 alan 8–14, 15–21, 22–28 gruplarını kurar, ikinci grupta 3 bulur ve 30'u dışarıda bırakır.
+**Çözüm:** Grup genişliği 6 olduğuna göre $\frac{\text{açıklık}}{4}$ değeri 5 olabilir ama 6 olamaz: $5 \le \frac{\text{açıklık}}{4} < 6$, yani $20 \le \text{açıklık} < 24$. Açıklığın alabileceği en büyük tam sayı değeri **23**'tür. 24 alınırsa $\frac{24}{4} = 6$ tam çıkar ve genişlik $6 + 1 = 7$ olur; 20 ise açıklığın alabileceği en küçük değerdir.
 
 ### Soru 3
 Bir sınıftaki 30 öğrencinin boyları aşağıdaki histogramda verilmiştir.

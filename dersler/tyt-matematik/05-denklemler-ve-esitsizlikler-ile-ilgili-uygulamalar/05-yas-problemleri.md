@@ -3,7 +3,7 @@ baslik: Yaş Problemleri
 ders: tyt-matematik
 sure: 20 dk
 kaynak: MEBİ Konu Özeti d5211d5a59
-guncelleme: 2026-11-18
+guncelleme: 2026-12-13
 ---
 # Yaş Problemleri
 
@@ -161,18 +161,18 @@ E) 34
 **Çözüm:** Yaş farkı 6'dır ve hiç değişmez. Ağabeyin bugünkü yaşı $a$ olsun. Selin $a$ yaşına geldiğinde ağabey $a + 6$ olur: $a + (a + 6) = 40$, $a = 17$. 23 o günkü ağabey yaşıdır, 11 Selin'in bugünkü yaşıdır, 20 ise toplamı ikiye bölüp farkı unutmaktan gelir.
 
 ### Soru 3
-Bir genç kız kardeşine şöyle diyor: "Ben senin yaşındayken sen 4 yaşındaydın. Sen benim yaşıma geldiğinde ben 37 yaşında olacağım."
+Derya 3 yıl önce, Kerem ise 2 yıl sonra doğmuş olsaydı yaşları eşit olacaktı. İkisinin bugünkü yaşları toplamı 39'dur.
 
-Buna göre iki kardeşin bugünkü yaşları toplamı kaçtır?
+Buna göre Kerem bugün kaç yaşındadır?
 
-A) 15
-B) 26
-C) 37
-D) 41
-E) 52
+A) 17
+B) 19
+C) 20
+D) 22
+E) 24
 
 **Cevap:** D
-**Çözüm:** Fark $d$ ise $4$, $4 + d$, $4 + 2d$, $4 + 3d = 37$ eşit adımlıdır: $33 = 3d$, $d = 11$. Kardeş $4 + 11 = 15$, konuşan $15 + 11 = 26$ yaşında; toplam $41$. 15 ve 26 tek tek yaşlardır; 37 konuşanın ileride olacağı yaştır.
+**Çözüm:** Bugünkü yaşlar $d$ ve $k$ olsun. 3 yıl önce doğmak yaşı 3 büyütür ($d + 3$), 2 yıl sonra doğmak yaşı 2 küçültür ($k - 2$). Eşitlikten $d + 3 = k - 2 \Rightarrow k - d = 5$ bulunur. $k + d = 39$ ile taraf tarafa toplandığında $2k = 44$, yani $k = 22$ ($d = 17$) olur. Kontrol: $17 + 3 = 20$ ve $22 - 2 = 20$. İşaretleri ters alıp $d - 3 = k + 2$ yazan (ya da Derya'nın yaşını işaretleyen) 17, varsayımdaki ortak yaşı işaretleyen 20, "2 yıl sonra"yı bugünkü yaşa ekleyen 24 bulur.
 
 ## Özet kartı
 

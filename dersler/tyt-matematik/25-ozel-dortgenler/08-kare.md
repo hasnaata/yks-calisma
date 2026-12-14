@@ -3,7 +3,7 @@ baslik: Kare
 ders: tyt-matematik
 sure: 20 dk
 kaynak: MEBİ Konu Özeti 635a4a0706
-guncelleme: 2026-11-18
+guncelleme: 2026-12-13
 ---
 # Kare
 
@@ -184,18 +184,16 @@ E) $36$
 **Çözüm:** $A = \dfrac{e^2}{2} = \dfrac{36}{2} = 18$ cm². Kontrol: kenar $\dfrac{6}{\sqrt{2}} = 3\sqrt{2}$, $(3\sqrt{2})^2 = 18$. $36$, köşegenin karesidir (ikiye bölmeyi unutmak); $9$ ise köşegenin yarısının karesidir.
 
 ### Soru 3
-![ABCD karesi eğik duruyor; D köşesi yatay d doğrusunun üzerinde. A'dan d'ye kırmızı AF dikmesi 3, C'den d'ye kırmızı CE dikmesi; F ile E arası 10.](gorsel/tyt-matematik/25-08-kd3.svg "F ve E, d doğrusu üzerindedir.")
+$ABCD$ karesinde köşegenler $O$ noktasında kesişmektedir. $[BD]$ köşegeni üzerinde alınan bir $E$ noktası için $|BE| = 7$ cm ve $|ED| = 17$ cm'dir. Buna göre $|AE|$ kaç cm'dir?
 
-Şekildeki $ABCD$ karesinin $D$ köşesi $d$ doğrusu üzerindedir. $[AF] \perp d$, $[CE] \perp d$, $|AF| = 3$ birim ve $|FE| = 10$ birimdir. Buna göre $A(ABCD)$ kaç birimkaredir?
-
-A) $30$
-B) $49$
-C) $58$
-D) $100$
-E) $109$
+A) $5$
+B) $12$
+C) $13$
+D) $12\sqrt{2}$
+E) $17$
 
 **Cevap:** C
-**Çözüm:** $AFD$ ve $DEC$ eş üçgenlerdir: $|DE| = |AF| = 3$, öyleyse $|FD| = 10 - 3 = 7$. $AFD$ dik üçgeninde $|AD|^2 = 3^2 + 7^2 = 9 + 49 = 58$. Alan $|AD|^2 = 58$. $49$, yalnızca $|FD|^2$'dir; $109$, $3^2 + 10^2$ işleminden gelir; $100$ ise $|FE|$'yi kenar sanmaktır.
+**Çözüm:** Köşegen uzunluğu $|BD| = 7 + 17 = 24$ cm'dir. Karede köşegenler eşit uzunlukta olup birbirini dik ortalar: $|OA| = |OB| = |OD| = 12$ cm ve $[AC] \perp [BD]$. $E$ noktası $B$ ile $O$ arasında olduğundan $|OE| = |OB| - |BE| = 12 - 7 = 5$ cm olur. $AOE$ dik üçgeninde Pisagor teoremiyle $|AE| = \sqrt{|OA|^2 + |OE|^2} = \sqrt{12^2 + 5^2} = \sqrt{169} = 13$ cm bulunur. A, yalnızca $|OE|$'de durmaktır; B, yarım köşegen $|OA|$'dır; D, karenin kenar uzunluğu $|AB| = 12\sqrt{2}$'dir; E ise $|AE|$'yi $|ED|$'ye eşit sanmaktır.
 
 ## Özet kartı
 

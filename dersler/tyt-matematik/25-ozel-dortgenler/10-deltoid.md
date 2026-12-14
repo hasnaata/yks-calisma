@@ -3,7 +3,7 @@ baslik: Deltoid
 ders: tyt-matematik
 sure: 20 dk
 kaynak: MEBİ Konu Özeti 600e5c8c35
-guncelleme: 2026-11-18
+guncelleme: 2026-12-13
 ---
 # Deltoid
 
@@ -180,32 +180,28 @@ E) 160
 **Çözüm:** $B$ ve $D$'deki açılar eşittir: $m(\widehat{ADC}) = 120^\circ$. $m(\widehat{DAB}) = 360^\circ - 80^\circ - 120^\circ - 120^\circ = 40^\circ$. $160^\circ$, $D$'deki açıyı unutmaktır ($360^\circ - 80^\circ - 120^\circ$); $80^\circ$, $A$ ile $C$'yi eşit sanmaktır; $120^\circ$, $B$'nin kendisidir; $60^\circ$ ise $120^\circ$'nin bütünleridir.
 
 ### Soru 2
-![ABCD deltoidi: AB ve AD 10, CB ve CD 17. BD köşegeni yatay, uzunluğu 16. AC mavi köşegen soru işaretiyle gösterilmiş; köşegenler K'de kesişiyor.](gorsel/tyt-matematik/25-10-kd2.svg "Şekil ölçeklidir.")
+Köşegen uzunlukları oranı $\dfrac{2}{3}$ olan bir deltoidin alanı $108$ cm²'dir. Buna göre bu deltoidin köşegen uzunlukları toplamı kaç cm'dir?
 
-Şekildeki $ABCD$ deltoidinde $|AB| = |AD| = 10$ birim, $|CB| = |CD| = 17$ birim ve $|BD| = 16$ birimdir. Buna göre $|AC|$ kaç birimdir?
-
-A) 6
-B) 9
-C) 15
-D) 21
-E) 27
+A) $12$
+B) $15$
+C) $18$
+D) $30$
+E) $60$
 
 **Cevap:** D
-**Çözüm:** $|KB| = 8$. $AKB$ dik üçgeni: $|AK| = \sqrt{100 - 64} = 6$. $CKB$ dik üçgeni: $|CK| = \sqrt{289 - 64} = 15$. $|AC| = 6 + 15 = 21$. $6$ ve $15$ yalnızca birer parçadır; $9$, iki parçanın farkıdır; $27$, iki kenarın toplamıdır ($10 + 17$).
+**Çözüm:** Köşegen uzunluklarına $2k$ ve $3k$ diyelim. Deltoidin alanı köşegenlerin çarpımının yarısıdır: $\dfrac{2k \cdot 3k}{2} = 108 \Rightarrow 3k^2 = 108 \Rightarrow k^2 = 36 \Rightarrow k = 6$. Köşegenler $2 \cdot 6 = 12$ cm ve $3 \cdot 6 = 18$ cm, toplamları $12 + 18 = 30$ cm'dir. A ve C yalnızca birer köşegendir; B, yarım köşegenlerin toplamıdır ($6 + 9$); E ise köşegenleri yarım köşegen sanıp ikiyle çarpmaktır.
 
 ### Soru 3
-![ABCD deltoidi: AB ve AD 12, CB ve CD 5; B ve D'de dik açı işareti. Kesikli AC köşegeni, mavi BD köşegeni soru işaretiyle gösterilmiş.](gorsel/tyt-matematik/25-10-kd3.svg "Şekil ölçeklidir.")
+$ABCD$ deltoidinde $|AB| = |AD|$, $|CB| = |CD|$ ve $m(\widehat{ABC}) = m(\widehat{ADC}) = 90^\circ$'dir. Bu deltoidin çevresi $62$ cm ve alanı $168$ cm² olduğuna göre $|AC|$ köşegeni kaç cm'dir?
 
-Şekildeki $ABCD$ deltoidinde $|AB| = |AD| = 12$ cm, $|CB| = |CD| = 5$ cm ve $m(\widehat{ABC}) = m(\widehat{ADC}) = 90^\circ$'dir. Buna göre $|BD|$ kaç cm'dir?
-
-A) $\dfrac{60}{13}$
-B) 5
-C) $\dfrac{120}{13}$
-D) 12
-E) 13
+A) $17$
+B) $24$
+C) $25$
+D) $31$
+E) $50$
 
 **Cevap:** C
-**Çözüm:** $|AC| = \sqrt{144 + 25} = 13$. Alan $= 12 \cdot 5 = 60$. $\dfrac{13 \cdot |BD|}{2} = 60 \Rightarrow |BD| = \dfrac{120}{13}$. $\dfrac{60}{13}$, $|BK|$'de durmaktır (yarısı); $13$ ise $|AC|$'dir.
+**Çözüm:** $|AB| = x$ ve $|BC| = y$ olsun. Çevreden $2(x + y) = 62 \Rightarrow x + y = 31$ elde edilir. $B$ ve $D$ köşeleri dik olduğu için deltoid iki eş dik üçgenden oluşur ve alanı $A(ABCD) = x \cdot y = 168$'dir. $ABC$ dik üçgeninde $|AC|^2 = x^2 + y^2 = (x + y)^2 - 2xy = 31^2 - 2 \cdot 168 = 961 - 336 = 625$ bulunur; buradan $|AC| = 25$ cm'dir (kenarlar $7$ ve $24$ cm). A, deltoidin alanını tek üçgen gibi $\frac{xy}{2} = 168$ alıp $xy = 336$ yazmaktan gelir ($\sqrt{961 - 672} = 17$); B, uzun kenar $|BC|$'dir; D, $x + y$ toplamıdır; E ise $|AC|$'yi yarım köşegen sanıp ikiyle çarpmaktır.
 
 ## Özet kartı
 

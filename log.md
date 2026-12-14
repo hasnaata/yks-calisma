@@ -112,3 +112,6 @@ Kalan yeniden yazımlar (Biyoloji konu 9–17, Kimya konu 2–9, Türkçe dersle
 
 ## [2026-12-14] düzeltme | Ders içi tekrarlar: TYT Biyoloji tamamlandı (kalan 34 soru)
 `ders-ici-tekrarlar` dalında bekleyen Biyoloji yeniden yazımları (konu 9–17, 18 ders, 34 soru) yazmamış bir ajanca anahtar görülmeden çözüldü: 34/34 uyum, değişiklik yok. Böylece Biyoloji'de taramanın 99 aday çiftinden 98'i giderildi (biri tekrar sayılmadı).
+
+## [2026-12-14] düzeltme | Ders içi tekrarlar: TYT Matematik (38 ders, 55 soru)
+Matematik'te taramanın aday çiftleri için yeniden yazılan sorular yazmamış bir ajanca anahtar görülmeden çözüldü: 58/58 uyum. 38 dersin 55 sorusu yayımlandı. Çözücü, Küme Problemleri (8.3) K2'nin yeni hâlinin aynı dersin iki alıştırma sorusunu tekrar ettiğini bildirdi; o ders ile yazımı bugün biten iki ders (26.1, 26.4) yeniden yazım ve kör çözümden sonra yayımlanacak.

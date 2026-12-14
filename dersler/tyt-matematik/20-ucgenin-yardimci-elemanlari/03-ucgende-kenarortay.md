@@ -3,7 +3,7 @@ baslik: Üçgende Kenarortay
 ders: tyt-matematik
 sure: 20 dk
 kaynak: MEBİ Konu Özeti 481bc8bb71
-guncelleme: 2026-11-18
+guncelleme: 2026-12-13
 ---
 # Üçgende Kenarortay
 
@@ -145,16 +145,16 @@ E) 13
 **Çözüm:** $|BC| = \sqrt{5^2 + 12^2} = 13$. $[AD]$ hipotenüse ait kenarortaydır: $|AD| = \dfrac{13}{2} = 6{,}5$. $6$, dik kenar $12$'nin yarısıdır; $13$ hipotenüsün kendisi, $8{,}5$ ise dik kenarların ortalamasıdır.
 
 ### Soru 3
-$ABC$ üçgeninde $D$ ve $E$ sırasıyla $[AB]$ ve $[AC]$'nin orta noktaları, $[AF]$ ise $[BC]$'ye ait kenarortaydır. $[DE]$ ile $[AF]$, $P$ noktasında kesişiyor ve $G$, üçgenin ağırlık merkezidir. $|AP| = 9$ ise $|GF|$ kaçtır?
+$ABC$ üçgeninde $D$ noktası $[BC]$ kenarının orta noktasıdır. $|AD| = |BD| = 10$ cm ve $|AB| = 12$ cm olduğuna göre $|AC|$ kaç cm'dir?
 
-A) 3
-B) 4,5
-C) 6
-D) 9
-E) 12
+A) 10
+B) 12
+C) 16
+D) 20
+E) 22
 
 **Cevap:** C
-**Çözüm:** Köşeden itibaren $|AP| : |PG| : |GF| = 3 : 1 : 2$. $3k = 9 \Rightarrow k = 3$, $|GF| = 2k = 6$. Kontrol: $|AF| = 6k = 18$, $|AG| = \dfrac{2}{3} \cdot 18 = 12$, $|GF| = 18 - 12 = 6$. $3$, $|PG|$'dir; $12$ ise $|AG|$'dir.
+**Çözüm:** $D$, $[BC]$'nin orta noktası olduğundan $|BD| = |DC| = 10$ cm ve $|BC| = 20$ cm'dir. $[AD]$ kenarortayı ait olduğu $[BC]$ kenarının yarısına eşit olduğu için karşıdaki açı diktir: $m(\widehat{BAC}) = 90^\circ$. $ABC$ dik üçgeninde Pisagor: $|AC| = \sqrt{20^2 - 12^2} = \sqrt{256} = 16$ cm. $10$ kenarortayın uzunluğu, $12$ verilen $|AB|$ kenarı, $20$ hipotenüsün kendisi, $22$ ise $12 + 10$ toplamıdır.
 
 ## Özet kartı
 

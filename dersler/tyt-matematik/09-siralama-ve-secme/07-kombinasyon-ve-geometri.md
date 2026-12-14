@@ -3,7 +3,7 @@ baslik: Kombinasyon ve Geometri
 ders: tyt-matematik
 sure: 20 dk
 kaynak: MEBİ Konu Özeti 9e9d4f39f8
-guncelleme: 2026-11-18
+guncelleme: 2026-12-13
 ---
 # Kombinasyon ve Geometri
 
@@ -165,28 +165,28 @@ E) 504
 **Çözüm:** Çember üzerindeki hiçbir üç nokta doğrusal değildir; her üçlü bir üçgen verir: $C(9, 3) = \dfrac{9 \cdot 8 \cdot 7}{6} = 84$. 36, $C(9, 2)$ (doğru sayısı); 126, $C(9, 4)$ (dörtgen sayısı); 504 ise sırayı önemli sayan $P(9, 3)$'tür.
 
 ### Soru 2
-Düzlemdeki 10 noktadan 4'ü aynı doğru üzerindedir; bunun dışında hiçbir üçü doğrusal değildir. Bu noktaların en az ikisinden geçen kaç farklı doğru çizilebilir?
+Bir dışbükey dokuzgenin (9 kenarlı çokgenin) kaç farklı köşegeni vardır?
 
-A) 39
-B) 40
-C) 42
-D) 45
-E) 51
+A) 18
+B) 27
+C) 28
+D) 36
+E) 54
 
 **Cevap:** B
-**Çözüm:** $C(10, 2) - C(4, 2) + 1 = 45 - 6 + 1 = 40$. 39, doğrusal noktaların doğrusunu geri eklemeyi unutmaktır; 45, doğrusal noktaları hiç dikkate almamaktır; 42 ise çiftler yerine üçlüleri çıkarmaktır ($45 - 4 + 1$).
+**Çözüm:** 9 köşeden seçilen her ikili ya bir kenar ya da bir köşegen belirler. Toplam çift sayısı $C(9, 2) = \dfrac{9 \cdot 8}{2} = 36$'dır; 9 kenar çıkarılınca $36 - 9 = 27$ köşegen kalır. 36, kenarları çıkarmayı unutmaktır; 28, doğrusal nokta kuralındaki gibi fazladan $+1$ eklemektir; 54 ise her köşeden çizilen 6 köşegeni 9 ile çarpıp 2'ye bölmeyi unutmaktır.
 
 ### Soru 3
-Aynı düzlemde çizilen 3 farklı çember ve 2 farklı doğru en çok kaç noktada kesişir?
+Aynı düzlemde bulunan 8 farklı doğrudan 3'ü birbirine paraleldir. Bu 8 doğru en çok kaç noktada kesişir?
 
-A) 7
-B) 13
-C) 18
-D) 19
-E) 20
+A) 10
+B) 15
+C) 22
+D) 25
+E) 28
 
 **Cevap:** D
-**Çözüm:** Çember–çember $2 \cdot C(3, 2) = 6$, doğru–doğru $C(2, 2) = 1$, doğru–çember $2 \cdot 3 \cdot 2 = 12$. Toplam $6 + 1 + 12 = 19$. 7, doğru–çember kesişimlerini unutmaktır; 13, doğru–çemberi 1 noktayla saymaktır; 18, iki doğrunun kesişimini unutmaktır.
+**Çözüm:** Paralellik olmasaydı $C(8, 2) = 28$ kesişim noktası olurdu. Birbirine paralel 3 doğrunun kendi arasındaki $C(3, 2) = 3$ çift kesişmez: $28 - 3 = 25$. Kontrol: paralel olmayan 5 doğru kendi arasında $C(5, 2) = 10$, 3 paralel doğruyla $3 \cdot 5 = 15$ noktada kesişir; $10 + 15 = 25$. 28, paralelliği dikkate almamaktır; 10 ve 15 ise bu iki gruptan yalnızca birini saymaktır.
 
 ## Özet kartı
 

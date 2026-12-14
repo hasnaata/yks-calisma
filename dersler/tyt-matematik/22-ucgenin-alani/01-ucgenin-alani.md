@@ -3,7 +3,7 @@ baslik: Üçgenin Alanı
 ders: tyt-matematik
 sure: 25 dk
 kaynak: MEBİ Konu Özeti f7d58464ab
-guncelleme: 2026-11-18
+guncelleme: 2026-12-13
 ---
 # Üçgenin Alanı
 
@@ -153,18 +153,16 @@ Kontrol: $a = 6$ için $\dfrac{36\sqrt{3}}{4} = 9\sqrt{3}$.
 ## Kendini dene
 
 ### Soru 1
-![C'de geniş açılı ABC üçgeni. BC = 5, BC doğrusu C'nin ötesine kesikli çizgiyle uzatılmış, CH = 3. A'dan bu uzantıya kırmızı AH = 4 dikmesi iniyor. AC = 5.](gorsel/tyt-matematik/22-01-kd1.svg "H noktası BC doğrusu üzerinde, C'nin ötesindedir.")
+Hipotenüsünün uzunluğu $10$ cm ve dik kenarlarından birinin uzunluğu $6$ cm olan bir dik üçgenin alanı kaç cm²'dir?
 
-Şekilde $H$, $BC$ doğrusu üzerindedir; $[AH] \perp [BH]$, $|BC| = 5$, $|CH| = 3$, $|AH| = 4$ ve $|AC| = 5$ birimdir. Buna göre $A(ABC)$ kaç birimkaredir?
-
-A) 6
-B) 10
-C) 12,5
-D) 16
-E) 20
+A) $12$
+B) $24$
+C) $30$
+D) $40$
+E) $48$
 
 **Cevap:** B
-**Çözüm:** Taban $[BC]$, yükseklik dışarıya inen $[AH]$: $A(ABC) = \dfrac{5 \cdot 4}{2} = 10$. Kontrol: $A(ABH) - A(ACH) = \dfrac{8 \cdot 4}{2} - \dfrac{3 \cdot 4}{2} = 16 - 6 = 10$. $16$, tabana $|CH|$'yi eklemektir; $6$ dışarıdaki $ACH$ üçgeninin alanı; $12{,}5$ eğik $[AC]$ kenarını yükseklik sanmak; $20$ ise ikiye bölmeyi unutmaktır.
+**Çözüm:** Önce diğer dik kenarı Pisagor teoremiyle bulalım: $b = \sqrt{10^2 - 6^2} = \sqrt{100 - 36} = \sqrt{64} = 8$ cm. Dik üçgende alan, iki dik kenarın çarpımının yarısıdır: $A = \dfrac{6 \cdot 8}{2} = 24$ cm². A, diğer dik kenarı $10 - 6 = 4$ almaktır ($\frac{6 \cdot 4}{2}$); C, verilen dik kenarı hipotenüsle çarpıp ikiye bölmektir ($\frac{6 \cdot 10}{2}$); D, bulunan $8$ cm'lik dik kenarı hipotenüsle çarpmaktır ($\frac{8 \cdot 10}{2}$); E ise ikiye bölmeyi unutmaktır ($6 \cdot 8$).
 
 ### Soru 2
 Bir üçgenin iki kenarının uzunlukları $10$ cm ve $15$ cm'dir. $15$ cm'lik kenara ait yükseklik $8$ cm ise $10$ cm'lik kenara ait yükseklik kaç cm'dir?

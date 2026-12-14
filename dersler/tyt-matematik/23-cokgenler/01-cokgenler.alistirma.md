@@ -2,7 +2,7 @@
 baslik: Çokgenler · Alıştırma
 ders: tyt-matematik
 soru: 12
-guncelleme: 2026-11-18
+guncelleme: 2026-12-13
 ---
 # Alıştırma: Çokgenler
 
@@ -150,11 +150,13 @@ E) 126
 **Çözüm:** $A$ noktasının çevresinde üç açı vardır: beşgenin iç açısı $m(\widehat{EAB}) = 108^\circ$, karenin açısı $m(\widehat{BAG}) = 90^\circ$ ve $\widehat{EAG}$. Toplamları $360^\circ$: $m(\widehat{EAG}) = 360^\circ - 108^\circ - 90^\circ = 162^\circ$. $|AE| = |AB| = |AG|$ olduğu için $AEG$ ikizkenar üçgendir: $m(\widehat{AGE}) = \dfrac{180^\circ - 162^\circ}{2} = 9^\circ$. $\widehat{AGF}$ karenin açısıdır ($90^\circ$). $E$, $AG$ doğrusunun $F$'ye göre öbür yanında olduğu için $[GE]$ bu açının dışında kalır: $x = 90^\circ + 9^\circ = 99^\circ$. $81$, $9^\circ$'yi çıkarmaktır; $108$ ise beşgenin iç açısını tekrar yazmaktır.
 
 ### Soru 11 · ÖSYM tarzı
-Bir düzgün çokgenin bir köşesinden çizilen bütün köşegenler, bu çokgeni $8$ üçgene ayırıyor. Bu çokgen için aşağıdakilerden hangileri doğrudur?
+Bir dışbükey çokgenin kenar sayısı $2$ artırılarak yeni bir dışbükey çokgen oluşturuluyor.
 
-I. 10 kenarlıdır.
-II. Köşegen sayısı 70'tir.
-III. Bir dış açısının ölçüsü $36^\circ$'dir.
+Buna göre yeni çokgenle ilgili aşağıdaki ifadelerden hangileri **her zaman** doğrudur?
+
+I. İç açılarının ölçüleri toplamı $360^\circ$ artar.
+II. Dış açılarının ölçüleri toplamı artar.
+III. Bir köşesinden çizilebilen köşegen sayısı $2$ artar.
 
 A) Yalnız I
 B) Yalnız III
@@ -163,7 +165,7 @@ D) I ve III
 E) I, II ve III
 
 **Cevap:** D
-**Çözüm:** Bir köşeden çizilen köşegenler çokgeni $n - 2$ üçgene ayırır: $n - 2 = 8 \Rightarrow n = 10$. I doğru. Köşegen sayısı $\dfrac{10 \cdot 7}{2} = 35$; $70$ ikiye bölmeden çıkan sayıdır, II yanlış. Bir dış açı $\dfrac{360^\circ}{10} = 36^\circ$; III doğru.
+**Çözüm:** İlk çokgen $n$ kenarlıysa ($n \ge 3$) yeni çokgen $n + 2$ kenarlıdır. I doğru: iç açılar toplamı $(n - 2) \cdot 180^\circ$'den $((n + 2) - 2) \cdot 180^\circ$'ye çıkar; fark $2 \cdot 180^\circ = 360^\circ$'dir (kenar sayısı her $1$ arttığında toplam $180^\circ$ artar). II yanlış: dış açılar toplamı kenar sayısından bağımsız olarak bütün dışbükey çokgenlerde $360^\circ$'dir, değişmez (II'yi doğru sayanlar dış açılar toplamının da kenar sayısıyla büyüdüğünü sanır). III doğru: bir köşeden çizilen köşegen sayısı $n - 3$'ten $(n + 2) - 3 = n - 1$'e çıkar, yani $2$ artar.
 
 ### Soru 12 · ÖSYM tarzı
 Yuvarlak bir masanın çevresinde oturan kişilerden her biri, iki yanında oturan kişiler **dışındaki** herkesle birer kez tokalaşıyor. Toplam $54$ tokalaşma oluyor.

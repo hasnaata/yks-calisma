@@ -3,7 +3,7 @@ baslik: Trigonometrik Oranlar
 ders: tyt-matematik
 sure: 20 dk
 kaynak: MEBİ Konu Özeti b67d4b1d14
-guncelleme: 2026-11-18
+guncelleme: 2026-12-13
 ---
 # Trigonometrik Oranlar
 
@@ -158,16 +158,16 @@ E) $\frac{25}{7}$
 **Çözüm:** Hipotenüs $|AC| = \sqrt{7^2 + 24^2} = \sqrt{625} = 25$. $\alpha$, $C$ köşesinde: karşısı $|AB| = 7$, komşusu $|BC| = 24$. $\sin \alpha + \cos \alpha = \frac{7}{25} + \frac{24}{25} = \frac{31}{25}$. A ve B yalnızca bir oranı yazmaktır; D'de payda olarak hipotenüs ($25$) yerine komşu dik kenar ($24$) kullanılmıştır.
 
 ### Soru 2
-$\alpha$ bir dar açı ve $\tan \alpha = 2{,}4$ olduğuna göre $\cos \alpha$ kaçtır?
+$ABC$ ikizkenar üçgeninde $|AB| = |AC| = 6$ birim ve $|BC| = 4$ birimdir. Buna göre $\cot(\widehat{ABC})$ kaçtır?
 
-A) $\frac{5}{13}$
-B) $\frac{5}{12}$
-C) $\frac{12}{13}$
-D) $\frac{13}{12}$
-E) $\frac{12}{5}$
+A) $\frac{\sqrt{2}}{4}$
+B) $\frac{\sqrt{2}}{2}$
+C) $\frac{2\sqrt{2}}{3}$
+D) $\sqrt{2}$
+E) $2\sqrt{2}$
 
 **Cevap:** A
-**Çözüm:** $2{,}4 = \frac{12}{5}$: karşı kenar $12k$, komşu kenar $5k$. Hipotenüs $\sqrt{144k^2 + 25k^2} = 13k$. $\cos \alpha = \frac{5k}{13k} = \frac{5}{13}$. C, $\sin \alpha$'dır; B ise $\cot \alpha$'dır.
+**Çözüm:** Üçgen dik olmadığı için $A$ tepesinden $[BC]$ tabanına $[AH]$ dikmesini indirelim. İkizkenar üçgende tepeden inen dikme tabanı iki eş parçaya böler: $|BH| = |HC| = 2$ birim. $ABH$ dik üçgeninde Pisagor teoremiyle $|AH| = \sqrt{6^2 - 2^2} = \sqrt{32} = 4\sqrt{2}$ birim bulunur. $\widehat{ABC}$ açısının komşu dik kenarı $|BH| = 2$, karşı dik kenarı $|AH| = 4\sqrt{2}$ olduğundan $\cot(\widehat{ABC}) = \frac{2}{4\sqrt{2}} = \frac{1}{2\sqrt{2}} = \frac{\sqrt{2}}{4}$ olur. B, $|BC|$ tabanını yarıya bölmeden $\frac{4}{4\sqrt{2}}$ yazmaktır; C, $\sin(\widehat{ABC})$ değeridir; D, tabanı yarıya bölmeden $\tan$ hesaplamaktır; E ise $\tan(\widehat{ABC})$'dir.
 
 ### Soru 3
 Bir dik üçgenin dar açıları $\alpha$ ve $\beta$'dır. $\sin \alpha = \frac{3}{5}$ olduğuna göre $\tan \beta$ kaçtır?

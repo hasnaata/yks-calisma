@@ -3,7 +3,7 @@ baslik: Kâr-Zarar Problemleri
 ders: tyt-matematik
 sure: 20 dk
 kaynak: MEBİ Konu Özeti a5221a5e18
-guncelleme: 2026-11-18
+guncelleme: 2026-12-13
 ---
 # Kâr-Zarar Problemleri
 
@@ -141,18 +141,18 @@ $$\frac{5}{40} \cdot 100 = 12{,}5 \quad\Rightarrow\quad \%12{,}5 \text{ kâr}$$
 ## Kendini dene
 
 ### Soru 1
-Bir mağaza 160 TL'ye aldığı bir gömleği 200 TL'ye satıyor.
+Bir ürün %20 kârla 240 TL'ye satılıyor.
 
-Bu satıştaki kâr yüzdesi kaçtır?
+Aynı ürün %10 zararla kaç TL'ye satılır?
 
-A) 20
-B) 25
-C) 30
-D) 40
-E) 60
+A) 168
+B) 180
+C) 192
+D) 200
+E) 216
 
 **Cevap:** B
-**Çözüm:** Kâr $200 - 160 = 40$ TL. Kâr yüzdesi maliyet üzerinden: $\frac{40}{160} \cdot 100 = 25$. Kârı satış fiyatına bölen $\frac{40}{200}$ ile 20 bulur.
+**Çözüm:** Maliyet $100x$ olsun. %20 kârla satış $120x = 240$, yani $x = 2$ ve maliyet $200$ TL'dir. %10 zararla satış $90x = 180$ TL olur. 200 maliyettir; satış fiyatından doğrudan %10 düşen $240 \cdot 0{,}9 = 216$, %20 düşen $240 \cdot 0{,}8 = 192$, %30 düşen $240 \cdot 0{,}7 = 168$ bulur.
 
 ### Soru 2
 Fiyatı 250 TL olan bir ürüne önce %20 zam yapılıyor, ardından yeni fiyat üzerinden %20 indirim yapılıyor.
@@ -169,18 +169,18 @@ E) 250
 **Çözüm:** Zamlı fiyat $250 \cdot 1{,}2 = 300$ TL. İndirim 300'ün %20'si, 60 TL: $300 - 60 = 240$ TL. Kısaca $250 \cdot 1{,}2 \cdot 0{,}8 = 250 \cdot 0{,}96 = 240$. Zam ile indirimin birbirini götürdüğünü sanan 250 der.
 
 ### Soru 3
-Bir satıcı bir ürünün etiket fiyatını maliyetin %50 fazlası olarak belirliyor. Ürünü etiket fiyatı üzerinden %20 indirimle sattığında 36 TL kâr ediyor.
+Bir ürün %10 zararla satılmak yerine %30 kârla satılırsa satıcı 120 TL daha fazla gelir elde ediyor.
 
-Bu ürünün maliyeti kaç TL'dir?
+Buna göre bu ürünün %30 kârla satış fiyatı kaç TL'dir?
 
-A) 120
-B) 144
-C) 180
-D) 216
-E) 240
+A) 270
+B) 300
+C) 390
+D) 400
+E) 600
 
 **Cevap:** C
-**Çözüm:** Maliyet $100x$, etiket $150x$, satış $150x \cdot 0{,}8 = 120x$. Kâr $120x - 100x = 20x = 36$, $x = 1{,}8$; maliyet $100x = 180$ TL. Kontrol: satış $216$ TL, $216 - 180 = 36$. Kârı $50 - 20 = 30$ yüzde sanan $36 \div 0{,}3 = 120$ bulur; 216 ise satış fiyatıdır.
+**Çözüm:** Maliyet $100x$ olsun. %10 zararla satış $90x$, %30 kârla satış $130x$'tir. Fark $130x - 90x = 40x = 120$, yani $x = 3$ ve maliyet $300$ TL'dir. %30 kârla satış fiyatı $130 \cdot 3 = 390$ TL olur. 270 zararlı satış, 300 maliyettir; 120 TL'yi yalnızca %30 kâr sanan maliyeti 400, farkı $30 - 10 = 20$ yüzde sanan maliyeti 600 bulur.
 
 ## Özet kartı
 

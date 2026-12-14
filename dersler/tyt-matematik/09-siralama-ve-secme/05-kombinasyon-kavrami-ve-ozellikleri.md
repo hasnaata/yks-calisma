@@ -3,7 +3,7 @@ baslik: Kombinasyon Kavramı ve Özellikleri
 ders: tyt-matematik
 sure: 25 dk
 kaynak: MEBİ Konu Özeti 6a9890787e
-guncelleme: 2026-11-18
+guncelleme: 2026-12-13
 ---
 # Kombinasyon Kavramı ve Özellikleri
 
@@ -184,16 +184,16 @@ E) 10
 **Çözüm:** Toplama özelliği: $C(n, 2) + C(n, 3) = C(n + 1, 3)$. O hâlde $C(n + 1, 3) = C(9, 3)$, $n + 1 = 9$, $n = 8$. Kontrol: $C(8, 2) + C(8, 3) = 28 + 56 = 84 = C(9, 3)$. 9, üst sayının 1 arttığını unutmaktır; 10 ise $n - 1 = 9$ yazmaktır.
 
 ### Soru 3
-Bir manavda birbirinden farklı 7 meyve vardır. Bunlardan 3'ü ile meyve salatası yapılacaktır. Salatada elma **mutlaka bulunacak**, muz ise **bulunmayacaktır**. Kaç farklı salata yapılabilir?
+$P(n, 3) = 210$ olduğuna göre $C(n, 3)$ kaçtır?
 
-A) 10
-B) 15
-C) 20
-D) 21
-E) 35
+A) 35
+B) 70
+C) 105
+D) 630
+E) 1260
 
 **Cevap:** A
-**Çözüm:** Elmayı salataya koy, muzu adaylardan çıkar. Geriye 5 meyveden 2 tane seçilir: $C(5, 2) = 10$. 15 ($C(6, 2)$), muzu çıkarmayı unutmaktır; 20 ($C(6, 3)$), elmanın bir yer kapladığını unutmaktır; 21 ($C(7, 2)$), elmayı adaylardan çıkarmamak ve muzu unutmaktır; 35 ise koşulsuz seçimdir ($C(7, 3)$).
+**Çözüm:** $P(n, 3) = C(n, 3) \cdot 3!$ bağıntısından $C(n, 3) = \dfrac{210}{3!} = \dfrac{210}{6} = 35$ bulunur ($n = 7$ için $7 \cdot 6 \cdot 5 = 210$ ve $C(7, 3) = 35$). $3!$ yerine $3$'e bölen 70, $2$'ye bölen 105, bölmek yerine $3$ ya da $3!$ ile çarpan 630 ya da 1260 bulur.
 
 ## Özet kartı
 

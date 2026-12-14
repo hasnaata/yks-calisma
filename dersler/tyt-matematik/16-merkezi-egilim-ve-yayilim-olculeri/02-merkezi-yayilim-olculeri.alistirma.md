@@ -2,7 +2,7 @@
 baslik: Merkezi Yayılım Ölçüleri · Alıştırma
 ders: tyt-matematik
 soru: 12
-guncelleme: 2026-11-17
+guncelleme: 2026-12-13
 ---
 # Alıştırma: Merkezi Yayılım Ölçüleri
 
@@ -136,20 +136,22 @@ E) 14
 **Çözüm:** Toplam $5 \cdot 5 = 25$. Bilinenlerin toplamı $8 - 2 + 11 + 5 = 22$, bu yüzden $x = 3$. Sıcaklıklar $8, -2, 3, 11, 5$; en büyük 11, en küçük $-2$. Açıklık $11 - (-2) = 13$. 9, eksi işaretini yok saymaktan ($11 - 2$); 8, $x$'i en küçük değer sanmaktan ($11 - 3$); 11, en küçük değeri 0 almaktan; 14 ise aralıktaki tam sayıları sayar gibi 1 eklemekten gelir.
 
 ### Soru 9 · ÖSYM tarzı
-Bir öğretmen 5 öğrencinin sınav puanlarını, bu 5 puanın aritmetik ortalamasından farkları olarak not etmiştir:
+Bir atölyede üretilen dört çubuğun boyları santimetre cinsinden
 
-$$-5, \quad -3, \quad a, \quad 2, \quad 5$$
+$$3a - 2, \quad a + 10, \quad 2b + 2, \quad c$$
 
-Buna göre bu 5 puanın standart sapması kaçtır?
+olarak ölçülmüştür.
 
-A) 1
-B) $\frac{16}{5}$
-C) 4
-D) 16
-E) 64
+Bu dört ölçümün standart sapması $0$ olduğuna göre $a + b + c$ toplamı kaçtır?
+
+A) 13
+B) 16
+C) 29
+D) 36
+E) 48
 
 **Cevap:** C
-**Çözüm:** Verilerin ortalamadan farklarının toplamı her zaman 0'dır: $-5 - 3 + a + 2 + 5 = 0$, $a = 1$. Kareler toplamı $25 + 9 + 1 + 4 + 25 = 64$. $n - 1 = 4$'e böl: $16$. Karekök: $S = 4$. 1, $a$'nın kendisidir; $\frac{16}{5}$, farkların mutlak değerlerinin ortalamasıdır; 16 karekökü unutmaktır; 64 bölmeyi unutmaktır.
+**Çözüm:** Standart sapma ancak bütün veriler birbirine eşitse $0$ olur. İlk iki ölçümden $3a - 2 = a + 10 \Rightarrow 2a = 12 \Rightarrow a = 6$ ve her çubuğun boyu $6 + 10 = 16$ cm bulunur. Diğer ölçümler de $16$'ya eşittir: $2b + 2 = 16 \Rightarrow b = 7$ ve $c = 16$. Toplam $a + b + c = 6 + 7 + 16 = 29$. 13, $c$'yi unutup yalnızca $a + b$'yi bulmaktan; 16, ortak boyu cevap sanmaktan; 36, $2b + 2 = 16$ denkleminde $2$'ye bölmeyi unutmaktan; 48 ise $a = b = c = 16$ sanmaktan gelir.
 
 ### Soru 10 · ÖSYM tarzı
 Bir şirkette çalışanların aylık maaşlarının standart sapması 500 TL'dir. Şirket önce her çalışanın maaşına 1000 TL eklemiş, ardından oluşan yeni maaşlara %20 zam yapmıştır.

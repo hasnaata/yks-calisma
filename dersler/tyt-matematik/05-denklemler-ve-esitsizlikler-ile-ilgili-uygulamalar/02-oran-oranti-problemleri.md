@@ -3,7 +3,7 @@ baslik: Oran-Orantı Problemleri
 ders: tyt-matematik
 sure: 20 dk
 kaynak: MEBİ Konu Özeti 5b79ab590f
-guncelleme: 2026-11-18
+guncelleme: 2026-12-13
 ---
 # Oran-Orantı Problemleri
 
@@ -133,16 +133,16 @@ $$\frac{400}{5 \cdot 8} = 10 \quad\Rightarrow\quad 6 \cdot 10 \cdot 10 = 600 \te
 ## Kendini dene
 
 ### Soru 1
-9 metre kumaş 270 TL'dir. Aynı kumaştan 14 metre kaç TL'dir?
+Aşağıdaki çokluk çiftlerinden hangisi **doğru orantılıdır**?
 
-A) 360
-B) 390
-C) 420
-D) 450
-E) 480
+A) Bir karenin bir kenar uzunluğu ile alanı
+B) Sabit bir yolu alan bir aracın hızı ile yolculuk süresi
+C) Sabit bir hızla giden bir aracın aldığı yol ile geçen süre
+D) Bir çocuğun yaşı ile boyu
+E) Belirli miktardaki yiyeceği paylaşan kişi sayısı ile yiyeceğin yetme süresi
 
 **Cevap:** C
-**Çözüm:** Kumaş arttıkça fiyat aynı oranda artar: doğru orantı. Metresi $\frac{270}{9} = 30$ TL, 14 metre $14 \cdot 30 = 420$ TL. Çapraz çarpımla: $9 \cdot x = 14 \cdot 270$, $x = 420$.
+**Çözüm:** Hız sabitken süre iki katına çıktığında alınan yol da iki katına çıkar; yani yol ile süre doğru orantılıdır. B ve E'deki çiftler ters orantılıdır (biri artınca diğeri aynı oranda azalır). A ve D'deki çiftler ise birlikte artsa da aynı oranda artmadıkları için orantılı değildir (karenin kenarı 2 katına çıkınca alanı 4 katına çıkar).
 
 ### Soru 2
 8 işçi bir duvarı 9 günde örmektedir. Aynı hızda çalışan 12 işçi bu duvarı kaç günde örer?
@@ -157,18 +157,18 @@ E) 13,5
 **Çözüm:** İşçi artınca süre azalır: ters orantı, çarpım sabit. $8 \cdot 9 = 72 = 12 \cdot x$, $x = 6$ gün. Çapraz çarpan $\frac{9 \cdot 12}{8} = 13{,}5$ bulur; işçi arttığı hâlde sürenin artması bunun yanlış olduğunu gösterir.
 
 ### Soru 3
-400 TL, 3, 4 ve 12 sayılarıyla ters orantılı olarak üç kişiye paylaştırılıyor.
+Aynı hızda çalışan 6 makine 12 günde 720 şişe doldurmaktadır.
 
-Buna göre en çok pay alan kişi kaç TL alır?
+Buna göre bu makinelerden 4 tanesi 1440 şişeyi kaç günde doldurur?
 
-A) 50
-B) 100
-C) 150
-D) 175
-E) 200
+A) 9
+B) 16
+C) 18
+D) 24
+E) 36
 
 **Cevap:** E
-**Çözüm:** Paylar $\frac{k}{3}$, $\frac{k}{4}$, $\frac{k}{12}$. Ortak payda 12: $\frac{4k + 3k + k}{12} = \frac{8k}{12} = 400$, $k = 600$. Paylar $200$, $150$, $50$. En çok alan, en küçük sayı olan 3'e karşılık gelen kişidir: 200 TL. 50, en çok payı 12'ye veren yanlış düşünceden gelir.
+**Çözüm:** Bir makinenin bir günde doldurduğu şişe sayısı $\frac{720}{6 \cdot 12} = 10$'dur. 4 makine bir günde $4 \cdot 10 = 40$ şişe doldurur; 1440 şişe $\frac{1440}{40} = 36$ günde dolar. Makine sayısındaki azalmayı unutan $12 \cdot 2 = 24$, şişe artışını unutan $\frac{6 \cdot 12}{4} = 18$, makine sayısıyla doğru orantı kuran $12 \cdot \frac{4}{6} \cdot 2 = 16$, şişe sayısıyla ters orantı kuran $9$ bulur.
 
 ## Özet kartı
 

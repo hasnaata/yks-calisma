@@ -3,7 +3,7 @@ baslik: Dörtgenler ve Özellikleri
 ders: tyt-matematik
 sure: 25 dk
 kaynak: MEBİ Konu Özeti 78b28ad897
-guncelleme: 2026-11-18
+guncelleme: 2026-12-13
 ---
 # Dörtgenler ve Özellikleri
 
@@ -175,16 +175,16 @@ E) 114
 **Çözüm:** $2x + (3x - 10) + (x + 40) + (4x - 30) = 360 \Rightarrow 10x = 360 \Rightarrow x = 36$. Açılar $72^\circ$, $98^\circ$, $76^\circ$, $114^\circ$; toplamları $360^\circ$, en büyüğü $114^\circ$. A seçeneği $x$'in kendisidir; $108$ ise $3x - 10$ yazarken $-10$'u unutmaktır ($3x = 108$).
 
 ### Soru 2
-$ABCD$ dörtgeninde $\widehat{B}$ ve $\widehat{C}$'nin açıortayları $E$ noktasında kesişiyor. $m(\widehat{A}) = 105^\circ$ ve $m(\widehat{D}) = 95^\circ$ ise $m(\widehat{BEC})$ kaç derecedir?
+$ABCD$ dörtgeninde köşegenler dik kesişmektedir ($[AC] \perp [BD]$). $|AB| = 7$ cm, $|CD| = 17$ cm ve $|BC| = |AD|$ olduğuna göre $|AD|$ kaç cm'dir?
 
-A) 5
-B) 50
-C) 80
-D) 100
-E) 105
+A) $5$
+B) $10$
+C) $12$
+D) $13$
+E) $26$
 
 **Cevap:** D
-**Çözüm:** Komşu açıortaylar: $m(\widehat{BEC}) = \dfrac{105^\circ + 95^\circ}{2} = 100^\circ$. Kontrol: $m(\widehat{B}) + m(\widehat{C}) = 160^\circ$, yarısı $80^\circ$, $BEC$ üçgeninde $180^\circ - 80^\circ = 100^\circ$. $80^\circ$ son çıkarmayı unutmak, $5^\circ$ ise karşılıklı açıortay kuralını (farkın yarısı) kullanmaktır.
+**Çözüm:** Köşegenler dik kesiştiği için karşılıklı kenarların kareleri toplamı eşittir: $|AB|^2 + |CD|^2 = |BC|^2 + |AD|^2$. $|BC| = |AD|$ olduğundan $7^2 + 17^2 = 2|AD|^2 \Rightarrow 49 + 289 = 2|AD|^2 \Rightarrow 338 = 2|AD|^2 \Rightarrow |AD|^2 = 169 \Rightarrow |AD| = 13$ cm bulunur. C, kareleri almadan $7 + 17 = 2|AD|$ yazmaktır; E, $|BC| + |AD|$ toplamını bulup ikiye bölmeyi unutmaktır; A ve B ise toplama yerine kenarların farkını kullanmaktan gelir.
 
 ### Soru 3
 $ABCD$ dörtgeninde $|AC| = 12$ ve $|BD| = 16$'dır. $E$, $F$, $G$, $H$ sırasıyla $[AB]$, $[BC]$, $[CD]$, $[DA]$ kenarlarının orta noktalarıdır. $EFGH$ dörtgeninin çevresi kaçtır?

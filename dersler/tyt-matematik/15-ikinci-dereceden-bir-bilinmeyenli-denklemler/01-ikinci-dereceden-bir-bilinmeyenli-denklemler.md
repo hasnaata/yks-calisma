@@ -3,7 +3,7 @@ baslik: İkinci Dereceden Bir Bilinmeyenli Denklemler
 ders: tyt-matematik
 sure: 20 dk
 kaynak: MEBİ Konu Özeti 33f3fe2a0a
-guncelleme: 2026-11-18
+guncelleme: 2026-12-13
 ---
 # İkinci Dereceden Bir Bilinmeyenli Denklemler
 
@@ -124,16 +124,16 @@ Bir ikinci dereceden denklemin gerçek sayılarda **iki**, **bir** ya da **hiç*
 ## Kendini dene
 
 ### Soru 1
-Aşağıdakilerden hangisi ikinci dereceden bir bilinmeyenli denklemdir?
+$(m^2 - 9)x^3 + (m + 3)x^2 - 5x + 2 = 0$ denklemi ikinci dereceden bir bilinmeyenli denklem olduğuna göre $m$ kaçtır?
 
-A) $x^2 + \sqrt{x} = 4$
-B) $(x + 3)^2 = x^2 - 1$
-C) $x(x - 4) = 0$
-D) $x^4 - x^2 = 0$
-E) $2x - y^2 = 0$
+A) $-9$
+B) $-3$
+C) $3$
+D) $6$
+E) $9$
 
 **Cevap:** C
-**Çözüm:** C'de çarpımı aç: $x^2 - 4x = 0$; $a = 1$, $b = -4$, $c = 0$. A'da kök içinde $x$ var. B'de $x^2$'ler sadeleşir: $6x + 10 = 0$, birinci derecedendir. D dördüncü derecedendir. E'de iki bilinmeyen var.
+**Çözüm:** Denklemin ikinci dereceden olması için $x^3$'lü terim yok olmalıdır: $m^2 - 9 = 0$, yani $m = 3$ ya da $m = -3$. Ayrıca $x^2$'li terimin katsayısı sıfır olmamalıdır: $m + 3 \ne 0$, yani $m \ne -3$. Bu yüzden $m = -3$ elenir ve $m = 3$ bulunur (denklem $6x^2 - 5x + 2 = 0$ olur). $-3$, $x^2$'nin katsayısını kontrol etmemekten; $6$, $m$ yerine $x^2$'nin katsayısını yazmaktan; $9$ ise $m^2 = 9$'dan karekök almayı unutmaktan gelir.
 
 ### Soru 2
 $4x - 3 = x^2$ denklemi $ax^2 + bx + c = 0$ biçiminde $a = 1$ olacak şekilde yazılırsa $c$ kaçtır?

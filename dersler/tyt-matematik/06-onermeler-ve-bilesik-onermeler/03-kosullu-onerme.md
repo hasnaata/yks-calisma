@@ -3,7 +3,7 @@ baslik: Koşullu Önerme
 ders: tyt-matematik
 sure: 20 dk
 kaynak: MEBİ Konu Özeti 946d4f187e
-guncelleme: 2026-12-12
+guncelleme: 2026-12-13
 ---
 # Koşullu Önerme
 
@@ -162,16 +162,16 @@ Karşıtına bak: "$x^2 = 9$ ise $x = 3$". $x = -3$ için hipotez doğru, hükü
 ## Kendini dene
 
 ### Soru 1
-$p \equiv 0$ ve $q \equiv 1$ olduğuna göre aşağıdaki önermelerden hangisinin doğruluk değeri 0'dır?
+$x$ bir gerçek sayı olmak üzere, aşağıdaki koşullu önermelerden hangisi bir **gerektirmedir** (her $x$ gerçek sayısı için doğrudur)?
 
-A) $p \Rightarrow q$
-B) $p' \Rightarrow q$
-C) $q \Rightarrow p$
-D) $p \Rightarrow q'$
-E) $q' \Rightarrow p$
+A) $x^2 = 16 \Rightarrow x = 4$
+B) $x > 1 \Rightarrow x > 5$
+C) $x > 5 \Rightarrow x > 1$
+D) $x^2 > 4 \Rightarrow x > 2$
+E) $|x| = 7 \Rightarrow x = 7$
 
 **Cevap:** C
-**Çözüm:** Hipotezi 1, hükmü 0 olanı ara. C) $q \Rightarrow p \equiv 1 \Rightarrow 0 \equiv 0$. Diğerleri: A) $0 \Rightarrow 1 \equiv 1$; B) $1 \Rightarrow 1 \equiv 1$; D) $0 \Rightarrow 0 \equiv 1$; E) $0 \Rightarrow 0 \equiv 1$. A, D ve E'de hipotez 0 olduğu için sonuç kesin 1'dir.
+**Çözüm:** 5'ten büyük her gerçek sayı 1'den de büyüktür; yani hipotez doğruyken hüküm yanlış olamaz, $x > 5 \Rightarrow x > 1$ bir gerektirmedir. Diğerlerinde hipotezi doğru, hükmü yanlış yapan bir sayı vardır: A'da $x = -4$, B'de $x = 3$, D'de $x = -3$, E'de $x = -7$. B seçeneği C'nin karşıtıdır ve karşıtın doğru olması gerekmez.
 
 ### Soru 2
 $p \Rightarrow q'$ önermesi aşağıdakilerden hangisine denktir?

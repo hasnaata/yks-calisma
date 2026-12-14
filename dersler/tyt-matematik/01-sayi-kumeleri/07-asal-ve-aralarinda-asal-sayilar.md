@@ -3,7 +3,7 @@ baslik: Asal ve Aralarında Asal Sayılar
 ders: tyt-matematik
 sure: 20 dk
 kaynak: MEBİ Konu Özeti 55a84c2edf
-guncelleme: 2026-11-18
+guncelleme: 2026-12-13
 ---
 # Asal ve Aralarında Asal Sayılar
 
@@ -166,16 +166,16 @@ E) 69
 **Çözüm:** İkisi de tek olsaydı $a + 3b$ çift olurdu; 29 tek olduğu için biri 2'dir. $a = 2$ ise $3b = 27$, $b = 9$ asal değil. $b = 2$ ise $a = 23$, asal. $a \cdot b = 23 \cdot 2 = 46$. 25 toplamı ($a + b$), 21 farkı ($a - b$) verir.
 
 ### Soru 3
-Aşağıdaki sayı ikililerinden hangisi aralarında asaldır?
+$n$ bir pozitif tam sayı olmak üzere, aşağıdaki sayı ikililerinden hangisi $n$'nin hiçbir değeri için aralarında asal **olamaz**?
 
-A) 9 ve 15
-B) 16 ve 24
-C) 21 ve 28
-D) 26 ve 39
-E) 28 ve 45
+A) $1$ ve $3n + 2$
+B) $n$ ve $n + 1$
+C) $2n - 1$ ve $2n + 1$
+D) $n$ ve $n + 2$
+E) $2n$ ve $2n + 2$
 
 **Cevap:** E
-**Çözüm:** $28 = 2^2 \cdot 7$ ve $45 = 3^2 \cdot 5$; ortak asal çarpanları yok, ortak bölenleri yalnız 1. Diğerlerinde ortak bölen var: 9 ve 15'te 3; 16 ve 24'te 8; 21 ve 28'de 7; 26 ve 39'da 13. İkisi de asal olmadığı hâlde 28 ile 45 aralarında asaldır.
+**Çözüm:** $2n$ ve $2n + 2$ ardışık iki çift sayıdır; $n$'nin her değeri için ikisi de $2$'ye bölünür, bu yüzden aralarında asal olamazlar. $1$ her pozitif tam sayıyla (A), ardışık iki tam sayı (B) ve ardışık iki tek sayı (C) her zaman aralarında asaldır. D seçeneğinde $n$ tek seçildiğinde (örneğin $n = 3$ için $3$ ve $5$) sayılar aralarında asal olur.
 
 ## Özet kartı
 
