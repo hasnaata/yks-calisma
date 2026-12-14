@@ -3,7 +3,7 @@ baslik: Deprem Dalgaları
 ders: tyt-fizik
 sure: 20 dk
 kaynak: "MEBİ Konu Özeti 1d9dd0be45"
-guncelleme: 2026-12-01
+guncelleme: 2026-12-13
 ---
 # Deprem Dalgaları
 
@@ -166,32 +166,36 @@ E) Deprem dalgalarının bir saniyede yer altında aldığı yolu
 **Çözüm:** Odak derinliği, enerjinin açığa çıktığı odak noktasının yeryüzüne olan uzaklığıdır; yani odak ile merkez üssü arasındaki dikey uzaklıktır. A, fay hattının tanımıdır. B ve D, yeryüzündeki yatay uzaklıklardır; odakla ilgisi yoktur. E, dalga hızına karşılık gelir.
 
 ### Soru 2
-Bir deprem istasyonunda S dalgası, P dalgasından 10 s sonra kaydediliyor. P dalgalarının hızı 6 km/s, S dalgalarının hızı 4 km/s'dir.
+Bir deprem istasyonundaki sismogram incelendiğinde üç ayrı dalga grubu görülür: P dalgaları, S dalgaları ve yüzey dalgaları.
 
-Buna göre istasyon depremin odağından kaç km uzaktadır?
+Yüzey dalgaları için aşağıdakilerden hangisi doğrudur?
 
-A) 20
-B) 40
-C) 60
-D) 100
-E) 120
+A) Hızları en büyük olduğundan istasyona ilk ulaşır ve en hafif sarsıntıyı oluşturur.
+B) Yer kabuğunun en derin katmanlarında yayıldığı için yüzeydeki binaları etkilemez.
+C) Mekanik dalga olmadıklarından maddesel ortam olmadan boşlukta da yayılabilirler.
+D) Genlikleri P ve S dalgalarından küçük olduğu için binalarda en az hasarı verir.
+E) İstasyona en son ulaşır, genlikleri en büyüktür ve en çok hasarı oluşturur.
 
 **Cevap:** E
-**Çözüm:** $\frac{d}{4} - \frac{d}{6} = \frac{d}{12} = 10$ olduğundan $d = 120$ km. Kontrol: P dalgası $\frac{120}{6} = 20$ s, S dalgası $\frac{120}{4} = 30$ s sonra gelir; fark 10 s. A, farkı hız farkıyla çarpmaktır ($2 \cdot 10$). B ve C, farkı tek bir hızla çarpmaktır ($4 \cdot 10$ ve $6 \cdot 10$). D, hızları toplayıp çarpmaktır ($10 \cdot 10$).
+**Çözüm:** Yüzey dalgalarının yayılma hızı en küçüktür, bu yüzden istasyona en son ulaşırlar; ancak genlikleri en büyük olduğu için yapılarda en çok hasara onlar yol açar. A, P dalgalarının özelliğidir; D ise genlik ve hasar etkisini tersine çevirir. B yanlıştır çünkü yüzey dalgaları yeryüzüne yakın katmanlarda ilerler; C ise bütün deprem dalgalarının mekanik olduğunu göz ardı eder.
 
 ### Soru 3
-Büyüklüğü 6,8 olan bir deprem, merkez üssüne aynı uzaklıktaki iki şehirde hissediliyor. Birinci şehirde çok sayıda bina ağır hasar görürken ikinci şehirde hasar az oluyor.
+Depremler ve depreme karşı alınacak önlemlerle ilgili,
 
-Bu durumla ilgili aşağıdakilerden hangisi doğrudur?
+I. Depremlerin çoğu fay hatları üzerinde oluşsa da volkanik patlamalar ve yer altındaki çöküntüler de deprem oluşturabilir.
+II. Deniz kıyısında deprem sonrası suyun aniden çekilmesi tsunami habercisi olabilir; bu durumda yüksek bir yere çıkılmalıdır.
+III. Büyük bir depremin oluşturduğu dalgalar, aynı yer katmanlarında küçük bir depremin dalgalarından daha hızlı yayılır.
 
-A) Depremin büyüklüğü birinci şehirde daha fazladır.
-B) Depremin şiddeti birinci şehirde daha fazladır.
-C) Depremin büyüklüğü ve şiddeti iki şehirde de aynıdır.
-D) Deprem dalgaları ikinci şehre daha büyük hızla ulaşmıştır.
-E) İkinci şehirde depremin büyüklüğü 6,8'den küçüktür.
+yargılarından hangileri doğrudur?
+
+A) Yalnız I
+B) I ve II
+C) I ve III
+D) II ve III
+E) I, II ve III
 
 **Cevap:** B
-**Çözüm:** Şiddet, depremin bir yerdeki etkisidir ve hasara göre belirlenir; hasar birinci şehirde fazla olduğu için şiddet orada büyüktür. Uzaklık aynı olduğuna göre farkı yapıların dayanıklılığı oluşturur. A ve E yanlıştır: bir depremin büyüklüğü tektir, her yerde 6,8'dir. C, şiddetin de değişmediğini sanmaktır. D yanlıştır: dalgaların hızı depremin etkisine değil, geçtikleri ortama bağlıdır.
+**Çözüm:** Depremler çoğunlukla fay hatlarında olur, ancak volkanik patlamalar ve yer altı çöküntüleri de deprem oluşturabilir (I doğru). Deprem sonrasında kıyıdaki suyun birden çekilmesi tsunami habercisi olabileceğinden hemen yüksek bir yere çıkılmalıdır (II doğru). Deprem dalgalarının hızı yalnızca dalga türüne ve içinden geçtikleri ortama bağlıdır, depremin büyüklüğüne bağlı değildir (III yanlış). III'ü içeren seçenekler büyük depremin dalgalarının daha hızlı gideceği yanılgısına düşer.
 
 ## Özet kartı
 

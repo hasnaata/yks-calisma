@@ -3,7 +3,7 @@ baslik: Basınç Kavramı, Katılarda Basınç ve Basınç Kuvveti
 ders: tyt-fizik
 sure: 20 dk
 kaynak: "MEBİ Konu Özeti 07bb4061a4"
-guncelleme: 2026-12-01
+guncelleme: 2026-12-13
 ---
 # Basınç Kavramı, Katılarda Basınç ve Basınç Kuvveti
 
@@ -180,18 +180,18 @@ E) Basınç kuvvetleri eşit; baş parmaktaki basınç daha büyüktür.
 **Çözüm:** Çivi dengede olduğuna göre iki parmağın çiviye, dolayısıyla çivinin iki parmağa uyguladığı kuvvetler eşit büyüklüktedir. Sivri ucun alanı çok küçüktür; $P = \frac{F}{S}$ olduğundan işaret parmağındaki basınç daha büyüktür. A, alan farkını görmez. C ve D, kuvvetin de sivri uçta büyüdüğünü sanır. E, basıncın alanla doğru orantılı olduğunu sanmaktır.
 
 ### Soru 2
-Kütlesi 50 kg olan bir kutu, yatay zemine 0,25 m² alanlı yüzeyi üzerine konuyor.
+Ağırlığı $15\text{ N}$ olan bir kitap, $0{,}05\text{ m}^2$ alanlı kapağı düşey bir duvara değecek biçimde, duvara dik yatay $40\text{ N}$'lik bir kuvvetle bastırılarak hareketsiz tutuluyor.
 
-Kutunun zemine uyguladığı basınç kaç Pa'dır? ($g = 10 \text{ m/s}^2$)
+Kitabın düşey duvara uyguladığı basınç kaç Pa'dır?
 
-A) 125
-B) 200
+A) 2
+B) 300
 C) 500
-D) 2000
-E) 20000
+D) 800
+E) 1100
 
 **Cevap:** D
-**Çözüm:** Basınç kuvveti ağırlıktır: $G = m \cdot g = 50 \cdot 10 = 500$ N. $P = \frac{500}{0{,}25} = 2000$ Pa. B, kütleyi kuvvet yerine koyar ($\frac{50}{0{,}25}$). A, alanla böleceğine çarpar ($500 \cdot 0{,}25$). C, basınç kuvvetini basınç sanır. E, alanı 0,025 m² okur.
+**Çözüm:** Basıncı yalnızca yüzeye **dik** etki eden kuvvet oluşturur. Kitabın $15\text{ N}$'lik ağırlığı düşey duvara paralel olduğundan duvara basınç oluşturmaz; duvara dik kuvvet yalnızca $40\text{ N}$'dir. $P = \frac{40}{0{,}05} = 800\text{ Pa}$ bulunur. $1100$ ve $500$ ağırlığı yatay kuvvete eklemek ya da çıkarmak, $300$ yalnızca ağırlığı kullanmak, $2$ ise kuvveti alana bölmek yerine çarpmaktır.
 
 ### Soru 3
 Yatay zeminde en büyük yüzeyi üzerinde duran bir tuğla, en küçük yüzeyi üzerine dik konuyor.

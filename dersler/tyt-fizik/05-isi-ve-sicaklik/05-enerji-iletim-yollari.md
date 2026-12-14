@@ -3,7 +3,7 @@ baslik: Enerji İletim Yolları
 ders: tyt-fizik
 sure: 20 dk
 kaynak: "MEBİ Konu Özeti fc9908d2d0"
-guncelleme: 2026-12-01
+guncelleme: 2026-12-13
 ---
 # Enerji İletim Yolları
 
@@ -209,18 +209,22 @@ E) I, II ve III
 **Çözüm:** İletim taneciklerin çarpışmasıyla, konveksiyon akışkanın yer değiştirmesiyle olur; ikisi de madde ister (I doğru). Işıma elektromanyetik dalgalarla olur, Güneş'in enerjisi boşluktan geçerek gelir (II doğru). III yanlıştır: konveksiyonda sıcak akışkanın kendisi yükselir, yani madde yer değiştirir. Maddenin yerinden ayrılmadığı yol iletimdir; III'ü içeren seçenekler bu ikisini karıştırır.
 
 ### Soru 2
-Bir pencerenin camı, aynı cins ve aynı alanda, kalınlığı yarısı olan bir camla değiştiriliyor. O gün iç ve dış ortam arasındaki sıcaklık farkı da önceki güne göre 2 katına çıkıyor.
+Işıma yoluyla enerji aktarımı ve günlük hayattaki etkileriyle ilgili,
 
-Camdan birim zamanda iletilen ısı önceki güne göre kaç katına çıkar?
+I. Koyu ve mat yüzeyler, açık renkli ve parlak yüzeylere göre ışımayı daha çok soğurur.
+II. Termal kameralar, cisimlerin yaydığı kızılötesi ışımayı algılayarak sıcak ve soğuk bölgeleri görüntüler.
+III. Atmosferdeki sera gazları, yeryüzünün yaydığı kızılötesi ışımanın bir kısmını tutarak Dünya'nın sıcaklığının korunmasında rol oynar.
 
-A) $\frac{1}{4}$
-B) $\frac{1}{2}$
-C) 1
-D) 2
-E) 4
+yargılarından hangileri doğrudur?
+
+A) Yalnız I
+B) Yalnız II
+C) I ve II
+D) II ve III
+E) I, II ve III
 
 **Cevap:** E
-**Çözüm:** $\frac{Q}{t} = \frac{k \cdot A \cdot \Delta T}{\Delta x}$. $k$ ve $A$ aynı; $\Delta T$ 2 katı, $\Delta x$ yarısı. Oran: $\frac{2}{1/2} = 4$. $2$, kalınlığı unutup yalnızca sıcaklık farkına bakmaktır. $1$, kalınlığı doğru orantılı almaktır ($2 \cdot \frac{1}{2}$). $\frac{1}{4}$, ikisini de ters almaktır.
+**Çözüm:** Koyu ve mat yüzeyler ışımayı çok soğururken parlak ve açık renkli yüzeyler çoğunu yansıtır (I doğru). Bütün cisimler çoğunlukla kızılötesi ışıma yapar ve termal kameralar bu ışımayı algılayarak sıcaklık farklarını gösterir (II doğru). Sera gazları da yeryüzünün yaydığı kızılötesi ışımanın bir kısmını tutarak gezegenin yaşanabilir sıcaklıkta kalmasını sağlar (III doğru). III'ü eleyenler, sera etkisinin yalnızca zararlı ve yapay bir olay olduğunu sanır.
 
 ### Soru 3
 Ocakta ısıtılan bir tencerede, alevden uzak olan üstteki suyun da ısınması esas olarak hangi yolla olur?

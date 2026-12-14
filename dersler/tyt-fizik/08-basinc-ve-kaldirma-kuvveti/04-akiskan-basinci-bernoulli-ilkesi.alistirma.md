@@ -2,7 +2,7 @@
 baslik: Akışkan Basıncı (Bernoulli İlkesi) · Alıştırma
 ders: tyt-fizik
 soru: 12
-guncelleme: 2026-12-01
+guncelleme: 2026-12-13
 ---
 # Alıştırma: Akışkan Basıncı (Bernoulli İlkesi)
 
@@ -191,23 +191,21 @@ E) II ve III
 **Çözüm:** Kavisli üst yüzeyde hava daha hızlı akar (I doğru). Hızlı akışın olduğu üst yüzeyde basınç küçük, alt yüzeyde büyüktür (II doğru); bu fark kanadı yukarı iter. Uçak dururken kanat çevresinde hava akışı olmaz ve bu basınç farkı oluşmaz; fark, uçak hızlandıkça **büyür**. Bu yüzden uçak kalkmak için belirli bir sürate ulaşmalıdır (III yanlış). III'ü içeren seçenekler, kaldırma etkisini süratten bağımsız sanmaktan gelir.
 
 ### Soru 12 · ÖSYM tarzı
-![Yatay bir su borusu: soldaki K bölümü dar (kesit S), ortadaki L bölümü en geniş (kesit 3S), sağdaki M bölümü orta genişlikte (kesit 2S). Her bölümün üstünde üstü açık dikey bir cam tüp var; tüplerdeki su seviyeleri çizilmemiş. Borunun sağ ucuna yakın açık bir musluk var; su soldan sağa akıp sağ uçtan çıkıyor.](gorsel/tyt-fizik/08-04-soru12.svg "Tüplerdeki su yükseklikleri o noktadaki su basıncını gösterir.")
+Tren istasyonlarındaki peronlarda, yolcuların raylara çok yaklaşmasını önlemek için sarı bir güvenlik çizgisi bulunur. Bir ekspres tren peronda durmadan yüksek süratle geçerken raylara çok yakın duran bir yolcu, trene doğru itildiğini hisseder.
 
-Şekildeki yatay boruda, sağ uçtaki musluk açıkken su soldan sağa düzenli olarak akmaktadır. Borunun K, L ve M bölümlerine takılı üstü açık tüplerdeki su yükseklikleri $h_K$, $h_L$ ve $h_M$'dir.
+Bu olayla ilgili,
 
-Buna göre,
-
-I. $h_L > h_K$ olur.
-II. $h_M > h_L$ olur.
-III. Musluk kapatılıp su durgun hâle geldiğinde üç tüpteki su yükseklikleri eşit olur.
+I. Tren perondan geçerken tren ile yolcu arasındaki bölgede hava basıncı açık hava basıncının altına düşer.
+II. Yolcunun raylara doğru itilmesinin nedeni, trenin oluşturduğu rüzgârın yolcuyu doğrudan raylara doğru süpürmesidir.
+III. Tren perondan ters yönde aynı süratle geçseydi yolcu yine trene doğru itilirdi.
 
 yargılarından hangileri doğrudur?
 
 A) Yalnız I
-B) Yalnız III
+B) Yalnız II
 C) I ve II
 D) I ve III
 E) II ve III
 
 **Cevap:** D
-**Çözüm:** $S \cdot v$ sabit olduğundan sürat en büyük dar K'da, en küçük geniş L'dedir: $v_K > v_M > v_L$. Basınç sürat büyükse küçüktür: $P_L > P_M > P_K$, tüplerde de $h_L > h_M > h_K$ olur. I doğrudur. II yanlıştır: M, L'den dardır; orada su daha hızlı akar, basınç ve tüp yüksekliği daha küçüktür. Musluk kapatılınca akış durur; boru ve tüpler bileşik kap olur ve durgun suyun yüzeyleri aynı seviyeye gelir (III doğru). II'yi doğru sayan, kesiti küçük olan M'de basıncın büyük olduğunu sanır.
+**Çözüm:** Hızla geçen tren, kendisi ile yolcu arasındaki havanın süratini artırır; Bernoulli ilkesine göre bu dar bölgede hava basıncı açık hava basıncının altına düşer (I doğru). Yolcuyu raylara iten şey rüzgârın doğrudan süpürmesi değil, yolcunun arkasındaki daha büyük basınç ile önündeki küçük basınç arasındaki farktır (II yanlış). Akışkan basıncının düşmesi akışın yönüne değil süratine bağlı olduğundan tren ters yönde de geçse yolcu yine trene doğru itilir (III doğru). II'yi doğru sayanlar akışın paralel etkisini doğrudan itmeyle karıştırır.

@@ -3,7 +3,7 @@ baslik: Isıl Denge
 ders: tyt-fizik
 sure: 20 dk
 kaynak: "MEBİ Konu Özeti 775b6d9fc9"
-guncelleme: 2026-12-01
+guncelleme: 2026-12-13
 ---
 # Isıl Denge
 
@@ -164,16 +164,16 @@ Dondurma da böyledir: oda havasından ısı alıp erir, bu sırada çevresi bir
 ## Kendini dene
 
 ### Soru 1
-Isıca yalıtılmış bir kapta 90 °C'deki 200 g su ile 30 °C'deki 400 g su karıştırılıyor. Denge sıcaklığı kaç °C'dir? ($c_{su} = 1$ cal/g·°C)
+Isıca yalıtılmış bir kapta $0\text{ °C}$'deki $20\text{ g}$ buz, $50\text{ °C}$'deki $80\text{ g}$ suya atılıyor. Isıl denge kurulduğunda karışımın denge sıcaklığı kaç °C olur? ($c_{su} = 1\text{ cal/g}\cdot\text{°C}$, $L_E = 80\text{ cal/g}$)
 
-A) 40
-B) 50
-C) 60
-D) 70
-E) 120
+A) 0
+B) 24
+C) 25
+D) 30
+E) 40
 
 **Cevap:** B
-**Çözüm:** $200 \cdot (90 - T_d) = 400 \cdot (T_d - 30)$, yani $18000 - 200\,T_d = 400\,T_d - 12000$, $600\,T_d = 30000$, $T_d = 50$ °C. $60$ ortalamadır; kütleler eşit olmadığı için yanlıştır ve $T_d$ kütlesi büyük olan soğuk suya yakın olmalıdır. $70$, kütleleri ters koymaktır. $120$ sıcaklıkları toplamaktır.
+**Çözüm:** Buzun tamamını eritmek $20 \cdot 80 = 1600\text{ cal}$ ister; su $0\text{ °C}$'ye inene kadar $80 \cdot 1 \cdot 50 = 4000\text{ cal}$ verebileceğinden buzun tamamı erir ve denge sıcaklığı $0\text{ °C}$'nin üstünde olur. $Q_{alınan} = Q_{verilen}$ eşitliğinden $1600 + 20 \cdot 1 \cdot T_d = 80 \cdot 1 \cdot (50 - T_d) \Rightarrow 100\,T_d = 2400 \Rightarrow T_d = 24\text{ °C}$ bulunur. $40$, erime ısısını hesaba katmamak; $30$, eriyen buzdan oluşan $20\text{ g}$ suyun ısınmasını unutmak; $25$ ise ilk sıcaklıkların ortalamasını almaktır.
 
 ### Soru 2
 Isıca yalıtılmış bir ortamda 40 °C'deki büyük bir demir blok ile 40 °C'deki küçük bir bakır blok birbirine temas ettiriliyor. Buna göre,

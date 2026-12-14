@@ -3,7 +3,7 @@ baslik: Ses Dalgaları
 ders: tyt-fizik
 sure: 25 dk
 kaynak: "MEBİ Konu Özeti 6c0b3846d2"
-guncelleme: 2026-12-01
+guncelleme: 2026-12-13
 ---
 # Ses Dalgaları
 
@@ -220,18 +220,22 @@ E) Sesin tınısı değişir.
 **Çözüm:** Tel sert çekilince daha büyük genlikle titreşir; sesin enerjisi ve şiddeti artar. Frekansı telin gerginliği, boyu, kalınlığı ve maddesi belirler; bunlar değişmediği için frekans aynıdır (A yanlış). Sürat ortama bağlıdır (B yanlış); sürat ve frekans aynı kaldığı için dalga boyu da aynıdır (C yanlış). Kaynak yine aynı gitar teli olduğu için tını değişmez (E yanlış).
 
 ### Soru 2
-Bir mağarada bağıran bir kişi, sesinin yankısını 0,6 s sonra duyuyor. Sesin havadaki sürati 340 m/s'dir.
+İnsan kulağının işitme aralığı ve ultrasonik seslerle ilgili,
 
-Kişi ile sesin yansıdığı mağara duvarı arası kaç metredir?
+I. İnsan kulağı yaklaşık 20 Hz ile 20 000 Hz arasındaki frekanslara sahip sesleri duyabilir.
+II. Tıpta görüntüleme amacıyla kullanılan ultrasonik seslerin frekansı 20 000 Hz'den büyüktür.
+III. Ultrasonik sesler çok yüksek frekanslı oldukları için boşlukta da yayılabilir.
 
-A) 51
-B) 102
-C) 204
-D) 340
-E) 408
+yargılarından hangileri doğrudur?
+
+A) Yalnız I
+B) I ve II
+C) I ve III
+D) II ve III
+E) I, II ve III
 
 **Cevap:** B
-**Çözüm:** Ses duvara gidip geri gelir: $2d = v \cdot t = 340 \cdot 0{,}6 = 204$ m, buradan $d = 102$ m. C, yolu bir kez sayar ($d = v \cdot t$). A, sonucu bir kez daha yarıya böler. D, sürati uzaklık sanır. E, gidiş-dönüş yolunu ($204$ m) bir kez daha iki katına çıkarır.
+**Çözüm:** İnsan kulağı yaklaşık 20 Hz ile 20 000 Hz arasındaki sesleri algılar (I doğru). 20 000 Hz'den büyük frekanslı seslere ultrasonik ses denir ve ultrasonografi cihazlarında iç organları görüntülemek için kullanılır (II doğru). Frekansı ne kadar büyük olursa olsun ultrasonik ses de mekanik bir dalgadır ve boşlukta yayılamaz (III yanlış). III'ü içeren seçenekler ultrasonik sesleri elektromanyetik dalgalarla karıştırmaktan gelir.
 
 ### Soru 3
 Ses dalgalarıyla ilgili,

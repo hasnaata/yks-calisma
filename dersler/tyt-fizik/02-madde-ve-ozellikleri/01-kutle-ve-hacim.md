@@ -3,7 +3,7 @@ baslik: Kütle ve Hacim
 ders: tyt-fizik
 sure: 20 dk
 kaynak: MEBİ Konu Özeti 9117ccf4fd
-guncelleme: 2026-12-01
+guncelleme: 2026-12-13
 ---
 # Kütle ve Hacim
 
@@ -185,39 +185,43 @@ Suyun donunca hacminin artması, dondurucuya konan dolu cam şişenin çatlamas�
 ## Kendini dene
 
 ### Soru 1
-Kütlesi 70 kg olan bir astronot, çekim ivmesinin 1,6 N/kg olduğu Ay'a gidiyor.
+Bir mutfak terazisinin kefesine $0{,}45 \text{ kg}$ kütleli boş bir kap konuyor. Kaba $350 \text{ g}$ un ve $20\,000 \text{ mg}$ tuz ekleniyor.
 
-Astronotun Ay'daki kütlesi ve ağırlığı aşağıdakilerden hangisidir?
+Kabın içindekilerle birlikte toplam kütlesi kaç gramdır?
 
-A) 7 kg ve 70 N
-B) 11,2 kg ve 112 N
-C) 70 kg ve 112 N
-D) 70 kg ve 700 N
-E) 112 kg ve 112 N
+A) 415
+B) 802
+C) 820
+D) 1000
+E) 2800
 
 **Cevap:** C
-**Çözüm:** Kütle yere göre değişmez: 70 kg. Ağırlık $G = m \cdot g = 70 \cdot 1{,}6 = 112$ N. D seçeneği Dünya'daki ağırlıktır ($70 \cdot 10$); B ve E kütlenin de değiştiğini sanmaktır.
+**Çözüm:** Bütün kütleleri grama çevirelim: $0{,}45 \text{ kg} = 450 \text{ g}$ ve $20\,000 \text{ mg} = 20 \text{ g}$. Toplam kütle $450 + 350 + 20 = 820 \text{ g}$ olur. 415, $1 \text{ kg} = 100 \text{ g}$ almak; 1000 ve 2800 ise miligramı grama çevirirken 1000 yerine 100 ya da 10'a bölmektir.
 
 ### Soru 2
-İçinde 60 mL su bulunan dereceli silindire, suda çözünmeyen özdeş 3 taş atılıyor. Taşlar tamamen batıyor ve su seviyesi 84 mL'ye çıkıyor.
+Bir öğrenci, içinde su bulunan dereceli silindire bir cismi bırakıp su seviyesindeki artışı okuyarak cismin hacmini bulmak istiyor.
 
-Bir taşın hacmi kaç cm³'tür?
+Aşağıdaki cisimlerden hangisinin hacmi bu yöntemle, ek bir araç kullanılmadan doğru ölçülebilir?
 
-A) 8
-B) 20
-C) 24
-D) 28
-E) 84
+A) Suya bırakıldığında tamamen dibe batan demir somun
+B) Suyun yüzeyinde kısmen dışarıda yüzen ahşap blok
+C) Suya atıldığında kısa sürede çözünen kaya tuzu
+D) Suyu gözeneklerinin içine çeken pamuk yumağı
+E) Suya değdiğinde suyu emen gözenekli kerpiç parçası
 
 **Cevap:** A
-**Çözüm:** Üç taşın toplam hacmi $84 - 60 = 24 \text{ cm}^3$; bir taş $24 : 3 = 8 \text{ cm}^3$. 24, üçe bölmeyi unutmaktır; 28, 84'ü üçe bölmektir.
+**Çözüm:** Sıvıya batırma yönteminin doğru sonuç vermesi için cismin sıvıda çözünmemesi, sıvıyı emmemesi ve tamamen batması gerekir; demir somun üç koşulu da sağlar. Ahşap blok tamamen batmadığı için yalnız batan kısmının hacmi ölçülür; kaya tuzu suda çözünür; pamuk ve kerpiç ise suyu emdiği için seviye artışı gerçek hacmi vermez.
 
 ### Soru 3
-I. Kaynama sıcaklığı
-II. Hacim
-III. Elektrik iletkenliği
+Kapalı bir ortamda katı hâldeki bir metal parçası ısıtılarak önce sıvı hâle, daha yüksek sıcaklıklarda ise gaz hâline getiriliyor.
 
-Yukarıdakilerden hangileri maddeler için ayırt edici özelliktir?
+Maddenin bu üç hâliyle ilgili,
+
+I. Katı hâldeyken hem belirli bir şekli hem de belirli bir hacmi vardır.
+II. Sıvı hâldeyken belirli bir hacmi yoktur; bulunduğu kabın tamamını doldurur.
+III. Katı hâlden gaz hâline geçerken taneciklerin enerjisi artmıştır.
+
+yargılarından hangileri doğrudur?
 
 A) Yalnız I
 B) Yalnız II
@@ -226,7 +230,7 @@ D) I ve III
 E) I, II ve III
 
 **Cevap:** D
-**Çözüm:** Kaynama sıcaklığı ve elektrik iletkenliği maddeye özgüdür, maddeyi tanıtır. Hacim her maddede bulunan ortak bir özelliktir; aynı hacimde farklı maddeler olabilir.
+**Çözüm:** Katıların hem belirli şekli hem de belirli hacmi vardır (I doğru). Katıdan sıvıya ve gaza doğru gidildikçe taneciklerin enerjisi artar (III doğru). Sıvıların belirli bir şekli yoktur ama belirli bir hacmi vardır; bulunduğu kabın tamamını dolduran hâl gazdır (II yanlış).
 
 ## Özet kartı
 

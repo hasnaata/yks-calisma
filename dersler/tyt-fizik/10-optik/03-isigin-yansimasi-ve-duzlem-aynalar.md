@@ -3,7 +3,7 @@ baslik: Işığın Yansıması ve Düzlem Aynalar
 ders: tyt-fizik
 sure: 20 dk
 kaynak: "MEBİ Konu Özeti 953bff0a4b"
-guncelleme: 2026-12-01
+guncelleme: 2026-12-13
 ---
 # Işığın Yansıması ve Düzlem Aynalar
 
@@ -231,18 +231,22 @@ E) II ve III
 **Çözüm:** Dağınık yansımada da her ışın $i = r$ ile yansır; ışınların dağılmasının nedeni pürüzlü yüzeyde normallerin farklı yönlere bakmasıdır (I yanlış). Pürüzlü yüzey ışığı her yöne gönderdiği için bu cisimler her yerden görülür (II doğru). Işık aynı ortama döndüğünden hızı, frekansı ve rengi değişmez (III doğru). A, C ve D, I'i doğru sayar; B, III'ü gözden kaçırır.
 
 ### Soru 3
-Düzlem bir aynadan 3 m uzakta duran bir çocuk, aynaya doğru 1 m yürüyor.
+Düzlem aynalar ve ışığın yansımasıyla ilgili,
 
-Son durumda çocuk ile aynadaki görüntüsü arasındaki uzaklık kaç metredir?
+I. Düzlem aynaya dik gelen bir ışının gelme açısı $0°$'dir ve ışın kendi üzerinden geri döner.
+II. Bir cismin düzlem aynada görülebilmesi için hem görüş alanında olması hem de ışın yolunda saydam olmayan bir engel bulunmaması gerekir.
+III. Düzlem aynanın boyu cismin boyundan küçükse cismin görüntüsü de cisimden daha küçük oluşur.
 
-A) 2
-B) 4
-C) 5
-D) 6
-E) 8
+yargılarından hangileri doğrudur?
+
+A) Yalnız I
+B) I ve II
+C) I ve III
+D) II ve III
+E) I, II ve III
 
 **Cevap:** B
-**Çözüm:** Çocuğun aynaya yeni uzaklığı $3 - 1 = 2$ m'dir; görüntü aynanın 2 m arkasındadır. Aradaki uzaklık $2 + 2 = 4$ m. A, yalnızca çocuk-ayna uzaklığını verir. D, ilk durumdaki uzaklıktır ($3 + 3$). C, görüntünün de yaklaştığını unutup $6 - 1$ yazar.
+**Çözüm:** Aynaya dik gelen ışın normalle çakıştığı için gelme ve yansıma açısı $0°$'dir ve ışın kendi üzerinden döner (I doğru). Aynada görme için cismin görüş alanında olması tek başına yetmez; ışığı kesen saydam olmayan bir engel de olmamalıdır (II doğru). Düzlem aynada görüntünün boyu aynanın boyuna bağlı değildir, her zaman cismin boyuna eşittir; küçük ayna yalnızca görüş alanını daraltır (III yanlış). D'yi seçenler dik gelişte gelme açısını $90°$ sanır; E'yi seçenler ise aynanın boyunu görüntünün boyuyla karıştırır.
 
 ## Özet kartı
 

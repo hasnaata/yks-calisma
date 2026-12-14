@@ -3,7 +3,7 @@ baslik: Hal Değişimi
 ders: tyt-fizik
 sure: 20 dk
 kaynak: MEBİ Konu Özeti d02ca5378a
-guncelleme: 2026-12-01
+guncelleme: 2026-12-13
 ---
 # Hal Değişimi
 
@@ -228,11 +228,11 @@ E) 54 000
 **Çözüm:** Su zaten kaynama sıcaklığında olduğu için yalnızca hâl değişimi vardır: $Q = m \cdot L_B = 50 \cdot 540 = 27\,000$ cal. A, erime ısısını kullanmaktır ($50 \cdot 80$). B, suyu 0 °C'den 100 °C'ye ısıtma ısısıdır ($50 \cdot 1 \cdot 100$), burada gerekmez. C, iki ısıyı çıkarmaktır. E, 100 g için hesaplamaktır.
 
 ### Soru 3
-Erime sıcaklığındaki saf bir katı ısıtılırken katının yalnızca bir kısmı eriyor. Bu süreç için,
+Balkona asılan ıslak çamaşırların kuruması ve buharlaşma olayıyla ilgili,
 
-I. Maddenin erime ısısı, eriyen kütleye bağlı değildir.
-II. Eritmek için gereken ısı, eriyen kütle ile doğru orantılıdır.
-III. Maddenin erime sıcaklığı, donma sıcaklığından büyüktür.
+I. Çamaşırların genişçe serilmesi, açık yüzey alanını büyüttüğü için buharlaşmayı hızlandırır.
+II. Havanın rüzgârlı ve kuru olması çamaşırların daha kısa sürede kurumasını sağlar.
+III. Buharlaşma sırasında sıvıdan ayrılan tanecikler en yavaş olanlar olduğundan kalan sıvının sıcaklığı artar.
 
 yargılarından hangileri doğrudur?
 
@@ -243,7 +243,7 @@ D) II ve III
 E) I, II ve III
 
 **Cevap:** C
-**Çözüm:** $L_E$ maddenin cinsine bağlı, ayırt edici bir özelliktir; kütleyle değişmez (I doğru). $Q = m \cdot L_E$ olduğu için gereken ısı kütleyle doğru orantılıdır (II doğru). Saf bir maddenin erime ve donma sıcaklıkları eşittir (III yanlış).
+**Çözüm:** Buharlaşma yalnızca yüzeyde gerçekleştiği için açık yüzeyin genişlemesi buharlaşma hızını artırır (I doğru). Rüzgâr ve kuru hava da yüzeyden ayrılan buharı uzaklaştırarak kurumayı hızlandırır (II doğru). Buharlaşırken sıvıdan ayrılanlar en **hızlı** taneciklerdir; geride kalanların ortalama kinetik enerjisi azaldığı için sıvı soğur, sıcaklığı artmaz (III yanlış). E'yi seçen, buharlaşmanın serinletici etkisini ters yorumlamıştır.
 
 ## Özet kartı
 

@@ -3,7 +3,7 @@ baslik: Özkütle
 ders: tyt-fizik
 sure: 20 dk
 kaynak: MEBİ Konu Özeti d497096e91
-guncelleme: 2026-12-01
+guncelleme: 2026-12-13
 ---
 # Özkütle
 
@@ -197,16 +197,16 @@ E) I, II ve III
 **Çözüm:** Parçanın kütlesi de hacmi de yarıya iner (I ve III doğru). Oranları değişmediği için özkütle aynı kalır; II yanlıştır. Özkütle madde miktarına bağlı değildir.
 
 ### Soru 3
-Özkütleleri $0{,}8 \text{ g/cm}^3$ ve $1{,}2 \text{ g/cm}^3$ olan, birbiriyle homojen karışan iki sıvıdan **eşit hacimde** alınarak karışım yapılıyor. Karışımın özkütlesi kaç g/cm³'tür? (Karışınca hacim değişmiyor.)
+Özkütleleri $1{,}2 \text{ g/cm}^3$ ve $2{,}4 \text{ g/cm}^3$ olan, birbiriyle homojen karışan iki sıvıdan **eşit kütlede** alınarak bir karışım hazırlanıyor. Karışımın özkütlesi kaç g/cm³'tür? (Karışınca toplam hacim değişmiyor.)
 
 A) 0,8
-B) 0,96
-C) 1,0
-D) 1,2
+B) 1,2
+C) 1,6
+D) 1,8
 E) 2,0
 
 **Cevap:** C
-**Çözüm:** Eşit hacimde karışımın özkütlesi ortalamadır: $\dfrac{0{,}8 + 1{,}2}{2} = 1{,}0 \text{ g/cm}^3$. $0{,}96$ eşit **kütle** karışımının sonucudur ($\frac{2 \cdot 0{,}8 \cdot 1{,}2}{0{,}8 + 1{,}2}$). $2{,}0$ ise özkütleleri toplayıp ikiye bölmeyi unutmaktır.
+**Çözüm:** Her iki sıvıdan $24$ g aldığımızı düşünelim. Hacimler $V_1 = \dfrac{24}{1{,}2} = 20 \text{ cm}^3$ ve $V_2 = \dfrac{24}{2{,}4} = 10 \text{ cm}^3$ olur. Karışımın özkütlesi $d_k = \dfrac{24 + 24}{20 + 10} = \dfrac{48}{30} = 1{,}6 \text{ g/cm}^3$'tür. $1{,}8$ eşit hacim ortalamasını almak, $0{,}8$ toplam kütleyi $24$ g alıp ikiye katlamayı unutmak, $2{,}0$ ise sonucun büyük özkütleye yakın olacağını sanmaktır.
 
 ## Özet kartı
 

@@ -3,7 +3,7 @@ baslik: Mıknatıslar ve Manyetik Alan
 ders: tyt-fizik
 sure: 20 dk
 kaynak: "MEBİ Konu Özeti 00d222dc7d"
-guncelleme: 2026-12-01
+guncelleme: 2026-12-13
 ---
 # Mıknatıslar ve Manyetik Alan
 
@@ -181,11 +181,11 @@ E) Çivi yalnızca mıknatısa dokunursa çekilir.
 **Çözüm:** Mıknatısın iki kutbu da demiri çeker: mıknatıs çiviyi önce mıknatıslar, çivinin yakın ucunda zıt kutup oluşur ve çekme olur. A ve D, demirle mıknatıs arasında itme varmış gibi düşünür; itme yalnızca iki mıknatısın aynı kutupları arasında olur. B, S kutbunu etkisiz sanır. E yanlıştır, çünkü mıknatıs kuvveti temas gerektirmez.
 
 ### Soru 2
-İki mıknatıs ve bir demir çubukla ilgili,
+Mıknatıs çeşitleriyle ilgili,
 
-I. Aynı cins kutuplar birbirini iter.
-II. Mıknatısların birbirine kuvvet uygulayabilmesi için birbirine dokunmaları gerekir.
-III. Bir mıknatısın S kutbu demir çubuğu çekmez.
+I. Hurdalıklarda ağır demir parçalarını kaldırıp bırakmak için kullanılan elektromıknatısların mıknatıslığı, akım kesildiğinde büyük ölçüde kaybolur.
+II. Doğada kendiliğinden bulunan magnetit mineralinin mıknatıslığı yalnızca elektrik akımı verildiğinde ortaya çıkar.
+III. Neodyum, demir ve bordan üretilen yapay mıknatıslar, normal şartlarda yalnızca birkaç saniye mıknatıslık gösterir.
 
 yargılarından hangileri doğrudur?
 
@@ -196,21 +196,19 @@ D) I ve III
 E) II ve III
 
 **Cevap:** A
-**Çözüm:** I doğrudur: aynı cins kutuplar iter, zıt cins kutuplar çeker. II yanlıştır: mıknatıs kuvvetleri temas gerektirmeyen kuvvetlerdir. III yanlıştır: N kutbu da S kutbu da demiri çeker. II'yi içeren seçenekler mıknatıs kuvvetini temas kuvveti sanır; III'ü içerenler demirin yalnızca bir kutba çekildiğini sanır.
+**Çözüm:** Elektromıknatıslar akım geçerken mıknatıs özelliği gösterir, akım kesilince mıknatıslıkları büyük ölçüde kaybolur; hurdalık vinçleri bu sayede yükü tutup bırakabilir (I doğru). Doğal mıknatıs olan magnetitin mıknatıslığı süreklidir ve akım gerektirmez (II yanlış). Neodyum yapay mıknatıslar kalıcıdır ve normal şartlarda ancak yıllar içinde zayıflar (III yanlış).
 
 ### Soru 3
-Bir pusula, yatay duran bir çubuk mıknatısın N kutbunun hemen yanına, mıknatısın ekseni üzerine konuyor.
+Bir çubuk mıknatısın çevresindeki belirli bir noktada oluşan manyetik alanın şiddeti aşağıdakilerden hangisine **bağlıdır**?
 
-Pusulanın kırmızı (N) ucu hangi yönü gösterir?
-
-A) Mıknatısa doğru
-B) Mıknatıstan uzağa doğru
-C) Mıknatısın eksenine dik, yukarı doğru
-D) Mıknatısın eksenine dik, aşağı doğru
-E) Belirli bir yön göstermez, döner durur
+A) O noktaya konulan pusulanın kütlesine
+B) Mıknatıs ile nokta arasındaki ortamın cinsine
+C) Mıknatısın dış yüzeyinin boyandığı renge
+D) Mıknatıs çevresine demir tozu serpilmesine
+E) O noktaya konulan pusulanın ibresinin uzunluğuna
 
 **Cevap:** B
-**Çözüm:** Mıknatısın dışında alan çizgileri N kutbundan çıkar. N'nin yanında, eksen üzerinde alan mıknatıstan uzağa doğrudur ve pusulanın kırmızı ucu alanın yönünü gösterir. A, kırmızı ucun N kutbuna çekileceğini sanmaktır; oysa pusulanın N ucunu mıknatısın N kutbu iter. C ve D, mıknatısın ortasının üstündeki durumla karıştırmaktır. E yanlıştır; alanın olduğu yerde ibre alan çizgisine teğet durur.
+**Çözüm:** Bir mıknatısın çevresindeki manyetik alanın şiddeti mıknatısın gücüne, mıknatısa olan uzaklığa ve aradaki ortamın cinsine bağlıdır (örneğin cam levha yerine aynı kalınlıkta karton konduğunda demir tozları daha az toplanır). Pusulanın kütlesi ya da ibre uzunluğu, mıknatısın boyası ve ortama demir tozu serpilmesi alanın şiddetini değiştirmez; demir tozları yalnızca var olan alanı görünür kılar.
 
 ## Özet kartı
 

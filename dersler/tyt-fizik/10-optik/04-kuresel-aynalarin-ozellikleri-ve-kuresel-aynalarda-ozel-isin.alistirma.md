@@ -2,7 +2,7 @@
 baslik: Küresel Aynaların Özellikleri ve Küresel Aynalarda Özel Işınlar · Alıştırma
 ders: tyt-fizik
 soru: 12
-guncelleme: 2026-12-01
+guncelleme: 2026-12-13
 ---
 # Alıştırma: Küresel Aynaların Özellikleri ve Küresel Aynalarda Özel Işınlar
 
@@ -169,15 +169,15 @@ E) R
 **Çözüm:** Tümsek aynaya paralel gelen ışın, uzantısı F'den geçecek şekilde yansır. Uzantı F'den (T'nin 3 kare solu, eksen üstü) aynaya (eksenin 1 kare üstü) 3 karede 1 kare yükselir. Yansıyan ışın aynı doğru üzerinde sağa devam eder: T'den 3 kare sağda eksenin 2 kare, 6 kare sağda 3 kare üstündedir. Bu nokta R'dir. K ve N, ışının paralel geri döndüğünü sanır. P, uzantıyı F yerine M'den geçirir (eğim yarıya iner); L ise eğimi iki katına çıkarır.
 
 ### Soru 11 · ÖSYM tarzı
-Bir öğrenci, güneşli bir günde bir çukur aynayı güneşe doğru tutuyor. Aynanın önünde bir kâğıdı ileri geri hareket ettirince ışığın, aynadan 25 cm uzakta parlak küçük bir noktada toplandığını görüyor.
+Bir öğrenci, optik masasında sabitlediği bir tümsek aynanın odak (F) ve merkez (M) noktalarının yerini biliyor. Öğrenci, lazer ışınını tümsek aynanın yansıtıcı yüzeyine farklı doğrultularda göndererek yansıyan ışınları gözlemliyor.
 
-Öğrenci bu deneyle ilgili,
+Bu deneyle ilgili,
 
-I. Aynanın eğrilik yarıçapı 50 cm'dir.
-II. Aynı ayna ile deney tamamen suyun içinde yapılırsa ışınlar aynadan 25 cm'den farklı bir uzaklıkta toplanır.
-III. Güneş ışığı aynaya ulaşmadan önce kırmızı bir filtreden geçirilirse ışınlar yine aynadan 25 cm uzakta toplanır.
+I. Uzantısı F noktasından geçecek biçimde gönderilen ışın, aynadan asal eksene paralel olarak yansır.
+II. Tümsek aynanın üzerindeki bütün noktalarda yüzeyin normali asal eksene paraleldir.
+III. Uzantısı M noktasından geçecek biçimde gönderilen ışın, yüzeye dik çarptığı için kendi üzerinden geri döner.
 
-yargılarından hangilerine ulaşır?
+yargılarından hangileri doğrudur?
 
 A) Yalnız I
 B) Yalnız III
@@ -186,7 +186,7 @@ D) I ve III
 E) I, II ve III
 
 **Cevap:** D
-**Çözüm:** Güneş çok uzakta olduğundan ışınları aynaya paralel gelir ve **odak noktasında** toplanır: $f = 25$ cm. Buradan $r = 2f = 50$ cm (I doğru). Odak uzaklığı yalnızca eğrilik yarıçapına bağlıdır; ortam (II) ve ışığın rengi (III) yansımayı değiştirmez. Su içinde de ışınlar 25 cm'de toplanır (II yanlış), kırmızı ışık da 25 cm'de toplanır (III doğru). C ve E, aynayı mercekle karıştırır. A, rengin de etkisiz olduğunu gözden kaçırır.
+**Çözüm:** Tümsek aynada uzantısı F'ye yönelen ışın asal eksene paralel yansır (I doğru). Küresel bir aynanın herhangi bir noktasındaki normal, o noktayı merkeze (M) birleştiren doğrudur; bu nedenle normaller noktadan noktaya farklı yönlere bakar, yalnızca tepe noktasında asal eksen doğrultusundadır (II yanlış). Uzantısı M'ye yönelen ışın normal boyunca geldiğinden gelme açısı $0°$ olur ve kendi üzerinden geri döner (III doğru). C ve E, eğri yüzeyde normalin her yerde paralel olduğu yanılgısından gelir.
 
 ### Soru 12 · ÖSYM tarzı
 Bir öğrenci, bir lazer ışınını çukur aynanın tam tepe noktasına, ışın asal eksenle $25°$ açı yapacak biçimde gönderiyor.

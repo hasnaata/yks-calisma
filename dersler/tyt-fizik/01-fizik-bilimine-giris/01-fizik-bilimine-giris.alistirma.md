@@ -2,7 +2,7 @@
 baslik: Fizik Bilimine Giriş · Alıştırma
 ders: tyt-fizik
 soru: 12
-guncelleme: 2026-12-01
+guncelleme: 2026-12-13
 ---
 # Alıştırma: Fizik Bilimine Giriş
 
@@ -111,11 +111,11 @@ E) Ağırlık, eşit kollu terazi ile ölçülen bir büyüklüktür.
 ## ÖSYM tarzı
 
 ### Soru 8 · ÖSYM tarzı
-Bir öğrenci, fiziğin alt dallarıyla ilgili bir sunum hazırlarken bazı uygulamaları alt dallarla aşağıdaki gibi eşleştiriyor:
+Bir öğrenci, günlük hayattan seçtiği bazı olayları fiziğin alt dallarıyla aşağıdaki gibi eşleştiriyor:
 
-I. Evin çatısındaki güneş paneli – Katıhâl fiziği
-II. Yağmurdan sonra gökkuşağı oluşması – Optik
-III. Kışın binaya yalıtım yapılması – Elektromanyetizma
+I. Bir aracın virajı savrulmadan dönebilmesi için yolun eğimli yapılması – Mekanik
+II. Yıldırım düştüğünde elektrik yüklerini toprağa ileten paratonerlerin çalışması – Elektromanyetizma
+III. Su dolu bir bardaktaki kaşığın su yüzeyinde kırılmış gibi görünmesi – Atom fiziği
 
 Öğrencinin yaptığı eşleştirmelerden hangileri doğrudur?
 
@@ -126,7 +126,7 @@ D) I ve III
 E) I, II ve III
 
 **Cevap:** C
-**Çözüm:** I doğru: güneş paneli kristal yapıdaki yarı iletkenlerden yapılır, katıhâl fiziğinin konusudur ("ışık" geçse de optik değildir). II doğru: gökkuşağı ışığın kırılması ve yansımasıyla oluşur, optiğin konusudur. III yanlış: yalıtım ısı kaybıyla ilgilidir, termodinamiğe girer.
+**Çözüm:** I doğru: aracın virajda savrulmadan ilerlemesi kuvvet ve hareketle ilgilidir, bu nedenle mekaniğin alanına girer. II doğru: paratoner elektrik yüklerinin iletilmesine dayanır, bu da elektromanyetizmanın konusudur. III yanlış: kaşığın kırılmış gibi görünmesi ışığın kırılmasıyla açıklanır ve optiğe girer; atom fiziği atomun yapısını inceler.
 
 ### Soru 9 · ÖSYM tarzı
 Bir öğrenci evde yaptığı bir deneyde bir silginin kütlesini eşit kollu terazi ile, masanın yüksekliğini cetvel ile, masadan bırakılan silginin yere düşme süresini de kronometre ile ölçüyor.

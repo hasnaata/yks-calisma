@@ -3,7 +3,7 @@ baslik: Yay Dalgalarının Farklı Ortamlara Geçişi ve Yay Dalgalarının Giri
 ders: tyt-fizik
 sure: 20 dk
 kaynak: "MEBİ Konu Özeti 189682471a"
-guncelleme: 2026-12-01
+guncelleme: 2026-12-13
 ---
 # Yay Dalgalarının Farklı Ortamlara Geçişi ve Yay Dalgalarının Girişimi
 
@@ -180,32 +180,38 @@ Bir ipin iki ucundan iki arkadaş aynı anda birer tepe atması gönderiyor. Atm
 ## Kendini dene
 
 ### Soru 1
-Kalın bir yaydan, ona bağlı ince bir yaya doğru bir tepe atması gönderiliyor.
+İnce bir yaydan, ona bağlı kalın bir yaya doğru bir atma gönderiliyor. Atmanın bir kısmı bağlantı noktasından yansıyarak ince yaya geri dönüyor.
 
-Bağlantı noktasından yansıyan atma için aşağıdakilerden hangisi doğrudur?
+Yansıyan atma ile **gelen** atma karşılaştırıldığında,
 
-A) Çukurdur; genliği gelen atmanınkinden küçüktür.
-B) Çukurdur; genliği gelen atmanınkinden büyüktür.
-C) Tepedir; genliği gelen atmanınkinden küçüktür.
-D) Tepedir; genliği gelen atmanınkinden büyüktür.
-E) Tepedir; genliği gelen atmanınkine eşittir.
+I. Hızlarının büyüklükleri eşittir.
+II. Genişlikleri eşittir.
+III. Genlikleri eşittir.
+
+yargılarından hangileri doğrudur?
+
+A) Yalnız I
+B) Yalnız II
+C) I ve II
+D) I ve III
+E) I, II ve III
 
 **Cevap:** C
-**Çözüm:** Kalın yaydan ince yaya geçişte ince yay serbest uç gibi davranır; yansıyan atma ters dönmez, tepe olarak döner. Enerjinin bir kısmı ince yaya geçtiği için yansıyan atmanın genliği gelenden küçüktür ($A_i > A_g > A_y$). A ve B, ince yaydan kalın yaya geçişle karıştırmaktır. E, tam serbest uçtaki yansımayla karıştırmaktır; burada atmanın bir kısmı iletilir.
+**Çözüm:** Yansıyan atma gelen atmayla aynı ince yayda ilerlediği için hızının büyüklüğü değişmez ($v_y = v_g$, I doğru). Atmanın süresi de değişmediğinden $x = v \cdot \Delta t$ bağıntısına göre genişliği gelen atmanınkine eşittir ($x_y = x_g$, II doğru). Gelen atmanın enerjisi yansıyan ve iletilen atmalar arasında paylaşıldığından yansıyan atmanın genliği gelen atmanınkinden küçüktür (III yanlış). III'ü içeren seçenekler bağlantı noktasını tam sabit duvarla karıştırır.
 
 ### Soru 2
-Frekansı 4 Hz olan bir kaynak, ince bir yayda dalgalar oluşturuyor. Dalgalar ince yayda 2 m/s, ona bağlı kalın yayda 1 m/s hızla ilerliyor.
+Kalın bir yayda 15 cm/s hızla ilerleyen bir atmanın genişliği 5 cm'dir. Bu atma, kalın yaya bağlı ince bir yaya geçtiğinde iletilen atmanın genişliği 8 cm oluyor.
 
-Buna göre kalın yaydaki dalgaların dalga boyu kaç m'dir?
+Buna göre iletilen atmanın ince yaydaki hızı kaç cm/s'dir?
 
-A) 0,125
-B) 0,25
-C) 0,5
-D) 4
-E) 8
+A) 15
+B) 24
+C) 30
+D) 40
+E) 75
 
 **Cevap:** B
-**Çözüm:** Frekans kaynağa bağlıdır, kalın yayda da 4 Hz'dir. $\lambda_2 = \frac{v_2}{f} = \frac{1}{4} = 0{,}25$ m. C (0,5), ince yaydaki dalga boyudur ($\frac{2}{4}$). A, hız yarıya inince frekansın da iki katına çıktığını sanmaktır ($\frac{1}{8}$). D ve E, hız ile frekansı çarpmaktır.
+**Çözüm:** Atmanın oluşturulma süresi ($\Delta t$) ortam değişince aynı kalır; bu yüzden genişlik hızla doğru orantılıdır: $\frac{x_i}{x_g} = \frac{v_i}{v_g} \Rightarrow \frac{8}{5} = \frac{v_i}{15} \Rightarrow v_i = 24$ cm/s. A, atmanın hızının yay değişince aynı kaldığını sanmaktır. C, ince yayda hızın her zaman iki katına çıktığını varsaymaktır; D ve E ise verilen büyüklükleri doğrudan çarparak bulunur.
 
 ### Soru 3
 Bir yayda genliği 4 cm olan bir tepe atması ile genliği 1 cm olan bir çukur atması zıt yönlerde ilerliyor. Atmaların genişlikleri eşittir.

@@ -3,7 +3,7 @@ baslik: Dalgalarda Temel Kavramlar ve Özellikleri
 ders: tyt-fizik
 sure: 20 dk
 kaynak: "MEBİ Konu Özeti c2dd01fba2"
-guncelleme: 2026-12-01
+guncelleme: 2026-12-13
 ---
 # Dalgalarda Temel Kavramlar ve Özellikleri
 
@@ -215,15 +215,13 @@ E) 8
 **Çözüm:** $v = \frac{\lambda}{T} = \frac{2}{0{,}5} = 4$ m/s (ya da $f = \frac{1}{0{,}5} = 2$ Hz, $v = 2 \cdot 2 = 4$ m/s). A, oranı ters kurmaktır ($\frac{T}{\lambda}$). B, $\lambda$ ile $T$'yi çarpmaktır. C, frekansı bulup hız sanmaktır.
 
 ### Soru 2
-Gergin bir ipte dalga oluşturan kaynağın frekansı artırılıyor. İpin gerginliği değiştirilmiyor.
+Bir ortamda ilerleyen periyodik bir enine dalga ile ilgili,
 
-Buna göre ipteki dalgaların,
+I. Bir tepe ile hemen yanındaki çukur arasındaki dikey uzaklık, dalganın genliğine eşittir.
+II. Ortam üzerindeki bir noktanın herhangi bir anda denge konumundan uzaklığına uzanım denir ve uzanım zamanla değişir.
+III. Bir tepe ile hemen yanındaki çukur arasındaki yatay uzaklık, dalga boyunun yarısına eşittir.
 
-I. yayılma hızı,
-II. dalga boyu,
-III. periyodu
-
-niceliklerinden hangileri **azalır**?
+yargılarından hangileri doğrudur?
 
 A) Yalnız I
 B) Yalnız II
@@ -232,7 +230,7 @@ D) II ve III
 E) I, II ve III
 
 **Cevap:** D
-**Çözüm:** Ortam (ip ve gerginliği) değişmediği için hız aynı kalır; I azalmaz. Frekans artınca $T = \frac{1}{f}$ azalır (III) ve $\lambda = \frac{v}{f}$ azalır (II). I'i içeren seçenekler, hızın kaynağın frekansına bağlı olduğu yanılgısından gelir.
+**Çözüm:** Genlik, denge konumundan tepeye ya da çukura olan en büyük uzaklıktır ($A$); bu nedenle tepe ile çukur arasındaki dikey uzaklık $2A$ olur (I yanlış). Bir noktanın o andaki denge konumundan uzaklığı olan uzanım her an değişir (II doğru). Ardışık iki tepe arası bir dalga boyu ($\lambda$) olduğundan bir tepe ile hemen yanındaki çukur arasındaki yatay uzaklık $\frac{\lambda}{2}$'dir (III doğru). I'i içeren seçenekler genliği tepeden çukura ölçme yanılgısından gelir.
 
 ### Soru 3
 Aşağıdaki dalgalardan hangisi hem **mekanik** hem de **boyuna** bir dalgadır?

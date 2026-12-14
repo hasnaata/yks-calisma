@@ -2,7 +2,7 @@
 baslik: Gaz Basıncı, Atmosfer Basıncı ve Basınç Ölçen Aletler · Alıştırma
 ders: tyt-fizik
 soru: 12
-guncelleme: 2026-12-01
+guncelleme: 2026-12-13
 ---
 # Alıştırma: Gaz Basıncı, Atmosfer Basıncı ve Basınç Ölçen Aletler
 
@@ -37,16 +37,16 @@ E) $4P$
 **Çözüm:** Hacim ve molekül sayısı sabitken gaz basıncı mutlak sıcaklıkla doğru orantılıdır. Sıcaklık 2 katına çıkınca moleküller hızlanır, çeperlere daha sık ve sert çarpar; basınç $2P$ olur. B, basıncı sıcaklıkla ters orantılı sanır. C, kapalı kapta basıncın değişmediğini düşünür (bu, pistonlu kap ya da balon için doğrudur). A ve E, orantıyı kare ile kurar.
 
 ### Soru 3 · Kolay
-Aşağıdaki alet–kullanım eşleştirmelerinden hangisi **yanlıştır**?
+Kapalı bir kabın içindeki gazın kabın çeperlerine uyguladığı basınçla ilgili aşağıdaki ifadelerden hangisi doğrudur?
 
-A) Batimetre: Uçağın deniz seviyesinden yüksekliğini göstermek
-B) Barometre: Bir yerin açık hava basıncını ölçmek
-C) Manometre: Kapalı bir tüpteki gazın basıncını ölçmek
-D) Altimetre: Dağcının bulunduğu yüksekliği göstermek
-E) Manometre: Bir aracın lastiğindeki hava basıncını ölçmek
+A) Gaz moleküllerinin kap çeperlerine çarpması sonucu oluşur.
+B) Yalnızca kabın tabanına etki eder, yan duvarlara etki etmez.
+C) Kabın tabanında, kabın üst kısmındakinden çok daha büyüktür.
+D) Sıcaklık artırıldığında moleküller yavaşladığı için azalır.
+E) Sıcaklık sabitken kabın hacmi büyütülürse basınç iki kat artar.
 
 **Cevap:** A
-**Çözüm:** Batimetre, su basıncının derinlikle artmasından yararlanarak **derinliği** ölçer; denizaltı ve dalgıçlar kullanır. Uçağın yüksekliğini altimetre gösterir. B, C, D ve E doğru eşleştirmelerdir: araç lastiği de kapalı bir gaz kabıdır, basıncı manometreyle ölçülür.
+**Çözüm:** Gaz basıncı, sürekli hareket eden gaz moleküllerinin kabın iç yüzeyine çarpmalarından doğar. Gazın ağırlığı çok küçük olduğundan basınç kabın tabanı, üstü ve yan duvarları dâhil her noktasında aynı kabul edilir (B ve C yanlış). Sıcaklık artınca moleküller hızlanır ve basınç artar (D yanlış); sabit sıcaklıkta hacim büyürse moleküller seyrekleşir ve basınç azalır (E yanlış).
 
 ## Orta
 

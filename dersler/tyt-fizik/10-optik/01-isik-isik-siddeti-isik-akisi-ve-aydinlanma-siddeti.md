@@ -3,7 +3,7 @@ baslik: Işık, Işık Şiddeti, Işık Akısı ve Aydınlanma Şiddeti
 ders: tyt-fizik
 sure: 20 dk
 kaynak: "MEBİ Konu Özeti 9267e611e5"
-guncelleme: 2026-12-01
+guncelleme: 2026-12-13
 ---
 # Işık, Işık Şiddeti, Işık Akısı ve Aydınlanma Şiddeti
 
@@ -214,18 +214,18 @@ Güneşte bırakılan koyu renkli bir araba ısınır: ışık **enerji** taşı
 ## Kendini dene
 
 ### Soru 1
-Bir öğrenci, karanlık bir odada yanan bir el fenerini duvara doğru tutup duvara yaklaştırıyor. Fenerin ışınları duvara hep dik geliyor.
+Işık şiddeti $I$ olan özdeş iki noktasal ışık kaynağı, yarıçapları $r$ ve $2r$ olan içi boş K ve L kürelerinin tam merkezlerine yerleştiriliyor.
 
-Fenerin ışık şiddeti ve duvarda fenerin tam karşısındaki noktanın aydınlanma şiddeti için ne söylenebilir?
+Buna göre kürelerin iç yüzeylerinin tamamına düşen toplam ışık akıları ($\Phi_K$, $\Phi_L$) ve iç yüzeylerdeki aydınlanma şiddetleri ($E_K$, $E_L$) arasındaki ilişkiler nedir?
 
-A) İkisi de artar.
-B) İkisi de değişmez.
-C) Işık şiddeti değişmez, aydınlanma şiddeti artar.
-D) Işık şiddeti artar, aydınlanma şiddeti değişmez.
-E) Işık şiddeti azalır, aydınlanma şiddeti artar.
+A) $\Phi_K > \Phi_L$ ve $E_K > E_L$
+B) $\Phi_K < \Phi_L$ ve $E_K < E_L$
+C) $\Phi_K = \Phi_L$ ve $E_K > E_L$
+D) $\Phi_K = \Phi_L$ ve $E_K = E_L$
+E) $\Phi_K < \Phi_L$ ve $E_K > E_L$
 
 **Cevap:** C
-**Çözüm:** Işık şiddeti kaynağın (fenerin) özelliğidir; fener yaklaştırılınca değişmez. Aydınlanma şiddeti $E = \dfrac{I}{d^2}$ olduğundan $d$ azalınca artar. A ve D, ışık şiddetini kaynağa olan uzaklığa bağlar. B, aydınlanmanın uzaklığa bağlı olduğunu unutur. E, ışık şiddetinin yaklaşınca azaldığını sanır.
+**Çözüm:** Merkezdeki noktasal kaynağın her yöne yaydığı toplam ışık akısı $\Phi = 4\pi I$'dır ve kürenin yarıçapına bağlı değildir; bu nedenle $\Phi_K = \Phi_L$ olur. Aydınlanma şiddeti birim alana düşen akıdır ($E = \frac{\Phi}{A} = \frac{I}{r^2}$); yarıçapı küçük olan K küresinin yüzey alanı daha küçük olduğundan $E_K > E_L$ olur. E, büyük küreye daha çok toplam akı düştüğünü sanır; D ise akılar eşit olduğu için aydınlanmaların da eşit olacağını düşünür.
 
 ### Soru 2
 Noktasal bir lamba, kendisine 4 m uzaktaki bir perdede 10 lx aydınlanma oluşturuyor. Işınlar perdeye dik geliyor.
@@ -242,11 +242,11 @@ E) 80
 **Çözüm:** $E = \dfrac{I}{d^2}$: uzaklık yarıya inince $d^2$ dörtte birine iner, $E$ 4 katına çıkar: $4 \cdot 10 = 40$ lx. (İstersen $I = 10 \cdot 4^2 = 160$ cd bulup $\dfrac{160}{2^2} = 40$ lx yazabilirsin.) C, aydınlanmayı uzaklıkla doğrusal ters orantılı sanır. A, uzaklık azalınca aydınlanmanın da azaldığını düşünür. E, $d^2$ yerine $d^3$ gibi bir etki alır.
 
 ### Soru 3
-Işığın davranış modelleriyle ilgili,
+Işık ve ışığın özellikleri ile ilgili,
 
-I. Young'ın girişim deneyi, ışığın dalga doğasını gösterir.
-II. Fotoelektrik olay, ışığın dalga modeliyle açıklanır.
-III. Yansıma, hem tanecik hem dalga modeliyle açıklanabilir.
+I. Işık enerjiyle birlikte momentum da taşır ve çarptığı yüzeylere çok küçük bir basınç uygular.
+II. Işık, ses gibi mekanik bir dalga olduğu için uzay boşluğunda yayılamaz.
+III. Işık şiddeti, SI birim sistemindeki yedi temel büyüklükten biridir.
 
 yargılarından hangileri doğrudur?
 
@@ -257,7 +257,7 @@ D) I ve III
 E) II ve III
 
 **Cevap:** D
-**Çözüm:** Girişim yalnızca dalga modeliyle açıklanır; Young'ın deneyi ışığın dalga doğasını kanıtlamıştır (I doğru). Fotoelektrik olay yalnızca tanecik (foton) modeliyle açıklanır (II yanlış). Yansıma iki modelle de açıklanır (III doğru). C ve E, fotoelektrik olayı dalga modeline bağlar; A, yansımanın iki modelle de açıklandığını gözden kaçırır.
+**Çözüm:** Işık enerjiyle birlikte momentum da taşır ve çarptığı yüzeylere ışık basıncı uygular (I doğru). Işık mekanik değil, yüksek frekanslı bir elektromanyetik dalgadır; boşlukta da yayılır (II yanlış). Işık şiddeti SI birim sistemindeki yedi temel büyüklükten biridir ve birimi candela'dır (III doğru). C ve E, ışığı mekanik dalgayla karıştırmaktan; A ise ışık şiddetini türetilmiş büyüklük sanmaktan gelir.
 
 ## Özet kartı
 

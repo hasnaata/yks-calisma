@@ -3,7 +3,7 @@ baslik: Isı ve Sıcaklık Kavramları, Termometreler
 ders: tyt-fizik
 sure: 20 dk
 kaynak: MEBİ Konu Özeti b4ab632c83
-guncelleme: 2026-12-01
+guncelleme: 2026-12-13
 ---
 # Isı ve Sıcaklık Kavramları, Termometreler
 
@@ -236,16 +236,22 @@ E) 572
 **Çözüm:** Önce Celsius'a geç: $C = 300 - 273 = 27$ °C. Sonra $F = 1{,}8 \cdot 27 + 32 = 48{,}6 + 32 = 80{,}6$ °F. A, 32'yi eklemeyi unutmaktır; B, 1,8 ile çarpmadan 32 eklemektir; E, kelvin değerini Celsius gibi kullanmaktır ($1{,}8 \cdot 300 + 32$).
 
 ### Soru 3
-Aşağıdaki ifadelerden hangisi **yanlıştır**?
+Farklı alanlarda üç sıcaklık ölçümü yapılmak isteniyor:
 
-A) Sıcaklık, taneciklerin ortalama kinetik enerjisinin ölçüsüdür.
-B) Isı, iç enerjisi büyük olan cisimden küçük olan cisme akar.
-C) Isının SI'daki birimi joule'dür.
-D) Kelvin ölçeğinde eksi değerli sıcaklık yoktur.
-E) Termometre ölçtüğü maddeyle aynı sıcaklığa gelince doğru değeri gösterir.
+- Demir eritme fırınının içindeki çok yüksek sıcaklığı ölçmek,
+- Bir hastanın ateşini cilde temas etmeden hızlıca ölçmek,
+- Çok düşük sıcaklıklarda yüksek hassasiyetle ölçüm yapmak.
+
+Bu üç ölçüm için sırasıyla hangi termometre türlerini seçmek en uygundur?
+
+A) Sıvılı – Gazlı – Metal
+B) Metal – Kızılötesi – Gazlı
+C) Metal – Sıvılı – Kızılötesi
+D) Gazlı – Kızılötesi – Metal
+E) Kızılötesi – Metal – Sıvılı
 
 **Cevap:** B
-**Çözüm:** Isının yönünü iç enerji değil sıcaklık belirler: ısı sıcaklığı yüksek olandan düşük olana akar. Örneğin sıcak çay, iç enerjisi çok daha büyük olan ılık küvet suyuna ısı verir. A, C, D ve E doğrudur: 0 K mutlak sıfırdır, daha düşük sıcaklık olmaz; termometre kendi sıcaklığını gösterdiği için önce ölçülen maddeyle dengeye gelmelidir.
+**Çözüm:** Fırın ve metal işleme gibi çok yüksek sıcaklıklarda sıvılar kaynayacağından **metal** termometreler kullanılır. Cilde dokunmadan hızlı ölçüm cismin yaydığı ışınları algılayan **kızılötesi** termometreyle yapılır. Çok düşük sıcaklıklarda hassas ölçümler için ise donma sınırı olan sıvılılar yerine **gazlı** termometreler tercih edilir; bu nedenle diğer sıralamalar yanlıştır.
 
 ## Özet kartı
 

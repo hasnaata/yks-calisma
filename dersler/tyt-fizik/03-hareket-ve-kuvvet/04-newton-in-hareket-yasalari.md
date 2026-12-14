@@ -3,7 +3,7 @@ baslik: Newton'ın Hareket Yasaları
 ders: tyt-fizik
 sure: 25 dk
 kaynak: MEBİ Konu Özeti b86f4f3d9e
-guncelleme: 2026-12-01
+guncelleme: 2026-12-13
 ---
 # Newton'ın Hareket Yasaları
 
@@ -186,36 +186,36 @@ $$\vec{F}_{AB} = -\vec{F}_{BA}, \qquad |\vec{F}_{AB}| = |\vec{F}_{BA}|$$
 ## Kendini dene
 
 ### Soru 1
-Sürtünmesiz yatay bir düzlemde duran 5 kg'lık bir kutuya aynı doğrultuda sağa doğru 30 N, sola doğru 10 N'lik kuvvetler etki ediyor.
+Sürtünmesiz yatay bir yolda durgun hâlden harekete geçen bir cisme $30 \text{ N}$'lik sabit yatay kuvvet $3 \text{ s}$ boyunca uygulanıyor. Cisim $3 \text{ s}$ sonunda $15 \text{ m/s}$ hıza ulaşıyor.
 
-Kutunun ivmesi kaç m/s²'dir?
+Cismin kütlesi kaç kilogramdır?
 
 A) 2
-B) 4
-C) 6
-D) 8
-E) 20
+B) 6
+C) 10
+D) 30
+E) 150
 
 **Cevap:** B
-**Çözüm:** Net kuvvet: $30 - 10 = 20$ N, sağa. İvme: $a = \frac{20}{5} = 4$ m/s², sağa. C, yalnızca 30 N'yi kullanmaktır; D, kuvvetleri toplamaktır ($\frac{40}{5}$); A, yalnızca 10 N'yi kullanmaktır; E, net kuvveti ivme sanmaktır.
+**Çözüm:** Cismin ivmesi $a = \frac{\Delta v}{\Delta t} = \frac{15 - 0}{3} = 5 \text{ m/s}^2$'dir. $F_{net} = m \cdot a$ bağıntısından $m = \frac{30}{5} = 6 \text{ kg}$ bulunur. 2, kuvveti ivme yerine son hıza bölmek ($\frac{30}{15}$); 10, kuvveti süreye bölmek ($\frac{30}{3}$); 150 ise kuvvet ile ivmeyi çarpmaktır.
 
 ### Soru 2
-Etki–tepki kuvvetleri ile ilgili,
+Kütlesi sabit olan bir cisme etki eden net kuvvet ile cismin ivmesi arasındaki ilişkiyle ilgili,
 
-I. Dünya elmayı ne kadar kuvvetle çekiyorsa elma da Dünya'yı o kadar kuvvetle çeker.
-II. Masada duran kitaba etki eden ağırlık ile masanın kitaba uyguladığı normal kuvvet bir etki–tepki çiftidir.
-III. Etki ve tepki kuvvetleri farklı cisimlere etki ettiği için birbirini dengelemez.
+I. Cismin ivmesi her zaman cisme etki eden net kuvvetle aynı yöndedir.
+II. Cisme etki eden sıfırdan farklı sabit bir net kuvvet, cismin sabit hızla hareket etmesini sağlar.
+III. Cismin net kuvvet–zaman grafiği ile ivme–zaman grafiği aynı biçimdedir.
 
 yargılarından hangileri doğrudur?
 
 A) Yalnız I
-B) Yalnız III
+B) Yalnız II
 C) I ve II
 D) I ve III
 E) I, II ve III
 
 **Cevap:** D
-**Çözüm:** I doğrudur: kütle çekim kuvvetleri de etki–tepki çiftidir, büyüklükleri eşittir. II yanlıştır: ağırlık ve normal kuvvet **aynı cisme** (kitaba) etki eder; ağırlığın tepkisi kitabın Dünya'yı çektiği kuvvettir. III doğrudur: dengelenme ancak aynı cisme etki eden kuvvetler arasında olur.
+**Çözüm:** $\vec{F}_{net} = m \cdot \vec{a}$ bağıntısına göre kütle pozitif olduğundan ivme her zaman net kuvvetle aynı yöndedir (I doğru). Kütle sabitken her anda $a = \frac{F_{net}}{m}$ olduğu için iki grafiğin biçimi aynıdır, yalnızca düşey ölçek $m$ oranında değişir (III doğru). Sıfırdan farklı sabit net kuvvet sabit hız değil, sabit **ivme** verir (II yanlış); bu yüzden C ve E yanlıştır.
 
 ### Soru 3
 Bir cisme etki eden net kuvvet 2 katına çıkarılıyor, cismin kütlesi de yarıya indiriliyor.

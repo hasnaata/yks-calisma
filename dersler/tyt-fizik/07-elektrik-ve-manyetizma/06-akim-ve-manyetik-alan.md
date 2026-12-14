@@ -3,7 +3,7 @@ baslik: Akım ve Manyetik Alan
 ders: tyt-fizik
 sure: 20 dk
 kaynak: "MEBİ Konu Özeti 69c5d7efc3"
-guncelleme: 2026-12-01
+guncelleme: 2026-12-13
 ---
 # Akım ve Manyetik Alan
 
@@ -185,18 +185,22 @@ Dünya dev bir mıknatıs gibi davranır. Bilim insanları bu alanın, Dünya'n�
 ## Kendini dene
 
 ### Soru 1
-Sayfa düzlemine dik duran uzun bir telden **sayfadan dışarı** doğru akım geçiyor. P noktası, telin hemen sağında, sayfa düzlemindedir.
+Üzerinden sabit şiddette elektrik akımı geçen uzun ve düz bir iletken telin, tele belirli bir dik uzaklıktaki bir noktada oluşturduğu manyetik alanın **büyüklüğü**;
 
-P noktasındaki manyetik alanın yönü nedir?
+I. telin çevresindeki ortamın manyetik geçirgenliğine,
+II. telin yapıldığı metalin cinsine,
+III. akımın tel boyunca hangi yöne aktığına
 
-A) Sayfa düzleminde yukarı
-B) Sayfa düzleminde aşağı
-C) Sayfa düzleminde sağa
-D) Sayfa düzleminde sola
-E) Sayfadan dışarı
+niceliklerinden hangilerine bağlıdır?
+
+A) Yalnız I
+B) Yalnız II
+C) I ve II
+D) I ve III
+E) II ve III
 
 **Cevap:** A
-**Çözüm:** Başparmağı sayfadan dışarı (sana doğru) tut; parmaklar saat yönünün tersine döner. Telin sağındaki noktada saat yönünün tersine dolanım **yukarı** yöndedir. "Sağa" ya da "sola" demek, alanı tele doğru ya da telden dışarı çizmektir; alan teli sarar. "Sayfadan dışarı" akımın yönüdür, alanın değil. "Aşağı" ise saat yönünde dolanım, yani sayfaya doğru akım için geçerlidir.
+**Çözüm:** $B = k \cdot \frac{i}{d}$ bağıntısında $k$ ortamın manyetik geçirgenliğine bağlı olduğundan alanın büyüklüğü ortama bağlıdır (I doğru). Akım sabit kaldıkça telin cinsi ya da direnci alanın büyüklüğünü değiştirmez (II yanlış). Akımın yönü değiştiğinde ise alanın yalnızca **yönü** ters döner, büyüklüğü değişmez (III yanlış). D'yi seçenler, yön değişiminin büyüklüğü de değiştirdiğini sanır.
 
 ### Soru 2
 Uzun düz bir telden $i$ akımı geçerken, tele $d$ uzaklıktaki noktada manyetik alanın büyüklüğü $B$'dir.
@@ -213,18 +217,22 @@ E) $8B$
 **Çözüm:** Akım 4 katı, alan 4 katı; uzaklık 2 katı, alan yarısı: $B \cdot 4 \cdot \dfrac{1}{2} = 2B$. $B$, uzaklıkla kare ile ters orantı kurmaktır ($4 \cdot \frac{1}{4}$). $8B$ uzaklığı çarpan gibi kullanmaktır. $4B$ uzaklığın değiştiğini unutmaktır.
 
 ### Soru 3
-Bir öğrenci demir çekirdekli bir bobinle elektromıknatıs yapıyor.
+Dünya'nın manyetik alanıyla ilgili,
 
-Aşağıdaki değişikliklerden hangisi bobinin içindeki manyetik alanın **büyüklüğünü değiştirmez**?
+I. Güneş rüzgârlarıyla uzaydan gelen yüksek enerjili yüklü parçacıkları saptırarak kalkan görevi görür.
+II. Kutuplara yönelen yüklü parçacıkların atmosferdeki gazlarla etkileşmesi sonucu kutup ışıkları (aurora) oluşur.
+III. Dünya'nın coğrafi kuzey kutbu yakınında manyetik N kutbu bulunur.
 
-A) Akım aynı kalacak şekilde sarım sayısını artırmak
-B) Pilin uçlarını ters çevirerek bağlamak
-C) Bobinden geçen akımı azaltmak
-D) Demir çekirdeği bobinden çıkarmak
-E) Sarım sayısını değiştirmeden bobini uzatmak
+yargılarından hangileri doğrudur?
+
+A) Yalnız I
+B) I ve II
+C) I ve III
+D) II ve III
+E) I, II ve III
 
 **Cevap:** B
-**Çözüm:** Pil ters bağlanınca akımın büyüklüğü aynı kalır, yalnızca yönü değişir; bobinin N ve S kutupları yer değiştirir, alanın büyüklüğü değişmez. Sarım sayısını artırmak (A) alanı artırır; akımı azaltmak (C) ve demir çekirdeği çıkarmak (D) alanı azaltır; aynı sarımlarla bobini uzatmak (E) sarımları seyrekleştirir, alan azalır.
+**Çözüm:** Dünya'nın manyetik alanı yüksek enerjili yüklü parçacıkları kutuplara yönelterek hem kalkan görevi görür hem de atmosferdeki gazlarla etkileşim sonucu kutup ışıklarını (aurora) oluşturur (I ve II doğru). Pusulanın N ucu kuzeye çekildiğine ve zıt kutuplar birbirini çektiğine göre, coğrafi kuzey yakınında Dünya'nın manyetik **S** kutbu vardır (III yanlış). E'yi seçen, coğrafi kuzey ile manyetik N kutbunu aynı sanmıştır.
 
 ## Özet kartı
 

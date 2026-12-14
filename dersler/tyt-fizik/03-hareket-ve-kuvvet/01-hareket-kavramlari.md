@@ -3,7 +3,7 @@ baslik: Hareket Kavramları
 ders: tyt-fizik
 sure: 25 dk
 kaynak: MEBİ Konu Özeti 2d35af54b2
-guncelleme: 2026-12-01
+guncelleme: 2026-12-13
 ---
 # Hareket Kavramları
 
@@ -181,16 +181,18 @@ E) Ortalama sürat 10, ortalama hız 0
 **Çözüm:** Alınan yol 400 m, ortalama sürat $\frac{400}{80} = 5$ m/s. Atlet başladığı yere döndüğü için yer değiştirme sıfırdır; ortalama hız da sıfırdır. D, yol ile yer değiştirmeyi aynı saymaktır; B, iki kavramı ters eşleştirmektir.
 
 ### Soru 2
-Otoyolda 90 km/h süratle giden bir aracın sürati kaç m/s'dir?
+İki arkadaş okulun kapısından aynı anda yürümeye başlıyor. Birinci arkadaş düz yoldan $600 \text{ m}$, ikinci arkadaş ise parkın çevresinden dolanarak $900 \text{ m}$ yürüyüp aynı kütüphanenin kapısına aynı anda varıyor.
 
-A) 9
-B) 25
-C) 54
-D) 90
-E) 324
+Bu yürüyüşle ilgili aşağıdakilerden hangisi doğrudur?
+
+A) İkinci arkadaşın yer değiştirmesi daha büyüktür.
+B) İki arkadaşın ortalama hızları birbirine eşittir.
+C) İki arkadaşın ortalama süratleri birbirine eşittir.
+D) Birinci arkadaşın aldığı yol diğerinden büyüktür.
+E) İki arkadaşın yer değiştirmeleri sıfıra eşittir.
 
 **Cevap:** B
-**Çözüm:** km/h'den m/s'ye geçmek için 3,6'ya bölünür: $\frac{90}{3{,}6} = 25$ m/s. E, 3,6 ile çarpmaktır ($90 \cdot 3{,}6 = 324$); A, 10'a bölmektir.
+**Çözüm:** İlk ve son konumları aynı olduğundan iki arkadaşın yer değiştirmeleri eşittir; aynı sürede vardıkları için ortalama hızları ($\frac{\Delta\vec{x}}{\Delta t}$) da eşittir. A yanlıştır çünkü yer değiştirme izlenen yola bağlı değildir. C yanlıştır çünkü ikinci arkadaş aynı sürede daha fazla yol aldığından ortalama sürati daha büyüktür. E yanlıştır çünkü başladıkları noktaya dönmemişlerdir.
 
 ### Soru 3
 Düzgün doğrusal hareket yapan bir cisim için,

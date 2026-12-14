@@ -3,7 +3,7 @@ baslik: Elektrik Yüklerinin Özellikleri ve Elektrikle Yüklenme Çeşitleri
 ders: tyt-fizik
 sure: 25 dk
 kaynak: "MEBİ Konu Özeti 6f9c188977"
-guncelleme: 2026-12-01
+guncelleme: 2026-12-13
 ---
 # Elektrik Yüklerinin Özellikleri ve Elektrikle Yüklenme Çeşitleri
 
@@ -226,16 +226,16 @@ Nötr bir iletken dokundurulursa da elektroskobun yükü paylaşılır ve yaprak
 ## Kendini dene
 
 ### Soru 1
-Nötr bir cisim $5 \cdot 10^{12}$ tane elektron kazanıyor. Cismin yükü kaç coulomb olur? ($e = 1{,}6 \cdot 10^{-19}$ C)
+Elektrik yükü ve atomu oluşturan taneciklerle ilgili aşağıdaki ifadelerden hangisi **yanlıştır**?
 
-A) $-8{,}0 \cdot 10^{-6}$
-B) $-8{,}0 \cdot 10^{-7}$
-C) $-3{,}2 \cdot 10^{-7}$
-D) $+8{,}0 \cdot 10^{-7}$
-E) $+8{,}0 \cdot 10^{-6}$
+A) Bir proton ile bir elektronun yük büyüklükleri birbirine eşittir.
+B) Pozitif yüklü bir cisim, nötr hâline göre proton kazanmıştır.
+C) Nötr bir cisimde proton sayısı elektron sayısına eşittir.
+D) Nötron, atom çekirdeğinde bulunan yüksüz bir taneciktir.
+E) Cisimler arasında yük aktarımı elektron hareketiyle gerçekleşir.
 
 **Cevap:** B
-**Çözüm:** Elektron kazanan cisim negatif yüklenir. $q = N \cdot e = 5 \cdot 10^{12} \cdot 1{,}6 \cdot 10^{-19} = 8 \cdot 10^{-7}$ C, işaretiyle $-8{,}0 \cdot 10^{-7}$ C. D, işareti ters almaktır (elektron kazanmayı pozitif yüklenme sanmak). A ve E üs hesabında bir basamak kaymaktır; C, $5$ ile çarpmak yerine $2$ ile çarpmaktır.
+**Çözüm:** Protonlar atom çekirdeğine bağlıdır ve cisimler arasında hareket etmez; bir cismin pozitif yüklenmesi proton kazanması değil, **elektron kaybetmesi** demektir. Proton ve elektronun yük büyüklükleri eşittir ($e = 1{,}6 \cdot 10^{-19}\text{ C}$), nötr cisimde sayıları eşittir, nötron yüksüzdür ve yük alışverişi elektronlarla olur (A, C, D ve E doğru).
 
 ### Soru 2
 Saçına sürttüğün plastik bir tarağı masadaki küçük, nötr kâğıt parçalarına yaklaştırınca kâğıtlar tarağa doğru sıçrıyor. Buna göre,
@@ -256,18 +256,24 @@ E) II ve III
 **Çözüm:** Tarak saçla sürtünerek yüklenmiştir (I doğru). Tarak kâğıda dokunmadan çekiyor: bu etki ile kutuplanmadır. Kâğıdın tarağa yakın yüzünde zıt işaretli kısım toplanır ve yakın taraftaki çekim, uzak taraftaki itmeden güçlü olduğu için kâğıt gelir (III doğru). Temas olmadığından yük alışverişi yoktur; kâğıdın net yükü sıfırdır (II yanlış). II'yi içeren seçenekler, çekmenin ancak yük aktarılınca olacağını sanmaktan gelir.
 
 ### Soru 3
-Pozitif yüklü bir elektroskobun topuzuna, yük alabilme kapasitesi elektroskobunkine eşit ve yükünün büyüklüğü elektroskobunkinden **fazla** olan negatif yüklü iletken bir çubuk dokunduruluyor.
+Bir öğrenci, nötr bir elektroskobun topuzuna yükünün işareti bilinmeyen iletken bir çubuğu dokundurup ayırıyor ve elektroskobun yapraklarının açıldığını gözlemliyor.
 
-Bu sırada elektroskobun yaprakları için ne söylenebilir?
+Öğrenci yalnızca bu gözleme dayanarak,
 
-A) Biraz daha açılır.
-B) Hiç değişmez.
-C) Önce tamamen kapanır, sonra açılır.
-D) Tamamen kapanır ve kapalı kalır.
-E) Biraz kapanır, tamamen kapanmaz.
+I. Çubuk başlangıçta elektrikle yüklüdür.
+II. Elektroskop, çubukla aynı işaretli yükle yüklenmiştir.
+III. Çubuk başlangıçta pozitif yüklüdür.
+
+yargılarından hangilerine **kesinlikle** ulaşabilir?
+
+A) Yalnız I
+B) Yalnız II
+C) I ve II
+D) II ve III
+E) I, II ve III
 
 **Cevap:** C
-**Çözüm:** Toplam yük negatiftir, çünkü çubuğun yükü daha büyüktür. Elektronlar çubuktan elektroskoba geçer: elektroskobun pozitif yükü önce sıfıra iner (yapraklar tamamen kapanır), sonra negatif yük birikir (yapraklar yeniden açılır). D, yüklerin eşit olduğu durumdur; E, çubuğun yükü elektroskobunkinden küçük olsaydı doğru olurdu. A, aynı işaretli ve daha çok yüklü çubuk için geçerlidir.
+**Çözüm:** Nötr elektroskobun yapraklarının açılması için çubuğun başlangıçta yüklü olması gerekir (I kesin). Dokunma ile elektriklenmede toplam yük paylaşılır ve elektroskop çubukla aynı işarette yüklenir (II kesin). Ancak çubuk pozitif de negatif de olsa yapraklar aynı şekilde açılacağından çubuğun yük işareti bu deneyle belirlenemez (III kesin değil). E'yi seçen, nötr elektroskobun yük işaretini de gösterdiğini sanmıştır.
 
 ## Özet kartı
 

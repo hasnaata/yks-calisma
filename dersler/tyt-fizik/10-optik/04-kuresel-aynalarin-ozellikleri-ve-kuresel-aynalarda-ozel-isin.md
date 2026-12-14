@@ -3,7 +3,7 @@ baslik: Küresel Aynaların Özellikleri ve Küresel Aynalarda Özel Işınlar
 ders: tyt-fizik
 sure: 20 dk
 kaynak: "MEBİ Konu Özeti ae7df41d29"
-guncelleme: 2026-12-01
+guncelleme: 2026-12-13
 ---
 # Küresel Aynaların Özellikleri ve Küresel Aynalarda Özel Işınlar
 
@@ -188,11 +188,13 @@ E) 36
 **Çözüm:** $r = 2f = 2 \cdot 12 = 24$ cm. A, $f$'yi yarıya bölerek $r$ ile $f$'nin yerini karıştırır. B, F ile M'yi aynı nokta sanır. C, $f + \frac{f}{2}$; E, $3f$ yazar; ikisinin de dayanağı yoktur.
 
 ### Soru 2
-Küresel aynalarla ilgili,
+Yarıçapı $r$ olan içi boş bir küreden kesilen özdeş iki parçadan birinin iç yüzeyi yansıtıcı yapılarak çukur ayna, diğerinin dış yüzeyi yansıtıcı yapılarak tümsek ayna elde ediliyor.
 
-I. Çukur aynaya asal eksene paralel gelen ışın, yansıdıktan sonra odak noktasından geçer.
-II. Tümsek aynanın odak noktası aynanın arkasındadır.
-III. Bir çukur ayna havadan suya alınırsa odak uzaklığı değişir.
+Bu iki küresel aynayla ilgili,
+
+I. İki aynanın odak uzaklıkları birbirine eşittir.
+II. Çukur aynanın odağı gerçek odak, tümsek aynanın odağı sanal odaktır.
+III. Parlak bir metal kaşığın dış yüzü çukur ayna, iç yüzü tümsek ayna gibi davranır.
 
 yargılarından hangileri doğrudur?
 
@@ -203,19 +205,21 @@ D) I ve III
 E) II ve III
 
 **Cevap:** C
-**Çözüm:** I, çukur aynanın odak tanımıdır (doğru). Tümsek aynada paralel ışınların uzantıları aynanın arkasında birleşir; F orada bulunur (II doğru). Aynanın odak uzaklığı yalnızca eğrilik yarıçapına bağlıdır, ortama bağlı değildir (III yanlış). III'ü içeren B, D ve E, merceklerle aynaları karıştırır; A, II'yi gözden kaçırır.
+**Çözüm:** İki ayna da aynı yarıçaplı küreden kesildiği için odak uzaklıkları eşittir ($f = \frac{r}{2}$, I doğru). Çukur aynada paralel ışınların kendisi F'de kesişir (gerçek odak), tümsek aynada ise yalnızca uzantıları arkadaki F'de kesişir (sanal odak, II doğru). Metal kaşığın iç yüzü çukur, dış yüzü tümsek ayna gibi davranır (III yanlış). D ve E, iç ve dış yüzeyi ters eşleştirir; A ise gerçek–sanal odak farkını gözden kaçırır.
 
 ### Soru 3
-Bir çukur aynaya gönderilen ışınlardan hangisi yansıdıktan sonra **kendi üzerinden** geri döner?
+Bir çukur aynanın asal ekseni üzerinde, tepe noktası (T) ile odak noktası (F) arasındaki bir noktadan aynaya bir ışın gönderiliyor.
 
-A) Asal eksene paralel gelen ışın
-B) Odak noktasından geçerek gelen ışın
-C) Tepe noktasına eğik gelen ışın
-D) Merkez noktasından geçerek gelen ışın
-E) Odak ile tepe noktası arasından gelen ışın
+Bu ışın aynadan nasıl yansır?
+
+A) Asal eksene paralel doğrultuda, eksenden hiç uzaklaşmadan yansır.
+B) Asal ekseni odak ile merkez noktası arasından kesecek biçimde yansır.
+C) Aynaya dik çarptığı için geldiği yol üzerinden doğrudan geri döner.
+D) Dağılarak yansır; uzantısı asal ekseni aynanın arkasında keser.
+E) Asal ekseni merkezin ötesindeki bir noktada kesecek biçimde yansır.
 
 **Cevap:** D
-**Çözüm:** M'den geçen doğru, aynanın normalidir. Normal boyunca gelen ışının gelme açısı $0°$'dir; yansıma açısı da $0°$ olur ve ışın geri döner. A, F'den geçer; B, paralel yansır; C, asal eksenin öbür yanına eşit açıyla gider; E ise dağılarak yansır.
+**Çözüm:** Çukur aynada F'den çıkan ışın asal eksene paralel yansır; kaynak F'den aynaya doğru (T–F arasına) yaklaşınca yansıyan ışın asal eksenden uzaklaşarak dağılır ve uzantısı asal ekseni aynanın arkasında keser. A, F'den gelen ışının; C, M'den gelen ışının; E ise F–M arasından gelen ışının yansımasıdır. B ise merkezin ötesinden gelen ışının davranışını verir.
 
 ## Özet kartı
 

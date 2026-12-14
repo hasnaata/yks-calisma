@@ -3,7 +3,7 @@ baslik: Kuvvet Kavramı
 ders: tyt-fizik
 sure: 20 dk
 kaynak: MEBİ Konu Özeti ae58af0a0c
-guncelleme: 2026-12-01
+guncelleme: 2026-12-13
 ---
 # Kuvvet Kavramı
 
@@ -188,39 +188,37 @@ Masadaki kitaba Dünya aşağı doğru çekim kuvveti uygular, masa da kitabı y
 ## Kendini dene
 
 ### Soru 1
-Aralarında $d$ uzaklığı bulunan K ve L cisimleri birbirini $F$ büyüklüğünde kuvvetle çekiyor. İki cismin de kütlesi 2 katına, aralarındaki uzaklık da $2d$'ye çıkarılıyor.
+Kuvvet kavramıyla ilgili aşağıdaki ifadelerden hangisi **yanlıştır**?
 
-Cisimler arasındaki yeni çekim kuvveti kaç $F$ olur?
-
-A) $\frac{1}{4}$
-B) $\frac{1}{2}$
-C) $1$
-D) $2$
-E) $4$
+A) Uygulandığı cismin şeklini değiştirebilir.
+B) Bir cismi sabit bir eksen etrafında döndürebilir.
+C) Yönü olmayan, skaler bir fiziksel büyüklüktür.
+D) Büyüklüğü yaylı bir dinamometre ile ölçülür.
+E) Hareketli cismin hareket yönünü değiştirebilir.
 
 **Cevap:** C
-**Çözüm:** Pay $2 \cdot 2 = 4$ katına çıkar, payda $2^2 = 4$ katına çıkar: $F' = \frac{4}{4}F = F$. D, uzaklığın karesini almayıp $\frac{4}{2}$ hesaplamaktır; A, yalnızca uzaklık değişmiş gibi düşünmektir; E, uzaklığı hiç hesaba katmamaktır.
+**Çözüm:** Kuvvet; büyüklüğü, doğrultusu, yönü ve uygulama noktası olan **vektörel** bir büyüklüktür, skaler değildir. Bir cismin şeklini değiştirmek (A), cismi döndürmek (B) ve hareket doğrultusunu değiştirmek (E) kuvvetin etkileri arasındadır; büyüklüğü de dinamometre ile ölçülür (D).
 
 ### Soru 2
-Yatay düzlemdeki bir kutuya aynı doğrultuda sağa doğru 6 N ve 3 N, sola doğru 10 N'lik kuvvetler etki ediyor.
+Büyüklükleri $5 \text{ N}$ ve $12 \text{ N}$ olan iki kuvvet bir cisme aynı anda etki etmektedir.
 
-Kutuya etki eden bileşke kuvvetin büyüklüğü ve yönü nedir?
+Kuvvetler arasındaki açı değiştirilebildiğine göre, bu iki kuvvetin bileşkesinin büyüklüğü aşağıdakilerden hangisi **olamaz**?
 
-A) 1 N, sola
-B) 1 N, sağa
-C) 7 N, sola
-D) 13 N, sağa
-E) 19 N, sağa
+A) 6
+B) 7
+C) 12
+D) 13
+E) 17
 
 **Cevap:** A
-**Çözüm:** Sağı (+) alalım: $R = 6 + 3 - 10 = -1$ N. Eksi işareti bileşkenin sola doğru olduğunu gösterir: sola 1 N. B, yönü karıştırmaktır; E, bütün kuvvetleri yönsüz toplamaktır; C, yalnızca 10 − 3 işlemini yapıp 6 N'yi unutmaktır.
+**Çözüm:** İki kuvvetin bileşkesi en az zıt yönlü olduklarında $12 - 5 = 7 \text{ N}$, en çok aynı yönlü olduklarında $12 + 5 = 17 \text{ N}$ olabilir. Dolayısıyla $7 \text{ N}$ ile $17 \text{ N}$ arasındaki bütün değerler (7, 12, 13 ve 17 N) elde edilebilir, ancak $6 \text{ N}$ elde edilemez. B ya da E'yi seçen, sınır değerlerin ulaşılamaz olduğunu sanır.
 
 ### Soru 3
-Kuvvetler ile ilgili,
+Kütle çekim kuvvetiyle ilgili,
 
-I. Sürekli hareketsiz duran bir cisme etki eden net kuvvet sıfırdır.
-II. Net kuvveti sıfır olan bir cisim mutlaka durmaktadır.
-III. Düz yolda sabit hızla giden bir araca etki eden net kuvvet sıfırdır.
+I. İki cisim arasındaki kütle çekim kuvveti, aralarındaki ortam boşluk da olsa su da olsa aynı kalır.
+II. Kütle çekim kuvveti, temas gerektiren bir kuvvet olduğu için uzay boşluğunda etki etmez.
+III. Bir cismin Dünya yüzeyindeki ağırlığı, Dünya'nın o cisme uyguladığı kütle çekim kuvvetidir.
 
 yargılarından hangileri doğrudur?
 
@@ -231,7 +229,7 @@ D) I ve III
 E) II ve III
 
 **Cevap:** D
-**Çözüm:** Hareketsiz kalan cismin hızı değişmez; net kuvvet sıfırdır (I doğru). Net kuvvet sıfırsa cisim duruyor **ya da** sabit hızla gidiyor olabilir; "mutlaka durur" yanlıştır (II yanlış). Sabit hızla giden aracın hızı değişmediği için kuvvetler dengelenmiştir (III doğru).
+**Çözüm:** Kütle çekim kuvveti iki cisim arasındaki ortama bağlı değildir (I doğru) ve bir cismin ağırlığı, bulunduğu gezegenin ona uyguladığı kütle çekim kuvvetidir (III doğru). Kütle çekim kuvveti temas gerektirmeyen bir alan kuvvetidir, bu yüzden uzay boşluğunda da etki eder (II yanlış). C ve E, çekim kuvvetinin iletilmesi için arada madde gerektiğini sanır.
 
 ## Özet kartı
 

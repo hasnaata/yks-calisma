@@ -3,7 +3,7 @@ baslik: Durgun Sıvılarda Basınç ve Basınç Kuvveti, Pascal Prensibi
 ders: tyt-fizik
 sure: 25 dk
 kaynak: "MEBİ Konu Özeti 665930e772"
-guncelleme: 2026-12-01
+guncelleme: 2026-12-13
 ---
 # Durgun Sıvılarda Basınç ve Basınç Kuvveti, Pascal Prensibi
 
@@ -223,18 +223,24 @@ E) 36000
 **Çözüm:** Derinlik metreye çevrilir: $h = 0{,}4$ m. $P = h \cdot d \cdot g = 0{,}4 \cdot 900 \cdot 10 = 3600$ Pa. $360$, $g$'yi unutmaktır. $4000$, yağ yerine suyun özkütlesini (1000 kg/m³) kullanmaktır. $36000$, derinliği cm olarak bırakıp $g$'yi unutmaktır ($40 \cdot 900$). $900$ yalnızca özkütle değeridir.
 
 ### Soru 2
-Bir su cenderesinde küçük pistonun kesit alanı 5 cm², büyük pistonun kesit alanı 100 cm²'dir. Pistonlar aynı seviyededir ve ağırlıkları önemsizdir.
+Su ile tamamen dolu, üstünde sızdırmaz hareketli bir piston bulunan kapalı bir kapta K noktası pistona yakın, L noktası ise kabın tabanına yakın (daha derinde) seçilmiştir. Pistonun üzerine aşağı yönde sabit bir $F$ kuvveti uygulanıyor.
 
-Küçük pistona 40 N'luk kuvvet uygulanırsa büyük pistonun üzerinde en çok kaç N ağırlığında bir yük dengede tutulabilir?
+Buna göre,
 
-A) 2
-B) 40
-C) 200
-D) 800
-E) 4000
+I. K ve L noktalarındaki toplam basınçlar, kuvvet uygulanınca eşit miktarda artar.
+II. Kuvvet uygulandıktan sonra K ve L noktalarındaki toplam basınçlar birbirine eşit olur.
+III. Kuvvet uygulandıktan sonra L noktasındaki toplam basınç, K noktasındakinden büyüktür.
+
+yargılarından hangileri doğrudur?
+
+A) Yalnız I
+B) Yalnız II
+C) I ve II
+D) I ve III
+E) I, II ve III
 
 **Cevap:** D
-**Çözüm:** Basınçlar eşittir: $\frac{F_1}{S_1} = \frac{F_2}{S_2}$. $F_2 = 40 \cdot \frac{100}{5} = 40 \cdot 20 = 800$ N. $2$, oranı ters kurmaktır ($40 \cdot \frac{5}{100}$). $40$, kuvvetin aynen iletildiğini sanmaktır; aynen iletilen kuvvet değil, **basınçtır**. $200$, kuvveti küçük alanla çarpmaktır; $4000$ ise büyük alanla çarpmaktır.
+**Çözüm:** Pascal prensibine göre pistona uygulanan dış basınç sıvının her noktasına büyüklüğü değişmeden iletilir; bu yüzden K ve L'deki basınç artışları eşittir (I doğru). Ancak sıvının kendi ağırlığından kaynaklanan basınç derinlikle artmaya devam eder; L daha derinde olduğundan $P_L > P_K$ ilişkisi korunur (III doğru, II yanlış). C ve E'yi seçenler, Pascal prensibinin kaptaki tüm noktaların toplam basınçlarını eşitlediğini sanır.
 
 ### Soru 3
 Tabandan yukarı doğru genişleyen boş bir kaba, birim zamanda eşit miktarda su akıtan bir musluktan su doldurulmaya başlanıyor.

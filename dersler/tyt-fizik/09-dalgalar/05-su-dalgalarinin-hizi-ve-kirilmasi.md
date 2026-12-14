@@ -3,7 +3,7 @@ baslik: Su Dalgalarının Hızı ve Kırılması
 ders: tyt-fizik
 sure: 20 dk
 kaynak: "MEBİ Konu Özeti 17c2801927"
-guncelleme: 2026-12-01
+guncelleme: 2026-12-13
 ---
 # Su Dalgalarının Hızı ve Kırılması
 
@@ -146,18 +146,24 @@ Açık denizde dalgalar kıyıya eğik gelebilir. Kıyıya yaklaştıkça su sı
 ## Kendini dene
 
 ### Soru 1
-Doğrusal su dalgaları, dalga leğeninin sığ bölgesinden derin bölgesine, iki bölgeyi ayıran çizgiye dik olarak geçiyor.
+Bir öğrenci, derinliği her yerde aynı olan dalga leğenindeki periyodik su dalgalarına 6 yarıklı bir stroboskopla bakıyor. Stroboskop saniyede 4 tur dönerken dalgaları duruyormuş gibi gösteren en büyük dönme frekansına ulaşıyor.
 
-Dalgaların hızı, dalga boyu ve frekansı derin bölgede nasıl değişir?
+Buna göre,
 
-A) Hız artar, dalga boyu artar, frekans değişmez.
-B) Hız artar, dalga boyu değişmez, frekans artar.
-C) Hız azalır, dalga boyu azalır, frekans değişmez.
-D) Hız artar, dalga boyu azalır, frekans değişmez.
-E) Hız değişmez, dalga boyu artar, frekans azalır.
+I. Stroboskop saniyede 2 tur hızla döndürülürse her iki bakış arasında dalgalar iki dalga boyu ilerler ve yine duruyormuş gibi görünür.
+II. Aynı dalgalara yarık sayısı daha fazla olan bir stroboskopla bakıldığında dalgaların ölçülen frekansı daha büyük çıkar.
+III. Kaynağın frekansı değiştirilmeden leğendeki suyun derinliği artırılırsa dalgaları duruyormuş gibi gösteren en büyük dönme frekansı artar.
+
+yargılarından hangileri doğrudur?
+
+A) Yalnız I
+B) Yalnız II
+C) I ve II
+D) I ve III
+E) II ve III
 
 **Cevap:** A
-**Çözüm:** Derin suda dalgalar daha hızlıdır. Frekans kaynağa bağlı olduğu için değişmez; $\lambda = \frac{v}{f}$ ile hız artınca dalga boyu da artar. B ve E, frekansın derinlikle değiştiğini sanmaktır. C, derin ile sığı karıştırmaktır. D, hız ile dalga boyunun ters yönde değiştiğini sanmaktır; frekans sabitken ikisi aynı yönde değişir.
+**Çözüm:** Stroboskop en büyük dönme frekansının yarısı hızla (2 tur/s) döndürülünce iki yarık arasındaki süre iki katına çıkar; bu sürede dalgalar $2\lambda$ ilerleyerek yine yeni bir tepe eskisinin yerine gelir ve duruyormuş gibi görünür (I doğru). Stroboskop dalganın frekansını değiştirmez; yarık sayısı artınca yalnızca gereken dönme frekansı azalır, ölçülen dalga frekansı aynı kalır (II yanlış). Su derinleşince hız ve dalga boyu artar ancak kaynak değişmediğinden dalga frekansı $f_d$ ve dolayısıyla $f_s = \frac{f_d}{n}$ değişmez (III yanlış). III'ü seçenler hız artışının frekansı artırdığı yanılgısına düşer.
 
 ### Soru 2
 Frekansı 5 Hz olan bir kaynak, leğenin sığ bölgesinde dalga boyu 2 cm olan dalgalar üretiyor. Dalgalar derin bölgeye geçince hızları 15 cm/s oluyor.

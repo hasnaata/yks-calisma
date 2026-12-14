@@ -3,7 +3,7 @@ baslik: Sürtünme Kuvveti
 ders: tyt-fizik
 sure: 20 dk
 kaynak: MEBİ Konu Özeti 91c3da4d28
-guncelleme: 2026-12-01
+guncelleme: 2026-12-13
 ---
 # Sürtünme Kuvveti
 
@@ -151,39 +151,39 @@ Sürtünme hem işe yarar hem de zarar verir:
 ## Kendini dene
 
 ### Soru 1
-10 kg kütleli bir kutu, sürtünme katsayısı $k = 0{,}2$ olan yatay zeminde duruyor. Kutuya yatay 30 N'lik kuvvet uygulanıyor. ($g = 10$ m/s²)
+Kütlesi $4 \text{ kg}$ olan bir taş, sürtünme katsayısı $k = 0{,}5$ olan yatay beton zeminde hareketsiz durmaktadır. Taşa yatay doğrultuda herhangi bir kuvvet uygulanmamaktadır. ($g = 10 \text{ m/s}^2$)
 
-Kutunun ivmesi kaç m/s²'dir?
-
-A) 1
-B) 2
-C) 3
-D) 5
-E) 6
-
-**Cevap:** A
-**Çözüm:** $F_s = 0{,}2 \cdot 10 \cdot 10 = 20$ N. 30 N bunu aştığı için kutu hareket eder: $a = \frac{30 - 20}{10} = 1$ m/s². C, sürtünmeyi unutup $\frac{30}{10}$ hesaplamaktır; D, kuvvetleri toplayıp $\frac{30 + 20}{10}$ bulmaktır; B, sürtünme kuvvetini kütleye bölmektir.
-
-### Soru 2
-Yatay zeminde duran bir dolap ile zemin arasındaki statik sürtünme kuvvetinin en büyük değeri 80 N'dir. Dolaba yatay 50 N'lik kuvvet uygulanıyor ve dolap kıpırdamıyor.
-
-Dolaba etki eden sürtünme kuvveti kaç N'dir?
+Bu durumda zeminin taşa uyguladığı sürtünme kuvvetinin büyüklüğü kaç N'dir?
 
 A) 0
-B) 30
-C) 50
-D) 80
-E) 130
+B) 2
+C) 4
+D) 20
+E) 40
+
+**Cevap:** A
+**Çözüm:** Taş yatay zeminde durmakta ve onu kaydırmaya çalışan yatay bir kuvvet bulunmamaktadır. Bu nedenle taşa etki eden sürtünme kuvveti sıfırdır. $20 \text{ N}$, statik sürtünmenin en büyük değeridir ($k \cdot m \cdot g = 0{,}5 \cdot 4 \cdot 10$); cisim itilmediği hâlde bu kuvvetin etki ettiğini sanmak yanlıştır. $40 \text{ N}$ taşın ağırlığı ve tepki kuvveti, $2 \text{ N}$ ise $g$'yi unutup $k \cdot m$ hesaplamaktır.
+
+### Soru 2
+Kütlesi $4 \text{ kg}$ olan bir kutu, sürtünme katsayısı $k = 0{,}3$ olan yatay zeminde kayarak ilerlemektedir. Bu sırada kutunun üstüne düşey aşağı yönde $20 \text{ N}$'lik sabit bir kuvvetle bastırılmaktadır. ($g = 10 \text{ m/s}^2$)
+
+Kutuya etki eden sürtünme kuvveti kaç N'dir?
+
+A) 6
+B) 12
+C) 18
+D) 32
+E) 60
 
 **Cevap:** C
-**Çözüm:** Dolap durduğuna göre net kuvvet sıfırdır; sürtünme uygulanan kuvveti tam dengeler: 50 N. D, en büyük değeri her zaman etki ediyor sanmaktır; B, $80 - 50$ farkını almaktır; A, "cisim durursa sürtünme yoktur" yanılgısıdır.
+**Çözüm:** Kutunun ağırlığı $G = 4 \cdot 10 = 40 \text{ N}$'dir. Üstten bastıran $20 \text{ N}$'lik kuvvet zeminin tepki kuvvetini artırır: $N = 40 + 20 = 60 \text{ N}$. Sürtünme kuvveti $F_s = k \cdot N = 0{,}3 \cdot 60 = 18 \text{ N}$ olur. $12 \text{ N}$ bastırma kuvvetini yok saymak, $6 \text{ N}$ tepki kuvvetini $40 - 20$ almak, $32 \text{ N}$ ise bastırma kuvvetini $k$ ile çarpmadan doğrudan $12$'ye eklemektir.
 
 ### Soru 3
-Sürtünme kuvveti ile ilgili,
+Yatay bir yolda tekerlekleri kaymadan dönerek ilerleyen bir otomobil ve makine parçalarıyla ilgili,
 
-I. Yatay zeminde çekilen bir tuğla dar yüzü üzerine çevrilirse sürtünme kuvveti artar.
-II. Yürüyen bir insanın ayağına yerin uyguladığı sürtünme kuvveti yürüme yönündedir.
-III. Kayan bir cisme etki eden kinetik sürtünme, statik sürtünmenin en büyük değerinden küçüktür.
+I. Otomobil hızlanırken tekerleklerine yolun uyguladığı sürtünme kuvveti hareket yönüne zıttır.
+II. Otomobil tekerlekleri kaymadan fren yapıp yavaşlarken tekerleklere etki eden sürtünme kuvveti hareket yönüne zıttır.
+III. Makine parçalarının yağlanması, sürtünmeyi azaltarak ısınma ve aşınmayı düşürür.
 
 yargılarından hangileri doğrudur?
 
@@ -194,7 +194,7 @@ D) I ve III
 E) II ve III
 
 **Cevap:** E
-**Çözüm:** Sürtünme temas alanına bağlı değildir; tuğlanın hangi yüzü üzerinde çekildiği sürtünmeyi değiştirmez (I yanlış). Ayak yeri geriye iter, yer ayağa ileri yönde statik sürtünme uygular (II doğru). Harekete geçirmek, kaydırmaya devam etmekten zordur; $F_k < F_{s,max}$ (III doğru).
+**Çözüm:** Hızlanan aracın kaymadan dönen tekerleğine yolun uyguladığı statik sürtünme kuvveti aracı ileri götürdüğü için hareket yönündedir (I yanlış). Kaymadan fren yapan aracın tekerleğine etki eden statik sürtünme ise hareket yönüne zıttır ve aracı yavaşlatır (II doğru). Yağlama sürtünmeyi azaltarak ısınma ve aşınmayı düşürür (III doğru). I'i doğru sayanlar sürtünmenin her zaman harekete zıt olduğunu sanır.
 
 ## Özet kartı
 

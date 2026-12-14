@@ -2,7 +2,7 @@
 baslik: Deprem Dalgaları · Alıştırma
 ders: tyt-fizik
 soru: 12
-guncelleme: 2026-12-01
+guncelleme: 2026-12-13
 ---
 # Alıştırma: Deprem Dalgaları
 
@@ -183,18 +183,24 @@ E) I, II ve III
 **Çözüm:** İki mahalle merkez üssüne eşit uzaklıktadır ve aynı depremi yaşamıştır; hasar farkını yapıların dayanıklılığı oluşturur, I doğrudur. Şiddet bir yerdeki hasarla ölçülür; Y'de hasar fazla olduğundan şiddet de fazladır, III doğrudur. Depremin büyüklüğü tektir, mahalleye göre değişmez; II yanlıştır. II'yi içeren D ve E, şiddet ile büyüklüğü karıştırmaktır. A ve B, doğru yargılardan birini atlamaktır.
 
 ### Soru 11 · ÖSYM tarzı
-Bir deprem istasyonu, aynı uzaklıktaki iki depremi kaydediyor. Büyüklüğü 6 olan X depreminin kaydındaki en büyük sarsıntı genliği 30 mm'dir. Y depreminin kaydındaki en büyük sarsıntı genliği ise 0,3 mm'dir.
+Özellikleri her yerde aynı olan yer kabuğundaki K ve L deprem istasyonları aynı depremi kaydediyor. K istasyonunda S dalgası P dalgasından 10 s sonra, L istasyonunda ise S dalgası P dalgasından 20 s sonra kaydediliyor.
 
-Richter ölçeğinde her birimlik artışın sarsıntı genliğinde 10 katlık artışa karşılık geldiği bilindiğine göre Y depreminin büyüklüğü kaçtır?
+Buna göre,
 
-A) 2
-B) 3
-C) 4
-D) 5
-E) 6
+I. L istasyonunun depremin odağına olan uzaklığı, K istasyonunun uzaklığının 2 katıdır.
+II. Deprem dalgaları L istasyonuna giderken K istasyonuna giderkenkinden daha yavaş ilerlemiştir.
+III. P dalgasının odaktan L istasyonuna ulaşma süresi, K istasyonuna ulaşma süresinin 2 katıdır.
+
+yargılarından hangileri doğrudur?
+
+A) Yalnız I
+B) Yalnız II
+C) I ve III
+D) II ve III
+E) I, II ve III
 
 **Cevap:** C
-**Çözüm:** $\frac{30}{0{,}3} = 100 = 10^2$ olduğundan Y'nin kaydındaki genlik X'inkinin yüzde biridir; Y, X'ten 2 birim küçüktür: $6 - 2 = 4$. D, 100 katı tek birim (10 kat) saymaktır. B, ölçeği bölmeli sanıp 6'yı 2'ye bölmektir. A, farkı 4 birim almaktır. E, aynı uzaklıkta kaydedildiği için büyüklüklerin eşit olduğunu sanmaktır.
+**Çözüm:** Aynı ortamda $v_P$ ve $v_S$ sabit olduğundan varış süreleri farkı $\Delta t = d\left(\frac{1}{v_S} - \frac{1}{v_P}\right)$ odak uzaklığıyla doğru orantılıdır; fark 2 kat olduğu için L'nin odağa uzaklığı da K'nin 2 katıdır (I doğru). Ortam her yerde aynı olduğundan dalgaların hızı iki istasyona giderken de eşittir (II yanlış). Hız aynı ama yol 2 kat olduğundan P dalgasının L'ye ulaşma süresi K'ye ulaşma süresinin 2 katı olur (III doğru). II'yi seçenler varış farkının büyümesini dalgaların yavaşlamasıyla karıştırır.
 
 ### Soru 12 · ÖSYM tarzı
 Bir hastane binasının kolonları ile temeli arasına sismik izolatörler yerleştiriliyor. Bu izolatörler, zemin yatay olarak sallandığında binanın bu hareketi daha az almasını sağlıyor.

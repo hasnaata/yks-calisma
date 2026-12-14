@@ -3,7 +3,7 @@ baslik: Gölge
 ders: tyt-fizik
 sure: 20 dk
 kaynak: "MEBİ Konu Özeti a7ac86c586"
-guncelleme: 2026-12-01
+guncelleme: 2026-12-13
 ---
 # Gölge
 
@@ -185,18 +185,18 @@ Ay'ın evreleri bu yüzden oluşur: Ay'ın her zaman yarısı aydınlıktır, de
 ## Kendini dene
 
 ### Soru 1
-Noktasal bir ışık kaynağından 20 cm uzağa çapı 8 cm olan saydam olmayan bir disk, ışınlara dik olarak konuyor. Perde kaynaktan 60 cm uzaktadır.
+Noktasal bir ışık kaynağından 15 cm uzağa, ışınlara dik olarak saydam olmayan dairesel bir disk yerleştiriliyor. Diskin arkasında, ışınlara dik duran bir perdede oluşan tam gölgenin alanı, diskin alanının 16 katı oluyor.
 
-Perdedeki tam gölgenin çapı kaç cm'dir?
+Buna göre **disk ile perde** arasındaki uzaklık kaç cm'dir?
 
-A) 8
-B) 16
-C) 24
-D) 32
-E) 72
+A) 15
+B) 30
+C) 45
+D) 60
+E) 225
 
 **Cevap:** C
-**Çözüm:** $D = h \cdot \dfrac{d_2}{d_1} = 8 \cdot \dfrac{60}{20} = 24$ cm. B, uzaklığı cisimden ölçer ($8 \cdot \dfrac{40}{20} = 16$). E, alan oranını (9) çapa uygular. A, gölgeyi cisim kadar sanır.
+**Çözüm:** Alan, çapın karesiyle orantılı olduğundan gölgenin alanı 16 katına çıktığında çapı $\sqrt{16} = 4$ katına çıkar. Benzer üçgenlerden kaynak–perde uzaklığı $d_2 = 4 \cdot 15 = 60$ cm bulunur; disk ile perde arası ise $60 - 15 = 45$ cm'dir. D, kaynak–perde uzaklığını disk–perde uzaklığı sanmaktır; E ise alan oranının karekökünü almadan $16 \cdot 15 - 15$ hesaplamaktır.
 
 ### Soru 2
 Tek bir noktasal ışık kaynağı, saydam olmayan bir cisim ve bir perdeyle yapılan deneyde perdede yarı gölge oluşmaz.
@@ -213,18 +213,22 @@ E) Perdedeki her noktanın kaynağı ya tamamen görmesi ya hiç görmemesi
 **Çözüm:** Yarı gölge, kaynağın yalnızca bir kısmından ışık alan bölgedir. Noktasal kaynağın "parçası" olmaz: bir nokta ya ışık alır ya almaz. A ve C gölgenin sınırını değiştirmez. B, gölgeyi kırılmayla açıklar; gölgenin nedeni doğrusal yayılmadır. D, cisim opak olduğu için geçersizdir.
 
 ### Soru 3
-Ay'ın tam gölge konisinin ucu yeryüzüne ulaşmıyor. Koninin ucunun ötesinde, tam eksen üzerinde bulunan bir gözlemci Güneş'e bakıyor.
+Gölge oluşumu ve Ay'ın evreleriyle ilgili,
 
-Bu gözlemci Güneş'i nasıl görür?
+I. Ay'ın evreleri, Dünya'nın gölgesinin Ay üzerine düşmesinden değil, Ay'ın Güneş'e bakan aydınlık yarısını farklı açılardan görmemizden kaynaklanır.
+II. İki noktasal ışık kaynağı ve saydam olmayan bir cisimle yapılan her düzenekte perdede mutlaka tam gölge oluşur.
+III. Küresel bir kaynağın oluşturduğu yarı gölgeden kaynağa bakan gözlemci, kaynağın tamamını ancak daha sönük olarak görür.
 
-A) Ortası karanlık, kenarı aydınlık bir halka olarak
-B) Hiç göremez
-C) Yarısı karanlık, yarısı aydınlık olarak
-D) Tamamen ve hiç kapanmamış olarak
-E) Bir yanı kapanmış, hilal biçiminde
+yargılarından hangileri doğrudur?
+
+A) Yalnız I
+B) Yalnız II
+C) I ve II
+D) I ve III
+E) II ve III
 
 **Cevap:** A
-**Çözüm:** Koninin ucunun ötesinde Ay, Güneş'in ortasını örter ama kenarlarını örtemez: gözlemci halkalı tutulma görür. B, tam gölgedeki gözlemcidir. E, koninin yanındaki yarı gölgededir (eksen dışında). D, gölgenin tamamen dışındaki gözlemcidir.
+**Çözüm:** Ay'ın her zaman Güneş'e bakan yarısı aydınlıktır; evreler Dünya'nın gölgesinden değil bakış açımızdan doğar (I doğru). İki noktasal kaynak birbirinden yeterince uzaksa iki gölge perdede kesişmeyebilir ve yalnızca yarı gölgeler oluşur (II yanlış). Yarı gölgedeki gözlemci kaynağın tamamını sönük olarak değil, bir parçası cisim tarafından kapatılmış olarak görür (III yanlış). C ve D, bu iki yaygın gölge yanılgısından gelir.
 
 ## Özet kartı
 

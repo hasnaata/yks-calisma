@@ -115,3 +115,6 @@ Kalan yeniden yazımlar (Biyoloji konu 9–17, Kimya konu 2–9, Türkçe dersle
 
 ## [2026-12-14] düzeltme | Ders içi tekrarlar: TYT Matematik (38 ders, 55 soru)
 Matematik'te taramanın aday çiftleri için yeniden yazılan sorular yazmamış bir ajanca anahtar görülmeden çözüldü: 58/58 uyum. 38 dersin 55 sorusu yayımlandı. Çözücü, Küme Problemleri (8.3) K2'nin yeni hâlinin aynı dersin iki alıştırma sorusunu tekrar ettiğini bildirdi; o ders ile yazımı bugün biten iki ders (26.1, 26.4) yeniden yazım ve kör çözümden sonra yayımlanacak.
+
+## [2026-12-14] düzeltme | Ders içi tekrarlar: TYT Fizik (38 ders, 66 soru)
+Fizik'te yeniden yazılan sorular yazmamış bir ajanca anahtar görülmeden çözüldü: 70/70 uyum. 38 dersin 66 sorusu yayımlandı. Çözücünün notlarıyla iki ders bekletildi: Genleşme (5.6) K2'de sıcak hava balonu yargısı daha kesin yazıldı (balondaki havanın kütlesi sabit denmiyor); Su Dalgalarının Özellikleri (9.4) dersinde "kâğıt" yazımı düzeltildi. İkisi ve yazımı bugün biten altı optik dersi (10.5–10.11) kör çözümden sonra yayımlanacak. AYT Matematik Süreklilik (17.4) ders metninde aynı yazım düzeltildi.

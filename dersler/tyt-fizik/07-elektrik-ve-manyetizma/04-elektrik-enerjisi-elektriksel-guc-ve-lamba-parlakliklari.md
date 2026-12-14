@@ -3,7 +3,7 @@ baslik: Elektrik Enerjisi, Elektriksel Güç ve Lamba Parlaklıkları
 ders: tyt-fizik
 sure: 25 dk
 kaynak: "MEBİ Konu Özeti 129f0d7902"
-guncelleme: 2026-12-01
+guncelleme: 2026-12-13
 ---
 # Elektrik Enerjisi, Elektriksel Güç ve Lamba Parlaklıkları
 
@@ -219,13 +219,13 @@ E) 216000
 **Çözüm:** Güç $P = V \cdot I = 12 \cdot 0{,}5 = 6$ W. Süre saniyeye çevrilir: $10 \text{ dk} = 600$ s. $E = P \cdot t = 6 \cdot 600 = 3600$ J. $60$ süreyi dakika olarak bırakmaktır ($6 \cdot 10$). $360$ yalnızca 1 dakikalık enerjidir. $7200$ akımı unutup gerilimi süreyle çarpmaktır ($12 \cdot 600$). $216000$ süreyi bir kez daha 60 ile çarpmaktır.
 
 ### Soru 2
-Dirençleri $R_K = 2R$ ve $R_L = R$ olan K ve L lambaları, iç direnci önemsiz bir üretece önce seri, sonra paralel bağlanıyor.
+İç direnci önemsiz bir üretecin uçlarına doğrudan paralel bağlı özdeş X ve Y lambaları yanmaktadır. Bir süre sonra X lambasının teli koparak sönüyor.
 
-Buna göre,
+X lambası söndükten sonra,
 
-I. Seri bağlıyken K lambası L'den daha parlak yanar.
-II. Paralel bağlıyken L lambası K'dan daha parlak yanar.
-III. Paralel bağlıyken iki lambadan geçen akımlar eşittir.
+I. Y lambasının parlaklığı değişmez.
+II. Üreteçten çekilen ana kol akımı yarıya iner.
+III. Y lambasının uçları arasındaki gerilim iki katına çıkar.
 
 yargılarından hangileri doğrudur?
 
@@ -236,7 +236,7 @@ D) II ve III
 E) I, II ve III
 
 **Cevap:** C
-**Çözüm:** Seride akım ortaktır; $P = I^2 R$ olduğundan direnci büyük K daha parlaktır (I doğru). Paralelde gerilim ortaktır; $P = \frac{V^2}{R}$ olduğundan direnci küçük L daha parlaktır (II doğru). Paralelde gerilimler eşittir ama dirençler farklı olduğu için akımlar farklıdır: L'den geçen akım K'nınkinin 2 katıdır (III yanlış). Yalnız I ya da Yalnız II diyen, kuralı bağlanma biçiminden bağımsız sanır.
+**Çözüm:** Y lambası üretecin uçlarına doğrudan bağlı olduğu için uçlarındaki gerilim her iki durumda da üretecin gerilimine ($V$) eşittir; bu nedenle Y'nin parlaklığı değişmez (I doğru) ve gerilimi iki katına çıkmaz (III yanlış). Başlangıçta iki özdeş koldan toplam $\frac{2V}{R}$ akım çekilirken, X söndüğünde yalnızca Y kolundan $\frac{V}{R}$ akım çekilir; ana kol akımı yarıya iner (II doğru). III'ü seçenler, X sönünce tüm gerilimin Y'ye aktarıldığını sanır.
 
 ### Soru 3
 Gücü 1,5 kW olan bir klima, 30 gün boyunca her gün 4 saat çalıştırılıyor.

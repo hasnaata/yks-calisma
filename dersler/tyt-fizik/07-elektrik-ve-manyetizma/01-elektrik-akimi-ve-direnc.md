@@ -3,7 +3,7 @@ baslik: Elektrik Akımı ve Direnç
 ders: tyt-fizik
 sure: 25 dk
 kaynak: "MEBİ Konu Özeti 9eec58f6dc"
-guncelleme: 2026-12-12
+guncelleme: 2026-12-13
 ---
 # Elektrik Akımı ve Direnç
 
@@ -217,18 +217,16 @@ Tersine, tel ortadan ikiye **katlanıp** tek tel gibi kullanılırsa boy yarıya
 ## Kendini dene
 
 ### Soru 1
-Bir telin kesitinden 10 saniyede 25 C yük geçiyor.
+Elektrik devrelerindeki elemanlar ve görevleriyle ilgili aşağıdaki ifadelerden hangisi **yanlıştır**?
 
-Telden geçen akımın şiddeti kaç amperdir?
-
-A) 0,4
-B) 2,5
-C) 15
-D) 35
-E) 250
+A) Ampermetre, devreden geçen akım şiddetini ölçer.
+B) Reosta, iki nokta arasındaki potansiyel farkını ölçer.
+C) Pil sembolünde uzun ince çizgi pozitif kutbu gösterir.
+D) Açık anahtar, devreden elektrik akımı geçişini keser.
+E) Batarya, birden fazla pilin art arda bağlanmasıyla oluşur.
 
 **Cevap:** B
-**Çözüm:** $I = \frac{q}{\Delta t} = \frac{25}{10} = 2{,}5$ A. $0{,}4$ süreyi yüke bölmektir ($\frac{10}{25}$). $15$ ve $35$ çıkarma ve toplama, $250$ ise çarpmadır; hiçbiri akım tanımı değildir.
+**Çözüm:** Reosta, direnci değiştirilebilen ayarlanabilir dirençtir; iki nokta arasındaki potansiyel farkını ölçen araç **voltmetre**dir. Ampermetre akımı ölçer (A), pil sembolünde uzun çizgi artı kutuptur (C), açık anahtarda devre tamamlanmadığı için akım geçmez (D) ve birden çok pilin art arda bağlanması bataryayı oluşturur (E).
 
 ### Soru 2
 Aynı maddeden yapılmış X ve Y tellerinde X'in boyu Y'ninkinin 2 katı, kesit alanı ise Y'ninkinin 4 katıdır. Y telinin direnci 8 Ω'dur.

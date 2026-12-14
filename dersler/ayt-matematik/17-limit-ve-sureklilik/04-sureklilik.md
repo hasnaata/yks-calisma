@@ -3,7 +3,7 @@ baslik: Süreklilik
 ders: ayt-matematik
 sure: 20 dk
 kaynak: MEBİ Konu Özeti 5c252e8174
-guncelleme: 2026-12-12
+guncelleme: 2026-12-14
 ---
 # Süreklilik
 
@@ -37,7 +37,7 @@ Yalnızca $x = 2$'de (kritik nokta). $f$'nin grafiğinde orada boş nokta vardı
 
 ## Sürekli ne demek?
 
-Bir grafiği **kalemini kağıttan kaldırmadan** çizebiliyorsan fonksiyon o aralıkta süreklidir. Bir noktada kalemi kaldırman gerekiyorsa (boşluk, sıçrama ya da yerinden kopmuş bir nokta varsa) fonksiyon orada sürekli değildir. Bu sezgiyi limitle kesin hâle getirelim.
+Bir grafiği **kalemini kâğıttan kaldırmadan** çizebiliyorsan fonksiyon o aralıkta süreklidir. Bir noktada kalemi kaldırman gerekiyorsa (boşluk, sıçrama ya da yerinden kopmuş bir nokta varsa) fonksiyon orada sürekli değildir. Bu sezgiyi limitle kesin hâle getirelim.
 
 **Örnek.** $f(x) = x^2 + 1$ fonksiyonu $x = 2$'de sürekli midir?
 

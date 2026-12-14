@@ -3,7 +3,7 @@ baslik: Yay Dalgalarının Hızı ve Yansıması
 ders: tyt-fizik
 sure: 20 dk
 kaynak: "MEBİ Konu Özeti 715230e0a1"
-guncelleme: 2026-12-01
+guncelleme: 2026-12-13
 ---
 # Yay Dalgalarının Hızı ve Yansıması
 
@@ -199,11 +199,13 @@ E) Çukur olarak, daha büyük genlikle döner.
 **Çözüm:** Serbest uçtan yansıyan atma ters dönmez: çukur gelen atma çukur döner. Ortam değişmediği için hız büyüklüğü ve ideal yayda genlik de değişmez. B, serbest ucu sabit uçla karıştırır. C, D ve E, yansımada hızın ya da genliğin değiştiğini sanır.
 
 ### Soru 3
-Gergin bir yayda oluşturulan atmanın hızıyla ilgili,
+Türdeş bir sarmal yaydan 2 m uzunluğunda K parçası ve 4 m uzunluğunda L parçası kesiliyor. İki parça da eşit büyüklükteki kuvvetle gerilerek birer uçlarında özdeş atmalar oluşturuluyor.
 
-I. Yayı geren kuvvet artırılırsa atmanın hızı artar.
-II. Atma daha büyük genlikle oluşturulursa hızı artar.
-III. Aynı kuvvetle gerilen, boyca yoğunluğu daha büyük bir yayda atmanın hızı daha küçüktür.
+Buna göre,
+
+I. K ve L parçalarının boyca yoğunlukları eşittir.
+II. Atmanın bir uçtan öbür uca ulaşma süresi iki parçada da aynıdır.
+III. K ve L parçalarında oluşturulan atmaların yayılma hızları eşittir.
 
 yargılarından hangileri doğrudur?
 
@@ -211,10 +213,10 @@ A) Yalnız I
 B) Yalnız II
 C) I ve II
 D) I ve III
-E) II ve III
+E) I, II ve III
 
 **Cevap:** D
-**Çözüm:** $v = \sqrt{F/\mu}$: hız $F$ ile artar (I doğru), $\mu$ ile azalır (III doğru). Genlik kaynağın özelliğidir, hızı etkilemez (II yanlış). II'yi içeren seçenekler, "daha güçlü sallarsam daha hızlı gider" yanılgısından gelir; A, III'ü atlar.
+**Çözüm:** İki parça aynı türdeş yaydan kesildiği için birim uzunluklarının kütlesi, yani boyca yoğunlukları ($\mu = m/L$) eşittir (I doğru). Germe kuvvetleri ve boyca yoğunlukları aynı olduğundan $v = \sqrt{F/\mu}$ bağıntısına göre atmaların yayılma hızları da eşittir (III doğru). Hızları eşit ama boyları farklı olduğu için atma 2 m'lik K parçasının ucuna daha kısa sürede ulaşır (II yanlış). E'yi seçenler hızlar eşit diye süreleri de eşit sanır; I ve III'ü eleyenler ise toplam kütlesi küçük olan K parçasında atmanın daha hızlı gideceği yanılgısına düşer.
 
 ## Özet kartı
 

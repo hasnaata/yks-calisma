@@ -3,7 +3,7 @@ baslik: İletken ve Yalıtkanlarda Yük Dağılımı
 ders: tyt-fizik
 sure: 20 dk
 kaynak: "MEBİ Konu Özeti b052abb00d"
-guncelleme: 2026-12-01
+guncelleme: 2026-12-13
 ---
 # İletken ve Yalıtkanlarda Yük Dağılımı
 
@@ -186,32 +186,36 @@ E) II ve III
 **Çözüm:** K, L'nin iç yüzeyine değince ikisi tek iletken olur ve yük bu iletkenin dış yüzeyine, yani L'nin dış yüzeyine kaçar. K'nın yükünün tamamı L'ye geçer: K nötr (I doğru), L'nin dış yüzeyi pozitif (III doğru). II yanlıştır: iç yüzeyin negatif olması, K içeride **dokunmadan** dururken olur. II'yi içeren seçenekler bu iki durumu karıştırır.
 
 ### Soru 2
-Yarıçapı r olan K küresinin yükü +9q'dur. K, yarıçapı 2r olan nötr, içi boş L küresinin **dış** yüzeyine dokundurulup ayrılıyor.
+Faraday kafesi ve günlük hayattaki etkileriyle ilgili,
 
-K'nın son yükü kaç q olur?
+I. Dış elektrik alana giren metal bir kafesin duvarlarında ayrışan yükler, kafesin içinde dış alanı sıfırlayan zıt bir alan oluşturur.
+II. Metal bir asansör kabininin içinde cep telefonu sinyalinin zayıflaması Faraday kafesi etkisiyle ilgilidir.
+III. Otomobil radyosunun anteni, radyo dalgalarının metal kaportanın içine kolayca girmesi için aracın içine yerleştirilir.
 
-A) 0
-B) +3
-C) +4,5
-D) +6
-E) +9
+yargılarından hangileri doğrudur?
+
+A) Yalnız I
+B) I ve II
+C) I ve III
+D) II ve III
+E) I, II ve III
 
 **Cevap:** B
-**Çözüm:** Dış yüzeye dokunmada yük yarıçapla orantılı paylaşılır. Oran $r : 2r = 1 : 2$, toplam $+9q$. $q_K = 9q \cdot \frac{1}{3} = +3q$, $q_L = +6q$. $0$, içten dokunma kuralını uygulamaktır. $+4{,}5$, yükü eşit bölmektir. $+6$, payları ters vermektir.
+**Çözüm:** Dış elektrik alan kafes duvarlarındaki serbest elektronları ayırır; ayrışan yüklerin oluşturduğu zıt alan, kafesin içindeki net elektrik alanı sıfırlar (I doğru). Metal asansör kabini bir Faraday kafesi gibi davranarak elektromanyetik sinyallerin içeriye ulaşmasını zayıflatır (II doğru). Radyo dalgaları da otomobilin metal kaportasının içine iyi ulaşamadığı için anten aracın **dışına** konur (III yanlış). E'yi seçen, metal kaportanın radyo dalgalarını geçirdiğini sanmıştır.
 
 ### Soru 3
-Pozitif yüklü, yalıtkan ayak üzerindeki bir metal küre iletken bir telle toprağa bağlanıyor.
+Yalıtkan ayak üzerinde duran, yarıçapı $3r$ ve dış yüzeyinin yükü $+12q$ olan içi boş metal L küresinin **iç** yüzeyine, yarıçapı $r$ ve yükü $-4q$ olan metal K bilyesi dokundurulup çıkarılıyor.
 
-Bu sırada aşağıdakilerden hangisi gerçekleşir?
+Bu işlemden sonra L küresinin dış yüzeyinin yükü kaç $q$ olur?
 
-A) Küredeki protonlar toprağa akar.
-B) Küredeki elektronlar toprağa akar.
-C) Topraktan küreye proton gelir.
-D) Topraktan küreye elektron gelir.
-E) Hiçbir yük hareket etmez, küre yüklü kalır.
+A) 0
+B) +4
+C) +6
+D) +8
+E) +16
 
 **Cevap:** D
-**Çözüm:** Küre pozitiftir, yani elektron eksiği vardır. Toprağa bağlanınca eksik elektronlar topraktan küreye gelir ve küre nötr olur. Protonlar çekirdekte bağlıdır, hareket etmez (A ve C yanlış). Elektronların küreden toprağa akması negatif yüklü cisimde olur (B). Topraklanan yüklü iletken her zaman nötrleşir (E yanlış).
+**Çözüm:** K bilyesi L'nin iç yüzeyine dokunduğunda iki cisim tek bir iletken gibi davranır ve toplam yük ($+12q - 4q = +8q$) tamamen bu iletkenin dış yüzeyinde, yani L'nin dış yüzeyinde toplanır; K nötr olur. $+6$, dıştan dokunmadaki yarıçap oranıyla ($3r/4r$) paylaştırmak; $+4$, toplam yükü ikiye bölmek; $0$, içten dokunmada kürenin nötrlendiğini sanmak; $+16$ ise işaretleri dikkate almadan büyüklükleri toplamaktır.
 
 ## Özet kartı
 

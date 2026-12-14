@@ -3,7 +3,7 @@ baslik: İvme Kavramı
 ders: tyt-fizik
 sure: 25 dk
 kaynak: MEBİ Konu Özeti fb1f1065d3
-guncelleme: 2026-12-01
+guncelleme: 2026-12-13
 ---
 # İvme Kavramı
 
@@ -173,27 +173,27 @@ E) 18
 **Çözüm:** $a = \frac{\Delta v}{\Delta t} = \frac{0 - 6}{3} = -2$ m/s²; büyüklüğü 2 m/s², yönü hıza zıttır. 0,5, süreyi hıza bölmektir; 18, hız ile süreyi çarpmaktır; 6 ise hız değişimidir, ivme değil.
 
 ### Soru 2
-Durgun halden harekete geçen bir cisim düz bir yolda sabit ivmeyle hızlanıyor ve ilk 2 s'de 4 m yol alıyor.
+Düz bir pistte $15 \text{ m/s}$ hızla ilerleyen bir uçak, hareket yönünde $2{,}5 \text{ m/s}^2$ sabit ivmeyle hızlanarak $45 \text{ m/s}$ hıza ulaşıyor.
 
-Cisim 2. ve 4. saniyeler arasında kaç m yol alır?
+Uçağın hızının $15 \text{ m/s}$'den $45 \text{ m/s}$'ye çıkması kaç saniye sürer?
 
-A) 4
-B) 8
+A) 3
+B) 6
 C) 12
-D) 16
-E) 20
+D) 18
+E) 24
 
 **Cevap:** C
-**Çözüm:** Eşit süreler (2 s) için yollar $x$, $3x$ oranındadır. $x = 4$ m ise ikinci aralıkta $3x = 12$ m. A, eşit sürede eşit yol sanmaktır; D, 4. saniyeye kadarki toplam yoldur ($4x = 16$ m).
+**Çözüm:** Hız değişimi $\Delta v = 45 - 15 = 30 \text{ m/s}$'dir. $a = \frac{\Delta v}{\Delta t}$ bağıntısından $\Delta t = \frac{30}{2{,}5} = 12 \text{ s}$ bulunur. 18, ilk hızı çıkarmadan $\frac{45}{2{,}5}$ almak; 6, yalnızca ilk hızı ivmeye bölmek ($\frac{15}{2{,}5}$); 24 ise hızları toplayıp ivmeye bölmektir.
 
 ### Soru 3
-+x yönünde hareket eden bir cismin ivmesi sabittir ve −x yönündedir.
+Durgun hâlden harekete geçen bir tramvay, düz bir rayda −x yönünde düzgün hızlanarak $4 \text{ s}$ sonunda hızının büyüklüğünü $12 \text{ m/s}$'ye çıkarıyor.
 
-Bu cisim için,
+Bu 4 saniyelik hareket için,
 
-I. Hızının büyüklüğü azalır.
-II. İvme–zaman grafiği zaman ekseninin altında, eksene paralel bir doğrudur.
-III. Hız–zaman grafiğinin eğimi negatiftir.
+I. Tramvayın ivmesi −x yönünde ve $3 \text{ m/s}^2$ büyüklüğündedir.
+II. Tramvayın hız–zaman grafiği zaman ekseninin altında, eğimi negatif bir doğrudur.
+III. Tramvay bu 4 saniyede −x yönünde $24 \text{ m}$ yer değiştirmiştir.
 
 yargılarından hangileri doğrudur?
 
@@ -204,7 +204,7 @@ D) II ve III
 E) I, II ve III
 
 **Cevap:** E
-**Çözüm:** Hız ile ivme zıt yönlü olduğu için cisim yavaşlar (I). İvme sabit ve negatif olduğundan ivme–zaman grafiği eksenin altında yatay doğrudur (II). Hız–zaman grafiğinin eğimi ivmedir; ivme negatif olduğundan eğim de negatiftir (III). Üçü de doğrudur.
+**Çözüm:** Tramvay −x yönünde hızlandığı için ivmesi de −x yönündedir ve büyüklüğü $a = \frac{12 - 0}{4} = 3 \text{ m/s}^2$'dir (I doğru). Hız negatif değerler alarak $0$'dan $-12 \text{ m/s}$'ye indiğinden hız–zaman grafiği zaman ekseninin altındadır ve eğimi $-3 \text{ m/s}^2$ ile negatiftir (II doğru). Grafiğin zaman ekseniyle oluşturduğu üçgenin alanı $\frac{4 \cdot (-12)}{2} = -24 \text{ m}$ olduğundan yer değiştirme −x yönünde $24 \text{ m}$'dir (III doğru). I ve II'yi yanlış sayanlar, negatif ivmenin her zaman yavaşlama anlamına geldiğini sanır.
 
 ## Özet kartı
 

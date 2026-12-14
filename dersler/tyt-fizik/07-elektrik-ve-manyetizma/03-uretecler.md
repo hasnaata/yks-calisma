@@ -3,7 +3,7 @@ baslik: Üreteçler
 ders: tyt-fizik
 sure: 25 dk
 kaynak: "MEBİ Konu Özeti bc1f79a6be"
-guncelleme: 2026-12-01
+guncelleme: 2026-12-13
 ---
 # Üreteçler
 
@@ -220,18 +220,22 @@ Bir devrede hem seri hem paralel kısım varsa her pilden geçen akıma ayrı ay
 ## Kendini dene
 
 ### Soru 1
-Emk'sı 9 V olan ideal bir pil bir devreye bağlanıyor ve devreden 4 C yük geçiyor.
+Üreteçler ve elektromotor kuvvet (emk) ile ilgili,
 
-Pilin bu yüklere verdiği enerji kaç joule'dür?
+I. Elektromotor kuvvet bir kuvvet değildir; birimi volt olup birim yüke verilen enerjiyi gösterir.
+II. Aynı maddelerden yapılmış büyük bir pilin emk'sı, küçük bir kalem pilinkinden büyüktür.
+III. Şarj edilebilir bir pil prize takılıp doldurulurken elektrik enerjisi kimyasal enerjiye dönüştürülür.
 
-A) 0,44
-B) 2,25
-C) 36
-D) 72
-E) 324
+yargılarından hangileri doğrudur?
+
+A) Yalnız I
+B) Yalnız II
+C) I ve III
+D) II ve III
+E) I, II ve III
 
 **Cevap:** C
-**Çözüm:** Emk, her 1 C yüke verilen enerjidir: $W = \varepsilon \cdot q = 9 \cdot 4 = 36$ J. $2{,}25$ emk'yı yüke bölmek ($\frac{9}{4}$), $0{,}44$ yükü emk'ya bölmektir. $72$ sonucu gereksiz yere 2 ile çarpmak, $324$ ise emk'nın karesini almaktır ($9^2 \cdot 4$).
+**Çözüm:** Adında "kuvvet" geçse de emk birim yüke verilen enerjidir ve birimi volttur (I doğru). Şarj sırasında dış kaynaktan gelen akım kimyasal tepkimeleri tersine çevirir ve elektrik enerjisi kimyasal enerji olarak depolanır (III doğru). Pilin emk'sı büyüklüğüne değil içindeki maddelerin cinsine bağlıdır; büyük pil yalnızca daha uzun süre dayanır (II yanlış). E'yi seçen, büyük pilin daha yüksek gerilim verdiğini sanmıştır.
 
 ### Soru 2
 Bir lambaya özdeş ve ideal piller paralel bağlanmıştır. Paralel bağlı pil sayısı artırılıyor.
@@ -254,18 +258,18 @@ E) I, II ve III
 **Çözüm:** Paralel özdeş pillerde eşdeğer emk tek pilinkine eşittir; lambanın akımı $\frac{\varepsilon}{R}$ değişmez, parlaklık da değişmez (I yanlış). Bu akım daha çok pile paylaştırıldığı için her pilden çekilen akım azalır (II doğru) ve piller daha geç tükenir (III doğru). I'i içeren seçenekler paralel bağlamayı seriyle karıştırır.
 
 ### Soru 3
-Bir bluetooth hoparlörün pilinin kapasitesi 4500 mAh'dir. Hoparlör çalışırken pilden sürekli 900 mA akım çekiyor.
+Emk'sı $15\text{ V}$ ve iç direnci $2\ \Omega$ olan bir üreteç, $3\ \Omega$'luk bir dirence bağlanıyor.
 
-Pil tam doluyken hoparlör en çok kaç saat çalışır?
+Devreden akım geçerken üretecin uçları arasındaki gerilim kaç volttur?
 
-A) 0,2
-B) 0,5
-C) 5
-D) 50
-E) 4050
+A) 3
+B) 6
+C) 9
+D) 15
+E) 21
 
 **Cevap:** C
-**Çözüm:** Süre = kapasite ÷ akım $= \frac{4500}{900} = 5$ saat. $0{,}2$ akımı kapasiteye bölmektir ($\frac{900}{4500}$). $0{,}5$ ve $50$ bölmede basamak kaydırma hatasıdır. $4050$ ise kapasite ile akımı (A cinsinden $0{,}9$) çarpmaktır.
+**Çözüm:** Akım hem dış dirençten hem iç dirençten geçer: $I = \frac{\varepsilon}{R + r} = \frac{15}{3 + 2} = 3\text{ A}$. İç dirençte $I \cdot r = 3 \cdot 2 = 6\text{ V}$ kaybolduğundan üretecin uçları arasındaki gerilim $V = \varepsilon - I \cdot r = 15 - 6 = 9\text{ V}$ olur. $3$ akım şiddetini, $6$ iç dirençte kaybolan gerilimi, $15$ iç direnci yok saymayı, $21$ ise $I \cdot r$'yi çıkarmak yerine toplamayı verir.
 
 ## Özet kartı
 

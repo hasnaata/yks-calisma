@@ -3,7 +3,7 @@ baslik: Elektriksel Kuvvet ve Elektrik Alan
 ders: tyt-fizik
 sure: 20 dk
 kaynak: "MEBİ Konu Özeti c65005211a"
-guncelleme: 2026-12-01
+guncelleme: 2026-12-13
 ---
 # Elektriksel Kuvvet ve Elektrik Alan
 
@@ -194,18 +194,18 @@ E) $16$
 **Çözüm:** Yük 2 katına çıkınca kuvvet 2 katına çıkar. Uzaklık yarıya inince payda $\left(\frac{1}{2}\right)^2 = \frac{1}{4}$ katına iner, kuvvet 4 katına çıkar. Toplam: $2 \cdot 4 = 8F$. B, yalnızca yükün etkisini almaktır. C, ya yalnızca uzaklığın etkisini almak ya da uzaklığın karesini unutup $2 \cdot 2$ hesaplamaktır. E, yükün etkisini de kare almaktır.
 
 ### Soru 2
-Pozitif yüklü bir kürenin yakınındaki P noktasına negatif bir deneme yükü konuyor.
+Havada bulunan $q_1 = +4 \cdot 10^{-6}\text{ C}$ ve $q_2 = -8 \cdot 10^{-6}\text{ C}$ yüklü iki noktasal cisim arasındaki uzaklık $40\text{ cm}$'dir.
 
-P noktasındaki elektrik alanın yönü ve deneme yüküne etki eden kuvvetin yönü sırasıyla hangisidir?
+Cisimlerin birbirine uyguladığı elektriksel kuvvetin büyüklüğü kaç newtondur? ($k = 9 \cdot 10^{9}\text{ N}\cdot\text{m}^2/\text{C}^2$)
 
-A) Küreden dışarı; küreden dışarı
-B) Küreden dışarı; küreye doğru
-C) Küreye doğru; küreden dışarı
-D) Küreye doğru; küreye doğru
-E) Alan yoktur; küreye doğru
+A) 0,72
+B) 1,8
+C) 7,2
+D) 18
+E) 180
 
 **Cevap:** B
-**Çözüm:** Alanın yönü, alanı oluşturan **küreye** göre belirlenir: pozitif kürenin alanı dışarı doğrudur ve oraya hangi yük konduğuna bağlı değildir. Negatif deneme yükü pozitif küre tarafından çekilir, kuvvet küreye doğrudur, yani alana zıttır. A, negatif yükü de alan yönünde itilmiş sanmaktır. C ve D, alanın yönünü konan yüke göre değiştirmektir. E yanlıştır: yüklü kürenin çevresinde her noktada alan vardır.
+**Çözüm:** Uzaklığı metreye çevirelim: $d = 40\text{ cm} = 0{,}4\text{ m}$ ve $d^2 = 0{,}16\text{ m}^2$. Coulomb yasasından $F = k \cdot \frac{|q_1| \cdot |q_2|}{d^2} = 9 \cdot 10^9 \cdot \frac{4 \cdot 10^{-6} \cdot 8 \cdot 10^{-6}}{0{,}16} = \frac{0{,}288}{0{,}16} = 1{,}8\text{ N}$ bulunur. $0{,}72$, uzaklığın karesini almadan $0{,}4$'e bölmek; $7{,}2$, $0{,}4^2$ yerine $0{,}04$ almak; $18$ ve $180$ ise üs hesabında basamak kaymaktır.
 
 ### Soru 3
 Elektrik alan çizgileriyle ilgili,

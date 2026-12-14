@@ -3,7 +3,7 @@ baslik: Isı Alışverişi
 ders: tyt-fizik
 sure: 20 dk
 kaynak: MEBİ Konu Özeti b3a10a2273
-guncelleme: 2026-12-01
+guncelleme: 2026-12-13
 ---
 # Isı Alışverişi
 
@@ -200,13 +200,13 @@ E) 10000
 **Çözüm:** $\Delta T = 60 - 20 = 40$ °C. $Q = m \cdot c \cdot \Delta T = 250 \cdot 0{,}2 \cdot 40 = 2000$ cal. $3000$, $\Delta T$ yerine son sıcaklığı (60) yazmaktır; $1000$, ilk sıcaklığı (20) yazmaktır; $10000$ öz ısıyı unutmaktır; $50$ ise yalnızca ısı sığasıdır ($250 \cdot 0{,}2$).
 
 ### Soru 2
-Dolu bir bakır bilyenin yerine, aynı bakırdan yapılmış ve kütlesi iki katı olan başka bir bilye alınıyor. Yeni bilye için,
+Öz ısı ve ısı sığasının günlük hayattaki uygulamalarıyla ilgili,
 
-I. öz ısı,
-II. ısı sığası,
-III. sıcaklığını 10 °C artırmak için gereken ısı
+I. Elektrikli radyatörlerin çabuk ısınması için içlerine su yerine öz ısısı sudan daha büyük bir sıvı konur.
+II. Otomobil motorlarını soğutmada su kullanılması, suyun çok ısı almasına karşın sıcaklığının az artmasıyla ilgilidir.
+III. Kıyı şehirlerinde denizin ısı sığası çok büyük olduğundan gece ile gündüz arasındaki sıcaklık farkı kara içlerine göre daha azdır.
 
-niceliklerinden hangileri ilk bilyeninkinden büyüktür?
+yargılarından hangileri doğrudur?
 
 A) Yalnız I
 B) Yalnız II
@@ -215,7 +215,7 @@ D) II ve III
 E) I, II ve III
 
 **Cevap:** D
-**Çözüm:** Öz ısı maddenin cinsine bağlıdır; madde yine bakır olduğu için değişmez (I yanlış). Isı sığası $C = m \cdot c$, kütle iki katına çıkınca iki katına çıkar (II doğru). Gereken ısı $Q = C \cdot \Delta T$, aynı $\Delta T$ için iki katına çıkar (III doğru). I'i seçen, öz ısının kütleye bağlı olduğunu sanmıştır.
+**Çözüm:** Çabuk ısınmak için öz ısısı **küçük** sıvı gerekir; elektrikli radyatörlerde öz ısısı sudan küçük olan yağ kullanılır (I yanlış). Suyun öz ısısı büyük olduğu için motordan çok ısı aldığında bile sıcaklığı fazla yükselmez (II doğru). Denizlerin hem öz ısısı hem de kütlesi çok büyük olduğundan ısı sığası büyüktür; deniz geç ısınıp geç soğuduğu için kıyılarda gece–gündüz sıcaklık farkı az olur (III doğru). I'i doğru sayanlar, öz ısısı büyük olan maddenin daha çabuk ısındığını sanır.
 
 ### Soru 3
 Kütleleri eşit X ve Y sıvıları özdeş ısıtıcılarla eşit süre ısıtılıyor. Bu sürede X'in sıcaklığı 30 °C, Y'ninki 10 °C artıyor. Hâl değişimi ve ısı kaybı olmadığına göre öz ısılar oranı $\dfrac{c_X}{c_Y}$ kaçtır?

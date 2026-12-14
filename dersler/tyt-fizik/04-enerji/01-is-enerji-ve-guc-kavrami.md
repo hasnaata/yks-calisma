@@ -3,7 +3,7 @@ baslik: İş, Enerji ve Güç Kavramı
 ders: tyt-fizik
 sure: 20 dk
 kaynak: MEBİ Konu Özeti 6c7e8d8c4f
-guncelleme: 2026-12-01
+guncelleme: 2026-12-13
 ---
 # İş, Enerji ve Güç Kavramı
 
@@ -212,18 +212,18 @@ E) II ve III
 **Çözüm:** Valizin düşmemesi için yolcu yukarı doğru, ağırlığa eşit bir kuvvet uygular (I doğru). Bu kuvvet düşeydir, valizin hareketi yataydır; kuvvet harekete dik olduğu için iş yapmaz (II yanlış). Ağırlık da harekete diktir; işi sıfırdır (III doğru). C, "kuvvet uygulanıyorsa iş yapılır" yanılgısıdır.
 
 ### Soru 3
-Bir inşaatta K ve L vinçleri özdeş yükleri aynı yüksekliğe sabit hızla çıkarıyor. K bu işi 30 s'de, L ise 60 s'de tamamlıyor.
+Gücü $1{,}5 \text{ kW}$ olan bir elektrikli su ısıtıcısı $2 \text{ dakika}$ boyunca çalıştırılıyor.
 
-K vincinin gücünün L vincinin gücüne oranı $\frac{P_K}{P_L}$ kaçtır?
+Bu sürede su ısıtıcısının harcadığı elektrik enerjisi kaç kilojoule (kJ)'dür?
 
-A) $\frac{1}{4}$
-B) $\frac{1}{2}$
-C) 1
-D) 2
-E) 4
+A) 0,75
+B) 3
+C) 90
+D) 180
+E) 180 000
 
 **Cevap:** D
-**Çözüm:** Yükler ve yükseklik aynı olduğu için iki vinç de aynı işi yapar. Güç süreyle ters orantılıdır: $\frac{P_K}{P_L} = \frac{W/30}{W/60} = \frac{60}{30} = 2$. C, işin eşit olmasını gücün de eşit olması sanmaktır; B, oranı ters kurmaktır.
+**Çözüm:** $1{,}5 \text{ kW} = 1500 \text{ W}$ ve $2 \text{ dakika} = 120 \text{ s}$'dir. Harcanan enerji $\Delta E = P \cdot \Delta t = 1500 \cdot 120 = 180\,000 \text{ J} = 180 \text{ kJ}$ olur. $3$, dakikayı saniyeye çevirmemek; $90$, yalnızca $1 \text{ dakika}$ için hesap yapmak; $180\,000$ ise sonucu kilojoule yerine joule cinsinden bırakmaktır.
 
 ## Özet kartı
 

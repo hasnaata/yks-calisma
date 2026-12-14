@@ -3,7 +3,7 @@ baslik: Gaz Basıncı, Atmosfer Basıncı ve Basınç Ölçen Aletler
 ders: tyt-fizik
 sure: 25 dk
 kaynak: "MEBİ Konu Özeti db9e8fba55"
-guncelleme: 2026-12-01
+guncelleme: 2026-12-13
 ---
 # Gaz Basıncı, Atmosfer Basıncı ve Basınç Ölçen Aletler
 
@@ -212,27 +212,27 @@ Kar topunu avucunda sıkıca bastırınca karın bir kısmı erir ve top yapış
 ## Kendini dene
 
 ### Soru 1
-Açık hava basıncının 76 cm-Hg olduğu bir yerde açık uçlu bir cıvalı manometre bir gaz kabına bağlanıyor. Cıva, gaz tarafındaki kolda öbür koldan 8 cm aşağıda dengeye geliyor.
+Sabit sıcaklıkta, hacmi $6\text{ L}$ olan kapalı bir tüpteki gazın basıncı $2\text{ atm}$'dir. Bu gazın tamamı, sıcaklığı değiştirilmeden hacmi $1{,}5\text{ L}$ olan havası boşaltılmış başka bir kapalı tüpe aktarılıyor.
 
-Kaptaki gazın basıncı kaç cm-Hg'dir?
+Yeni tüpteki gazın basıncı kaç atm olur?
 
-A) 8
-B) 68
-C) 76
-D) 84
-E) 92
+A) 0,5
+B) 2
+C) 4
+D) 8
+E) 12
 
 **Cevap:** D
-**Çözüm:** Cıvayı gaz tarafında aşağı iten gazdır; gazın basıncı açık havadan büyüktür. Alttaki seviyede iki kolun basıncı eşit: $P_{gaz} = P_0 + h = 76 + 8 = 84$ cm-Hg. B, işareti ters koyar ($76 - 8$). A, kapalı uçlu manometre gibi yalnızca farkı alır. C, gazı açık hava basıncında sanır. E, farkı iki kez ekler.
+**Çözüm:** Sıcaklık ve molekül sayısı sabitken kapalı kaptaki gazın basıncı hacimle ters orantılıdır. Hacim $\frac{6}{1{,}5} = 4$ kat küçüldüğü için basınç 4 katına çıkar: $2 \cdot 4 = 8\text{ atm}$. $0{,}5$ basıncı hacimle doğru orantılı almak, $4$ hacim oranını basınç sanmak, $12$ ise $2 \cdot 6$ çarpımını $1{,}5$'e bölmeyi unutmaktır.
 
 ### Soru 2
-Aynı gazdan eşit miktar bulunan üç düzenek veriliyor:
+Basıncın katıların erime sıcaklığına etkisiyle ilgili,
 
-I. Sabit hacimli, kapalı çelik kap
-II. Sürtünmesiz, hareketli pistonla kapatılmış silindir
-III. Ağzı bağlı esnek bir balon (esneklik direnci önemsiz)
+I. Erirken hacmi küçülen buzun üzerindeki basınç artırılırsa erime sıcaklığı $0\text{ °C}$'nin altına düşer.
+II. Basınç artırıldığında bütün katıların erime sıcaklığı yükselir.
+III. Erirken hacmi büyüyen demirin üzerindeki basınç artırılırsa erime sıcaklığı düşer.
 
-Üç düzenek de bir miktar ısıtılırsa hangilerinde gazın basıncı artar?
+yargılarından hangileri doğrudur?
 
 A) Yalnız I
 B) Yalnız II
@@ -241,16 +241,14 @@ D) I ve II
 E) I, II ve III
 
 **Cevap:** A
-**Çözüm:** Sabit hacimli kapta moleküller hızlanır ama genişleyemez; basınç artar. Pistonlu kapta gaz pistonu yukarı iter, basınç yeniden $P_0 + \frac{G}{S}$ olur. Balon şişer, basınç yine $P_0$ olur. II ve III'te hacim artar, basınç değişmez. D ve E, "ısınan gazın basıncı hep artar" yanılgısıdır; B ve C, hacmi değişen düzenekleri basıncı değişen düzenek sanır.
+**Çözüm:** Buz gibi erirken hacmi küçülen maddelerde basınç artışı erimeyi kolaylaştırır ve erime sıcaklığını düşürür (I doğru). Bu durum her katı için aynı değildir (II yanlış); demir gibi erirken hacmi büyüyen katılarda basınç artışı erime sıcaklığını **yükseltir** (III yanlış). D'yi seçenler buzun istisna olduğunu gözden kaçırır.
 
 ### Soru 3
-Bir öğrenci aynı yerde ve aynı sıcaklıkta Torricelli deneyini farklı biçimlerde tekrarlıyor.
+Günlük hayatta gaz ve sıvı basıncının etkileriyle ilgili,
 
-Bu deneylerle ilgili,
-
-I. Daha kalın bir tüp kullanılırsa cıvanın düşey yüksekliği değişmez.
-II. Tüp eğik tutulursa tüpteki cıva sütununun uzunluğu artar.
-III. Deney bir dağın tepesinde yapılırsa cıvanın düşey yüksekliği artar.
+I. Düdüklü tencere buharı içeride tutarak suyun üzerindeki basıncı artırır ve suyun $100\text{ °C}$'nin üstünde kaynamasını sağlar.
+II. Yerden bırakılan esnek bir uçan balon yükseldikçe dış basınç azaldığı için balonun iç basıncı azalır ve hacmi büyür.
+III. Derine dalan bir dalgıç hızla yüzeye çıktığında basıncın artması sonucu kanındaki azot gazı daha çok çözünür ve vurgun oluşur.
 
 yargılarından hangileri doğrudur?
 
@@ -261,7 +259,7 @@ D) I ve III
 E) II ve III
 
 **Cevap:** C
-**Çözüm:** Cıvanın düşey yüksekliğini açık hava basıncı ve sıvının özkütlesi belirler; tüpün kalınlığı belirlemez (I doğru). Eğik tüpte aynı düşey yüksekliğe ulaşmak için cıva tüp boyunca daha uzun bir yol doldurur (II doğru). Dağın tepesinde $P_0$ azalır, cıva yüksekliği de **azalır** (III yanlış). A ve B doğru yargılardan birini atlar; D ve E, yükseklikle açık hava basıncı ilişkisini ters kurar.
+**Çözüm:** Düdüklü tencere içindeki basıncı yükselterek suyun kaynama sıcaklığını $100\text{ °C}$'nin üstüne çıkarır (I doğru). Yükselen esnek balonda dış basınç ($P_0$) azaldıkça iç basınç da azalır ve balon şişer (II doğru). Dalgıç yüzeye hızla çıkarken basınç **artmaz, birden düşer** ve kanda çözünmüş azot gaz kabarcığına dönüşerek vurgun oluşturur (III yanlış).
 
 ## Özet kartı
 

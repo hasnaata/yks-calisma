@@ -3,7 +3,7 @@ baslik: Enerji Çeşitleri ve Mekanik Enerji
 ders: tyt-fizik
 sure: 20 dk
 kaynak: MEBİ Konu Özeti bc780d6413
-guncelleme: 2026-12-01
+guncelleme: 2026-12-13
 ---
 # Enerji Çeşitleri ve Mekanik Enerji
 
@@ -182,32 +182,30 @@ Burada $E_p$, yer çekimi ve esneklik potansiyel enerjilerinin toplamıdır. Mek
 ## Kendini dene
 
 ### Soru 1
-0,4 kg kütleli bir top 5 m/s hızla atılıyor.
+Yatay bir masada bir ucu duvara bağlı olan esnek bir yay, $60 \text{ N}$ büyüklüğündeki kuvvetle çekildiğinde denge konumundan $20 \text{ cm}$ uzayarak dengede kalıyor.
 
-Topun kinetik enerjisi kaç J'dür?
+Bu durumda yayda depolanan esneklik potansiyel enerjisi kaç J'dür?
 
-A) 1
-B) 2
-C) 5
-D) 10
-E) 20
+A) 1,2
+B) 3
+C) 6
+D) 12
+E) 600
 
 **Cevap:** C
-**Çözüm:** $E_k = \frac{1}{2} \cdot 0{,}4 \cdot 5^2 = 0{,}2 \cdot 25 = 5$ J. D, $\frac{1}{2}$'yi unutup $0{,}4 \cdot 25$ hesaplamaktır; A, hızın karesini almadan $\frac{1}{2} \cdot 0{,}4 \cdot 5$ hesaplamaktır; B, $m \cdot v$ çarpımıdır.
+**Çözüm:** Önce uzamayı metreye çevirelim: $x = 20 \text{ cm} = 0{,}2 \text{ m}$. $F_{yay} = k \cdot x$ bağıntısından $k = \frac{60}{0{,}2} = 300 \text{ N/m}$ bulunur. Depolanan enerji $E_{yay} = \frac{1}{2} \cdot k \cdot x^2 = \frac{1}{2} \cdot 300 \cdot (0{,}2)^2 = 6 \text{ J}$'dür. $12$, $\frac{1}{2}$ katsayısını unutmak; $600$, santimetreyi metreye çevirmemek; $1{,}2$ ise $k$ yerine doğrudan kuvveti ($60$) yazıp $\frac{1}{2} \cdot 60 \cdot (0{,}2)^2$ hesaplamaktır.
 
 ### Soru 2
-Yerden 6 m yükseklikteki bir balkonun zemininde 1 m yüksekliğinde bir sehpa vardır. Sehpanın üstünde 2 kg kütleli bir saksı durmaktadır. ($g = 10$ m/s²)
+Enerji çeşitleri ve özellikleri ile ilgili aşağıdaki ifadelerden hangisi **yanlıştır**?
 
-Saksının yere göre potansiyel enerjisi kaç J'dür?
-
-A) 20
-B) 100
-C) 120
-D) 140
-E) 160
+A) Yayın geri çağırıcı kuvveti, yay sıkıştırılsa da uzatılsa da daima denge konumuna doğrudur.
+B) Seçilen referans düzeyinin altında bulunan bir cismin yer çekimi potansiyel enerjisi negatiftir.
+C) Bir cismin iki nokta arasındaki yer çekimi potansiyel enerji farkı referans düzeyinden bağımsızdır.
+D) Aynı süratle zıt yönlerde giden özdeş iki cismin kinetik enerjileri zıt işaretlidir.
+E) Bir cismi aynı yüksekliğe merdivenle ya da rampayla çıkarmak potansiyel enerjisini aynı miktar artırır.
 
 **Cevap:** D
-**Çözüm:** Saksının yerden yüksekliği $6 + 1 = 7$ m'dir: $E_p = 2 \cdot 10 \cdot 7 = 140$ J. A, balkon zeminini referans almaktır (yalnızca 1 m); C, sehpanın yüksekliğini eklemeyi unutmaktır (6 m); B, $6 - 1 = 5$ m almaktır.
+**Çözüm:** Kinetik enerji skaler bir büyüklüktür ve $E_k = \frac{1}{2} \cdot m \cdot v^2$ bağıntısında hızın karesi yer aldığı için hareket yönüne bağlı değildir, negatif olamaz; zıt yönlerde aynı süratle giden özdeş cisimlerin kinetik enerjileri eşittir. A, B, C ve E seçeneklerindeki ifadelerin tümü doğrudur.
 
 ### Soru 3
 Enerji ile ilgili,

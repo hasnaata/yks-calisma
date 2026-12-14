@@ -3,7 +3,7 @@ baslik: Akışkan Basıncı (Bernoulli İlkesi)
 ders: tyt-fizik
 sure: 20 dk
 kaynak: "MEBİ Konu Özeti 206d81ab26"
-guncelleme: 2026-12-01
+guncelleme: 2026-12-13
 ---
 # Akışkan Basıncı (Bernoulli İlkesi)
 
@@ -148,32 +148,38 @@ Bütün satırlarda aynı adımları izle: **1)** akışkanın nerede daha hızl
 ## Kendini dene
 
 ### Soru 1
-Kesit alanı 9 cm² olan bir hortumda su 2 m/s süratle akmaktadır. Hortumun ucuna kesit alanı 3 cm² olan bir başlık takılıyor.
+Bir parfüm püskürtecinde pompaya basıldığında yatay bir borudan gönderilen hava, şişedeki sıvıya daldırılmış dikey borunun üst ağzından hızla geçer. Bunun sonucunda şişedeki parfüm dikey borudan yukarı yükselir ve havaya karışarak püskürür.
 
-Başlıktaki suyun sürati kaç m/s olur ve başlıktaki su basıncı hortumun geniş kısmındakine göre nasıldır?
+Bu olayda parfümün dikey boruda yukarı yükselmesinin nedeni aşağıdakilerden hangisidir?
 
-A) 2/3 m/s; daha büyük
-B) 2 m/s; eşit
-C) 6 m/s; daha küçük
-D) 6 m/s; daha büyük
-E) 18 m/s; daha küçük
+A) Hızlı havanın dikey borunun ağzında oluşturduğu yüksek basınç sıvıyı yukarı doğru çeker.
+B) Pompadan çıkan hava şişenin içine dolarak parfümü doğrudan üst ağızdan dışarı doğru üfler.
+C) Üst ağızda hızlanan havanın basıncı düşer; şişedeki büyük basınç sıvıyı yukarı iter.
+D) Hızlı hava akışı parfümün özkütlesini küçülterek sıvının boruda kendiliğinden yükselmesini sağlar.
+E) Dikey boru ince olduğu için hava akışı olmasa bile şişedeki sıvı kendiliğinden dışarı fışkırır.
 
 **Cevap:** C
-**Çözüm:** $S_1 \cdot v_1 = S_2 \cdot v_2 \Rightarrow 9 \cdot 2 = 3 \cdot v_2 \Rightarrow v_2 = 6$ m/s. Sürat arttığı için Bernoulli ilkesine göre basınç **küçülür**. D, hızlı akan suyun basıncının büyük olduğunu sanmaktır. A, oranı ters kurmaktır. E, $9 \cdot 2 = 18$ çarpımını yapıp yeni kesit alanına bölmeyi unutmaktır. B, süratin her yerde aynı kaldığını sanmaktır.
+**Çözüm:** Bernoulli ilkesine göre dikey borunun üst ağzından hızla geçen havanın basıncı düşer. Şişenin içindeki parfümün üst yüzeyine etki eden hava basıncı daha büyük olduğundan sıvı, büyük basınçtan küçük basınca doğru yani yukarı itilir. A, hızlı havanın basıncının büyük olduğu yanılgısıdır; B ve D ise olayın mekanizmasını yanlış açıklar.
 
 ### Soru 2
-Fırtınalı bir günde rüzgâr, bir binanın kapalı penceresinin önünden cama paralel olarak çok hızlı esmektedir. Bir süre sonra cam kırılıyor.
+Bir bölümü geniş, öbür bölümü dar olan yatay bir borudan su düzenli olarak akmaktadır.
 
-Cam parçalarının büyük kısmı nereye düşer ve neden?
+Bu akışla ilgili,
 
-A) İçeriye; rüzgâr camı içeri doğru itmiştir.
-B) Dışarıya; camın dış yüzüne etki eden hava basıncı iç yüzüne etki edenden küçüktür.
-C) Dışarıya; içerideki havanın sürati dışarıdakinden büyüktür.
-D) İçeriye; camın dış yüzüne etki eden basınç iç yüzüne etki edenden büyüktür.
-E) Camın hemen dibine; camın iki yüzüne etki eden basınçlar eşittir.
+I. Geniş bölümden birim zamanda geçen su hacmi, dar bölümden geçenden büyüktür.
+II. Geniş ve dar bölümlerdeki su basınçları, noktalar aynı derinlikte olsa bile birbirinden farklıdır.
+III. Boruda akan suyun basıncı yalnızca $P = h \cdot d \cdot g$ bağıntısıyla belirlenir.
+
+yargılarından hangileri doğrudur?
+
+A) Yalnız I
+B) Yalnız II
+C) Yalnız III
+D) I ve II
+E) II ve III
 
 **Cevap:** B
-**Çözüm:** Dışarıdaki hava hızlı aktığı için camın dış yüzündeki basınç azalır. İçerideki hava durgundur, basıncı daha büyüktür; net etki camı **dışarı** doğru iter. A ve D, hızlı rüzgârın basıncının büyük olduğu yanılgısıdır; rüzgâr cama paralel eser, onu itmez. C'de sonuç doğru ama neden yanlıştır: içerideki hava durgundur. E, basınç farkını göz ardı eder.
+**Çözüm:** Sıkıştırılamayan bir akışkanda her kesitten birim zamanda geçen hacim eşittir ($S_1 \cdot v_1 = S_2 \cdot v_2$), bu yüzden I yanlıştır. Aynı derinlikte basınçların eşit olması ve $P = h \cdot d \cdot g$ bağıntısının tek başına yetmesi durgun sıvılar için geçerlidir; akan sıvıda sürat farklı olduğundan basınçlar da farklıdır (II doğru, III yanlış). I'i içeren seçenekler geniş borudan daha çok su geçtiği tuzağından, III'ü içerenler ise durgun sıvı kuralını akan sıvıya uygulamaktan gelir.
 
 ### Soru 3
 Rüzgârlı bir havada açık tutulan bir şemsiye, rüzgâr şemsiyenin üstünden yatay olarak eserken ters dönüyor ve uçları yukarı kalkıyor.

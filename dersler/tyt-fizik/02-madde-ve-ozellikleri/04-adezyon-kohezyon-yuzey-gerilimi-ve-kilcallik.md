@@ -3,7 +3,7 @@ baslik: Adezyon, Kohezyon, Yüzey Gerilimi ve Kılcallık
 ders: tyt-fizik
 sure: 20 dk
 kaynak: MEBİ Konu Özeti 6c4461a1e1
-guncelleme: 2026-12-01
+guncelleme: 2026-12-13
 ---
 # Adezyon, Kohezyon, Yüzey Gerilimi ve Kılcallık
 
@@ -144,39 +144,47 @@ Burada $h$, borudaki sıvı seviyesi ile kaptaki seviye arasındaki fark (m); $d
 ## Kendini dene
 
 ### Soru 1
-Temiz bir cam levha üzerine bırakılan cıva damlası yayılmaz, neredeyse küre biçiminde kalır.
+Bir kaptaki durgun suyun yüzeyi, gergin bir zar gibi davranarak yüzey gerilimi oluşturur.
 
-Bunun nedeni aşağıdakilerden hangisidir?
+Sıvı yüzeyinin bu şekilde davranmasının temel nedeni aşağıdakilerden hangisidir?
 
-A) Cıva ile cam arasındaki adezyon, cıvanın kohezyonundan büyüktür.
-B) Cıvanın kohezyonu, cıva ile cam arasındaki adezyondan büyüktür.
-C) Cıvanın özkütlesi camınkinden büyüktür.
-D) Cıvanın yüzey gerilimi yoktur.
-E) Cam, cıvayı kılcallıkla içine çeker.
+A) Yüzeydeki moleküllere komşularının yukarı doğru net kuvvet uygulaması
+B) Yüzeydeki moleküllere etkiyen net kohezyon kuvvetinin içe doğru olması
+C) Sıvı molekülleri ile kap duvarı arasındaki adezyon kuvvetinin artması
+D) Sıvının derinindeki moleküllere yalnızca aşağı yönlü kuvvet etki etmesi
+E) Yüzeydeki moleküllerin hava molekülleriyle birleşerek katı tabaka kurması
 
 **Cevap:** B
-**Çözüm:** Sıvı kendi moleküllerini yüzeye tutunduğundan daha güçlü çekiyorsa (kohezyon > adezyon) yayılmaz, toplanır; yüzeyi ıslatmaz. A bunun tersidir; o durumda damla yayılırdı. C'deki özkütle damlanın biçimini belirlemez. D yanlıştır; cıvanın yüzey gerilimi büyüktür. E de yanlıştır; cam, cıvayı kılcallıkla çekmez, cıva cam boruda alçalır.
+**Çözüm:** Sıvının içindeki bir molekülü komşuları her yönden eşit çeker ve net kuvvet sıfır olur; yüzeydeki molekülün ise üstünde sıvı molekülü bulunmadığından komşularının uyguladığı kohezyon kuvvetlerinin bileşkesi sıvının içine doğrudur. Bu durum yüzeyi gergin bir tabaka hâline getirir. C yanlıştır çünkü yüzey geriliminin kaynağı adezyon değil kohezyondur; A ve D kuvvet yönlerini yanlış verir.
 
 ### Soru 2
-Cam bir kılcal boruda su $h$ kadar yükseliyor. Aynı camdan yapılmış, iç çapı bu borununkinin yarısı olan boruda su ne kadar yükselir?
+Bir öğrenci, içinde su bulunan bir kaba ince bir cam kılcal boruyu dik olarak daldırıyor ve suyun boruda, kaptaki su seviyesinin $h$ kadar üstüne çıktığını gözlemliyor.
 
-A) $\frac{h}{4}$
-B) $\frac{h}{2}$
-C) $h$
-D) $2h$
-E) $4h$
+Boru yeterince uzun ve alt ucu hep suyun içinde kalmak koşuluyla, tek başına yapılan;
+
+I. suyu daha geniş bir kaba aktarmak,
+II. boruyu aynı iç çapta, suyla adezyonu farklı bir malzemeden yapılmış boruyla değiştirmek,
+III. boruyu suyun içine biraz daha derine daldırmak
+
+işlemlerinden hangileri $h$ yüksekliğini **değiştirmez**?
+
+A) Yalnız I
+B) Yalnız II
+C) I ve II
+D) I ve III
+E) I, II ve III
 
 **Cevap:** D
-**Çözüm:** Kılcal yükselme çapla ters orantılıdır: $h \propto \frac{1}{d}$. Çap yarıya inince yükselme 2 katına çıkar: $2h$. B doğru orantı kurmaktır; E çapın karesiyle ters orantı varsaymaktır.
+**Çözüm:** Kılcal yükselme miktarı dıştaki kabın genişliğine ve borunun sıvıya ne kadar daldırıldığına bağlı değildir; bu nedenle I ve III'te $h$ değişmez. Borunun malzemesi değiştiğinde sıvı ile boru arasındaki adezyon değişeceğinden $h$ de değişir (II yanlış). C ve E, borunun cinsinin etkisini göz ardı eder.
 
 ### Soru 3
-Bir kaptaki saf suya ayrı ayrı uygulanan
+Adezyon ve kohezyon kuvvetleriyle ilgili,
 
-I. suyu ısıtmak,
-II. suda tuz çözmek,
-III. suya bulaşık deterjanı eklemek
+I. Tebeşir tozunun kara tahtaya yapışması adezyon kuvvetiyle açıklanır.
+II. Kohezyon kuvveti yalnızca sıvılarda görülür; katı maddelerde etkili değildir.
+III. Bir yaprağın alt yüzeyinde düşmeden asılı kalan su damlasının yaprağa tutunması adezyon, damlanın dağılmadan bir arada durması ise kohezyon etkisidir.
 
-işlemlerinden hangileri suyun yüzey gerilimini **azaltır**?
+yargılarından hangileri doğrudur?
 
 A) Yalnız I
 B) Yalnız II
@@ -185,7 +193,7 @@ D) II ve III
 E) I, II ve III
 
 **Cevap:** C
-**Çözüm:** Sıcaklık artınca kohezyon zayıflar, yüzey gerilimi azalır (I). Deterjan yüzey gerilimini azaltır (III). Tuz ise yüzey gerilimini artırır (II); bu yüzden II'yi içeren B, D ve E yanlıştır.
+**Çözüm:** Farklı türden maddeler (tebeşir–tahta, su–yaprak) arasındaki çekim adezyon, aynı tür moleküller (su–su) arasındaki çekim kohezyondur; bu yüzden I ve III doğrudur. Kohezyon katılarda da etkilidir ve katı cismin dağılmadan bir arada durmasını sağlar (II yanlış). II'yi doğru sayan D ve E, kohezyonu yalnızca sıvılara özgü sanır.
 
 ## Özet kartı
 
